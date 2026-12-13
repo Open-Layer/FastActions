@@ -65,3 +65,22 @@ The documentation describes source behavior, not completed browser acceptance te
 Fast Actions uses the [Apache License, Version 2.0](../LICENSE), with project attribution in [NOTICE](../NOTICE). The [licensing decision](adr/0001-apache-2.0-license.md) records the maintainer's approval. Include both files in distributed packages and preserve applicable notices under the license. The [release decision](adr/0002-tagged-extension-releases.md) defines automated ZIP publication through version tags. Chrome Web Store distribution remains pending.
 
 Keep affected documentation and the changelog aligned with implementation changes. Record significant approved architecture decisions through the project's ADR process; do not replace the existing extension stack merely to match another project's infrastructure.
+
+## Repository social preview
+
+The [social preview image](assets/social-preview.png) is a 1280 by 640 pixel PNG under 1 MB, using the project's dark and gold identity.
+
+After merging the image, download the original PNG and upload it through the repository's **Settings → General → Social preview → Edit → Upload an image**. Adding the file to Git does not automatically change the repository setting. See [GitHub's social preview guide](https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/customizing-your-repositorys-social-media-preview).
+
+### Chrome Web Store images
+
+The GitHub social preview is a branding banner. A Chrome Web Store listing also needs images that show the extension in use. The [official listing guide](https://developer.chrome.com/docs/webstore/cws-dashboard-listing#graphic-assets) and [image specifications](https://developer.chrome.com/docs/webstore/images) define these assets:
+
+| Asset | Dimensions | Requirement | Project status |
+| --- | --- | --- | --- |
+| Store icon | 128 by 128 pixels, PNG | Required | Available at [icons/icon-128.png](../icons/icon-128.png), included in extension packages. |
+| Screenshots | 1280 by 800 or 640 by 400 pixels | At least one, up to five | Three [real extension captures](assets/chrome-web-store/README.md#screenshots) at 1280 by 800 pixels. |
+| Small promotional tile | 440 by 280 pixels, PNG or JPEG | Optional | Available at [small-promo.png](assets/chrome-web-store/small-promo.png). |
+| Marquee promotional tile | 1400 by 560 pixels, PNG or JPEG | Optional | Available at [marquee.png](assets/chrome-web-store/marquee.png). |
+
+Screenshots must show the actual current experience, with square corners and no padding. The prepared captures use a controlled page with synthetic content. See the [asset inventory and capture notes](assets/chrome-web-store/README.md) for file sizes, provenance and observed behavior. The 1280 by 640 GitHub banner does not meet the screenshot dimensions or replace those captures. Chrome Web Store publication remains a separate maintainer decision.
