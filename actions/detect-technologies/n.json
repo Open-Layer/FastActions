@@ -1,0 +1,2585 @@
+[
+  {
+    "name": "N1ED",
+    "category": "Rich text editors",
+    "categoryPriority": 5,
+    "definition": {
+      "description": "N1ED is an editor for Bootstrap websites that enables block-by-block content building.",
+      "pricing": [
+        "freemium",
+        "mid",
+        "recurring",
+        "poa"
+      ],
+      "saas": true,
+      "scriptSrc": "\\.public\\.n1ed\\.com/"
+    },
+    "icon": "N1ED.png",
+    "website": "https://n1ed.com"
+  },
+  {
+    "name": "Nabble",
+    "category": "Message boards",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "Nabble is a platform offering free forum hosting and online web applications with customizable features.",
+      "js": {
+        "Nabble.analytics": "",
+        "NabbleDropdown": "",
+        "t_show_nabble_notice": ""
+      },
+      "pricing": [
+        "freemium"
+      ],
+      "saas": true
+    },
+    "icon": "",
+    "website": "https://nabble.com"
+  },
+  {
+    "name": "Nacelle",
+    "category": "Ecommerce",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "Nacelle is a headless ecommerce platform.",
+      "dom": {
+        "[class*='nacelle']": {
+          "text": "\\;confidence:51"
+        }
+      },
+      "implies": "GraphQL",
+      "js": {
+        "__NEXT_DATA__.props.pageProps.page.nacelleEntryId": "",
+        "nacelleEventData": ""
+      },
+      "pricing": [
+        "high",
+        "recurring"
+      ],
+      "saas": true,
+      "xhr": "storefront\\.api\\.nacelle\\.com"
+    },
+    "icon": "Nacelle.png",
+    "website": "https://nacelle.com"
+  },
+  {
+    "name": "NACEX",
+    "category": "Shipping carriers",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "NACEX is an express courier company in Spain, Andorra and Portugal.",
+      "requiresCategory": 6,
+      "text": [
+        "\\bNACEX\\b"
+      ]
+    },
+    "icon": "NACEX.png",
+    "website": "https://www.nacex.es"
+  },
+  {
+    "name": "NagaCommerce",
+    "category": "Ecommerce",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "NagaCommerce is an ecommerce platform provided as a service.",
+      "meta": {
+        "generator": "^NagaCommerce$"
+      },
+      "pricing": [
+        "mid",
+        "recurring"
+      ],
+      "saas": true
+    },
+    "icon": "NagaCommerce.png",
+    "website": "https://www.nagacommerce.com"
+  },
+  {
+    "name": "Nagich",
+    "category": "Accessibility",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Nagich is a website accessibility overlay provider from Israel.",
+      "js": {
+        "interdeal.version": "([\\d.]+)\\;version:\\1"
+      },
+      "pricing": [
+        "poa"
+      ],
+      "saas": true,
+      "scriptSrc": "\\.nagich\\.co(?:m|\\.il)/core/([\\d.]+)/accessibility\\.js\\;version:\\1"
+    },
+    "icon": "Nagich.png",
+    "website": "https://www.nagich.co.il"
+  },
+  {
+    "name": "NagishLi",
+    "category": "Accessibility",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "NagishLi is a free accessibility plugin from Localize*, created to provide an equal oppurtunity for webmasters to make their website accessible and make the internet more accessible for people with disability.",
+      "js": {
+        "$NagishLi": "",
+        "initNagishLi": "",
+        "nagishli_commons.version": "(.+)\\;version:\\1"
+      },
+      "pricing": [
+        "freemium",
+        "onetime"
+      ]
+    },
+    "icon": "NagishLi.png",
+    "website": "https://www.nagish.li"
+  },
+  {
+    "name": "Naive UI",
+    "category": "UI frameworks",
+    "categoryPriority": 7,
+    "definition": {
+      "description": "Naive UI is a Vue.js UI library written in TypeScript, offering more than 80 treeshakable components.",
+      "dom": {
+        "style[cssr-id^='n-']": {
+          "attributes": {
+            "cssr-id": "^n-[a-z-]+$\\;confidence:99"
+          }
+        }
+      },
+      "implies": [
+        "Vue.js",
+        "TypeScript"
+      ],
+      "oss": true
+    },
+    "icon": "Naive UI.png",
+    "website": "https://www.naiveui.com"
+  },
+  {
+    "name": "Najva",
+    "category": "Marketing automation",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Najva is a retention marketing solution that offers push notification and email marketing.",
+      "js": {
+        "Najva.identifyEmailSubscriber": ""
+      },
+      "pricing": [
+        "low",
+        "freemium"
+      ],
+      "saas": true,
+      "scriptSrc": "app\\.najva\\.com/"
+    },
+    "icon": "Najva.png",
+    "website": "https://www.najva.com"
+  },
+  {
+    "name": "Namastay",
+    "category": "Reservations & delivery",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Namastay is an optimized booking engine that simplifies the online guest journey to increase direct bookings.",
+      "js": {
+        "closeNamastay": "",
+        "initNamastay": ""
+      },
+      "saas": true,
+      "scriptSrc": "sdk\\.namastay\\.io"
+    },
+    "icon": "Namastay.png",
+    "website": "https://www.namastay.io"
+  },
+  {
+    "name": "NamelessMC",
+    "category": "CMS",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "NamelessMC is an open-source website software geared towards gaming communities, offering features such as forums and user profiles for managing online presence.",
+      "dom": "span.item > a[href*='//namelessmc.com']",
+      "implies": [
+        "PHP",
+        "Laravel",
+        "MySQL"
+      ],
+      "oss": true
+    },
+    "icon": "NamelessMC.png",
+    "website": "https://namelessmc.com"
+  },
+  {
+    "name": "Napps",
+    "category": "Ecommerce",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "Napps is a platform that allows businesses to convert their Shopify and WooCommerce online stores into mobile apps without any coding.",
+      "pricing": [
+        "mid",
+        "recurring"
+      ],
+      "saas": true,
+      "scriptSrc": "//napps-storage\\.b-cdn\\.net/scripts/smartbanner\\.js\\?napps=1"
+    },
+    "icon": "Napps.png",
+    "website": "https://napps.io"
+  },
+  {
+    "name": "Narrativ",
+    "category": "Affiliate programs",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Narrativ is a subscription technology platform for brands to acquire new customers through trusted creators.",
+      "scriptSrc": "static\\.narrativ\\.com/"
+    },
+    "icon": "Narrativ.png",
+    "website": "https://narrativ.com/"
+  },
+  {
+    "name": "Narvar",
+    "category": "Returns",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Narvar is a customer experience platform that helps retailers inspire long-term customer loyalty, at all steps of the post-purchase journey.",
+      "dom": "a[href*='.narvar.com/'], img[src*='.narvar.com/']",
+      "headers": {
+        "Content-Security-Policy": "\\.narvar\\.com"
+      },
+      "js": {
+        "NARVARJS_URL": "",
+        "narvar": "\\;confidence:1"
+      },
+      "pricing": [
+        "payg"
+      ],
+      "saas": true
+    },
+    "icon": "Narvar.png",
+    "website": "https://corp.narvar.com"
+  },
+  {
+    "name": "NationBuilder",
+    "category": "CMS",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "NationBuilder is a Los Angeles based technology start-up that develops content management and customer relationship management (CRM) software.",
+      "js": {
+        "NB.FBAppId": "",
+        "NB.Liquid": ""
+      },
+      "pricing": [
+        "mid",
+        "recurring"
+      ],
+      "saas": true
+    },
+    "icon": "NationBuilder.png",
+    "website": "https://nationbuilder.com"
+  },
+  {
+    "name": "NativeForms",
+    "category": "Form builders",
+    "categoryPriority": 8,
+    "definition": {
+      "description": "NativeForms is a tool for creating forms, surveys, and polls across various platforms.",
+      "pricing": [
+        "low",
+        "recurring",
+        "poa"
+      ],
+      "saas": true,
+      "scriptSrc": "script\\.nativeforms\\.com"
+    },
+    "icon": "NativeForms.png",
+    "website": "https://nativeforms.com"
+  },
+  {
+    "name": "Nativo",
+    "category": "Advertising",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Nativo is an advertising technology provider.",
+      "dom": "link[href*='.postrelease.com/'], img[src*='.postrelease.com/']",
+      "js": {
+        "ntvConfig": ""
+      },
+      "pricing": [
+        "poa"
+      ],
+      "saas": true,
+      "scriptSrc": [
+        "\\.ntv\\.io/",
+        "\\.postrelease\\.com/"
+      ]
+    },
+    "icon": "Nativo.png",
+    "website": "https://www.nativo.com"
+  },
+  {
+    "name": "Natural Intelligence",
+    "category": "Content curation",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Natural Intelligence is a platform facilitating product discovery.",
+      "js": {
+        "naturalint_tag": ""
+      },
+      "pricing": [
+        "poa"
+      ],
+      "saas": true,
+      "scriptSrc": "\\.naturalint\\.com/"
+    },
+    "icon": "NaturalIntelligence.png",
+    "website": "https://www.naturalint.com/"
+  },
+  {
+    "name": "Naukri",
+    "category": "Recruitment & staffing",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Naukri is a job board that connects employers and job seekers by listing employment opportunities across industries and locations.",
+      "js": {
+        "naukriWidget": ""
+      },
+      "meta": {
+        "author": "www\\.naukri\\.com"
+      },
+      "saas": true
+    },
+    "icon": "Naukri.png",
+    "website": "https://www.naukri.com"
+  },
+  {
+    "name": "Navegg",
+    "category": "Analytics",
+    "categoryPriority": 9,
+    "definition": {
+      "scriptSrc": "tag\\.navdmp\\.com"
+    },
+    "icon": "Navegg.png",
+    "website": "https://www.navegg.com/"
+  },
+  {
+    "name": "Naver Analytics",
+    "category": "Analytics",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Naver Analytics is a Korean based analytics service.",
+      "meta": {
+        "naver-site-verification": ""
+      },
+      "pricing": [
+        "freemium",
+        "payg"
+      ],
+      "saas": true,
+      "scriptSrc": "wcs\\.naver\\.net/wcslog\\.js"
+    },
+    "icon": "Naver Analytics.png",
+    "website": "https://analytics.naver.com"
+  },
+  {
+    "name": "Naver Maps",
+    "category": "Maps",
+    "categoryPriority": 6,
+    "definition": {
+      "description": "Naver Maps help develop location-based services which provided by Naver.",
+      "js": {
+        "naver.maps": ""
+      },
+      "pricing": [
+        "freemium",
+        "payg"
+      ],
+      "saas": true,
+      "scriptSrc": "openapi\\.map\\.naver\\.com/openapi/v([\\d\\.]+)\\;version:\\1"
+    },
+    "icon": "Naver Maps.png",
+    "website": "https://www.ncloud.com/product/applicationService/maps"
+  },
+  {
+    "name": "Navidium Shipping Protection",
+    "category": "Widgets",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Navidium is a shipping insurance company that covers packages that are lost, stolen, or damaged in transit.",
+      "js": {
+        "nvdShop": "\\.myshopify\\.com"
+      },
+      "pricing": [
+        "low",
+        "recurring"
+      ],
+      "saas": true,
+      "scriptSrc": "^.*/navidium-extension-checker\\.js$"
+    },
+    "icon": "Navidium.png",
+    "website": "https://navidiumapp.com"
+  },
+  {
+    "name": "Naviga",
+    "category": "CMS",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "Naviga is a content creation and management tool, formerly known as Infomaker, designed for media and publishing companies.",
+      "dom": "link[href*='.infomaker.io/']",
+      "saas": true,
+      "scriptSrc": "\\.infomaker\\.io/"
+    },
+    "icon": "Naviga.png",
+    "website": "https://www.navigaglobal.com/"
+  },
+  {
+    "name": "Navu",
+    "category": "Personalization",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Navu is a platform that uses AI to enhance B2B websites by delivering targeted messages to visitors, helping improve lead conversion through personalized user engagement.",
+      "js": {
+        "$_navuEmbedded": "",
+        "$navuContext": ""
+      },
+      "pricing": [
+        "mid",
+        "recurring",
+        "poa"
+      ],
+      "saas": true,
+      "scriptSrc": "c\\.navu\\.co/"
+    },
+    "icon": "Navu.png",
+    "website": "https://navu.co"
+  },
+  {
+    "name": "Neat A/B testing",
+    "category": "Shopify apps",
+    "categoryPriority": 8,
+    "definition": {
+      "description": "Neat A/B Testing is a Shopify app built by NeatShift.",
+      "implies": "Shopify",
+      "pricing": [
+        "mid",
+        "recurring"
+      ],
+      "saas": true,
+      "scriptSrc": "cdn\\.neatab\\.com/"
+    },
+    "icon": "Neat.png",
+    "website": "https://neatab.com"
+  },
+  {
+    "name": "Need Street",
+    "category": "Appointment scheduling",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Need Street is a web and mobile platform that connects healthcare providers with patients, enabling digital communication and management of healthcare services.",
+      "saas": true,
+      "scripts": "data\\.needstreet\\.com"
+    },
+    "icon": "NeedStreet.png",
+    "website": "https://www.needstreet.com"
+  },
+  {
+    "name": "Neexa",
+    "category": "Live chat",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Neexa is an AI-based inquiry and sales agent designed to handle customer queries.",
+      "js": {
+        "neexa_xgmx_cc_wpq_ms": ""
+      },
+      "pricing": [
+        "freemium",
+        "mid",
+        "recurring"
+      ],
+      "saas": true
+    },
+    "icon": "NeexaAI.png",
+    "website": "https://neexa.ai"
+  },
+  {
+    "name": "Negate",
+    "category": "Security",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Negate is a security service that provides bot protection for websites, blocking malicious bots in real time.",
+      "pricing": [
+        "low",
+        "recurring"
+      ],
+      "saas": true,
+      "scriptSrc": "sapi\\.negate\\.io"
+    },
+    "icon": "Negate.png",
+    "website": "https://negate.io"
+  },
+  {
+    "name": "Nelio Testing",
+    "category": "A/B Testing",
+    "categoryPriority": 9,
+    "definition": {
+      "cookies": {
+        "nabUniqueViews": ""
+      },
+      "description": "Nelio Testing is a plugin that allows testing everything on a WordPress site.",
+      "js": {
+        "nabSettings": ""
+      },
+      "pricing": [
+        "mid",
+        "recurring"
+      ],
+      "requires": "WordPress",
+      "saas": true
+    },
+    "icon": "NelioTesting.png",
+    "website": "https://neliosoftware.com/testing"
+  },
+  {
+    "name": "Nemu",
+    "category": "Analytics",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Nemu is a platform that enables end-to-end tracking to monitor and optimize campaign performance, supporting improved profitability.",
+      "js": {
+        "trackingNemu": ""
+      },
+      "pricing": [
+        "poa"
+      ],
+      "saas": true,
+      "scriptSrc": "trackings\\.nemu\\.com\\.br"
+    },
+    "icon": "Nemu.png",
+    "website": "https://usenemu.com"
+  },
+  {
+    "name": "NEO - Omnichannel Commerce Platform",
+    "category": "Ecommerce",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "NEO is an ecommerce software that manages multiple online stores.",
+      "dom": "#svr[value^=\"NEOWEBV\"]",
+      "headers": {
+        "powered": "jet-neo"
+      },
+      "url": "\\.plataformaneo\\.com"
+    },
+    "icon": "Plataforma NEO.png",
+    "website": "https://www.jetecommerce.com.br"
+  },
+  {
+    "name": "NeoAsist",
+    "category": "Live chat",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "NeoAssist is an omnichannel customer service platform from Brazil focused on improving brand visibility across search engines and AI-driven platforms such as Google and GPT-based systems.",
+      "js": {
+        "NeoAssistTag": ""
+      },
+      "saas": true,
+      "scriptSrc": "\\.neoassist\\.com"
+    },
+    "icon": "NeoAssist.png",
+    "website": "https://neoassist.com"
+  },
+  {
+    "name": "Neon CRM",
+    "category": "CRM",
+    "categoryPriority": 5,
+    "definition": {
+      "description": "Neon CRM, a Neon One company, is a cloud-based customer relationship management (CRM) software suite for nonprofits of all sizes.",
+      "dom": "a[href*='.app.neoncrm.com/']",
+      "js": {
+        "_neoncrm_ga": "",
+        "neonPayCard": "",
+        "neoncrm_email_ajax_object": ""
+      },
+      "pricing": [
+        "mid",
+        "recurring"
+      ],
+      "saas": true
+    },
+    "icon": "Neon One.png",
+    "website": "https://neonone.com"
+  },
+  {
+    "name": "Neos CMS",
+    "category": "CMS",
+    "categoryPriority": 1,
+    "definition": {
+      "excludes": "TYPO3 CMS",
+      "headers": {
+        "X-Flow-Powered": "Neos/?(.+)?$\\;version:\\1"
+      },
+      "implies": "Neos Flow",
+      "scriptSrc": "/Neos\\.Neos/",
+      "url": "/neos/"
+    },
+    "icon": "Neos.png",
+    "website": "https://neos.io"
+  },
+  {
+    "name": "Neos Flow",
+    "category": "Web frameworks",
+    "categoryPriority": 7,
+    "definition": {
+      "excludes": "TYPO3 CMS",
+      "headers": {
+        "X-Flow-Powered": "Flow/?(.+)?$\\;version:\\1"
+      },
+      "implies": "PHP"
+    },
+    "icon": "Neos.png",
+    "website": "https://flow.neos.io"
+  },
+  {
+    "name": "Neowize",
+    "category": "Analytics",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Neowize is a platform that applies artificial intelligence and data science to enhance analytics and decision-making in ecommerce.",
+      "js": {
+        "neowize_api_key": "",
+        "neowize_cart_data": ""
+      },
+      "saas": true
+    },
+    "icon": "Neowize.png",
+    "website": "https://www.neowize.com"
+  },
+  {
+    "name": "Nepcha Analytics",
+    "category": "Analytics",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Nepcha Analytics is a privacy-focused analytics platform that collects and processes website usage data without relying on cookies or personal tracking, ensuring compliance with modern data protection standards.",
+      "pricing": [],
+      "saas": true,
+      "scriptSrc": "api\\.nepcha\\.com"
+    },
+    "icon": "NepchaAnalytics.png",
+    "website": "https://nepcha.com"
+  },
+  {
+    "name": "Nepso",
+    "category": "CMS",
+    "categoryPriority": 1,
+    "definition": {
+      "headers": {
+        "X-Powered-CMS": "Nepso"
+      }
+    },
+    "icon": "nepso.png",
+    "website": "https://www.nepso.com"
+  },
+  {
+    "name": "Neshan",
+    "category": "Maps",
+    "categoryPriority": 6,
+    "definition": {
+      "description": "Neshan is an Iranian route-finding tool that provides users with navigation and mapping services for travel across the country.",
+      "saas": true,
+      "scriptSrc": "static\\.neshan\\.org"
+    },
+    "icon": "Neshan.png",
+    "website": "https://neshan.org"
+  },
+  {
+    "name": "Nestify",
+    "category": "Hosting",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Nestify is a fully managed WordPress hosting platform that runs on AWS graviton processors.",
+      "headers": {
+        "x-nestify-cache": ""
+      },
+      "pricing": [
+        "recurring",
+        "payg"
+      ]
+    },
+    "icon": "Nestify.png",
+    "website": "https://nestify.io"
+  },
+  {
+    "name": "NET-RESULTS",
+    "category": "Marketing automation",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "NET-RESULTS is a marketing automation platform for the data-driven marketer.",
+      "pricing": [
+        "high",
+        "recurring",
+        "poa"
+      ],
+      "saas": true,
+      "scriptSrc": "\\.net-results\\.io/"
+    },
+    "icon": "NET-RESULTS.png",
+    "website": "https://www.net-results.com"
+  },
+  {
+    "name": "Netcore Cloud",
+    "category": "Customer data platform",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Netcore Cloud is a globally recognised marketing technology SaaS company.",
+      "pricing": [
+        "poa",
+        "recurring"
+      ],
+      "saas": true,
+      "scriptSrc": "\\.netcoresmartech\\.com/"
+    },
+    "icon": "Netcore Cloud.png",
+    "website": "https://netcorecloud.com"
+  },
+  {
+    "name": "Netdeal",
+    "category": "Marketing automation",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Netdeal is a marketing automation platform.",
+      "js": {
+        "NetdealBuildNumber": "",
+        "NetdealJs.paywall": "",
+        "netdealStartSession": ""
+      },
+      "pricing": [
+        "poa"
+      ],
+      "saas": true
+    },
+    "icon": "Netdeal.png",
+    "website": "https://www.netdeal.com.br"
+  },
+  {
+    "name": "Nethouse Website Builder",
+    "category": "CMS",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "Nethouse Website Builder is a platform enabling individuals to craft websites, online stores, or landing pages independently, without the need for programmers or designers.",
+      "js": {
+        "Nethouse": ""
+      },
+      "pricing": [
+        "low",
+        "recurring",
+        "freemium"
+      ],
+      "saas": true
+    },
+    "icon": "Nethouse.png",
+    "website": "https://nethouse.ru"
+  },
+  {
+    "name": "Netlify",
+    "category": "PaaS",
+    "categoryPriority": 8,
+    "definition": {
+      "description": "Netlify providers hosting and server-less backend services for web applications and static websites.",
+      "headers": {
+        "Server": "^Netlify",
+        "X-NF-Request-ID": ""
+      },
+      "pricing": [
+        "freemium",
+        "low",
+        "recurring",
+        "poa"
+      ],
+      "url": "^https?://[^/]+\\.netlify\\.(?:com|app)/",
+      "xhr": "cdn\\.netlify\\.com"
+    },
+    "icon": "Netlify.png",
+    "website": "https://www.netlify.com/"
+  },
+  {
+    "name": "Netlify Create",
+    "category": "Page builders",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "Netlify Create (formerly Stackbit) is a visual experience platform for building decoupled websites.",
+      "dom": {
+        "[data-sb-object-id]": {
+          "exists": ""
+        },
+        "header[data-sb-field-path]": {
+          "attributes": {
+            "data-sb-field-path": ""
+          }
+        },
+        "script#__NEXT_DATA__": {
+          "text": "stackbit"
+        }
+      },
+      "js": {
+        "__NEXT_DATA__.props.pageProps.withStackbit": ""
+      },
+      "pricing": [
+        "freemium",
+        "mid",
+        "recurring"
+      ],
+      "saas": true,
+      "scriptSrc": [
+        "\\.stackbit\\.com"
+      ]
+    },
+    "icon": "Netlify.png",
+    "website": "https://www.stackbit.com"
+  },
+  {
+    "name": "Netlify Forms",
+    "category": "Form builders",
+    "categoryPriority": 8,
+    "definition": {
+      "description": "Netlify Forms is a serverless form handling solution for static websites.",
+      "dom": "form[data-netlify]",
+      "implies": "Netlify"
+    },
+    "icon": "Netlify.png",
+    "website": "https://www.netlify.com/products/forms"
+  },
+  {
+    "name": "Neto",
+    "category": "Ecommerce",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "Neto is the only Australian B2B and multi-channel ecommerce platform that provides a solution for ecommerce, POS, inventory management, order management, and shipping labelling.",
+      "js": {
+        "NETO": ""
+      },
+      "scriptSrc": "jquery\\.neto.*\\.js"
+    },
+    "icon": "Neto.png",
+    "website": "https://www.neto.com.au"
+  },
+  {
+    "name": "Netop",
+    "category": "Remote access",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "Netop is a platform that provides remote support and chat solutions for secure communication and technical assistance.",
+      "saas": true,
+      "scriptSrc": "\\.netop\\.com"
+    },
+    "icon": "Netop.png",
+    "website": "https://netop.com"
+  },
+  {
+    "name": "Netrox",
+    "category": "Live chat",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Netrox SC is a Russian online consultant technology platform that provides live chat and customer support tools for websites.",
+      "saas": true,
+      "scriptSrc": "\\.netroxsc\\.ru",
+      "scripts": "\\.netroxsc\\.ru"
+    },
+    "icon": "NetroxSC.png",
+    "website": "https://netroxsc.ru"
+  },
+  {
+    "name": "NetSuite",
+    "category": "Ecommerce",
+    "categoryPriority": 1,
+    "definition": {
+      "cookies": {
+        "NS_VER": "^([\\d\\.]+)$\\;version:\\1"
+      },
+      "description": "NetSuite is a cloud-based enterprise resource planning (ERP) software suite that provides a set of business management applications, including financial management, CRM, ecommerce, and more.",
+      "pricing": [
+        "onetime",
+        "high"
+      ],
+      "saas": true
+    },
+    "icon": "NetSuite.png",
+    "website": "https://netsuite.com"
+  },
+  {
+    "name": "Nette Framework",
+    "category": "Web frameworks",
+    "categoryPriority": 7,
+    "definition": {
+      "cookies": {
+        "nette-browser": ""
+      },
+      "dom": "input[data-nette-rules], div[id^='snippet-'], input[id^='frm-']",
+      "headers": {
+        "X-Powered-By": "^Nette Framework"
+      },
+      "implies": "PHP",
+      "js": {
+        "Nette": "",
+        "Nette.version": "^(.+)$\\;version:\\1"
+      }
+    },
+    "icon": "Nette Framework.png",
+    "website": "https://nette.org"
+  },
+  {
+    "name": "Network for Good",
+    "category": "Fundraising & donations",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Network for Good is an American certified B Corporation software company that offers fundraising software and coaching for charities and non-profit organizations.",
+      "dom": "a[href*='.networkforgood.com/']",
+      "pricing": [
+        "poa"
+      ],
+      "saas": true,
+      "scriptSrc": "\\.networkforgood\\.com/"
+    },
+    "icon": "Network for Good.png",
+    "website": "https://www.networkforgood.com"
+  },
+  {
+    "name": "Neve",
+    "category": "WordPress themes",
+    "categoryPriority": 7,
+    "definition": {
+      "description": "Neve is a super-fast, easily customizable, multi-purpose theme that works perfectly with Gutenberg and the most popular page builders as well as WooCommerce.",
+      "dom": {
+        "body[class*='neve-theme']": {
+          "text": ""
+        },
+        "link[id*='neve-style']": {
+          "attributes": {
+            "href": "neve\\S*\\.css(?:\\?ver=([0-9.]+))?\\;version:\\1"
+          }
+        }
+      },
+      "requires": "WordPress",
+      "scriptSrc": "themes/neve\\S*\\.js(?:\\?ver=([0-9.]+))?\\;version:\\1"
+    },
+    "icon": "ThemeIsle.png",
+    "website": "https://themeisle.com/themes/neve/"
+  },
+  {
+    "name": "Nevuto",
+    "category": "Ecommerce",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "Nevuto is a hosted ecommerce platform for building online stores with themes, checkout, payments, shipping, and sales-channel tools.",
+      "meta": {
+        "generator": "^Nevuto$"
+      },
+      "pricing": [
+        "freemium",
+        "low",
+        "recurring"
+      ],
+      "saas": true,
+      "scriptSrc": "cdn\\.nevu\\.to/s/files/.+/scripts/(?:main|vendor)\\.js",
+      "url": "^https?://[^/]+\\.nevu\\.to(?:[/?#]|$)"
+    },
+    "icon": "Nevuto.png",
+    "website": "https://nevuto.com"
+  },
+  {
+    "name": "New Relic",
+    "category": "RUM",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "New Relic is a SaaS offering that focuses on performance and availability monitoring.",
+      "dom": "link[href*='.newrelic.com']",
+      "js": {
+        "NREUM": "",
+        "newrelic": ""
+      },
+      "pricing": [
+        "freemium",
+        "payg",
+        "mid",
+        "recurring"
+      ],
+      "saas": true
+    },
+    "icon": "New Relic.png",
+    "website": "https://newrelic.com"
+  },
+  {
+    "name": "New UI",
+    "category": "UI frameworks",
+    "categoryPriority": 7,
+    "definition": {
+      "description": "New UI is a framework designed for developing user interfaces for SaaS applications and websites.",
+      "saas": true,
+      "scripts": "data-new-ui-theme"
+    },
+    "icon": "NewUI.png",
+    "website": "https://new-ui.com/docs/about/overview"
+  },
+  {
+    "name": "Newo",
+    "category": "Live chat",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Newo is an AI platform offering automated solutions for sales, reception, and concierge services across various industries.",
+      "pricing": [
+        "mid",
+        "recurring",
+        "poa"
+      ],
+      "saas": true,
+      "scriptSrc": "static\\.newo\\.ai"
+    },
+    "icon": "Newo.png",
+    "website": "https://newo.ai"
+  },
+  {
+    "name": "Newspack",
+    "category": "WordPress plugins",
+    "categoryPriority": 8,
+    "definition": {
+      "description": "Newspack is an open-source publishing platform built on WordPress for small to medium sized news organizations.",
+      "dom": "a.imprint[href*='newspack.pub']",
+      "oss": true
+    },
+    "icon": "NewspackLogo.png",
+    "website": "https://github.com/Automattic/newspack-plugin"
+  },
+  {
+    "name": "Newspack by Automattic",
+    "category": "Hosting",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Automattic's Newspack service is a platform designed for small and medium-sized news organizations that simplifies publishing and drives audience and revenue right out of the box.",
+      "headers": {
+        "host-header": "Newspack"
+      },
+      "implies": "Newspack",
+      "pricing": [
+        "mid",
+        "recurring"
+      ]
+    },
+    "icon": "NewspackLogo.png",
+    "website": "https://newspack.pub/"
+  },
+  {
+    "name": "NewStore",
+    "category": "Miscellaneous",
+    "categoryPriority": 10,
+    "definition": {
+      "description": "NewStore is the only integrated platform offering omnichannel solutions for stores and consumers.",
+      "js": {
+        "highstreetBanner.config": ""
+      },
+      "pricing": [
+        "poa"
+      ],
+      "saas": true,
+      "scriptSrc": "\\.api\\.highstreetapp\\.com/"
+    },
+    "icon": "NewStore.png",
+    "website": "https://www.newstore.com"
+  },
+  {
+    "name": "Newt",
+    "category": "CMS",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "Newt is a headless CMS that allows you to create and manage structured content and distribute it to a variety of channels.",
+      "pricing": [
+        "mid",
+        "recurring",
+        "poa",
+        "freemium"
+      ],
+      "saas": true,
+      "xhr": "\\.newt\\.so"
+    },
+    "icon": "Newt.png",
+    "website": "https://www.newt.so"
+  },
+  {
+    "name": "Nexcess",
+    "category": "PaaS",
+    "categoryPriority": 8,
+    "definition": {
+      "description": "Nexcess is a web hosting service.",
+      "headers": {
+        "x-hostname": "nxcli\\.net$"
+      }
+    },
+    "icon": "nexcess.png",
+    "website": "https://www.nexcess.net"
+  },
+  {
+    "name": "Nexive",
+    "category": "Shipping carriers",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Nexive is a postal operator in Italy.",
+      "requiresCategory": 6,
+      "text": [
+        "\\bNexive\\b"
+      ]
+    },
+    "icon": "Nexive.png",
+    "website": "https://www.nexive.it"
+  },
+  {
+    "name": "NexMind",
+    "category": "Analytics",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "NexMind is a platform offering advanced analytics tools for businesses to make informed decisions and foster growth.",
+      "pricing": [
+        "low",
+        "recurring",
+        "poa"
+      ],
+      "saas": true,
+      "scriptSrc": "cdn\\.nexmind\\.ai/"
+    },
+    "icon": "NexMind.png",
+    "website": "https://www.nexmind.ai"
+  },
+  {
+    "name": "Next Basket",
+    "category": "Ecommerce",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "Next Basket is an AI-based software platform designed to create online stores and warehouses for products.",
+      "meta": {
+        "generator": "^NextBasket.com$"
+      },
+      "pricing": [
+        "mid",
+        "recurring"
+      ],
+      "saas": true
+    },
+    "icon": "NextBasket.png",
+    "website": "https://nextbasket.com"
+  },
+  {
+    "name": "Next Total",
+    "category": "Ecommerce",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "Next is leveraging the expertise, infrastructure and software it has developed for its own online business to provide a third-party ecommerce outsourcing service named Total Platform.",
+      "js": {
+        "NextBasket.NextUnlimited": "",
+        "NextFavourites.Busy": "",
+        "NextFavourites.Data.ShoppingLists": ""
+      },
+      "pricing": [
+        "poa"
+      ],
+      "scriptSrc": "\\.nextdirect\\.com/"
+    },
+    "icon": "Next Total.png",
+    "website": "https://www.next.co.uk"
+  },
+  {
+    "name": "Next.js",
+    "category": "Static site generator",
+    "categoryPriority": 1,
+    "definition": {
+      "cookies": {
+        "NEXT_LOCALE": ""
+      },
+      "description": "Next.js is a React framework for server-rendered, statically generated, and full-stack web applications.",
+      "headers": {
+        "x-powered-by": "^Next\\.js ?([0-9.]+)?\\;version:\\1"
+      },
+      "implies": [
+        "React"
+      ],
+      "js": {
+        "__NEXT_DATA__": "",
+        "next.version": "^(.+)$\\;version:\\1"
+      },
+      "scriptSrc": "/_next/static/"
+    },
+    "icon": "Next.js.png",
+    "website": "https://nextjs.org"
+  },
+  {
+    "name": "NextAuth.js",
+    "category": "Authentication",
+    "categoryPriority": 6,
+    "definition": {
+      "cookies": {
+        "__Host-next-auth.csrf-token": "",
+        "__Secure-next-auth.callback-url": ""
+      },
+      "description": "NextAuth.js is a complete open-source authentication solution for Next.js applications.",
+      "oss": true,
+      "requires": "Next.js"
+    },
+    "icon": "Next-Auth.png",
+    "website": "https://next-auth.js.org"
+  },
+  {
+    "name": "Nextcloud",
+    "category": "Digital asset management",
+    "categoryPriority": 9,
+    "definition": {
+      "cookies": {
+        " __Host-nc_sameSiteCookielax": "",
+        "__Host-nc_sameSiteCookiestrict": ""
+      },
+      "description": "Nextcloud is a suite of client-server software for creating and using file hosting services.",
+      "implies": "PHP",
+      "js": {
+        "oc_config.version": "^([\\.\\d]+)$\\;version:\\1\\;confidence:0"
+      },
+      "oss": true,
+      "pricing": [
+        "payg",
+        "recurring"
+      ]
+    },
+    "icon": "Nextcloud.png",
+    "website": "https://nextcloud.com"
+  },
+  {
+    "name": "Nextdoor Ads",
+    "category": "Advertising",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Nextdoor Ads is an expansion of Nextdoor’s proprietary self-serve campaign management platform, designed to help small and medium-sized businesses (SMBs) advertise on Nextdoor.",
+      "scriptSrc": "ads\\.nextdoor\\.com/"
+    },
+    "icon": "Nextdoor Ads.png",
+    "website": "https://help.nextdoor.com/s/article/About-Neighborhood-Ad-Center-NAC-Conversion-Pixel"
+  },
+  {
+    "name": "NextGEN Gallery",
+    "category": "Photo galleries",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "NextGEN Gallery is a free open-source image management plugin for the WordPress content management system.",
+      "js": {
+        "nextgen_lightbox_settings.static_path": "/wp-content/plugins/nextgen-gallery/"
+      },
+      "meta": {
+        "NextGEN": "^([\\d.]+)\\;version:\\1"
+      },
+      "requires": "WordPress",
+      "scriptSrc": "/nextgen-gallery/js/"
+    },
+    "icon": "NextGEN Gallery.png",
+    "website": "https://www.imagely.com/wordpress-gallery-plugin"
+  },
+  {
+    "name": "Nextra",
+    "category": "Static site generator",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "Nextra is Next.js based static site generator.",
+      "dom": [
+        "div.nextra-container",
+        "div.nextra-nav-container",
+        "div.nextra-sidebar-container"
+      ],
+      "js": {
+        "__nextra_internal__": "",
+        "__nextra_pageContext__": ""
+      },
+      "oss": true,
+      "requires": "Next.js",
+      "scripts": "nextra//.site/"
+    },
+    "icon": "Nextra.png",
+    "website": "https://nextra.site/"
+  },
+  {
+    "name": "Nextsale",
+    "category": "Widgets",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Nextsale is a conversion optimization platform that provides social proof and urgency tools for ecommerce websites.",
+      "js": {
+        "NextsaleObject": ""
+      },
+      "pricing": [
+        "freemium",
+        "low",
+        "recurring"
+      ],
+      "saas": true,
+      "scriptSrc": "(?:api|sdk)\\.nextsale\\.io/"
+    },
+    "icon": "Nextsale.png",
+    "website": "https://nextsale.io"
+  },
+  {
+    "name": "NexusPHP",
+    "category": "CMS",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "NexusPHP is an open-sourced private tracker script written in PHP.",
+      "implies": [
+        "PHP",
+        "MySQL",
+        "Redis"
+      ],
+      "meta": {
+        "generator": "^NexusPHP$"
+      },
+      "oss": true
+    },
+    "icon": "NexusPHP.png",
+    "website": "https://nexusphp.org"
+  },
+  {
+    "name": "Nexxt",
+    "category": "Recruitment & staffing",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Nexxt is a job finder-based system designed to help users search for employment opportunities by matching skills and preferences with job listings across various industries.",
+      "js": {
+        "_bydWto.host": "\\.nexxt\\.com"
+      },
+      "saas": true,
+      "scriptSrc": "\\.nexxt\\.com/"
+    },
+    "icon": "Nexxt.png",
+    "website": "https://www.nexxt.com"
+  },
+  {
+    "name": "Nexxtmove",
+    "category": "Marketing automation",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Nexxtmove is a marketing platform for real estate agencies that provides targeted, personalized communication tools designed to reach the appropriate audience and support improved campaign outcomes.",
+      "saas": true,
+      "scripts": "nexxtmove-313510\\.web\\.app"
+    },
+    "icon": "Nexxtmove.png",
+    "website": "https://nexxtmove.nl"
+  },
+  {
+    "name": "Ngage Live Chat",
+    "category": "Live chat",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Ngage Live Chat is an industry-specific live chat solution that converts website visitors into clients.",
+      "js": {
+        "NgageKillScript": "",
+        "StartNgageChat": ""
+      },
+      "saas": true,
+      "scriptSrc": "messenger\\.ngageics\\.com"
+    },
+    "icon": "NgageLiveChat.png",
+    "website": "https://www.ngagelive.com"
+  },
+  {
+    "name": "nghttpx - HTTP/2 proxy",
+    "category": "Web servers",
+    "categoryPriority": 8,
+    "definition": {
+      "headers": {
+        "Server": "nghttpx nghttp2/?([\\d.]+)?\\;version:\\1"
+      }
+    },
+    "icon": "",
+    "website": "https://nghttp2.org"
+  },
+  {
+    "name": "Nginx",
+    "category": "Reverse proxies",
+    "categoryPriority": 7,
+    "definition": {
+      "description": "Nginx is a web server that also works as a reverse proxy, load balancer, and HTTP cache.",
+      "headers": {
+        "Server": "nginx(?:/([\\d.]+))?\\;version:\\1",
+        "X-Fastcgi-Cache": ""
+      }
+    },
+    "icon": "Nginx.png",
+    "website": "https://nginx.org/en"
+  },
+  {
+    "name": "Niagahoster",
+    "category": "Hosting",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Niagahoster is a web hosting service for small and medium enterprises.",
+      "headers": {
+        "x-powered-by": "Niagahoster"
+      },
+      "implies": "Niagahoster",
+      "pricing": [
+        "low",
+        "recurring"
+      ]
+    },
+    "icon": "Niagahoster.png",
+    "website": "https://niagahoster.co.id"
+  },
+  {
+    "name": "Nibiru Ecommerce",
+    "category": "Ecommerce",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "Nibiru Ecommerce is a Uruguay-based SaaS platform for building and managing online stores with no sales commissions, offering integrations, scalability, and full control from day one.",
+      "headers": {
+        "x-powered-by": "^Nibiru Ecommerce$"
+      },
+      "pricing": [
+        "poa",
+        "recurring"
+      ],
+      "saas": true
+    },
+    "icon": "Nibiru Ecommerce.png",
+    "website": "https://nibiru.uy"
+  },
+  {
+    "name": "Nicepage",
+    "category": "Page builders",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "Nicepage is a free website building tool that requires no coding skills and integrates with all CMS systems.",
+      "dom": "link[href*='nicepage.css']",
+      "js": {
+        "_npAccordionInit": "",
+        "_npDialogsInit": ""
+      },
+      "meta": {
+        "generator": "Nicepage\\s([\\d\\.]+)\\;version:\\1"
+      },
+      "pricing": [
+        "freemium",
+        "onetime"
+      ],
+      "saas": true
+    },
+    "icon": "Nicepage.png",
+    "website": "https://nicepage.com"
+  },
+  {
+    "name": "Nido Tecnologia",
+    "category": "Miscellaneous",
+    "categoryPriority": 10,
+    "definition": {
+      "description": "Nido Tecnologia is a platform that provides software solutions for the real estate industry in Brazil.",
+      "meta": {
+        "author": "^Nido Tecnologia$"
+      },
+      "pricing": [
+        "low",
+        "recurring"
+      ],
+      "saas": true,
+      "scripts": "\\.nidoimovel\\.com\\.br"
+    },
+    "icon": "NidoTecnologia.png",
+    "website": "https://www.nido.com.br"
+  },
+  {
+    "name": "Nidux",
+    "category": "Ecommerce",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "Nidux is an ecommerce platform catering to small and medium businesses.",
+      "pricing": [
+        "low",
+        "recurring"
+      ],
+      "saas": true,
+      "scriptSrc": "assets\\.nidux\\.net/"
+    },
+    "icon": "Nidux.png",
+    "website": "https://nidux.com"
+  },
+  {
+    "name": "Nift",
+    "category": "Loyalty & rewards",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Nift is a marketing program for pools of local businesses.",
+      "js": {
+        "NiftAnalytics": "",
+        "NiftJS": ""
+      },
+      "pricing": [
+        "poa"
+      ],
+      "saas": true
+    },
+    "icon": "Nift.png",
+    "website": "https://www.gonift.com"
+  },
+  {
+    "name": "NightsBridge",
+    "category": "Appointment scheduling",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "NightsBridge is a SaaS platform that provides booking and channel management tools for accommodation providers.",
+      "dom": "a[target='_blank'][href*='.nightsbridge.co']",
+      "js": {
+        "webpackChunkNightsbridgeBookingForm": ""
+      },
+      "pricing": [
+        "payg",
+        "recurring"
+      ],
+      "saas": true
+    },
+    "icon": "NightsBridge.png",
+    "website": "https://site.nightsbridge.com"
+  },
+  {
+    "name": "Niice",
+    "category": "Marketing automation",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Niice is a Dutch marketing automation platform that streamlines campaign management, customer engagement, and data-driven communication processes.",
+      "saas": true,
+      "scripts": "niice\\.nl"
+    },
+    "icon": "Niice.png",
+    "website": "https://www.niice.nl"
+  },
+  {
+    "name": "Nimbata",
+    "category": "Analytics",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Nimbata is a call tracking and conversion attribution platform designed to help marketing professionals, teams, and agencies make informed decisions to improve campaign performance.",
+      "pricing": [
+        "freemium",
+        "low",
+        "recurring",
+        "payg"
+      ],
+      "saas": true,
+      "scriptSrc": "\\.dni\\.nimbata\\.com/"
+    },
+    "icon": "Nimbata.png",
+    "website": "https://www.nimbata.com"
+  },
+  {
+    "name": "Nimbu",
+    "category": "Ecommerce",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "Nimbu is a platform that integrates content management, e-commerce, and a scalable cloud database into a single system.",
+      "js": {
+        "nimbuConsentManager": ""
+      },
+      "saas": true,
+      "scriptSrc": "cdn\\.nimbu\\.io"
+    },
+    "icon": "Nimbu.png",
+    "website": "https://www.nimbu.io"
+  },
+  {
+    "name": "Ninchat",
+    "category": "Live chat",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Ninchat is a secure messaging platform designed for organizations to facilitate encrypted communication and collaboration.",
+      "js": {
+        "Ninchat.ERROR": "",
+        "NinchatAntics": "",
+        "NinchatAsyncInit": ""
+      },
+      "saas": true,
+      "scriptSrc": "api\\.ninchat\\.com"
+    },
+    "icon": "Ninchat.png",
+    "website": "https://ninchat.com"
+  },
+  {
+    "name": "Ninja Forms",
+    "category": "WordPress plugins",
+    "categoryPriority": 8,
+    "definition": {
+      "description": "Ninja Forms is the WordPress form builder.",
+      "dom": "link[href*='/wp-content/plugins/ninja-forms/']",
+      "js": {
+        "nfForms": ""
+      },
+      "pricing": [
+        "freemium",
+        "low",
+        "recurring"
+      ],
+      "requires": "WordPress",
+      "scriptSrc": "/wp-content/plugins/ninja-forms/.+\\.js(?:\\?ver=(\\d+(?:\\.\\d+)+))?\\;version:\\1"
+    },
+    "icon": "Ninja Forms.png",
+    "website": "https://ninjaforms.com"
+  },
+  {
+    "name": "NinjaCat",
+    "category": "Analytics",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "NinjaCat is a marketing analytics platform that aggregates, analyzes, and reports performance data across multiple marketing channels.",
+      "saas": true,
+      "scriptSrc": "scripts\\.ninjacat\\.io"
+    },
+    "icon": "NinjaCat.png",
+    "website": "https://www.ninjacat.io"
+  },
+  {
+    "name": "NitroPack",
+    "category": "Caching",
+    "categoryPriority": 7,
+    "definition": {
+      "description": "NitroPack creates optimized HTML cache for fast page loading experience.",
+      "meta": {
+        "generator": "NitroPack"
+      }
+    },
+    "icon": "NitroPack.png",
+    "website": "https://nitropack.io/"
+  },
+  {
+    "name": "NOCNOK",
+    "category": "CRM",
+    "categoryPriority": 5,
+    "definition": {
+      "description": "NOCNOK is a CRM for real estate agencies that uses AI to automate lead responses, reduce response time, and support sales workflow management.",
+      "pricing": [
+        "freemium",
+        "mid",
+        "recurring"
+      ],
+      "saas": true,
+      "scripts": "static\\.nocnok\\.com"
+    },
+    "icon": "NOCNOK.png",
+    "website": "https://www.nocnok.com"
+  },
+  {
+    "name": "Nocodelytics",
+    "category": "Analytics",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Nocodelytics is a tool for tracking clicks, searches, CMS items, and more on your Webflow site.",
+      "js": {
+        "__NOCODELYTICS_SITE_ID__": ""
+      },
+      "pricing": [
+        "freemium",
+        "low",
+        "recurring",
+        "poa"
+      ],
+      "requires": "Webflow",
+      "saas": true,
+      "scriptSrc": "tracker\\.nocodelytics\\.com/"
+    },
+    "icon": "Nocodelytics.png",
+    "website": "https://www.nocodelytics.com"
+  },
+  {
+    "name": "Noddus",
+    "category": "Analytics",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Noddus offers brands and agencies access to an advanced proprietary content marketing platform automating content production, distribution and analytics.",
+      "pricing": [
+        "poa"
+      ],
+      "saas": true,
+      "scriptSrc": "noddus\\.com/"
+    },
+    "icon": "Noddus.png",
+    "website": "https://www.enterprise.noddus.com"
+  },
+  {
+    "name": "Node.js",
+    "category": "Programming languages",
+    "categoryPriority": 5,
+    "definition": {
+      "description": "Node.js is an open-source, cross-platform, JavaScript runtime environment that executes JavaScript code outside a web browser.",
+      "dom": "div.appVersion i.icon-nodejs"
+    },
+    "icon": "Node.js.png",
+    "website": "https://nodejs.org"
+  },
+  {
+    "name": "NodeBB",
+    "category": "Message boards",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "NodeBB forum software is powered by Node.js and built on either a Redis or MongoDB database.",
+      "headers": {
+        "X-Powered-By": "^NodeBB$"
+      },
+      "implies": "Node.js",
+      "pricing": [
+        "mid",
+        "recurring"
+      ],
+      "saas": true,
+      "scriptSrc": "/nodebb\\.min\\.js\\?"
+    },
+    "icon": "NodeBB.png",
+    "website": "https://nodebb.org"
+  },
+  {
+    "name": "Nody",
+    "category": "Ecommerce",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "Nody is a platform that enables the creation of online shops without requiring programming knowledge.",
+      "pricing": [
+        "freemium",
+        "low",
+        "recurring"
+      ],
+      "saas": true,
+      "scripts": "cdn\\.mujnody\\.cz"
+    },
+    "icon": "Nody.png",
+    "website": "https://www.nody.cz"
+  },
+  {
+    "name": "NoFraud",
+    "category": "Security",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "NoFraud is a fraud prevention solution for ecommerce businesses.",
+      "pricing": [
+        "poa"
+      ],
+      "requiresCategory": 6,
+      "saas": true,
+      "scriptSrc": "services\\.nofraud\\.com/"
+    },
+    "icon": "NoFraud.png",
+    "website": "https://www.nofraud.com"
+  },
+  {
+    "name": "Nogin",
+    "category": "Miscellaneous",
+    "categoryPriority": 10,
+    "definition": {
+      "description": "Nogin is a platform operating as Commerce-as-a-Service (CaaS), offering cloud-based ecommerce functionalities and infrastructure for integration and development of ecommerce solutions.",
+      "js": {
+        "NoginConfig": "",
+        "nogin.wishlist": ""
+      },
+      "pricing": [
+        "high",
+        "recurring",
+        "poa"
+      ],
+      "requiresCategory": 6,
+      "scriptSrc": "\\.nogin\\.com/"
+    },
+    "icon": "Nogin.png",
+    "website": "https://www.nogin.com"
+  },
+  {
+    "name": "Noibu",
+    "category": "Issue trackers",
+    "categoryPriority": 2,
+    "definition": {
+      "description": "Noibu helps ecommerce websites detect revenue-impacting errors on their websites and provides them with the information needed to resolve them.",
+      "js": {
+        "NOIBUJS_CONFIG": ""
+      },
+      "pricing": [
+        "poa"
+      ],
+      "saas": true
+    },
+    "icon": "noibu.png",
+    "website": "https://noibu.com"
+  },
+  {
+    "name": "Nolt",
+    "category": "Issue trackers",
+    "categoryPriority": 2,
+    "definition": {
+      "description": "Nolt is a collaborative platform for managing user requests, designed to replace outdated spreadsheets and Trello boards while providing actionable customer insights.",
+      "js": {
+        "Nolt.initialized": ""
+      },
+      "pricing": [
+        "low",
+        "recurring",
+        "poa"
+      ],
+      "saas": true,
+      "scriptSrc": "cdn\\.nolt\\.io"
+    },
+    "icon": "Nolt.png",
+    "website": "https://nolt.io"
+  },
+  {
+    "name": "Noodle Factory",
+    "category": "LMS",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "Noodle Factory is a tutor platform that enhances teaching through personalized and engaging student learning experiences.",
+      "pricing": [
+        "freemium",
+        "low",
+        "recurring"
+      ],
+      "saas": true,
+      "scriptSrc": "portalapi\\.noodlefactory\\.ai"
+    },
+    "icon": "NoodleFactory.png",
+    "website": "https://www.noodlefactory.ai"
+  },
+  {
+    "name": "Nookal",
+    "category": "Appointment scheduling",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Nookal is a practice management software that organizes and manages medical appointments.",
+      "headers": {
+        "Access-Control-Allow-Origin": "bookings\\.nookal\\.com"
+      },
+      "js": {
+        "nookal": ""
+      },
+      "pricing": [
+        "low",
+        "recurring"
+      ],
+      "saas": true,
+      "scriptSrc": "nookal\\.bookings\\.js"
+    },
+    "icon": "Nookal.png",
+    "website": "https://www.nookal.com"
+  },
+  {
+    "name": "Nootiz",
+    "category": "Issue trackers",
+    "categoryPriority": 2,
+    "definition": {
+      "description": "Nootiz is a visual feedback tool designed to streamline the process of collecting and managing user feedback on websites.",
+      "pricing": [
+        "low",
+        "recurring"
+      ],
+      "saas": true,
+      "scriptSrc": "load\\.nootiz\\.com/"
+    },
+    "icon": "Nootiz.png",
+    "website": "https://www.nootiz.com"
+  },
+  {
+    "name": "NoPaperForms",
+    "category": "CRM",
+    "categoryPriority": 5,
+    "definition": {
+      "description": "NoPaperForms is a cloud-based platform that automates and manages student enrollment processes.",
+      "pricing": [
+        "mid",
+        "recurring"
+      ],
+      "saas": true,
+      "scripts": "track\\.nopaperforms\\.com"
+    },
+    "icon": "NoPaperForms.png",
+    "website": "https://www.nopaperforms.com"
+  },
+  {
+    "name": "nopCommerce",
+    "category": "Ecommerce",
+    "categoryPriority": 1,
+    "definition": {
+      "cookies": {
+        "Nop.customer": ""
+      },
+      "description": "nopCommerce is an open-source ecommerce solution based on Microsoft's ASP​.NET Core framework and MS SQL Server 2012 (or higher) backend database.",
+      "implies": "Microsoft ASP.NET",
+      "meta": {
+        "generator": "^nopCommerce$"
+      },
+      "oss": true
+    },
+    "icon": "nopCommerce.png",
+    "website": "https://www.nopcommerce.com"
+  },
+  {
+    "name": "nopStation",
+    "category": "Miscellaneous",
+    "categoryPriority": 10,
+    "definition": {
+      "description": "nopStation is an one stop ecommerce solution with custom integrations and custom built plugins based on custom tailored requirements on top of nopCommerce.",
+      "dom": "a[href*='.nop-station.com/']",
+      "implies": "Microsoft ASP.NET",
+      "requires": [
+        "nopCommerce"
+      ]
+    },
+    "icon": "nopStation.png",
+    "website": "https://www.nop-station.com"
+  },
+  {
+    "name": "Norby",
+    "category": "Live chat",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Norby is an AI-based chat solution catering to ecommerce, healthcare, crypto, and fintech industries.",
+      "js": {
+        "norbyChat": ""
+      },
+      "pricing": [
+        "freemium",
+        "mid",
+        "recurring",
+        "payg",
+        "poa"
+      ],
+      "saas": true,
+      "scriptSrc": "chat\\.norby\\.io/"
+    },
+    "icon": "NorbyAI.png",
+    "website": "https://norby.io"
+  },
+  {
+    "name": "Norce",
+    "category": "Ecommerce",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "Norce is a headless SaaS platform for digital commerce, designed to support companies with advanced needs.",
+      "dom": "link[href*='.jetshop.io'], div#jetshop-branding, aside#jetshop-branding",
+      "js": {
+        "JetshopData": ""
+      }
+    },
+    "icon": "Norce.png",
+    "website": "https://www.norce.io/"
+  },
+  {
+    "name": "Nordcraft",
+    "category": "Web frameworks",
+    "categoryPriority": 7,
+    "definition": {
+      "description": "Nordcraft is a platform that integrates a visual design tool with a web framework, enabling the creation of web applications and websites in a unified environment.",
+      "headers": {
+        "X-Powered-By": "^Nordcraft$"
+      },
+      "meta": {
+        "application-name": "^Nordcraft$"
+      },
+      "pricing": [
+        "mid",
+        "recurring",
+        "freemium"
+      ],
+      "saas": true
+    },
+    "icon": "Nordcraft.png",
+    "website": "https://nordcraft.com"
+  },
+  {
+    "name": "Normalize.css",
+    "category": "UI frameworks",
+    "categoryPriority": 7,
+    "definition": {
+      "description": "Normalize.css is a CSS library that makes browsers render elements according to modern standards by targeting only the styles that require normalization.",
+      "dom": "link[href*='/assets/css/normalize.css']",
+      "oss": true
+    },
+    "icon": "Normalize.png",
+    "website": "https://csstools.github.io/normalize.css"
+  },
+  {
+    "name": "Normi",
+    "category": "Cookie compliance",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Normi is a Compliance Management Platform designed to ensure adherence to Quebec's C-25 regulation.",
+      "pricing": [
+        "freemium",
+        "low",
+        "recurring"
+      ],
+      "saas": true,
+      "scriptSrc": "app\\.normi\\.ca/"
+    },
+    "icon": "Normi.png",
+    "website": "https://normi.ca"
+  },
+  {
+    "name": "Northbeam",
+    "category": "Analytics",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Northbeam is a platform for marketing measurement that uses machine learning for DTC and ecommerce brands.",
+      "dom": "script[data-src*='.northbeam.io/']",
+      "pricing": [
+        "high",
+        "recurring"
+      ],
+      "saas": true,
+      "scriptSrc": "\\.northbeam\\.io/"
+    },
+    "icon": "Northbeam.png",
+    "website": "https://www.northbeam.io"
+  },
+  {
+    "name": "Northstar Club Management",
+    "category": "CRM",
+    "categoryPriority": 5,
+    "definition": {
+      "description": "Northstar Club Management is a platform that integrates membership, accounting, reservations, events, and communication tools to streamline daily operations for private clubs and associations.",
+      "headers": {
+        "Portal": "^Northstar Connect"
+      },
+      "saas": true
+    },
+    "icon": "NorthstarClubManagement.png",
+    "website": "https://www.globalnorthstar.com"
+  },
+  {
+    "name": "NorthWhistle",
+    "category": "Security",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "NorthWhistle is a whistleblowing system that enables organizations to deploy compliant reporting websites through plug-and-play functionality.",
+      "pricing": [
+        "mid",
+        "recurring",
+        "poa"
+      ],
+      "saas": true,
+      "scripts": "app\\.northwhistle\\.com"
+    },
+    "icon": "NorthWhistle.png",
+    "website": "https://www.northwhistle.com"
+  },
+  {
+    "name": "Norton Shopping Guarantee",
+    "category": "Security",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Norton Shopping Guarantee offering a third-party shopping guarantee to customers provides added protection and validation that you are safe to buy from.",
+      "implies": "Cart Functionality",
+      "js": {
+        "DO_NORTON_SHOPPING": ""
+      },
+      "pricing": [
+        "low",
+        "recurring",
+        "payg"
+      ],
+      "saas": true,
+      "scriptSrc": "nsg\\.symantec\\.com/"
+    },
+    "icon": "Norton Shopping Guarantee.png",
+    "website": "https://norton.buysafe.com"
+  },
+  {
+    "name": "NoShow",
+    "category": "Appointment scheduling",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "NoShow is a software platform for managing restaurant reservations, enabling booking scheduling, table allocation, and customer reservation tracking.",
+      "js": {
+        "initNoShowBooking": ""
+      },
+      "pricing": [
+        "low",
+        "recurring",
+        "poa"
+      ],
+      "saas": true,
+      "scriptSrc": "app\\.noshow\\.io"
+    },
+    "icon": "NoShow.png",
+    "website": "https://noshow.io"
+  },
+  {
+    "name": "Nosto",
+    "category": "Personalization",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Nosto is an ecommerce platform providing product recommendations based on individual behavioral data.",
+      "js": {
+        "nosto": "\\;confidence:50",
+        "nostojs": "\\;confidence:50"
+      },
+      "meta": {
+        "nosto-version": "([\\d.]+)\\;version:\\1"
+      },
+      "pricing": [
+        "poa"
+      ],
+      "saas": true,
+      "scriptSrc": "connect\\.nosto\\.\\w+/"
+    },
+    "icon": "Nosto.png",
+    "website": "https://www.nosto.com"
+  },
+  {
+    "name": "Nosto Visual UGC",
+    "category": "Content curation",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Nosto Visual UGC (Earlier known as Stackla) is a cloud-based content marketing platform that helps discover, curate, display and engage with user-generated content across all digital marketing platforms.",
+      "js": {
+        "Stackla": "",
+        "stacklaWidgetJsonp": ""
+      },
+      "pricing": [
+        "high",
+        "recurring"
+      ],
+      "saas": true,
+      "scriptSrc": "\\.stackla\\.com/"
+    },
+    "icon": "Nosto.png",
+    "website": "https://www.nosto.com/products/visual-ugc/"
+  },
+  {
+    "name": "Noticeable",
+    "category": "Feature management",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Noticeable is a platform that simplifies product updates and company announcements while enhancing user communication and feedback analysis.",
+      "js": {
+        "noticeable": ""
+      },
+      "pricing": [
+        "freemium",
+        "mid",
+        "recurring"
+      ],
+      "saas": true,
+      "scriptSrc": "sdk\\.noticeable\\.io/"
+    },
+    "icon": "Noticeable.png",
+    "website": "https://noticeable.io"
+  },
+  {
+    "name": "Notie",
+    "category": "JavaScript libraries",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Notie is a notification, input, and selection suite for javascript, with no dependencies.",
+      "js": {
+        "notie": ""
+      },
+      "oss": true
+    },
+    "icon": "",
+    "website": "https://github.com/jaredreich/notie"
+  },
+  {
+    "name": "Notifly",
+    "category": "Marketing automation",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Notifly is a marketing automation tool designed to streamline the process of running multi-channel campaigns.",
+      "js": {
+        "NotiflyWebMessageRenderer": "",
+        "__notiflyCafe24Config": "",
+        "notifly": ""
+      },
+      "pricing": [
+        "poa"
+      ],
+      "saas": true
+    },
+    "icon": "Notifly.png",
+    "website": "https://notifly.tech"
+  },
+  {
+    "name": "Notion",
+    "category": "Page builders",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "Notion is a collaboration platform with modified Markdown support that integrates kanban boards, tasks, wikis, and database.",
+      "dom": "html.notion-html",
+      "pricing": [
+        "freemium",
+        "recurring",
+        "low",
+        "poa"
+      ],
+      "saas": true
+    },
+    "icon": "Notion.png",
+    "website": "https://notion.so"
+  },
+  {
+    "name": "Notix",
+    "category": "Retargeting",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Notix is a web push notifications service for audience re-engagement.",
+      "pricing": [
+        "freemium",
+        "low",
+        "recurring",
+        "poa"
+      ],
+      "saas": true,
+      "scriptSrc": "notix\\.io/ent"
+    },
+    "icon": "Notix.png",
+    "website": "https://notix.co"
+  },
+  {
+    "name": "NovaDB",
+    "category": "CMS",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "NovaDB is a unified content cloud that combines headless CMS and product information management to create, manage, and deliver structured digital content.",
+      "meta": {
+        "generator": "^NovaDB$"
+      },
+      "oss": true,
+      "pricing": [
+        "high",
+        "recurring",
+        "poa"
+      ],
+      "saas": true
+    },
+    "icon": "NovaDB.png",
+    "website": "https://www.novadb.com"
+  },
+  {
+    "name": "Novaresa",
+    "category": "Hosting panels",
+    "categoryPriority": 2,
+    "definition": {
+      "description": "Novaresa is a cloud-based platform designed to manage, operate, and promote hosting services through centralized tools for administration, service delivery, and customer engagement.",
+      "js": {
+        "jquery_novaresa.Animation": ""
+      },
+      "pricing": [
+        "low",
+        "recurring"
+      ],
+      "saas": true,
+      "scriptSrc": "www\\.novaresa\\.net/"
+    },
+    "icon": "Novaresa.png",
+    "website": "https://www.novaresa.fr"
+  },
+  {
+    "name": "Novel",
+    "category": "Ecommerce",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "Novel is a platform that allows users to drop NFTs and set up token-gated products, content, and discounts within minutes.",
+      "js": {
+        "__NOVEL_STOREFRONT_SCRIPT_HAS_RUN__": "",
+        "__novel_cache__": "",
+        "fetchNovelSession": "",
+        "fetchNovelStorefrontData": ""
+      },
+      "pricing": [
+        "mid",
+        "recurring",
+        "poa"
+      ],
+      "saas": true
+    },
+    "icon": "Novel.png",
+    "website": "https://www.novel.com"
+  },
+  {
+    "name": "novomind iSHOP",
+    "category": "Ecommerce",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "novomind iSHOP can be introduced rapidly, is highly scalable, has open APIs headless ecommerce and GDPR-compliant in the novomind Cloud.",
+      "js": {
+        "_ishopevents": "",
+        "_ishopevents_url": "/ishop-api/events/",
+        "iShop.config.baseUrl": ""
+      },
+      "pricing": [
+        "poa"
+      ],
+      "saas": true
+    },
+    "icon": "novomind.png",
+    "website": "https://www.novomind.com/en/shopsystem/novomind-ishop-software"
+  },
+  {
+    "name": "NowButtons",
+    "category": "Widgets",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "NowButtons is a floating action button plugin that enhances website interactivity by providing quick access to key actions and improving user conversion rates.",
+      "dom": "link[href*='static.callnowbutton.com/']",
+      "pricing": [
+        "freemium",
+        "low",
+        "recurring"
+      ],
+      "saas": true,
+      "scriptSrc": "static\\.callnowbutton\\.com"
+    },
+    "icon": "NowButtons.png",
+    "website": "https://nowbuttons.com"
+  },
+  {
+    "name": "Nowfloats",
+    "category": "SEO",
+    "categoryPriority": 8,
+    "definition": {
+      "description": "Nowfloats is a location-based platform that automates SEO for business websites.",
+      "saas": true,
+      "scripts": "NOWFLOATS_POSITION"
+    },
+    "icon": "Nowfloats.png",
+    "website": "https://www.nowfloats.com"
+  },
+  {
+    "name": "NProgress",
+    "category": "JavaScript libraries",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "NProgress is a JavaScript library that displays a nanoscopic progress bar at the top of websites or web applications.",
+      "js": {
+        "NProgress.version": "([\\d.]+)\\;version:\\1"
+      },
+      "oss": true,
+      "scriptSrc": "/nprogress\\.min\\.js"
+    },
+    "icon": "NProgress.png",
+    "website": "https://ricostacruz.com/nprogress/"
+  },
+  {
+    "name": "Nsin",
+    "category": "CDN",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Nsin is a connectivity-focused CDN for keeping websites reachable across regions and networks.",
+      "headers": {
+        "Server": "^NSIN$",
+        "X-Nsin-Cache": "",
+        "X-Nsin-Edge": ""
+      },
+      "pricing": [
+        "poa",
+        "recurring"
+      ],
+      "saas": true
+    },
+    "icon": "Nsin.png",
+    "website": "https://nsin.ir/"
+  },
+  {
+    "name": "NSW Design System",
+    "category": "UI frameworks",
+    "categoryPriority": 7,
+    "definition": {
+      "dom": ".nsw-container, .nsw-header, .nsw-icon, link[href*='nsw-design-system']",
+      "js": {
+        "NSW.initSite": ""
+      }
+    },
+    "icon": "NSW Design System.png",
+    "website": "https://www.digital.nsw.gov.au/digital-design-system"
+  },
+  {
+    "name": "NTLM",
+    "category": "Security",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "NTLM is an authentication method commonly used by Windows servers.",
+      "headers": {
+        "WWW-Authenticate": "^NTLM"
+      }
+    },
+    "icon": "",
+    "website": "https://docs.microsoft.com/en-us/openspecs/windows_protocols/ms-ntht/"
+  },
+  {
+    "name": "Nucleus CMS",
+    "category": "CMS",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "Nucleus CMS is a free, open-source web application framework and content management system.",
+      "meta": {
+        "generator": "^Nucleus(?: CMS)?\\s+v?(\\d+\\.\\d+(?:\\.\\d+)?)\\;version:\\1"
+      },
+      "oss": true,
+      "pricing": [
+        "freemium"
+      ],
+      "saas": true,
+      "scriptSrc": "nucleuscms\\.er\\.cz/"
+    },
+    "icon": "NucleusCMS.png",
+    "website": "https://www.nucleus-cms.com"
+  },
+  {
+    "name": "Nudgify",
+    "category": "Marketing automation",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Nudgify is a Social Proof & Fomo App tool that integrates with ecommerce platform such as Shopify, WooCommerce and Magento.",
+      "js": {
+        "nudgify.cart": ""
+      },
+      "pricing": [
+        "freemium",
+        "low",
+        "recurring"
+      ],
+      "requiresCategory": 6,
+      "saas": true,
+      "scriptSrc": [
+        "\\.nudgify\\.com/",
+        "cdn\\.convertize\\.com/nudgify-shopify\\.js"
+      ]
+    },
+    "icon": "Nudgify.png",
+    "website": "https://www.nudgify.com"
+  },
+  {
+    "name": "Nukeviet CMS",
+    "category": "CMS",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "NukeViet CMS is a Vietnamese content management system.",
+      "js": {
+        "nv_DigitalClock": "\\;confidence:50",
+        "nv_is_change_act_confirm": "\\;confidence:50"
+      },
+      "meta": {
+        "generator": "NukeViet v([\\d.]+)\\;version:\\1"
+      },
+      "oss": true
+    },
+    "icon": "Nukeviet CMS.png",
+    "website": "https://nukeviet.vn/en/"
+  },
+  {
+    "name": "Nuqlium",
+    "category": "Search engines",
+    "categoryPriority": 4,
+    "definition": {
+      "description": "Nuqlium is an integrated cloud-based online merchandising platform.",
+      "js": {
+        "nuqliumObject": ""
+      },
+      "pricing": [
+        "poa"
+      ],
+      "saas": true,
+      "scriptSrc": "\\.nuqlium\\.com/api"
+    },
+    "icon": "Nuqlium.png",
+    "website": "https://www.nuqlium.com"
+  },
+  {
+    "name": "Nurture Boss",
+    "category": "Marketing automation",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Nurture Boss is an AI platform for engaging with prospects and residents, automating the leasing process from lead to renewal.",
+      "saas": true,
+      "scriptSrc": "widget\\.nurtureboss\\.io/"
+    },
+    "icon": "NurtureBoss.png",
+    "website": "https://nurtureboss.io"
+  },
+  {
+    "name": "Nuvemshop",
+    "category": "Ecommerce",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "Nuvemshop is a website builder with customizable layouts, product, shipping and payment management, marketing tools and a mobile app.",
+      "dom": "a[href*='www.nuvemshop.com.br'][title*='Nuvemshop'][target='_blank']",
+      "js": {
+        "LS.store.url": "^.+nuvem.com.br$",
+        "nuvemShopIdProduct": ""
+      },
+      "pricing": [
+        "low",
+        "recurring"
+      ],
+      "saas": true
+    },
+    "icon": "Nuvemshop.png",
+    "website": "https://www.nuvemshop.com.br"
+  },
+  {
+    "name": "Nuxt UI",
+    "category": "UI frameworks",
+    "categoryPriority": 7,
+    "definition": {
+      "description": "Nuxt UI is a customizable UI library designed for Nuxt.",
+      "dom": "style[id*='nuxt-ui-']",
+      "pricing": [
+        "onetime"
+      ],
+      "requires": "Nuxt.js",
+      "saas": true
+    },
+    "icon": "Nuxt.js.png",
+    "website": "https://ui.nuxt.com"
+  },
+  {
+    "name": "Nuxt.js",
+    "category": "Static site generator",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "Nuxt.js is a Vue framework for server-rendered, statically generated, and full-stack web applications.",
+      "dom": "div[id^='__nuxt']",
+      "implies": [
+        "Vue.js"
+      ],
+      "js": {
+        "$nuxt": "",
+        "__NUXT__": "",
+        "useNuxtApp": ""
+      },
+      "scriptSrc": [
+        "/_nuxt/"
+      ]
+    },
+    "icon": "Nuxt.js.png",
+    "website": "https://nuxt.com"
+  },
+  {
+    "name": "NVD3",
+    "category": "JavaScript graphics",
+    "categoryPriority": 6,
+    "definition": {
+      "description": "NVD3 is a JavaScript visualization library that is a free open-source tool.",
+      "dom": "link[href*='nv.d3.css'], link[href*='nv.d3.min.css']",
+      "implies": "D3",
+      "js": {
+        "nv.addGraph": "",
+        "nv.version": "^(.+)$\\;confidence:0\\;version:\\1"
+      },
+      "scriptSrc": "nv\\.d3(?:\\.min)?\\.js"
+    },
+    "icon": "NVD3.png",
+    "website": "https://nvd3.org"
+  },
+  {
+    "name": "Nyehandel",
+    "category": "Ecommerce",
+    "categoryPriority": 1,
+    "definition": {
+      "cookies": {
+        "nyehandelse_session": ""
+      },
+      "description": "Nyehandel is an ecommerce platform that manages the entire process from purchase to delivery, designed to enhance operational efficiency and market competitiveness.",
+      "pricing": [
+        "mid",
+        "recurring",
+        "poa"
+      ],
+      "requires": "Caddy",
+      "saas": true
+    },
+    "icon": "Nyehandel.png",
+    "website": "https://nyehandel.se"
+  }
+]

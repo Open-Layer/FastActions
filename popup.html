@@ -1,0 +1,417 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Fast Actions</title>
+    <link rel="stylesheet" href="popup.css" />
+  </head>
+  <body>
+    <main class="popup" role="dialog" aria-label="Fast Actions">
+      <div class="flash" aria-hidden="true"></div>
+
+      <header class="header">
+        <img class="app-icon" src="/icons/icon.svg" alt="" aria-hidden="true" />
+
+        <div class="titles">
+          <div class="title">Fast Actions</div>
+          <div class="subtitle">Quick tools for Chrome</div>
+        </div>
+
+        <button id="themeToggle" class="theme-toggle" type="button" aria-label="Switch theme" title="Switch theme">
+          <span id="themeToggleIcon" aria-hidden="true"></span>
+        </button>
+      </header>
+
+      <div class="content">
+        <div id="homeView" class="view">
+          <section class="list" aria-label="Quick actions">
+            <button class="action" type="button" data-action="pick-color">
+              <span class="chip" aria-hidden="true">
+                <svg
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.8"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <path d="m2 22 1-1h3l9-9" />
+                  <path d="M3 21v-3l9-9" />
+                  <path
+                    d="m15 6 3.4-3.4a2.12 2.12 0 1 1 3 3L18 9l.4.4a2.12 2.12 0 1 1-3 3l-3.8-3.8a2.12 2.12 0 1 1 3-3l.4.4Z"
+                  />
+                </svg>
+              </span>
+              <span class="body">
+                <span class="name">Pick Color</span>
+                <span class="desc">Copy HEX color</span>
+              </span>
+              <span class="key"><kbd>1</kbd></span>
+            </button>
+
+            <button class="action" type="button" data-action="screenshot">
+          <span class="chip" aria-hidden="true">
+            <svg
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.8"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <path d="M14.5 4h-5L7 7H4a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V9a2 2 0 0 0-2-2h-3l-2.5-3Z" />
+              <circle cx="12" cy="13" r="3.2" />
+            </svg>
+          </span>
+          <span class="body">
+            <span class="name">Screenshot</span>
+            <span class="desc">Capture visible screen</span>
+          </span>
+          <span class="key"><kbd>2</kbd></span>
+            </button>
+
+            <button class="action" type="button" data-action="copy-url" hidden>
+          <span class="chip" aria-hidden="true">
+            <svg
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.8"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71" />
+              <path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71" />
+            </svg>
+          </span>
+          <span class="body">
+            <span class="name">Copy URL</span>
+            <span class="desc">Copy current link</span>
+          </span>
+          <span class="key"><kbd>3</kbd></span>
+            </button>
+
+            <button class="action" type="button" data-action="copy-title" hidden>
+          <span class="chip" aria-hidden="true">
+            <svg
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.8"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z" />
+              <path d="M14 2v5h5" />
+              <path d="M16 13H8" />
+              <path d="M16 17H8" />
+              <path d="M10 9H8" />
+            </svg>
+          </span>
+          <span class="body">
+            <span class="name">Copy Title</span>
+            <span class="desc">Copy current title</span>
+          </span>
+          <span class="key"><kbd>4</kbd></span>
+            </button>
+
+            <button class="action" type="button" data-action="viewport">
+          <span class="chip" aria-hidden="true">
+            <svg
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.8"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <path d="M3 7V5a2 2 0 0 1 2-2h2" />
+              <path d="M17 3h2a2 2 0 0 1 2 2v2" />
+              <path d="M21 17v2a2 2 0 0 1-2 2h-2" />
+              <path d="M7 21H5a2 2 0 0 1-2-2v-2" />
+            </svg>
+          </span>
+          <span class="body">
+            <span class="name">Viewport Size</span>
+            <span class="desc">View screen size</span>
+          </span>
+          <span class="key"><kbd>3</kbd></span>
+            </button>
+
+            <button class="action" type="button" data-action="format-json">
+          <span class="chip" aria-hidden="true">
+            <svg
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.8"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <path d="M8 4H6a2 2 0 0 0-2 2v3a2 2 0 0 1-2 2 2 2 0 0 1 2 2v3a2 2 0 0 0 2 2h2" />
+              <path d="M16 4h2a2 2 0 0 1 2 2v3a2 2 0 0 0 2 2 2 2 0 0 0-2 2v3a2 2 0 0 1-2 2h-2" />
+            </svg>
+          </span>
+          <span class="body">
+            <span class="name">Format JSON</span>
+            <span class="desc">Format JSON page</span>
+          </span>
+          <span class="key"><kbd>4</kbd></span>
+            </button>
+
+            <button class="action" type="button" data-action="detect-tech">
+              <span class="chip" aria-hidden="true">
+                <svg
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.8"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <path d="M12 3v18" />
+                  <path d="M3 8h18" />
+                  <path d="M3 16h18" />
+                  <path d="M7.5 3a18 18 0 0 0 0 18" />
+                  <path d="M16.5 3a18 18 0 0 1 0 18" />
+                </svg>
+              </span>
+              <span class="body">
+                <span class="name">Detect Tech</span>
+                <span class="desc">Find page technologies</span>
+              </span>
+              <span class="key"><kbd>5</kbd></span>
+            </button>
+
+            <button class="action" type="button" data-action="ip-location">
+              <span class="chip" aria-hidden="true">
+                <svg
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.8"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <path d="M12 21s-7-6.5-7-11a7 7 0 0 1 14 0c0 4.5-7 11-7 11Z" />
+                  <circle cx="12" cy="10" r="2.5" />
+                </svg>
+              </span>
+              <span class="body">
+                <span class="name">IP to Location</span>
+                <span class="desc">Locate this site's server</span>
+              </span>
+              <span class="key"><kbd>6</kbd></span>
+            </button>
+
+            <button class="action" type="button" data-action="seo-checker">
+              <span class="chip" aria-hidden="true">
+                <svg
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.8"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <circle cx="11" cy="11" r="7" />
+                  <path d="m21 21-4.3-4.3" />
+                  <path d="M9 11h4" />
+                </svg>
+              </span>
+              <span class="body">
+                <span class="name">SEO Checker</span>
+                <span class="desc">Audit this page's SEO tags</span>
+              </span>
+              <span class="key"><kbd>7</kbd></span>
+            </button>
+          </section>
+
+          <section class="settings" aria-label="Settings">
+            <label class="setting-row" for="translatorToggle">
+              <span class="chip" aria-hidden="true">
+                <svg
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.8"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <path d="m5 8 6 6" />
+                  <path d="m4 14 6-6 2-3" />
+                  <path d="M2 5h12" />
+                  <path d="M7 2h1" />
+                  <path d="m22 22-5-10-5 10" />
+                  <path d="M14 18h6" />
+                </svg>
+              </span>
+              <span class="body">
+                <span class="name">Translator</span>
+                <span class="desc" id="translatorStatus">Selection context menu</span>
+              </span>
+              <input id="translatorToggle" class="switch-input" type="checkbox" />
+              <span class="switch" aria-hidden="true"></span>
+            </label>
+          </section>
+        </div>
+
+        <section id="techView" class="view tech-view" aria-label="Detected technologies" hidden>
+          <div class="view-toolbar">
+            <button id="backToActions" class="icon-button" type="button" aria-label="Back to actions">
+              <svg
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.9"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              >
+                <path d="m15 18-6-6 6-6" />
+              </svg>
+            </button>
+            <div class="view-heading">
+              <div class="view-title">Technologies</div>
+              <div class="view-subtitle" id="techSummary" aria-live="polite">Scanning current page...</div>
+            </div>
+            <button id="refreshTech" class="icon-button" type="button" aria-label="Refresh technologies">
+              <svg
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.9"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              >
+                <path d="M21 12a9 9 0 0 0-15-6.7L3 8" />
+                <path d="M3 3v5h5" />
+                <path d="M3 12a9 9 0 0 0 15 6.7l3-2.7" />
+                <path d="M21 21v-5h-5" />
+              </svg>
+            </button>
+          </div>
+
+          <div id="techGrid" class="tech-grid"></div>
+        </section>
+
+        <section id="ipView" class="view ip-view" aria-label="Server location" hidden>
+          <div class="view-toolbar">
+            <button id="ipBackToActions" class="icon-button" type="button" aria-label="Back to actions">
+              <svg
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.9"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              >
+                <path d="m15 18-6-6 6-6" />
+              </svg>
+            </button>
+            <div class="view-heading">
+              <div class="view-title">Server Location</div>
+              <div class="view-subtitle" id="ipSummary" aria-live="polite">Looking up location...</div>
+            </div>
+            <button id="refreshIp" class="icon-button" type="button" aria-label="Refresh location">
+              <svg
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.9"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              >
+                <path d="M21 12a9 9 0 0 0-15-6.7L3 8" />
+                <path d="M3 3v5h5" />
+                <path d="M3 12a9 9 0 0 0 15 6.7l3-2.7" />
+                <path d="M21 21v-5h-5" />
+              </svg>
+            </button>
+          </div>
+
+          <div id="ipDetails" class="ip-details"></div>
+        </section>
+
+        <section id="translateView" class="view translate-view" aria-label="Translate selection" hidden>
+          <div class="view-toolbar">
+            <button id="translateBackToActions" class="icon-button" type="button" aria-label="Back to actions">
+              <svg
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.9"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              >
+                <path d="m15 18-6-6 6-6" />
+              </svg>
+            </button>
+            <div class="view-heading">
+              <div class="view-title">Translate</div>
+              <div class="view-subtitle" id="translateStatus" aria-live="polite">Selected text</div>
+            </div>
+          </div>
+
+          <div id="translatePanel" class="translate-panel">
+            <div id="translateLoading" class="translate-loading" hidden>
+              <span class="translate-spinner" aria-hidden="true"></span>
+              <span id="translateLoadingText">Translating...</span>
+            </div>
+            <p id="translatedText" class="translated-text"></p>
+            <button id="translateManualButton" class="primary-button" type="button" hidden>Translate</button>
+          </div>
+
+          <div class="translate-controls">
+            <select id="targetLanguage" aria-label="Translate to"></select>
+          </div>
+        </section>
+
+        <section id="seoView" class="view seo-view" aria-label="SEO checker" hidden>
+          <div class="view-toolbar">
+            <button id="seoBackToActions" class="icon-button" type="button" aria-label="Back to actions">
+              <svg
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.9"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              >
+                <path d="m15 18-6-6 6-6" />
+              </svg>
+            </button>
+            <div class="view-heading">
+              <div class="view-title">SEO Checker</div>
+              <div class="view-subtitle" id="seoSummary" aria-live="polite">Scanning current page...</div>
+            </div>
+            <button id="refreshSeo" class="icon-button" type="button" aria-label="Rescan page">
+              <svg
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.9"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              >
+                <path d="M21 12a9 9 0 0 0-15-6.7L3 8" />
+                <path d="M3 3v5h5" />
+                <path d="M3 12a9 9 0 0 0 15 6.7l3-2.7" />
+                <path d="M21 21v-5h-5" />
+              </svg>
+            </button>
+          </div>
+
+          <div id="seoDetails" class="seo-details"></div>
+        </section>
+      </div>
+
+      <footer class="footer">
+        <span class="footer-label">8 quick actions</span>
+        <span class="footer-result" id="footerResult" aria-live="polite"></span>
+      </footer>
+    </main>
+
+    <script type="module" src="popup.js"></script>
+  </body>
+</html>

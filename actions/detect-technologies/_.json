@@ -1,0 +1,489 @@
+[
+  {
+    "name": "_hyperscript ",
+    "category": "JavaScript libraries",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "_​hyperscript is a scripting language for adding interactivity to the front-end.",
+      "js": {
+        "_hyperscript": ""
+      },
+      "oss": true,
+      "scriptSrc": "//unpkg\\.com/hyperscript\\.org@([\\d\\.]+)\\;version:\\1"
+    },
+    "icon": "_hyperscript.png",
+    "website": "https://hyperscript.org"
+  },
+  {
+    "name": "@sulu/web",
+    "category": "JavaScript libraries",
+    "categoryPriority": 9,
+    "definition": {
+      "js": {
+        "web.startComponents": ""
+      }
+    },
+    "icon": "Sulu.png",
+    "website": "https://github.com/sulu/web-js"
+  },
+  {
+    "name": "<model-viewer>",
+    "category": "Augmented reality",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "<model-viewer> is an open-source web component developed by Google and maintained through GitHub.",
+      "dom": "model-viewer",
+      "oss": true,
+      "scriptSrc": "/model-viewer/dist/model-viewer\\.min\\.js"
+    },
+    "icon": "model-viewer.png",
+    "website": "https://modelviewer.dev"
+  },
+  {
+    "name": "11Sight",
+    "category": "CRM",
+    "categoryPriority": 5,
+    "definition": {
+      "description": "11Sight is an AI-based, omnichannel platform enabling users to receive inbound video calls from any online channel, facilitating sales conversations and lead conversions.",
+      "js": {
+        "elevensight": "",
+        "elevensightApp": ""
+      },
+      "pricing": [
+        "low",
+        "recurring",
+        "poa"
+      ],
+      "saas": true,
+      "scriptSrc": "app\\.11sight\\.com/"
+    },
+    "icon": "11Sight.png",
+    "website": "https://www.11sight.com"
+  },
+  {
+    "name": "1C-Bitrix",
+    "category": "CMS",
+    "categoryPriority": 1,
+    "definition": {
+      "cookies": {
+        "BITRIX_SM_GUEST_ID": "",
+        "BITRIX_SM_LAST_IP": "",
+        "BITRIX_SM_SALE_UID": ""
+      },
+      "description": "1C-Bitrix is a system of web project management, universal software for the creation, support and successful development of corporate websites and online stores.",
+      "headers": {
+        "Set-Cookie": "BITRIX_",
+        "X-Powered-CMS": "Bitrix Site Manager"
+      },
+      "implies": "PHP",
+      "pricing": [
+        "onetime",
+        "mid",
+        "recurring"
+      ],
+      "saas": true,
+      "scriptSrc": "bitrix(?:\\.info/|/js/main/core)"
+    },
+    "icon": "1C-Bitrix.png",
+    "website": "https://www.1c-bitrix.ru"
+  },
+  {
+    "name": "220Marketing",
+    "category": "Marketing automation",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "220Marketing is a marketing service that provides solutions for the mortgage, insurance, real estate, and solar industries.",
+      "saas": true,
+      "scripts": "\\.my220\\.com"
+    },
+    "icon": "220Marketing.png",
+    "website": "https://www.220marketing.com"
+  },
+  {
+    "name": "24nettbutikk",
+    "category": "Ecommerce",
+    "categoryPriority": 1,
+    "definition": {
+      "cookies": {
+        " _gat_24nb": "\\;confidence:50",
+        "24nb": "\\;confidence:50"
+      },
+      "description": "24nettbutikk is an ecommerce platform from Norway.",
+      "pricing": [
+        "mid",
+        "recurring"
+      ],
+      "requires": "Cart Functionality",
+      "saas": true
+    },
+    "icon": "24nettbutikk.png",
+    "website": "https://www.24nettbutikk.no"
+  },
+  {
+    "name": "2B Advice",
+    "category": "Cookie compliance",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "2B Advice provides a plug-in to manage GDPR cookie consent.",
+      "js": {
+        "BBCookieControler": ""
+      },
+      "saas": true,
+      "scriptSrc": "2badvice-cdn\\.azureedge\\.net"
+    },
+    "icon": "2badvice.png",
+    "website": "https://www.2b-advice.com/en/data-privacy-software/cookie-consent-plugin/"
+  },
+  {
+    "name": "2ClickShop",
+    "category": "Ecommerce",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "2ClickShop is an ecommerce platform integrated with ERP systems, catering to both B2B and B2C transactions.",
+      "meta": {
+        "author": "^Trol Intermedia / 2ClickShop$"
+      },
+      "pricing": [
+        "mid",
+        "recurring"
+      ],
+      "saas": true
+    },
+    "icon": "2ClickShop.png",
+    "website": "https://2click.pl"
+  },
+  {
+    "name": "2people",
+    "category": "Recruitment & staffing",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "2people is a human resources and job board system that supports job postings, applicant tracking, and basic HR management functions for organizations.",
+      "pricing": [
+        "payg",
+        "poa"
+      ],
+      "saas": true,
+      "scriptSrc": "api\\.2people\\.com"
+    },
+    "icon": "2people.png",
+    "website": "https://2people.com"
+  },
+  {
+    "name": "321 CMS",
+    "category": "CMS",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "321 CMS is a content management system that enables users to create and manage websites without requiring coding knowledge.",
+      "meta": {
+        "author": "^321 CREATIVE CREW"
+      },
+      "pricing": [
+        "freemium",
+        "low",
+        "recurring"
+      ],
+      "saas": true
+    },
+    "icon": "321CMS.png",
+    "website": "https://www.321web.cz"
+  },
+  {
+    "name": "33Across",
+    "category": "Advertising",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "33Across is a technology company focused on solving the challenge of consumer attention for automated advertising.",
+      "dom": "iframe[src*='.33across.com'], link[href*='.33across.com'], link[href*='.tynt.com']",
+      "js": {
+        "Tynt": ""
+      },
+      "saas": true,
+      "scriptSrc": [
+        "\\.33across\\.com/",
+        "\\.tynt\\.com/"
+      ],
+      "xhr": "\\.33across\\.com"
+    },
+    "icon": "33Across.png",
+    "website": "https://www.33across.com"
+  },
+  {
+    "name": "34SP.com",
+    "category": "Hosting",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "34SP.com specializes in website hosting, discount domain names, low cost VPS servers and dedicated servers.",
+      "dns": {
+        "SOA": "ns(?:\\d+)?\\.34sp\\.com"
+      },
+      "pricing": [
+        "recurring",
+        "low"
+      ]
+    },
+    "icon": "34SP.com.png",
+    "website": "https://www.34sp.com"
+  },
+  {
+    "name": "4-Tell",
+    "category": "Personalization",
+    "categoryPriority": 9,
+    "definition": {
+      "cookies": {
+        "4Tell": "",
+        "4TellCart": "",
+        "4TellSession": ""
+      },
+      "description": "4-Tell is an ecommerce software company for retailers with AI-based personalization and recommendations products.",
+      "js": {
+        "_4TellBoost": ""
+      },
+      "pricing": [
+        "poa"
+      ],
+      "saas": true,
+      "scriptSrc": "4tellcdn\\.azureedge\\.net"
+    },
+    "icon": "4-Tell.png",
+    "website": "https://4-tell.com"
+  },
+  {
+    "name": "42Chat",
+    "category": "Live chat",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "42Chat is a provider of conversational AI solutions and text-based chatbots designed to connect clients with their communities.",
+      "saas": true,
+      "scriptSrc": "api\\.42chat\\.com"
+    },
+    "icon": "42Chat.png",
+    "website": "https://www.42chat.com"
+  },
+  {
+    "name": "42stores",
+    "category": "Ecommerce",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "42stores is a French SaaS ecommerce solution that was established in 2008.",
+      "headers": {
+        "Powered-By": "^42stores$"
+      },
+      "pricing": [
+        "poa",
+        "recurring"
+      ],
+      "saas": true
+    },
+    "icon": "42stores.png",
+    "website": "https://www.42stores.com"
+  },
+  {
+    "name": "4Partners",
+    "category": "Shipping carriers",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "4Partners is an international dropshipping service that allows you to launch a ready-made online store.",
+      "pricing": [
+        "poa"
+      ]
+    },
+    "icon": "4Partners.png",
+    "website": "https://4partners.io/en/"
+  },
+  {
+    "name": "4Partners CMS",
+    "category": "Ecommerce",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "4Partners CMS is a cloud-based solution designed for ecommerce shops.",
+      "implies": [
+        "PHP",
+        "4Partners",
+        "Nginx"
+      ],
+      "meta": {
+        "author": "^4CMS$"
+      },
+      "pricing": [
+        "poa"
+      ]
+    },
+    "icon": "4Partners.png",
+    "website": "https://4partners.io/en/4p-cms"
+  },
+  {
+    "name": "51.LA",
+    "category": "Analytics",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "51. LA is a Chinese based website visitor counter.",
+      "js": {
+        "LA.config.ck": ""
+      },
+      "pricing": [
+        "freemium",
+        "recurring",
+        "payg"
+      ],
+      "saas": true
+    },
+    "icon": "51.LA.png",
+    "website": "https://www.51.la"
+  },
+  {
+    "name": "52Degrees",
+    "category": "Analytics",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "52Degrees is a data platform formerly known as Handset Detection, providing real-time device and data insights for digital businesses.",
+      "pricing": [
+        "freemium",
+        "mid",
+        "recurring",
+        "poa"
+      ],
+      "saas": true,
+      "scriptSrc": "api\\.handsetdetection\\.com",
+      "scripts": "'api\\.handsetdetection\\.com"
+    },
+    "icon": "52Degrees.png",
+    "website": "https://51degrees.com"
+  },
+  {
+    "name": "5centsCDN",
+    "category": "CDN",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "5centsCDN is a content delivery networks service provider.",
+      "dom": "link[href*='.5centscdn.com/']",
+      "headers": {
+        "x-cdn": "^5centsCDN$"
+      },
+      "pricing": [
+        "recurring",
+        "low"
+      ],
+      "scriptSrc": "\\.5centscdn\\.com/"
+    },
+    "icon": "5centsCDN.png",
+    "website": "https://www.5centscdn.net"
+  },
+  {
+    "name": "6sense",
+    "category": "Marketing automation",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "6sense is a B2B predictive intelligence platform for marketing and sales.",
+      "headers": {
+        "Content-Security-Policy": "\\.6sc\\.co/"
+      },
+      "pricing": [
+        "poa",
+        "high",
+        "recurring"
+      ],
+      "saas": true,
+      "scriptSrc": "\\.6sc\\.co/"
+    },
+    "icon": "6sense.png",
+    "website": "https://6sense.com"
+  },
+  {
+    "name": "6Valley eCommerce CMS",
+    "category": "CMS",
+    "categoryPriority": 1,
+    "definition": {
+      "cookies": {
+        "6valley_session": ""
+      },
+      "description": "6Valley eCommerce CMS is a multi-vendor platform designed to facilitate business launches by providing tools for managing vendors, products, and transactions within an ecommerce ecosystem.",
+      "pricing": [
+        "onetime"
+      ],
+      "scripts": "6valley_cookie_consent"
+    },
+    "icon": "6ValleyEcommerceCMS.png",
+    "website": "https://6valley.app"
+  },
+  {
+    "name": "7moor",
+    "category": "CRM",
+    "categoryPriority": 5,
+    "definition": {
+      "description": "7moor is an integrated customer service marketing solution that combines communication, customer support, and marketing tools.",
+      "js": {
+        "moor7Source": ""
+      },
+      "saas": true
+    },
+    "icon": "7moor.png",
+    "website": "https://www.7moor.com"
+  },
+  {
+    "name": "7Shifts",
+    "category": "Recruitment & staffing",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "7Shifts is a team management platform designed to streamline restaurant operations, providing tools for scheduling, communication, and task management to simplify day-to-day activities for both managers and staff.",
+      "dom": "a[href*='7shifts.com/'] > img[src*='.7shifts.com/']",
+      "pricing": [
+        "freemium",
+        "low",
+        "recurring"
+      ],
+      "saas": true
+    },
+    "icon": "7Shifts.png",
+    "website": "https://www.7shifts.com"
+  },
+  {
+    "name": "8x8",
+    "category": "Live chat",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "8x8 is a communication tool offering chat functionality for streamlined business communication.",
+      "js": {
+        "Chat8x8": "",
+        "__8x8Chat": ""
+      },
+      "pricing": [
+        "poa"
+      ],
+      "saas": true
+    },
+    "icon": "8x8.png",
+    "website": "https://www.8x8.com"
+  },
+  {
+    "name": "91App",
+    "category": "Ecommerce",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "91App is a Taiwan-based platform that provides solutions for retail stores.",
+      "saas": true,
+      "scriptSrc": "cdn\\.91app\\.com/"
+    },
+    "icon": "91App.png",
+    "website": "https://91app.com"
+  },
+  {
+    "name": "99minds",
+    "category": "Loyalty & rewards",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "99minds is an online platform for managing and scaling gift cards, store credit, digital wallets, and loyalty programs.",
+      "js": {
+        "_99mindsDataLayer": ""
+      },
+      "pricing": [
+        "low",
+        "recurring",
+        "poa"
+      ],
+      "saas": true,
+      "scriptSrc": "\\.99minds\\.io"
+    },
+    "icon": "99minds.png",
+    "website": "https://www.99minds.io"
+  }
+]

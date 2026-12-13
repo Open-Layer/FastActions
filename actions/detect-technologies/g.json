@@ -1,0 +1,4770 @@
+[
+  {
+    "name": "Gallabox",
+    "category": "CRM",
+    "categoryPriority": 5,
+    "definition": {
+      "description": "Gallabox is a tool that transforms WhatsApp into a web chat widget, facilitating management of leads, bookings, deals, and orders.",
+      "js": {
+        "gbwawc": ""
+      },
+      "pricing": [
+        "mid",
+        "recurring",
+        "poa"
+      ],
+      "saas": true
+    },
+    "icon": "Gallabox.png",
+    "website": "https://gallabox.com"
+  },
+  {
+    "name": "Gallery",
+    "category": "Photo galleries",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "Gallery is an open-source web based photo album organiser.",
+      "dom": "div[id*='gsNavBar'], div[class*='gcBorder1']",
+      "js": {
+        "$.fn.gallery_valign": "",
+        "galleryAuthToken": ""
+      }
+    },
+    "icon": "Gallery.png",
+    "website": "https://galleryproject.org/"
+  },
+  {
+    "name": "Gambio",
+    "category": "Ecommerce",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "Gambio is a shopping cart solution for small to medium sized businesses.",
+      "dom": "link[href*='templates/gambio/']",
+      "implies": "PHP",
+      "js": {
+        "gambio": ""
+      },
+      "scriptSrc": "gm_javascript\\.js\\.php"
+    },
+    "icon": "Gambio.png",
+    "website": "https://gambio.de"
+  },
+  {
+    "name": "Gameball",
+    "category": "Loyalty & rewards",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Gameball is a loyalty & retention platform that offers gamified customer engagement tools for customers such as rewards, points, and referrals.",
+      "js": {
+        "GbSdk.settings.shop": "",
+        "gbReferralCodeInput": ""
+      },
+      "pricing": [
+        "freemium",
+        "low",
+        "recurring",
+        "payg",
+        "poa"
+      ],
+      "saas": true,
+      "scriptSrc": "assets\\.gameball\\.co/"
+    },
+    "icon": "Gameball.png",
+    "website": "https://www.gameball.co"
+  },
+  {
+    "name": "Gamma",
+    "category": "Development",
+    "categoryPriority": 2,
+    "definition": {
+      "cookies": {
+        "gamma_visitor_id": ""
+      },
+      "description": "Gamma is an AI-based platform for creating presentations, documents, and websites without requiring design or coding skills.",
+      "js": {
+        "gammaSiteAnimationsInitialized": "",
+        "gammaTiming": ""
+      },
+      "pricing": [
+        "freemium",
+        "low",
+        "recurring"
+      ]
+    },
+    "icon": "Gamma.png",
+    "website": "https://gamma.app"
+  },
+  {
+    "name": "Gamooga",
+    "category": "Marketing automation",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Gamooga is a marketing automation solution which helps businesses deliver personalized actions at their customers through various channels such as email, web, mobile, social and display.",
+      "js": {
+        "triggerGamoogaInFooter": "",
+        "triggerGamoogaInFooterChat": ""
+      },
+      "saas": true
+    },
+    "icon": "Gamooga.png",
+    "website": "https://www.gsecondscreen.com"
+  },
+  {
+    "name": "Gannett CMS",
+    "category": "CMS",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "Gannett CMS is a content management system developed by Gannett for creating, managing, and publishing digital content across multiple platforms.",
+      "saas": true,
+      "scripts": "gannett-d\\.openx\\.net"
+    },
+    "icon": "Gannett.png",
+    "website": "https://www.gannett.com"
+  },
+  {
+    "name": "Gastronaut",
+    "category": "Reservations & delivery",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Gastronaut is a reservation system designed to automate the booking process, streamlining operations to enhance sales efficiency.",
+      "pricing": [
+        "mid",
+        "recurring"
+      ],
+      "saas": true,
+      "scriptSrc": "api\\.gastronaut\\.ai/"
+    },
+    "icon": "Gastronaut.png",
+    "website": "https://get.gastronaut.ai"
+  },
+  {
+    "name": "Gator",
+    "category": "Analytics",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Gator is a platform that enables realtime user data collection, profiling and aggregation.",
+      "js": {
+        "GatorLegacy": ""
+      },
+      "pricing": [
+        "freemium",
+        "mid",
+        "recurring",
+        "poa"
+      ],
+      "saas": true
+    },
+    "icon": "Gator.png",
+    "website": "https://gator.io"
+  },
+  {
+    "name": "Gatsby",
+    "category": "Static site generator",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "Gatsby is a React-based open-source framework with performance, scalability and security built-in.",
+      "dom": "div#___gatsby, style#gatsby-inlined-css",
+      "implies": [
+        "React",
+        "Webpack"
+      ],
+      "meta": {
+        "generator": "^Gatsby(?: ([0-9.]+))?$\\;version:\\1"
+      }
+    },
+    "icon": "Gatsby.png",
+    "website": "https://www.gatsbyjs.org/"
+  },
+  {
+    "name": "Gatsby Cloud Image CDN",
+    "category": "CDN",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Image CDN is a new feature of hosting on Gatsby Cloud.",
+      "dom": "img[srcset*='/_gatsby/image/'], source[srcset*='/_gatsby/image/']",
+      "pricing": [
+        "freemium",
+        "low",
+        "recurring"
+      ],
+      "saas": true
+    },
+    "icon": "Gatsby.png",
+    "website": "https://www.gatsbyjs.com/products/cloud/image-cdn"
+  },
+  {
+    "name": "Gauges",
+    "category": "Analytics",
+    "categoryPriority": 9,
+    "definition": {
+      "cookies": {
+        "_gauges_": ""
+      },
+      "description": "Gauges is a real-time web analytics tool that provides live traffic updates and essential metrics for websites.",
+      "js": {
+        "_gauges": ""
+      }
+    },
+    "icon": "Gauges.png",
+    "website": "https://get.gaug.es"
+  },
+  {
+    "name": "GBooking",
+    "category": "Appointment scheduling",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "GBooking is an online platform that provides booking and business management services for scheduling, reservations, and operational organization.",
+      "pricing": [],
+      "saas": true,
+      "scriptSrc": "cdn\\.gbooking\\.ru"
+    },
+    "icon": "GBooking.png",
+    "website": "https://gbooking.ru"
+  },
+  {
+    "name": "Gcore",
+    "category": "CDN",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Gcore is a public cloud and content delivery network (CDN) company.",
+      "headers": {
+        "x-id": "^[\\w-]+-gc\\d{2}$",
+        "x-id-fe": "^[\\w-]+-gc\\d{2}$"
+      },
+      "pricing": [
+        "payg",
+        "recurring"
+      ]
+    },
+    "icon": "Gcore.png",
+    "website": "https://gcore.com"
+  },
+  {
+    "name": "GDPR Cookie Consent Plugin by Webtoffee",
+    "category": "Cookie compliance",
+    "categoryPriority": 9,
+    "definition": {
+      "cookies": {
+        "wt_consent": ""
+      },
+      "description": "GDPR Cookie Consent Plugin by Webtoffee is a WordPress solution that ensures GDPR and CCPA compliance, supports IAB standards, and integrates with Google Consent Mode.",
+      "js": {
+        "webtoffee._wccConsentStore": ""
+      },
+      "pricing": [
+        "low",
+        "recurring"
+      ],
+      "scriptSrc": "/wp-content/plugins/webtoffee-cookie-consent/(?:[^/]+/)*frontend/js/(?:script|gcm)(?:\\.min)?\\.js"
+    },
+    "icon": "GDPRCookieConsent.png",
+    "website": "https://www.webtoffee.com/product/gdpr-cookie-consent/"
+  },
+  {
+    "name": "GeeTest",
+    "category": "Security",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "GeeTest is a CAPTCHA and bot management provider, protects websites, mobile apps, and APIs from automated bot-driven attacks, like ATO, credential stuffing, web scalping, etc.",
+      "headers": {
+        "content-security-policy": "\\.geetest\\.com"
+      },
+      "pricing": [
+        "poa"
+      ],
+      "saas": true,
+      "scriptSrc": "\\.geetest\\.com/"
+    },
+    "icon": "GeeTest.png",
+    "website": "https://www.geetest.com"
+  },
+  {
+    "name": "Geggio",
+    "category": "Marketing automation",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Geggio is a funnel tool for SMEs that integrates landing pages, emails, automations, and CRM.",
+      "js": {
+        "geggio.addElement": ""
+      },
+      "saas": true,
+      "scriptSrc": "\\.geggio\\.com"
+    },
+    "icon": "Geggio.png",
+    "website": "https://www.geggio.com"
+  },
+  {
+    "name": "Gekosale",
+    "category": "Ecommerce",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "Gekosale is an open-source ecommerce solution designed for building and managing online stores.",
+      "saas": true,
+      "scriptSrc": "\\bgekosale(?:\\.libs)?(?:\\.min)?\\.js\\b"
+    },
+    "icon": "Gekosale.png",
+    "website": "https://gekosale.pl"
+  },
+  {
+    "name": "Gelato",
+    "category": "Ecommerce",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "Gelato is a print-on-demand service designed for ecommerce businesses, offering customizable printing solutions without the need for inventory management.",
+      "pricing": [
+        "freemium",
+        "low",
+        "recurring"
+      ],
+      "saas": true,
+      "scriptSrc": "\\.live\\.gelato\\.tech",
+      "scripts": "\\.live\\.gelato\\.tech"
+    },
+    "icon": "Gelato.png",
+    "website": "https://www.gelato.com"
+  },
+  {
+    "name": "Gemius",
+    "category": "Analytics",
+    "categoryPriority": 9,
+    "definition": {
+      "js": {
+        "gemius_hit": "",
+        "gemius_init": "",
+        "gemius_pending": "",
+        "pp_gemius_hit": ""
+      },
+      "scriptSrc": [
+        "hit\\.gemius\\.pl/xgemius\\.js",
+        "hit\\.gemius\\.pl\\;confidence:80",
+        "xgemius\\.js\\;confidence:30"
+      ]
+    },
+    "icon": "Gemius.png",
+    "website": "https://www.gemius.com"
+  },
+  {
+    "name": "GemPages",
+    "category": "Page builders",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "GemPages is a Shopify landing page buidler that empowers SMEs, agency, and freelancers to build their brands and sell online.",
+      "implies": "Shopify",
+      "js": {
+        "GEMSTORE": "",
+        "GEMVENDOR": ""
+      },
+      "pricing": [
+        "low",
+        "recurring"
+      ],
+      "saas": true,
+      "scriptSrc": "/files/gempagev\\d+\\.js"
+    },
+    "icon": "GemPages.png",
+    "website": "https://gempages.net"
+  },
+  {
+    "name": "GenerateBlocks",
+    "category": "Page builders",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "GenerateBlocks is a WordPress plugin that has the trappings of a page builder.",
+      "dom": "link#generateblocks-css",
+      "pricing": [
+        "freemium",
+        "low",
+        "recurring"
+      ],
+      "requires": "WordPress"
+    },
+    "icon": "GenerateBlocks.png",
+    "website": "https://generateblocks.com"
+  },
+  {
+    "name": "GeneratePress",
+    "category": "WordPress themes",
+    "categoryPriority": 7,
+    "definition": {
+      "description": "GeneratePress is a lightweight WordPress theme that focuses on speed, stability, and accessibility.",
+      "dom": {
+        "body[class*='generatepress-theme']": {
+          "text": ""
+        },
+        "link[id*='generate-style']": {
+          "attributes": {
+            "href": "generatepress\\S*\\.css(?:\\?ver=([0-9.]+))?\\;version:\\1"
+          }
+        },
+        "link[id*='generatepress']": {
+          "attributes": {
+            "href": "generatepress\\S*\\.css(?:\\?ver=([0-9.]+))?\\;version:\\1"
+          }
+        }
+      },
+      "js": {
+        "generatepressMenu": "",
+        "generatepressNavSearch": ""
+      },
+      "pricing": [
+        "low",
+        "recurring",
+        "onetime"
+      ],
+      "requires": "WordPress",
+      "scriptSrc": [
+        "themes/generatepress\\S*\\.js(?:\\?ver=([0-9.]+))?\\;version:\\1"
+      ]
+    },
+    "icon": "generatepress.png",
+    "website": "https://generatepress.com"
+  },
+  {
+    "name": "GeneratePress GP Premium",
+    "category": "WordPress plugins",
+    "categoryPriority": 8,
+    "definition": {
+      "description": "GP is an add-on plugin for the GeneratePress WordPress theme.",
+      "implies": "GeneratePress",
+      "pricing": [
+        "onetime",
+        "recurring"
+      ],
+      "requires": "WordPress",
+      "saas": true,
+      "scriptSrc": "/wp-content/plugins/gp-premium/.+\\.js(?:\\?ver=(\\d+(?:\\.\\d+)+))?\\;version:\\1"
+    },
+    "icon": "generatepress.png",
+    "website": "https://docs.generatepress.com/article/installing-gp-premium/"
+  },
+  {
+    "name": "Genesis theme",
+    "category": "WordPress themes",
+    "categoryPriority": 7,
+    "definition": {
+      "description": "Genesis theme is a WordPress theme that has been developed using the Genesis Framework from Studiopress.",
+      "js": {
+        "genesisBlocksShare": "",
+        "genesis_responsive_menu": ""
+      },
+      "requires": "WordPress",
+      "scriptSrc": "/wp-content/themes/genesis/lib/js/"
+    },
+    "icon": "Genesis theme.png",
+    "website": "https://www.studiopress.com/themes/genesis"
+  },
+  {
+    "name": "Genesys Chat",
+    "category": "Live chat",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Genesys Chat is a customer engagement platform that facilitates real-time communication between businesses and their customers through web messaging and live chat functionalities.",
+      "pricing": [
+        "poa"
+      ],
+      "saas": true,
+      "scriptSrc": "\\.boldchat\\.com/"
+    },
+    "icon": "Genesys Cloud.png",
+    "website": "https://www.genesys.com/capabilities/live-chat-software"
+  },
+  {
+    "name": "Genesys Cloud",
+    "category": "Marketing automation",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Genesys Cloud is a cloud-based contact center software built to improve the customer experience.",
+      "js": {
+        "PURECLOUD_WEBCHAT_FRAME_CONFIG": ""
+      },
+      "pricing": [
+        "low",
+        "recurring"
+      ],
+      "saas": true,
+      "scriptSrc": [
+        "apps\\.mypurecloud\\.\\w+/widgets/([\\d.]+)\\;version:\\1",
+        "apps\\.mypurecloud\\.\\w+"
+      ]
+    },
+    "icon": "Genesys Cloud.png",
+    "website": "https://www.genesys.com"
+  },
+  {
+    "name": "GeneXus",
+    "category": "Programming languages",
+    "categoryPriority": 5,
+    "definition": {
+      "description": "GeneXus is a low-code development platform for building business applications.",
+      "dom": "link[id^='gxtheme_css_reference']",
+      "js": {
+        "gx.gxVersion": "^(.+)-.*$\\;version:\\1"
+      },
+      "scriptSrc": "/static/(gxgral|gxtimezone)\\.js"
+    },
+    "icon": "GeneXus.png",
+    "website": "https://www.genexus.com/"
+  },
+  {
+    "name": "genezio",
+    "category": "Development",
+    "categoryPriority": 2,
+    "definition": {
+      "description": "Genezio is a code generation tool that facilitates app logic focus, organizes backend API code in deployable classes, autogenerates class interfaces with JSON-RPC for typesafe API calls, supports REST and Webhooks.",
+      "headers": {
+        "X-Powered-By": "^genezio$"
+      },
+      "pricing": [
+        "freemium",
+        "low",
+        "recurring"
+      ]
+    },
+    "icon": "genezio.png",
+    "website": "https://genez.io"
+  },
+  {
+    "name": "Genially",
+    "category": "LMS",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "Genially is a platform that enables the creation of interactive and gamified digital experiences for presentations, training, and educational content.",
+      "headers": {
+        "Content-Security-Policy": "\\.genially\\.com",
+        "Server": "^Genially"
+      },
+      "pricing": [
+        "freemium",
+        "low",
+        "recurring"
+      ],
+      "saas": true
+    },
+    "icon": "Genially.png",
+    "website": "https://genially.com"
+  },
+  {
+    "name": "Geniee",
+    "category": "Advertising",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Geniee is an ad technology company.",
+      "dom": "img[src*='.gssprt.jp/'], link[href*='.gssprt.jp']",
+      "pricing": [
+        "poa"
+      ],
+      "saas": true,
+      "scriptSrc": "\\.gsspcln\\.jp/"
+    },
+    "icon": "Geniee.png",
+    "website": "https://geniee.co.jp"
+  },
+  {
+    "name": "Geniee Chat",
+    "category": "Live chat",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Geniee Chat is a chat-based web customer service platform.",
+      "js": {
+        "GenooCSS.add": ""
+      },
+      "pricing": [
+        "mid",
+        "recurring"
+      ],
+      "saas": true,
+      "scripts": "\\.chamo-chat\\.com/"
+    },
+    "icon": "GenieeChat.png",
+    "website": "https://chamo-chat.com"
+  },
+  {
+    "name": "Genlook Virtual try-on",
+    "category": "Shopify apps",
+    "categoryPriority": 8,
+    "definition": {
+      "description": "Genlook Virtual try-on is an AI-powered virtual fitting room app for Shopify stores.",
+      "implies": "Shopify",
+      "pricing": [
+        "freemium",
+        "low",
+        "recurring",
+        "payg"
+      ],
+      "saas": true,
+      "scriptSrc": "cdn\\.shopify\\.com/extensions/[^/]+/genlook-[^/]+/assets/"
+    },
+    "icon": "Genlook.png",
+    "website": "https://genlook.app"
+  },
+  {
+    "name": "Gensolve",
+    "category": "Accounting",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "Gensolve is a practice management software developed in New Zealand for managing appointments, billing, clinical records, and administrative workflows.",
+      "pricing": [
+        "poa"
+      ],
+      "saas": true,
+      "scriptSrc": "\\.gensolve\\.com",
+      "scripts": "\\.gensolve\\.com"
+    },
+    "icon": "Gensolve.png",
+    "website": "https://www.gensolve.com"
+  },
+  {
+    "name": "Gentoo",
+    "category": "Operating systems",
+    "categoryPriority": 6,
+    "definition": {
+      "description": "Gentoo is a free operating system based on Linux.",
+      "headers": {
+        "X-Powered-By": "gentoo"
+      }
+    },
+    "icon": "Gentoo.png",
+    "website": "https://www.gentoo.org"
+  },
+  {
+    "name": "Geo Targetly",
+    "category": "Geolocation",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Geo Targetly is a website geo personalization software.",
+      "pricing": [
+        "payg"
+      ],
+      "saas": true,
+      "scriptSrc": "geotargetly\\.co/"
+    },
+    "icon": "Geo Targetly.png",
+    "website": "https://geotargetly.com"
+  },
+  {
+    "name": "Geoapify",
+    "category": "Maps",
+    "categoryPriority": 6,
+    "definition": {
+      "description": "Geoapify is a platform that provides APIs and location services for building location-aware applications.",
+      "pricing": [
+        "mid",
+        "recurring"
+      ],
+      "saas": true,
+      "xhr": "(?:api|maps)\\.geoapify\\.com"
+    },
+    "icon": "Geoapify.png",
+    "website": "https://www.geoapify.com"
+  },
+  {
+    "name": "Geobytes",
+    "category": "Geolocation",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Geobytes is a geolocation service that enables redirection of users and provides statistics on their geographic origin.",
+      "saas": true,
+      "scripts": "gd\\.geobytes\\.com"
+    },
+    "icon": "",
+    "website": "https://geobytes.com"
+  },
+  {
+    "name": "GEODIS",
+    "category": "Shipping carriers",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "GEODIS is a global transport and logistics company.",
+      "requiresCategory": 6,
+      "text": [
+        "\\bGeodis\\b"
+      ]
+    },
+    "icon": "GEODIS.png",
+    "website": "https://geodis.com"
+  },
+  {
+    "name": "Geonetric",
+    "category": "CMS",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "Geonetric is a provider of website solutions tailored to the healthcare industry.",
+      "js": {
+        "Geonetric.DOM": "",
+        "Geonetric_DoPostBack": ""
+      },
+      "saas": true
+    },
+    "icon": "Geonetric.png",
+    "website": "https://www.geonetric.com"
+  },
+  {
+    "name": "GEOvendas",
+    "category": "Ecommerce",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "GEOvendas is an ecommerce platform with analytics, sales force, B2B and B2C products.",
+      "dom": "a[href*='geovendas.com.br'][target='_blank']",
+      "pricing": [
+        "mid",
+        "recurring"
+      ],
+      "saas": true
+    },
+    "icon": "GEOvendas.png",
+    "website": "https://www.geovendas.com"
+  },
+  {
+    "name": "Gerrit",
+    "category": "Development",
+    "categoryPriority": 2,
+    "definition": {
+      "description": "Gerrit is a web-based code review system for Git repositories.",
+      "html": [
+        ">Gerrit Code Review</a>\\s*\"\\s*\\(([0-9.]+)\\)\\;version:\\1",
+        "<(?:div|style) id=\"gerrit_"
+      ],
+      "implies": [
+        "Java",
+        "git"
+      ],
+      "js": {
+        "Gerrit": "",
+        "gerrit_ui": ""
+      },
+      "meta": {
+        "title": "^Gerrit Code Review$"
+      },
+      "scriptSrc": "^gerrit_ui/gerrit_ui"
+    },
+    "icon": "gerrit.png",
+    "website": "https://www.gerritcodereview.com"
+  },
+  {
+    "name": "Gesio",
+    "category": "Ecommerce",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "Gesio is an online management application suite providing ERP solutions for wholesalers and B2B businesses.",
+      "meta": {
+        "author": "www\\.gesio\\.com"
+      },
+      "pricing": [
+        "low",
+        "recurring"
+      ],
+      "saas": true
+    },
+    "icon": "Gesio.png",
+    "website": "https://www.gesio.com"
+  },
+  {
+    "name": "Gestim",
+    "category": "CRM",
+    "categoryPriority": 5,
+    "definition": {
+      "description": "Gestim is an Italian real estate management system.",
+      "pricing": [
+        "low",
+        "recurring"
+      ],
+      "saas": true,
+      "scriptSrc": "stats\\.gestim\\.biz"
+    },
+    "icon": "Gestim.png",
+    "website": "https://www.gestim.it"
+  },
+  {
+    "name": "Get Satisfaction",
+    "category": "Issue trackers",
+    "categoryPriority": 2,
+    "definition": {
+      "js": {
+        "GSFN": ""
+      }
+    },
+    "icon": "Get Satisfaction.png",
+    "website": "https://getsatisfaction.com/corp/"
+  },
+  {
+    "name": "Get Siimple",
+    "category": "Page builders",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "Get Siimple is a tool that enables the creation of a single-page website without requiring technical or design expertise.",
+      "pricing": [
+        "low",
+        "recurring"
+      ],
+      "saas": true,
+      "scriptSrc": "analytics\\.getsiimple\\.com/"
+    },
+    "icon": "GetSiimple.png",
+    "website": "https://getsiimple.com"
+  },
+  {
+    "name": "GetAuto",
+    "category": "Ecommerce",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "GetAuto is a platform offering an inventory of used cars available for purchase.",
+      "dom": "link[href*='cdn.getauto.com/']",
+      "saas": true
+    },
+    "icon": "GetAuto.png",
+    "website": "https://getauto.com"
+  },
+  {
+    "name": "Getback",
+    "category": "Marketing automation",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Getback is a web push conversion optimization tool developed by AdFocus to help improve engagement and campaign performance through browser-based notifications.",
+      "saas": true,
+      "scriptSrc": "www\\.getback\\.ch"
+    },
+    "icon": "Getback.png",
+    "website": "https://www.getback.app"
+  },
+  {
+    "name": "GetButton",
+    "category": "Widgets",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "The chat button by GetButton takes website visitor directly to the messaging app such as Facebook Messenger or WhatsApp and allows them to initiate a conversation with you.",
+      "pricing": [
+        "freemium",
+        "low",
+        "recurring"
+      ],
+      "saas": true,
+      "scriptSrc": "\\.getbutton\\.io/"
+    },
+    "icon": "GetButton.png",
+    "website": "https://getbutton.io"
+  },
+  {
+    "name": "GetChat",
+    "category": "Live chat",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "GetChat is a platform enabling communication with website visitors via preferred messaging applications.",
+      "pricing": [
+        "low",
+        "recurring",
+        "poa"
+      ],
+      "saas": true,
+      "scriptSrc": "getchat\\.app/"
+    },
+    "icon": "GetChat.png",
+    "website": "https://getchat.app"
+  },
+  {
+    "name": "GetCommerce",
+    "category": "Ecommerce",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "GetCommerce is a platform providing ecommerce website design and development tailored to align with brand identity and functionality.",
+      "js": {
+        "getCommerce.version": "([\\d\\.]+)\\;version:\\1"
+      },
+      "meta": {
+        "generator": "getCommerce ([\\d.]+)?\\;version:\\1"
+      },
+      "pricing": [
+        "poa"
+      ],
+      "saas": true
+    },
+    "icon": "GetCommerce.png",
+    "website": "https://getcommerce.xyz"
+  },
+  {
+    "name": "GetComplied",
+    "category": "Cookie compliance",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "GetComplied is a GDPR compliance platform for ecommerce platforms that supports the management of data protection requirements and regulatory obligations.",
+      "js": {
+        "getComplied.api": ""
+      },
+      "pricing": [
+        "freemium",
+        "low",
+        "recurring"
+      ],
+      "saas": true,
+      "scriptSrc": "\\.getcomplied\\.com/"
+    },
+    "icon": "GetComplied.png",
+    "website": "https://www.getcomplied.com"
+  },
+  {
+    "name": "GetFeedback",
+    "category": "Issue trackers",
+    "categoryPriority": 2,
+    "definition": {
+      "description": "GetFeedback (formerly Usabilla) is a user feedback solution for collecting qualitative and quantitative user feedback across digital channels including websites, apps and emails.",
+      "js": {
+        "usabilla_live": ""
+      }
+    },
+    "icon": "GetFeedback.png",
+    "website": "https://www.getfeedback.com"
+  },
+  {
+    "name": "Getgabs",
+    "category": "Marketing automation",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Getgabs is a WhatsApp marketing automation platform that enhances sales, marketing, and support through the WhatsApp Business API.",
+      "implies": "WhatsApp Business Chat",
+      "pricing": [
+        "low",
+        "recurring"
+      ],
+      "saas": true,
+      "scriptSrc": "app\\.getgabs\\.com"
+    },
+    "icon": "Getgabs.png",
+    "website": "https://getgabs.com"
+  },
+  {
+    "name": "Getintent",
+    "category": "Advertising",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Getintent is an adtech company that offers AI-based programmatic suite for agencies, publishers, broadcasters and content owners.",
+      "pricing": [
+        "payg"
+      ],
+      "saas": true,
+      "xhr": "\\.adhigh\\.net"
+    },
+    "icon": "Getintent.png",
+    "website": "https://getintent.com"
+  },
+  {
+    "name": "GetMoreStudents",
+    "category": "Marketing automation",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "GetMoreStudents is a platform that supports dance studio owners in increasing class enrollment and boosting profits through marketing automation.",
+      "pricing": [
+        "mid",
+        "recurring"
+      ],
+      "saas": true,
+      "scripts": "app\\.getmorestudents\\.net"
+    },
+    "icon": "",
+    "website": "https://getmorestudents.net"
+  },
+  {
+    "name": "GetResponse",
+    "category": "Marketing automation",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "GetResponse is an email marketing app that allows you to create a mailing list and capture data onto it.",
+      "dom": [
+        "getresponse-form",
+        "form[action*='.getresponse.com/']"
+      ],
+      "js": {
+        "GRAPP": "",
+        "GRWF2": ""
+      },
+      "pricing": [
+        "freemium",
+        "recurring",
+        "payg"
+      ],
+      "saas": true,
+      "scriptSrc": "\\.getresponse\\.com/"
+    },
+    "icon": "GetResponse.png",
+    "website": "https://www.getresponse.com"
+  },
+  {
+    "name": "GetReview",
+    "category": "Reviews",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "GetReview is a website reviews system designed to collect, manage, and display user feedback.",
+      "pricing": [
+        "low",
+        "recurring"
+      ],
+      "saas": true,
+      "scriptSrc": "app\\.getreview\\.pl",
+      "scripts": "app\\.getreview\\.pl"
+    },
+    "icon": "GetReview.png",
+    "website": "https://getreview.pl"
+  },
+  {
+    "name": "Getro",
+    "category": "Recruitment & staffing",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Gentro is an automated job board and private talent network that removes the manual effort of linking individuals and companies within a network.",
+      "pricing": [
+        "mid",
+        "recurring",
+        "poa"
+      ],
+      "saas": true,
+      "scriptSrc": "an\\.getro\\.com/"
+    },
+    "icon": "Getro.png",
+    "website": "https://www.getro.com"
+  },
+  {
+    "name": "GetRooster",
+    "category": "Cart abandonment",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "GetRooster is a system designed to optimize the conversion of abandoning visitors.",
+      "js": {
+        "_GT_config.gt_host": "//app\\.getrooster\\.com/"
+      },
+      "pricing": [
+        "mid",
+        "recurring"
+      ],
+      "saas": true,
+      "scriptSrc": "//app\\.getrooster\\.com/"
+    },
+    "icon": "",
+    "website": "https://www.getrooster.com"
+  },
+  {
+    "name": "GetSimple CMS",
+    "category": "CMS",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "GetSimple CMS is a flat-file content management system written in PHP.",
+      "implies": "PHP",
+      "meta": {
+        "generator": "GetSimple"
+      }
+    },
+    "icon": "GetSimple CMS.png",
+    "website": "https://get-simple.info"
+  },
+  {
+    "name": "Getsitecontrol",
+    "category": "Widgets",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Getsitecontrol is a form and popup builder.",
+      "pricing": [
+        "low",
+        "recurring"
+      ],
+      "saas": true,
+      "scriptSrc": "\\.getsitecontrol\\.com/"
+    },
+    "icon": "Getsitecontrol.png",
+    "website": "https://getsitecontrol.com"
+  },
+  {
+    "name": "GetSocial",
+    "category": "Authentication",
+    "categoryPriority": 6,
+    "definition": {
+      "description": "GetSocial is a social analytics and publishing platform.",
+      "js": {
+        "GETSOCIAL_VERSION": "(.+)\\;version:\\1"
+      },
+      "pricing": [
+        "low",
+        "recurring"
+      ],
+      "saas": true,
+      "scriptSrc": "api\\.at\\.getsocial\\.io"
+    },
+    "icon": "GetSocial.png",
+    "website": "https://getsocial.io"
+  },
+  {
+    "name": "GetTerms",
+    "category": "Documentation",
+    "categoryPriority": 2,
+    "definition": {
+      "description": "GetTerms is a tool that generates privacy policies for web platforms.",
+      "pricing": [
+        "low",
+        "recurring",
+        "onetime",
+        "poa"
+      ],
+      "saas": true,
+      "scriptSrc": "app\\.getterms\\.io"
+    },
+    "icon": "GetTerms.png",
+    "website": "https://getterms.io"
+  },
+  {
+    "name": "getUBetter",
+    "category": "CMS",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "getUBetter is a healthcare platform that provides online access to mental health support services.",
+      "saas": true,
+      "scripts": "app\\.getubetter\\.com"
+    },
+    "icon": "getUBetter.png",
+    "website": "https://www.getubetter.com"
+  },
+  {
+    "name": "GetYourGuide",
+    "category": "Appointment scheduling",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "GetYourGuide is a Berlin-based online travel agency and online marketplace for tour guides and excursions.",
+      "dom": {
+        "a[href*='.getyourguide.']": {
+          "attributes": {
+            "href": "\\.getyourguide\\.\\w+/\\?partner_id="
+          }
+        },
+        "img[src*='cdn.getyourguide.com/']": {
+          "src": ""
+        },
+        "link[href*='cdn.getyourguide.com/']": {
+          "src": ""
+        }
+      },
+      "pricing": [
+        "payg"
+      ],
+      "saas": true,
+      "scriptSrc": "\\.getyourguide\\.com/"
+    },
+    "icon": "GetYourGuide.png",
+    "website": "https://partner.getyourguide.com"
+  },
+  {
+    "name": "Gevme",
+    "category": "Ticket booking",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Gevme is an omnichannel event management platform designed to streamline planning, coordination, and execution across physical, virtual, and hybrid events.",
+      "js": {
+        "GEVME.analytics": "",
+        "GevmeActivityFeed": ""
+      },
+      "meta": {
+        "generator": "^GEVME Analytics$"
+      },
+      "pricing": [
+        "freemium",
+        "low",
+        "recurring",
+        "poa"
+      ],
+      "saas": true,
+      "scriptSrc": "analytics\\.gevme\\.com"
+    },
+    "icon": "Gevme.png",
+    "website": "https://www.gevme.com"
+  },
+  {
+    "name": "Ghost",
+    "category": "CMS",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "Ghost is an app for new-media creators to publish, share, and grow a business around their content.",
+      "headers": {
+        "X-Ghost-Cache-Status": ""
+      },
+      "implies": "Node.js",
+      "meta": {
+        "generator": "Ghost(?:\\s([\\d.]+))?\\;version:\\1"
+      }
+    },
+    "icon": "Ghost.png",
+    "website": "https://ghost.org"
+  },
+  {
+    "name": "Giftnote",
+    "category": "Shopify apps",
+    "categoryPriority": 8,
+    "definition": {
+      "description": "Giftnote is a Shopify application that enables personalized gift messaging and digital voucher creation for online retail transactions.",
+      "js": {
+        "Giftnote.currency": ""
+      },
+      "pricing": [
+        "low",
+        "recurring"
+      ],
+      "requires": "Shopify",
+      "saas": true
+    },
+    "icon": "Giftnote.png",
+    "website": "https://giftnote.com"
+  },
+  {
+    "name": "Gigalixir",
+    "category": "PaaS",
+    "categoryPriority": 8,
+    "definition": {
+      "description": "Gigalixir is a PaaS focused on deployments of Elixir and Phoenix web apps.",
+      "pricing": [
+        "low",
+        "recurring",
+        "freemium"
+      ],
+      "url": "\\.gigalixirapp\\.com"
+    },
+    "icon": "Gigalixir.png",
+    "website": "https://gigalixir.com/"
+  },
+  {
+    "name": "Gijgo",
+    "category": "JavaScript libraries",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Gijgo is a set of free for commercial use javascript controls.",
+      "oss": true,
+      "scriptSrc": "/gijgo@([\\d\\.]+)/js/gijgo\\.min\\.js\\;version:\\1"
+    },
+    "icon": "Gijgo.png",
+    "website": "https://gijgo.com"
+  },
+  {
+    "name": "Giosg",
+    "category": "Live chat",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Giosg is a live chat solution designed to support ecommerce platforms by enabling real-time customer communication and engagement.",
+      "js": {
+        "giosgWebpackJsonp": ""
+      },
+      "pricing": [
+        "poa"
+      ],
+      "saas": true,
+      "scripts": "service\\.giosg\\.com"
+    },
+    "icon": "Giosg.png",
+    "website": "https://www.giosg.com"
+  },
+  {
+    "name": "Giscus",
+    "category": "Comment systems",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Giscus is a comment system powered by GitHub Discussions.",
+      "dom": "link[href*='giscus.app'], div[class^='giscus-container']",
+      "oss": true,
+      "pricing": [
+        "freemium"
+      ],
+      "saas": true
+    },
+    "icon": "Giscus.png",
+    "website": "https://giscus.app"
+  },
+  {
+    "name": "Gist",
+    "category": "Live chat",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Gist is email marketing automation, live chat, and helpdesk software.",
+      "js": {
+        "gist.options.versionNumber": "^(.+)$\\;version:\\1"
+      },
+      "pricing": [
+        "freemium",
+        "low",
+        "recurring",
+        "poa"
+      ],
+      "scriptSrc": "\\.getgist\\.com"
+    },
+    "icon": "gist_live_chat.png",
+    "website": "https://getgist.com/live-chat"
+  },
+  {
+    "name": "Gista",
+    "category": "Live chat",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Gista is an AI conversion agent that helps websites turn visitors into leads and customers through automated engagement.",
+      "js": {
+        "$gista.config": ""
+      },
+      "pricing": [
+        "freemium",
+        "low",
+        "recurring",
+        "poa"
+      ],
+      "saas": true
+    },
+    "icon": "Gista.png",
+    "website": "https://gista.co"
+  },
+  {
+    "name": "git",
+    "category": "Development",
+    "categoryPriority": 2,
+    "definition": {
+      "meta": {
+        "generator": "\\bgit/([\\d.]+\\d)\\;version:\\1"
+      }
+    },
+    "icon": "git.png",
+    "website": "https://git-scm.com"
+  },
+  {
+    "name": "GitBook",
+    "category": "Documentation",
+    "categoryPriority": 2,
+    "definition": {
+      "description": "GitBook is a command-line tool for creating documentation using Git and Markdown.",
+      "js": {
+        "__GITBOOK_INITIAL_PROPS__": "",
+        "__GITBOOK_INITIAL_STATE__": "",
+        "__GITBOOK_LAZY_MODULES__": ""
+      },
+      "meta": {
+        "generator": "GitBook ([\\d.]+)?\\;version:\\1"
+      },
+      "pricing": [
+        "freemium",
+        "low",
+        "recurring"
+      ],
+      "saas": true,
+      "url": "^https?://[^/]+\\.gitbook\\.com/"
+    },
+    "icon": "GitBook.png",
+    "website": "https://www.gitbook.com"
+  },
+  {
+    "name": "Gitea",
+    "category": "Development",
+    "categoryPriority": 2,
+    "definition": {
+      "cookies": {
+        "i_like_gitea": ""
+      },
+      "description": "Gitea is an open-source forge software package for hosting software development version control using Git as well as other collaborative features like bug tracking, wikis and code review.",
+      "html": [
+        "<div class=\"ui left\">\\n\\s+© Gitea Version: ([\\d.]+)\\;version:\\1"
+      ],
+      "implies": "Go",
+      "js": {
+        "window.config.assetVersionEncoded": ".+-gitea-([\\d\\.]+)\\;version:\\1"
+      },
+      "meta": {
+        "keywords": "^go,git,self-hosted,gitea$"
+      },
+      "oss": true,
+      "pricing": [
+        "freemium",
+        "low",
+        "recurring"
+      ],
+      "saas": true
+    },
+    "icon": "gitea.png",
+    "website": "https://gitea.io"
+  },
+  {
+    "name": "GitHub Pages",
+    "category": "PaaS",
+    "categoryPriority": 8,
+    "definition": {
+      "description": "GitHub Pages is a static site hosting service.",
+      "headers": {
+        "Server": "^GitHub\\.com$",
+        "X-GitHub-Request-Id": ""
+      },
+      "url": "^https?://[^/]+\\.github\\.io"
+    },
+    "icon": "GitHub.png",
+    "website": "https://pages.github.com/"
+  },
+  {
+    "name": "Gitiles",
+    "category": "Development",
+    "categoryPriority": 2,
+    "definition": {
+      "description": "Gitiles is a web interface for browsing Git repositories.",
+      "dom": ".Footer-poweredBy a[href='https://gerrit.googlesource.com/gitiles/']",
+      "implies": [
+        "Java",
+        "git"
+      ]
+    },
+    "icon": "",
+    "website": "https://gerrit.googlesource.com/gitiles/"
+  },
+  {
+    "name": "GitLab",
+    "category": "Issue trackers",
+    "categoryPriority": 2,
+    "definition": {
+      "cookies": {
+        "_gitlab_session": ""
+      },
+      "description": "GitLab is a web-based DevOps lifecycle tool that provides a Git-repository manager providing wiki, issue-tracking and continuous integration and deployment pipeline features, using an open-source license.",
+      "html": [
+        "<meta content=\"https?://[^/]+/assets/gitlab_logo-",
+        "<header class=\"navbar navbar-fixed-top navbar-gitlab with-horizontal-nav\">"
+      ],
+      "implies": [
+        "Ruby on Rails",
+        "Vue.js"
+      ],
+      "js": {
+        "GitLab": "",
+        "gl.dashboardOptions": ""
+      },
+      "meta": {
+        "og:site_name": "^GitLab$"
+      }
+    },
+    "icon": "GitLab.png",
+    "website": "https://about.gitlab.com"
+  },
+  {
+    "name": "GitLab CI/CD",
+    "category": "Development",
+    "categoryPriority": 2,
+    "definition": {
+      "description": "GitLab CI/CD is GitLab's built-in continuous integration and delivery system.",
+      "implies": "Ruby on Rails",
+      "meta": {
+        "description": "GitLab CI/CD is a tool built into GitLab for software development through continuous methodologies."
+      }
+    },
+    "icon": "GitLab.png",
+    "website": "https://about.gitlab.com/gitlab-ci"
+  },
+  {
+    "name": "Gitter",
+    "category": "Live chat",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Gitter is a chat and networking platform that helps to manage, grow and connect communities through messaging.",
+      "js": {
+        "gitter.chat": ""
+      },
+      "oss": true
+    },
+    "icon": "Gitter.png",
+    "website": "https://gitter.im"
+  },
+  {
+    "name": "gitweb",
+    "category": "Development",
+    "categoryPriority": 2,
+    "definition": {
+      "html": "<!-- git web interface version ([\\d.]+)?\\;version:\\1",
+      "implies": [
+        "Perl",
+        "git"
+      ],
+      "meta": {
+        "generator": "gitweb(?:/([\\d.]+\\d))?\\;version:\\1"
+      },
+      "scriptSrc": "static/gitweb\\.js$"
+    },
+    "icon": "git.png",
+    "website": "https://git-scm.com"
+  },
+  {
+    "name": "GiveCampus",
+    "category": "Fundraising & donations",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "GiveCampus is a fundraising platform for nonprofit educational institutions.",
+      "dom": "a[href*='.givecampus.com/']",
+      "meta": {
+        "author": "^GiveCampus$"
+      },
+      "pricing": [
+        "poa",
+        "recurring"
+      ],
+      "saas": true
+    },
+    "icon": "GiveCampus.png",
+    "website": "https://go.givecampus.com"
+  },
+  {
+    "name": "Giveffect",
+    "category": "CRM",
+    "categoryPriority": 5,
+    "definition": {
+      "description": "Giveffect is a not-for-profit customer relationship management system designed to support organizational operations and engagement.",
+      "pricing": [
+        "poa"
+      ],
+      "saas": true,
+      "scriptSrc": "\\.giveffect\\.com",
+      "scripts": "\\.giveffect\\.com"
+    },
+    "icon": "Giveffect.png",
+    "website": "https://www.giveffect.com"
+  },
+  {
+    "name": "GiveSmart",
+    "category": "Fundraising & donations",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "GiveSmart is an event fund gathering technology that offers customizable event size, mobile bidding, text-to-donate, enhanced dashboard and reporting, seating arrangement, and more.",
+      "dom": "a[href*='.givesmart.com/']",
+      "pricing": [
+        "poa"
+      ],
+      "saas": true,
+      "scriptSrc": "\\.givesmart\\.com/"
+    },
+    "icon": "GiveSmart.png",
+    "website": "https://www.givesmart.com"
+  },
+  {
+    "name": "GiveWP",
+    "category": "WordPress plugins",
+    "categoryPriority": 8,
+    "definition": {
+      "description": "GiveWP is a donation plugin for WordPress.",
+      "js": {
+        "Give.donor": "",
+        "giveApiSettings": ""
+      },
+      "pricing": [
+        "freemium",
+        "onetime"
+      ],
+      "requires": "WordPress",
+      "scriptSrc": "/wp-content/plugins/give/.+give\\.js(?:\\?ver=(\\d+(?:\\.\\d+)+))?\\;version:\\1"
+    },
+    "icon": "GiveWP.png",
+    "website": "https://givewp.com"
+  },
+  {
+    "name": "GivingFuel",
+    "category": "Fundraising & donations",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "GivingFuel is a fundraising software solution.",
+      "dom": "a[href*='.givingfuel.com/']",
+      "pricing": [
+        "freemium",
+        "low"
+      ],
+      "saas": true,
+      "scriptSrc": "\\.givingfuel\\.com/"
+    },
+    "icon": "GivingFuel.png",
+    "website": "https://www.givingfuel.com"
+  },
+  {
+    "name": "Givy",
+    "category": "Shopify apps",
+    "categoryPriority": 8,
+    "definition": {
+      "description": "Givy is a Shopify app that supports custom gift card amounts and product gifting, enabling online stores to offer flexible gifting options beyond standard fixed-value gift cards.",
+      "js": {
+        "GIVY.config": ""
+      },
+      "pricing": [],
+      "saas": true
+    },
+    "icon": "Givy.png",
+    "website": "https://www.givy.ai"
+  },
+  {
+    "name": "Gladly",
+    "category": "CRM",
+    "categoryPriority": 5,
+    "definition": {
+      "description": "Gladly is a customer service platform.",
+      "js": {
+        "Gladly": ""
+      },
+      "saas": true,
+      "scriptSrc": "cdn\\.gladly\\.com"
+    },
+    "icon": "Gladly.png",
+    "website": "https://www.gladly.com"
+  },
+  {
+    "name": "Glami",
+    "category": "Personalization",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Glami is a fashion quiz system designed to personalize style recommendations based on user preferences and responses.",
+      "js": {
+        "GlamiTrackerObject": "",
+        "GlamiTrackerObjectInstance": "",
+        "glami": ""
+      },
+      "saas": true
+    },
+    "icon": "Glami.png",
+    "website": "https://www.glami.sk"
+  },
+  {
+    "name": "GlampManager",
+    "category": "Appointment scheduling",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "GlampManager is a booking and management software designed to streamline reservations, scheduling, and operational tasks for hospitality businesses.",
+      "pricing": [
+        "low",
+        "recurring"
+      ],
+      "saas": true,
+      "scriptSrc": "bookings\\.glampmanager\\.com",
+      "scripts": "Glampmanager"
+    },
+    "icon": "GlampManager.png",
+    "website": "https://www.glampmanager.com"
+  },
+  {
+    "name": "Glance",
+    "category": "Remote access",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "Glance is a screen sharing and co-browsing solution for sales, service, and support.",
+      "saas": true,
+      "scriptSrc": "www\\.glancecdn\\.net"
+    },
+    "icon": "Glance.png",
+    "website": "https://www.glance.cx"
+  },
+  {
+    "name": "Glassbox",
+    "category": "Analytics",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Glassbox is an Israeli software company.",
+      "js": {
+        "SessionCamRecorder": "",
+        "sessioncamConfiguration": ""
+      },
+      "pricing": [
+        "poa"
+      ],
+      "saas": true,
+      "scriptSrc": "cdn\\.glassboxcdn\\.com/"
+    },
+    "icon": "Glassbox.png",
+    "website": "https://www.glassbox.com"
+  },
+  {
+    "name": "GlassFish",
+    "category": "Web servers",
+    "categoryPriority": 8,
+    "definition": {
+      "headers": {
+        "Server": "GlassFish(?: Server)?(?: Open Source Edition)?(?: ?/?([\\d.]+))?\\;version:\\1"
+      },
+      "implies": "Java"
+    },
+    "icon": "GlassFish.png",
+    "website": "https://glassfish.java.net"
+  },
+  {
+    "name": "Glassix",
+    "category": "Live chat",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Glassix is an omnichannel messaging platform for service, sales, and support centers.",
+      "js": {
+        "GlassixWidgetClient": ""
+      },
+      "pricing": [
+        "poa"
+      ],
+      "saas": true
+    },
+    "icon": "",
+    "website": "https://glassix.co.il"
+  },
+  {
+    "name": "Gleam",
+    "category": "Marketing automation",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Gleam is a marketing app that aids in expanding business email lists, ecommerce stores, SaaS businesses, and Facebook audiences.",
+      "pricing": [
+        "low",
+        "recurring"
+      ],
+      "saas": true,
+      "scriptSrc": "\\.gleamjs\\.io/"
+    },
+    "icon": "Gleam.png",
+    "website": "https://gleam.io"
+  },
+  {
+    "name": "Gleap",
+    "category": "Live chat",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Gleap is a customer feedback platform offering features like in-app bug reporting, live chat, AI support bots, product roadmaps, customer surveys, and marketing automation to enhance customer service and product development.",
+      "js": {
+        "Gleap": ""
+      },
+      "pricing": [
+        "recurring",
+        "mid"
+      ],
+      "saas": true
+    },
+    "icon": "Gleap.png",
+    "website": "https://www.gleap.io"
+  },
+  {
+    "name": "Gleen",
+    "category": "Live chat",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Gleen is a generative AI chatbot designed to provide customers with trustworthy answers, automate actions, and integrate unified knowledge.",
+      "js": {
+        "gleenWidget": ""
+      },
+      "pricing": [
+        "freemium",
+        "payg"
+      ],
+      "saas": true,
+      "scriptSrc": "app\\.gleen\\.ai/"
+    },
+    "icon": "Gleen.png",
+    "website": "https://gleen.ai"
+  },
+  {
+    "name": "Glia",
+    "category": "Live chat",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Glia is a chat and digital assistant used across various industries.",
+      "pricing": [
+        "poa"
+      ],
+      "saas": true,
+      "scriptSrc": "api\\.glia\\.com/"
+    },
+    "icon": "Glia.png",
+    "website": "https://www.glia.com"
+  },
+  {
+    "name": "Glide.js",
+    "category": "JavaScript libraries",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Glide.js is a dependency-free JavaScript ES6 slider and carousel.",
+      "dom": "div[data-glide-el]",
+      "js": {
+        "Glide": ""
+      },
+      "oss": true,
+      "scriptSrc": "/@glidejs/glide(?:@([\\d\\.]+))?\\;version:\\1"
+    },
+    "icon": "Glide.js.png",
+    "website": "https://glidejs.com"
+  },
+  {
+    "name": "Glider.js",
+    "category": "JavaScript libraries",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Glider.js is a fast, lightweight, responsive, dependency-free scrollable list with customizable paging controls.",
+      "oss": true,
+      "scriptSrc": "(?:/|@)?([\\d\\.]{2,})?/glider\\.min\\.js\\;version:\\1"
+    },
+    "icon": "Glider.js.png",
+    "website": "https://nickpiscitelli.github.io/Glider.js"
+  },
+  {
+    "name": "Glitch",
+    "category": "PaaS",
+    "categoryPriority": 8,
+    "definition": {
+      "description": "Glitch is a collaborative programming environment that lives in your browser and deploys code as you type.",
+      "pricing": [
+        "freemium",
+        "low",
+        "recurring"
+      ],
+      "url": "https://[^.]+\\.glitch\\.me"
+    },
+    "icon": "Glitch.png",
+    "website": "https://glitch.com"
+  },
+  {
+    "name": "GlitchTip",
+    "category": "Issue trackers",
+    "categoryPriority": 2,
+    "definition": {
+      "description": "GlitchTip is an open-source platform for error tracking, monitoring errors, performance, and uptime.",
+      "dom": "gt-root + noscript",
+      "oss": true,
+      "pricing": [
+        "freemium",
+        "low",
+        "recurring",
+        "poa"
+      ],
+      "saas": true
+    },
+    "icon": "GlitchTip.png",
+    "website": "https://glitchtip.com"
+  },
+  {
+    "name": "Global-e",
+    "category": "Cross border ecommerce",
+    "categoryPriority": 6,
+    "definition": {
+      "cookies": {
+        "GlobalE_CT_Data": "",
+        "GlobalE_Data": "",
+        "GlobalE_SupportThirdPartCookies": ""
+      },
+      "description": "Global-e is a provider of cross-border ecommerce solutions.",
+      "js": {
+        "GLOBALE_ENGINE_CONFIG": "",
+        "GlobalE": ""
+      },
+      "pricing": [
+        "poa"
+      ],
+      "saas": true,
+      "scriptSrc": "\\.global-e\\.com"
+    },
+    "icon": "Global-e.png",
+    "website": "https://www.global-e.com"
+  },
+  {
+    "name": "GlobalShopex",
+    "category": "Cross border ecommerce",
+    "categoryPriority": 6,
+    "definition": {
+      "description": "GlobalShopex offers a logistics ecommerce solution easy to integrate, which helps online businesses to sell in over 200 countries.",
+      "js": {
+        "GSXMiniCheckout": "",
+        "GSXPreviewCheckout": ""
+      },
+      "pricing": [
+        "poa"
+      ],
+      "saas": true,
+      "scriptSrc": "//globalshopex\\.com/"
+    },
+    "icon": "GlobalShopex.png",
+    "website": "https://www.globalshopex.com"
+  },
+  {
+    "name": "Globo Also Bought",
+    "category": "Shopify apps",
+    "categoryPriority": 8,
+    "definition": {
+      "description": "Also Bought is a conversion Shopify app by Globo.",
+      "implies": "Shopify",
+      "pricing": [
+        "freemium",
+        "low",
+        "recurring"
+      ],
+      "saas": true,
+      "scriptSrc": "assets/globo\\.alsobought\\.js"
+    },
+    "icon": "Globo apps.png",
+    "website": "https://apps.shopify.com/globo-related-products"
+  },
+  {
+    "name": "Globo Color Swatch",
+    "category": "Shopify apps",
+    "categoryPriority": 8,
+    "definition": {
+      "description": "Globo Color Swatch app gives you a tool to display product variants on both collection page, homepage and product page creatively as a means to enhance customers' experience and stimulate them to purchase.",
+      "implies": "Shopify",
+      "pricing": [
+        "freemium"
+      ],
+      "saas": true,
+      "scriptSrc": "assets/globo\\.swatch\\.data\\.js"
+    },
+    "icon": "Globo apps.png",
+    "website": "https://apps.shopify.com/globo-related-products"
+  },
+  {
+    "name": "Globo Form Builder",
+    "category": "Shopify apps",
+    "categoryPriority": 8,
+    "definition": {
+      "description": "Form Builder is a Shopify form builder app for contact form built by Globo.",
+      "implies": "Shopify",
+      "pricing": [
+        "freemium",
+        "low",
+        "recurring"
+      ],
+      "saas": true,
+      "scriptSrc": "/assets/globo\\.formbuilder\\.init\\.js"
+    },
+    "icon": "Globo apps.png",
+    "website": "https://apps.shopify.com/form-builder-contact-form"
+  },
+  {
+    "name": "Globo Pre-Order",
+    "category": "Shopify apps",
+    "categoryPriority": 8,
+    "definition": {
+      "description": "Globo Pre-Order is a Shopify app for building pre-order functionality on Shopify stores.",
+      "implies": "Shopify",
+      "js": {
+        "GloboPreorderParams": ""
+      },
+      "pricing": [
+        "freemium",
+        "low",
+        "recurring"
+      ],
+      "saas": true
+    },
+    "icon": "Globo apps.png",
+    "website": "https://apps.shopify.com/pre-order-pro"
+  },
+  {
+    "name": "GlobRes",
+    "category": "Reservations & delivery",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "GlobRes is a hospitality management solution designed to streamline operations, reservations, and customer service for hotels and other lodging providers.",
+      "saas": true,
+      "scriptSrc": "api\\.globres\\.io",
+      "scripts": "\\.globres\\.io"
+    },
+    "icon": "GlobRes.png",
+    "website": "https://globres.com"
+  },
+  {
+    "name": "Glofox",
+    "category": "Appointment scheduling",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Glofox is a fitness management platform that assists gyms and fitness studios in managing memberships, class scheduling, and other business operations.",
+      "dom": "a[href*='.glofox.com/'], iframe[src*='.glofox.com/']",
+      "pricing": [
+        "poa"
+      ],
+      "saas": true
+    },
+    "icon": "Glofox.png",
+    "website": "https://www.glofox.com"
+  },
+  {
+    "name": "Gloo",
+    "category": "CRM",
+    "categoryPriority": 5,
+    "definition": {
+      "description": "Gloo is a platform designed to help churches develop a more connected ministry.",
+      "js": {
+        "__GLOO_ONLINE": ""
+      },
+      "saas": true,
+      "scriptSrc": "\\.gloo\\.us/"
+    },
+    "icon": "Gloo.png",
+    "website": "https://www.gloo.us"
+  },
+  {
+    "name": "Glopal",
+    "category": "Cross border ecommerce",
+    "categoryPriority": 6,
+    "definition": {
+      "description": "Glopal provides advanced international marketing solutions for ecommerce retailers and brands seeking to grow their businesses' globally.",
+      "pricing": [
+        "freemium",
+        "mid",
+        "recurring",
+        "payg"
+      ],
+      "saas": true,
+      "scriptSrc": "\\.glopal\\.com/"
+    },
+    "icon": "Glopal.png",
+    "website": "https://www.glopal.com"
+  },
+  {
+    "name": "GloriaFood",
+    "category": "Reservations & delivery",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "GloriaFood is an online ordering and food delivery platform that helps restaurant owners manage orders and streamline point-of-sale operations.",
+      "js": {
+        "glfBindButtons": "",
+        "glfWidget": ""
+      },
+      "pricing": [
+        "freemium"
+      ]
+    },
+    "icon": "Oracle.png",
+    "website": "https://www.gloriafood.com"
+  },
+  {
+    "name": "Glow",
+    "category": "Loyalty & rewards",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Glow is a rewards platform that helps businesses increase repeat sales by encouraging one-time buyers to return through structured customer retention programs.",
+      "pricing": [
+        "freemium",
+        "low",
+        "recurring",
+        "payg"
+      ],
+      "saas": true,
+      "scripts": "www\\.glowloyalty\\.com"
+    },
+    "icon": "Glow.png",
+    "website": "https://glowloyalty.com"
+  },
+  {
+    "name": "GLPI",
+    "category": "CRM",
+    "categoryPriority": 5,
+    "definition": {
+      "description": "GLPI is an open-source IT Asset Management, issue tracking and service desk system.",
+      "dom": {
+        "div[id*='footer-login'] > a": {
+          "text": "GLPI\\s+version\\s+([\\d\\.]+)\\;version:\\1"
+        },
+        "input[name='_glpi_csrf_token']": {
+          "exists": ""
+        }
+      },
+      "implies": "PHP",
+      "js": {
+        "glpiUnsavedFormChanges": ""
+      },
+      "meta": {
+        "glpi:csrf_token": ""
+      },
+      "oss": true,
+      "pricing": [
+        "mid",
+        "recurring"
+      ],
+      "scriptSrc": "//.*glpi.+common\\.min\\.js\\?v=(\\d+\\.\\d+\\.\\d+)\\;version:\\1"
+    },
+    "icon": "GLPI.png",
+    "website": "https://glpi-project.org"
+  },
+  {
+    "name": "GLS",
+    "category": "Shipping carriers",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "GLS offers parcel, logistics and express services, throughout Europe as well as in the US and in Canada.",
+      "requiresCategory": 6,
+      "text": [
+        "\\bGLS\\b"
+      ]
+    },
+    "icon": "GLS.png",
+    "website": "https://gls-group.eu"
+  },
+  {
+    "name": "GlueUp",
+    "category": "CRM",
+    "categoryPriority": 5,
+    "definition": {
+      "description": "GlueUp is a CRM platform.",
+      "pricing": [
+        "mid",
+        "recurring",
+        "poa"
+      ],
+      "saas": true,
+      "scriptSrc": "\\.glueup\\.com/"
+    },
+    "icon": "GlueUp.png",
+    "website": "https://www.glueup.com"
+  },
+  {
+    "name": "Glyphicons",
+    "category": "Font scripts",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Glyphicons are icon fonts which you can use in your web projects.",
+      "dom": "link[href*='glyphicons.css'], link[href*='glyphicons.min.css']"
+    },
+    "icon": "Glyphicons.png",
+    "website": "https://glyphicons.com"
+  },
+  {
+    "name": "Gnuboard",
+    "category": "CMS",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "Gnuboard is an open-source bulletin board system or CMS from South Korea.",
+      "dom": {
+        "a[href*='board.php']": {
+          "attributes": {
+            "href": "(?:gnuboard/)?bbs/(?:gnu)?board\\.php"
+          }
+        },
+        "link[href*='/gnuboard/style.css']": {
+          "attributes": {
+            "href": ""
+          }
+        }
+      },
+      "implies": [
+        "PHP",
+        "MySQL"
+      ],
+      "js": {
+        "g4_bbs_img": "",
+        "g4_is_admin": "",
+        "g5_is_admin": "",
+        "g5_js_ver": ""
+      },
+      "oss": true
+    },
+    "icon": "default.png",
+    "website": "https://github.com/gnuboard"
+  },
+  {
+    "name": "Go",
+    "category": "Programming languages",
+    "categoryPriority": 5,
+    "definition": {
+      "description": "Go is an open source high-level programming language.",
+      "oss": true
+    },
+    "icon": "Go.png",
+    "website": "https://go.dev"
+  },
+  {
+    "name": "Go Instore",
+    "category": "Livestreaming",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Go Instore uses high-definition live video to connect online customers with in-store product experts.",
+      "headers": {
+        "content-security-policy": "\\.goinstore\\.com"
+      },
+      "js": {
+        "GISAPP.videoJsCtrl": "",
+        "gisAppLib.postRobot": ""
+      },
+      "pricing": [
+        "poa"
+      ],
+      "saas": true,
+      "scriptSrc": "//gis\\.goinstore\\.com/"
+    },
+    "icon": "Go Instore.png",
+    "website": "https://goinstore.com"
+  },
+  {
+    "name": "GoAffPro",
+    "category": "Affiliate programs",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Goaffpro is an affiliate marketing solution for ecommerce stores.",
+      "js": {
+        "gfp_api_server": ""
+      },
+      "pricing": [
+        "freemium",
+        "mid",
+        "recurring"
+      ],
+      "scriptSrc": "api\\.goaffpro\\.com/loader\\.js"
+    },
+    "icon": "GoAffPro.png",
+    "website": "https://goaffpro.com/"
+  },
+  {
+    "name": "GoAhead",
+    "category": "Web servers",
+    "categoryPriority": 8,
+    "definition": {
+      "headers": {
+        "Server": "GoAhead"
+      }
+    },
+    "icon": "GoAhead.png",
+    "website": "https://embedthis.com/products/goahead/index.html"
+  },
+  {
+    "name": "GoAnywhere",
+    "category": "Miscellaneous",
+    "categoryPriority": 10,
+    "definition": {
+      "description": "GoAnywhere by HelpSystems is a Managed File Transfer (MFT) system with sharing and collaboration features.",
+      "headers": {
+        "Server": "goanywhere"
+      },
+      "js": {
+        "appContainer": "GoAnywhereWebClientContainer"
+      }
+    },
+    "icon": "goanywhere.png",
+    "website": "https://www.goanywhere.com/"
+  },
+  {
+    "name": "Goat Slider",
+    "category": "JavaScript libraries",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Goat Slider is a webflow library that enables users to construct advanced sliders for their sites.",
+      "js": {
+        "GoatSliderCarousel": "",
+        "GoatSliderSlider": ""
+      },
+      "pricing": [
+        "freemium",
+        "low",
+        "recurring"
+      ],
+      "saas": true
+    },
+    "icon": "GoatSlider.png",
+    "website": "https://goatslider.com"
+  },
+  {
+    "name": "GoatCounter",
+    "category": "Analytics",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "GoatCounter is an open source web analytics platform available as a hosted service (free for non-commercial use) or self-hosted app.",
+      "oss": true,
+      "scriptSrc": "gc\\.zgo\\.at/count\\.js"
+    },
+    "icon": "goatcounter.png",
+    "website": "https://www.goatcounter.com/"
+  },
+  {
+    "name": "GOb2b",
+    "category": "Ecommerce",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "Gob2b is an ecommerce integration solution that connects an online store to a Sage ERP back-end system for streamlined data flow.",
+      "saas": true,
+      "scriptSrc": "cdn\\.gob2b\\.com"
+    },
+    "icon": "GOb2b.png",
+    "website": "https://gob2b.com"
+  },
+  {
+    "name": "Gobot",
+    "category": "Live chat",
+    "categoryPriority": 9,
+    "definition": {
+      "cookies": {
+        "_gobot": ""
+      },
+      "description": "Gobot is a tool that increases website leads, sales, and engagement through a conversational bot.",
+      "js": {
+        "gobot": ""
+      },
+      "saas": true,
+      "scriptSrc": "\\.getgobot\\.com/"
+    },
+    "icon": "Gobot.png",
+    "website": "https://www.getgobot.com"
+  },
+  {
+    "name": "GoCache",
+    "category": "CDN",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "GoCache is an in-memory key:value store/cache similar to memcached that is suitable for applications running on a single machine.",
+      "headers": {
+        "Server": "^gocache$",
+        "X-GoCache-CacheStatus": ""
+      }
+    },
+    "icon": "GoCache.png",
+    "website": "https://www.gocache.com.br/"
+  },
+  {
+    "name": "GoCertify",
+    "category": "Widgets",
+    "categoryPriority": 9,
+    "definition": {
+      "cookies": {
+        "_gocertify_session": ""
+      },
+      "description": "GoCertify is a conversion-focused and cost-effective way to verify students, key workers, under-26s, over-60s, military and more for exclusive discounts.",
+      "dom": "a[href*='secure.gocertify.me']",
+      "pricing": [
+        "poa",
+        "payg"
+      ],
+      "saas": true,
+      "scriptSrc": "assets\\.gocertify\\.me/"
+    },
+    "icon": "GoCertify.png",
+    "website": "https://www.gocertify.me"
+  },
+  {
+    "name": "GoDaddy",
+    "category": "Hosting",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "GoDaddy is used as a web host and domain registrar.",
+      "dns": {
+        "NS": "\\.domaincontrol\\.com",
+        "SOA": "\\.domaincontrol\\.com"
+      },
+      "pricing": [
+        "low",
+        "recurring"
+      ]
+    },
+    "icon": "GoDaddy.png",
+    "website": "https://www.godaddy.com"
+  },
+  {
+    "name": "GoDaddy CoBlocks",
+    "category": "Page builders",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "GoDaddy CoBlocks is a suite of professional page building content blocks for the WordPress Gutenberg block editor.",
+      "dom": "link[href*='/wp-content/plugins/coblocks/']",
+      "oss": true,
+      "requires": "WordPress",
+      "scriptSrc": "/wp-content/plugins/coblocks/"
+    },
+    "icon": "GoDaddy.png",
+    "website": "https://github.com/godaddy-wordpress/coblocks"
+  },
+  {
+    "name": "GoDaddy Domain Parking",
+    "category": "Domain parking",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "GoDaddy is used as a web host and domain registrar.",
+      "scripts": "wsimg\\.com/parking-lander"
+    },
+    "icon": "GoDaddy.png",
+    "website": "https://www.godaddy.com"
+  },
+  {
+    "name": "GoDaddy Escapade",
+    "category": "WordPress themes",
+    "categoryPriority": 7,
+    "definition": {
+      "description": "GoDaddy Escapade is a GoDaddy Primer child theme with a unique sidebar navigation.",
+      "dom": "link[href*='/wp-content/themes/escapade/']",
+      "excludes": "GoDaddy Primer",
+      "requires": "WordPress"
+    },
+    "icon": "GoDaddy.png",
+    "website": "https://github.com/godaddy-wordpress/primer-child-escapade"
+  },
+  {
+    "name": "GoDaddy Go",
+    "category": "WordPress themes",
+    "categoryPriority": 7,
+    "definition": {
+      "description": "GoDaddy Go is a flexible Gutenberg-first WordPress theme built for go-getters everywhere.",
+      "dom": "link#go-style-css",
+      "js": {
+        "goFrontend.openMenuOnHover": ""
+      },
+      "oss": true,
+      "requires": "WordPress",
+      "scriptSrc": "/wp-content/themes/go/.+frontend\\.min\\.js(?:.+ver=([\\d\\.]+))?\\;version:\\1"
+    },
+    "icon": "GoDaddy.png",
+    "website": "https://github.com/godaddy-wordpress/go"
+  },
+  {
+    "name": "GoDaddy Lyrical",
+    "category": "WordPress themes",
+    "categoryPriority": 7,
+    "definition": {
+      "description": "GoDaddy Lyrical is a GoDaddy Primer child theme with a focus on photography and beautiful fonts.",
+      "dom": "link[href*='/wp-content/themes/lyrical/']",
+      "excludes": "GoDaddy Primer",
+      "requires": "WordPress"
+    },
+    "icon": "GoDaddy.png",
+    "website": "https://github.com/godaddy-wordpress/primer-child-lyrical"
+  },
+  {
+    "name": "GoDaddy Online Store",
+    "category": "Ecommerce",
+    "categoryPriority": 1,
+    "definition": {
+      "headers": {
+        "via": "^1\\.1 mysimplestore\\.com$"
+      },
+      "saas": true
+    },
+    "icon": "GoDaddy.png",
+    "website": "https://www.godaddy.com/en-uk/websites/online-store"
+  },
+  {
+    "name": "GoDaddy Primer",
+    "category": "WordPress themes",
+    "categoryPriority": 7,
+    "definition": {
+      "description": "GoDaddy Primer is a theme that brings clarity to your content in a fresh design.",
+      "dom": "link[href*='/wp-content/themes/primer/']",
+      "requires": "WordPress",
+      "scriptSrc": "/wp-content/themes/primer/.+navigation\\.min\\.js(?:.+ver=([\\d\\.]+))?\\;version:\\1"
+    },
+    "icon": "GoDaddy.png",
+    "website": "https://github.com/godaddy-wordpress/primer"
+  },
+  {
+    "name": "GoDaddy Uptown Style",
+    "category": "WordPress themes",
+    "categoryPriority": 7,
+    "definition": {
+      "description": "GoDaddy Uptown Style is a GoDaddy Primer child theme with elegance and class.",
+      "dom": "link[href*='/wp-content/themes/uptown-style/']",
+      "excludes": "GoDaddy Primer",
+      "requires": "WordPress"
+    },
+    "icon": "GoDaddy.png",
+    "website": "https://github.com/godaddy-wordpress/primer-child-uptownstyle"
+  },
+  {
+    "name": "GoDaddy Website Builder",
+    "category": "CMS",
+    "categoryPriority": 1,
+    "definition": {
+      "cookies": {
+        "dps_site_id": ""
+      },
+      "meta": {
+        "generator": "Go Daddy Website Builder (.+)\\;version:\\1"
+      },
+      "pricing": [
+        "mid"
+      ],
+      "saas": true
+    },
+    "icon": "GoDaddy.png",
+    "website": "https://www.godaddy.com/websites/website-builder"
+  },
+  {
+    "name": "Godot",
+    "category": "Miscellaneous",
+    "categoryPriority": 10,
+    "definition": {
+      "description": "Godot is a game engine that supports exporting to HTML5 with WebAssembly compatibility.",
+      "implies": "WebAssembly",
+      "js": {
+        "GODOT_CONFIG": "",
+        "Godot": ""
+      },
+      "oss": true
+    },
+    "icon": "Godot.png",
+    "website": "https://godotengine.org"
+  },
+  {
+    "name": "Goftino",
+    "category": "Live chat",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Goftino is an online chat service for web users.",
+      "js": {
+        "Goftino.setWidget": "",
+        "goftinoRemoveLoad": "",
+        "goftino_1": "",
+        "goftino_getUrl": ""
+      },
+      "pricing": [
+        "freemium",
+        "low",
+        "recurring"
+      ],
+      "saas": true,
+      "scriptSrc": "\\.goftino\\.com/"
+    },
+    "icon": "Goftino.png",
+    "website": "https://www.goftino.com"
+  },
+  {
+    "name": "Gogs",
+    "category": "Development",
+    "categoryPriority": 2,
+    "definition": {
+      "cookies": {
+        "i_like_gogits": ""
+      },
+      "description": "Gogs is a self-hosted Git service written in Go.",
+      "implies": [
+        "Go",
+        "Macaron"
+      ],
+      "meta": {
+        "keywords": "go, git, self-hosted, gogs"
+      },
+      "oss": true,
+      "scriptSrc": "js/gogs\\.js"
+    },
+    "icon": "gogs.png",
+    "website": "https://gogs.io"
+  },
+  {
+    "name": "GoHire",
+    "category": "Recruitment & staffing",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "GoHire is an AI-first hiring platform that uses AI-driven matching and automated workflows to streamline candidate sourcing, screening, and hiring processes.",
+      "js": {
+        "gohire": ""
+      },
+      "pricing": [
+        "mid",
+        "recurring"
+      ],
+      "saas": true,
+      "scriptSrc": "widget\\.gohire\\.io/"
+    },
+    "icon": "GoHire.png",
+    "website": "https://gohire.io"
+  },
+  {
+    "name": "GoJS",
+    "category": "JavaScript graphics",
+    "categoryPriority": 6,
+    "definition": {
+      "js": {
+        "go.GraphObject": "",
+        "go.version": "(.*)\\;version:\\1"
+      }
+    },
+    "icon": "GoJS.png",
+    "website": "https://gojs.net/"
+  },
+  {
+    "name": "GoKwik",
+    "category": "Miscellaneous",
+    "categoryPriority": 10,
+    "definition": {
+      "description": "GoKwik is a platform for solving shopping experience problems on ecommerce websites on the internet.",
+      "js": {
+        "gokwikBuyNow": "",
+        "gokwikCheckoutApp": "",
+        "gokwikSdk": ""
+      },
+      "pricing": [
+        "poa"
+      ],
+      "requiresCategory": 6,
+      "saas": true
+    },
+    "icon": "GoKwik.png",
+    "website": "https://www.gokwik.co"
+  },
+  {
+    "name": "Golden Volunteer",
+    "category": "Fundraising & donations",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Golden Volunteer is a volunteer management platform that uses automation and fundraising AI to streamline tasks, ensure compliance, and support volunteer-to-donor conversion.",
+      "dom": "link[href*='.goldenvolunteer.com/']",
+      "headers": {
+        "Content-Security-Policy": "\\.goldenvolunteer\\.com"
+      },
+      "pricing": [
+        "mid",
+        "recurring",
+        "poa"
+      ],
+      "saas": true,
+      "scripts": "\\.goldenvolunteer\\.com"
+    },
+    "icon": "GoldenVolunteer.png",
+    "website": "https://www.goldenvolunteer.com"
+  },
+  {
+    "name": "Gomag",
+    "category": "Ecommerce",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "Gomag is a B2B and B2C ecommerce platform from Romania.",
+      "headers": {
+        "author": "^Gomag$"
+      },
+      "js": {
+        "$GomagConfig": "",
+        "GomagForm": ""
+      },
+      "pricing": [
+        "low",
+        "recurring",
+        "poa"
+      ],
+      "saas": true
+    },
+    "icon": "Gomag.png",
+    "website": "https://www.gomag.ro"
+  },
+  {
+    "name": "GoMage",
+    "category": "Ecommerce frontends",
+    "categoryPriority": 6,
+    "definition": {
+      "description": "GoMage is a Magento development company with 10 years of experience.",
+      "implies": [
+        "PWA",
+        "Magento\\;version:2"
+      ],
+      "js": {
+        "GomageNavigation": "",
+        "GomageNavigationClass": "",
+        "gomageSpinnerModal": "",
+        "gomage_navigation_loadinfo_text": "",
+        "gomage_navigation_urlhash": ""
+      }
+    },
+    "icon": "GoMage.png",
+    "website": "https://www.gomage.com/magento-2-pwa"
+  },
+  {
+    "name": "Gong",
+    "category": "Analytics",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Gong is an AI-based platform that captures and analyzes customer interactions to provide insights for revenue teams, improving forecasting accuracy and sales performance.",
+      "headers": {
+        "Content-Security-Policy": "app\\.gong\\.io"
+      },
+      "pricing": [
+        "mid",
+        "recurring"
+      ],
+      "saas": true
+    },
+    "icon": "Gong.png",
+    "website": "https://www.gong.io"
+  },
+  {
+    "name": "Goober",
+    "category": "JavaScript libraries",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Goober is a minified CSS-in-JS styling solution.",
+      "dom": "style#_goober",
+      "js": {
+        "goober": "",
+        "gooberGlobal": "",
+        "gooberPrefixer": ""
+      },
+      "oss": true
+    },
+    "icon": "Goober.png",
+    "website": "https://goober.js.org"
+  },
+  {
+    "name": "GoodAPI",
+    "category": "Marketing automation",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "GoodAPI is a platform that helps businesses increase conversions while supporting environmental sustainability by planting trees.",
+      "saas": true,
+      "scripts": "\\.thegoodapi\\.com"
+    },
+    "icon": "GoodAPI.png",
+    "website": "https://thegoodapi.com"
+  },
+  {
+    "name": "GoodApps",
+    "category": "Ecommerce",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "GoodApps is an ecommerce tools builder that provides customizable solutions for creating and managing online stores.",
+      "pricing": [
+        "low",
+        "recurring"
+      ],
+      "saas": true,
+      "scriptSrc": "\\.goodapps\\.io",
+      "scripts": "\\.goodapps\\.io"
+    },
+    "icon": "GoodApps.png",
+    "website": "https://goodapps.io"
+  },
+  {
+    "name": "Goodbits",
+    "category": "Email",
+    "categoryPriority": 9,
+    "definition": {
+      "cookies": {
+        "_goodbits_session": ""
+      },
+      "description": "Goodbits is email newsletter creation software designed to help collect and curate content for sending newsletters.",
+      "pricing": [
+        "low",
+        "recurring"
+      ],
+      "saas": true
+    },
+    "icon": "Goodbits.png",
+    "website": "https://goodbits.io"
+  },
+  {
+    "name": "GoodEshop",
+    "category": "Ecommerce",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "GoodEshop is an online ecommerce management tool.",
+      "saas": true,
+      "scripts": "api\\.goodeshop\\.sk"
+    },
+    "icon": "GoodEshop.png",
+    "website": "https://goodeshop.sk"
+  },
+  {
+    "name": "GoodReviews",
+    "category": "Reviews",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "GoodReviews is a tool that displays and collects Google reviews to support online reputation management and customer feedback tracking.",
+      "js": {
+        "GoodReviewObject": ""
+      },
+      "pricing": [
+        "low",
+        "recurring"
+      ],
+      "saas": true,
+      "scripts": "app\\.goodreviews\\.io"
+    },
+    "icon": "GoodReview.png",
+    "website": "https://goodreviews.io"
+  },
+  {
+    "name": "Goodsearch",
+    "category": "Search engines",
+    "categoryPriority": 4,
+    "definition": {
+      "description": "Goodsearch is a search engine that donates 50 percent of its sponsored search revenue to charities and schools designated by users.",
+      "saas": true,
+      "scriptSrc": "www\\.goodsearch\\.com"
+    },
+    "icon": "Goodsearch.png",
+    "website": "https://www.goodsearch.com"
+  },
+  {
+    "name": "Google Ads",
+    "category": "Advertising",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Google Ads is an online advertising platform developed by Google.",
+      "pricing": [
+        "payg"
+      ],
+      "saas": true
+    },
+    "icon": "Google Ads.png",
+    "website": "https://ads.google.com"
+  },
+  {
+    "name": "Google Ads Conversion Tracking",
+    "category": "Analytics",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Google Ads Conversion Tracking is a free tool that shows you what happens after a customer interacts with your ads.",
+      "implies": "Google Ads",
+      "js": {
+        "google_trackConversion": ""
+      },
+      "pricing": [
+        "freemium"
+      ],
+      "saas": true,
+      "scriptSrc": "\\.googleadservices\\.com/pagead/conversion_async\\.js",
+      "scripts": "gtag\\([^)]+'(AW-)"
+    },
+    "icon": "Google.png",
+    "website": "https://support.google.com/google-ads/answer/1722022"
+  },
+  {
+    "name": "Google AdSense",
+    "category": "Advertising",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Google AdSense is a program run by Google through which website publishers serve advertisements that are targeted to the site content and audience.",
+      "dom": "amp-ad[type='adsense']",
+      "js": {
+        "Goog_AdSense_": "",
+        "Goog_AdSense_OsdAdapter": "",
+        "__google_ad_urls": "",
+        "adsbygoogle": "",
+        "google_ad_": ""
+      },
+      "saas": true,
+      "scriptSrc": [
+        "pagead2\\.googlesyndication\\.com/pagead/js/adsbygoogle\\.js"
+      ]
+    },
+    "icon": "Google AdSense.png",
+    "website": "https://www.google.com/adsense/start/"
+  },
+  {
+    "name": "Google Analytics",
+    "category": "Analytics",
+    "categoryPriority": 9,
+    "definition": {
+      "cookies": {
+        "__utma": "",
+        "_ga": "",
+        "_ga_*": "\\;version:GA4",
+        "_gat": "\\;version:UA"
+      },
+      "description": "Google Analytics is a web analytics service for measuring traffic, events, and user behavior.",
+      "dom": "amp-analytics[type*=googleanalytics]",
+      "js": {
+        "GoogleAnalyticsObject": "",
+        "gaGlobal": ""
+      },
+      "scriptSrc": [
+        "google-analytics\\.com/(?:ga|urchin|analytics)\\.js",
+        "googletagmanager\\.com/gtag/js"
+      ],
+      "scripts": [
+        "gtag\\([^)]+'(UA-)\\;version:\\1?UA:",
+        "gtag\\([^)]+'(G-)\\;version:\\1?GA4:"
+      ]
+    },
+    "icon": "Google Analytics.png",
+    "website": "https://google.com/analytics"
+  },
+  {
+    "name": "Google Analytics Enhanced eCommerce",
+    "category": "Analytics",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Google analytics enhanced ecommerce is a plug-in which enables the measurement of user interactions with products on ecommerce websites.",
+      "implies": [
+        "Google Analytics",
+        "Cart Functionality"
+      ],
+      "js": {
+        "gaplugins.EC": ""
+      },
+      "scriptSrc": "google-analytics\\.com\\/plugins\\/ua\\/(?:ec|ecommerce)\\.js"
+    },
+    "icon": "Google Analytics.png",
+    "website": "https://developers.google.com/analytics/devguides/collection/analyticsjs/enhanced-ecommerce"
+  },
+  {
+    "name": "Google Call Conversion Tracking",
+    "category": "Analytics",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Google Call Conversion Tracking is conversion tracking that shows which search keywords are driving the most calls.",
+      "js": {
+        "_googCallTrackingImpl": "",
+        "google_wcc_status": ""
+      },
+      "pricing": [
+        "freemium"
+      ],
+      "saas": true,
+      "scriptSrc": "gstatic\\.com/call-tracking/.+\\.js"
+    },
+    "icon": "Google.png",
+    "website": "https://support.google.com/google-ads/answer/6100664"
+  },
+  {
+    "name": "Google Charts",
+    "category": "JavaScript graphics",
+    "categoryPriority": 6,
+    "definition": {
+      "description": "Google Charts is an interactive web service that creates graphical charts from user-supplied information.",
+      "js": {
+        "__googleVisualizationAbstractRendererElementsCount__": "",
+        "__gvizguard__": ""
+      }
+    },
+    "icon": "Google Charts.png",
+    "website": "https://developers.google.com/chart/"
+  },
+  {
+    "name": "Google Cloud",
+    "category": "IaaS",
+    "categoryPriority": 8,
+    "definition": {
+      "description": "Google Cloud is a suite of cloud computing services."
+    },
+    "icon": "Google Cloud.png",
+    "website": "https://cloud.google.com"
+  },
+  {
+    "name": "Google Cloud CDN",
+    "category": "CDN",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Cloud CDN uses Google's global edge network to serve content closer to users.",
+      "headers": {
+        "Via": "^1\\.1 google$"
+      },
+      "implies": "Google Cloud"
+    },
+    "icon": "google-cloud-cdn.png",
+    "website": "https://cloud.google.com/cdn"
+  },
+  {
+    "name": "Google Cloud Load Balancing",
+    "category": "Load balancers",
+    "categoryPriority": 7,
+    "definition": {
+      "description": "Google Cloud Load Balancing is a scalable, fully managed global load balancing service using Google Frontend.",
+      "headers": {
+        "server": "^Google Frontend$"
+      },
+      "implies": "Google Cloud",
+      "pricing": [
+        "payg",
+        "poa"
+      ]
+    },
+    "icon": "Google Cloud.png",
+    "website": "https://cloud.google.com/load-balancing"
+  },
+  {
+    "name": "Google Cloud Storage",
+    "category": "Miscellaneous",
+    "categoryPriority": 10,
+    "definition": {
+      "description": "Google Cloud Storage allows world-wide storage and retrieval of any amount of data at any time.",
+      "headers": {
+        "x-goog-storage-class": "^\\w+$"
+      },
+      "implies": "Google Cloud"
+    },
+    "icon": "google-cloud-storage.png",
+    "website": "https://cloud.google.com/storage"
+  },
+  {
+    "name": "Google Cloud Trace",
+    "category": "Performance",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Google Cloud Trace is a distributed tracing system that collects latency data from applications and displays it in the Google Cloud Console.",
+      "headers": {
+        "x-cloud-trace-context": ""
+      },
+      "implies": "Google Cloud"
+    },
+    "icon": "google-cloud-trace.png",
+    "website": "https://cloud.google.com/trace"
+  },
+  {
+    "name": "Google Code Prettify",
+    "category": "Miscellaneous",
+    "categoryPriority": 10,
+    "definition": {
+      "js": {
+        "prettyPrint": ""
+      }
+    },
+    "icon": "Google.png",
+    "website": "https://github.com/googlearchive/code-prettify"
+  },
+  {
+    "name": "Google Customer Reviews",
+    "category": "Reviews",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Google Customer Reviews is a badge on a site that can help users identify a site with the Google brand and can be placed on any page of a site.",
+      "dom": "iframe[src*='.google.com/shopping/customerreviews/'], a[href*='.google.com/shopping/customerreviews/'][target='_blank']",
+      "pricing": [
+        "freemium"
+      ]
+    },
+    "icon": "Google.png",
+    "website": "https://support.google.com/merchants/answer/7105655?hl=en"
+  },
+  {
+    "name": "Google Font API",
+    "category": "Font scripts",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Google Font API is a web service that supports open-source font files that can be used on your web designs.",
+      "dom": {
+        "link[href*='fonts.g']": {
+          "attributes": {
+            "href": "fonts\\.(?:googleapis|google|gstatic)\\.com"
+          }
+        },
+        "style[data-href*='fonts.g']": {
+          "attributes": {
+            "data-href": "fonts\\.(?:googleapis|google|gstatic)\\.com"
+          }
+        }
+      },
+      "js": {
+        "WebFonts": ""
+      },
+      "scriptSrc": "googleapis\\.com/.+webfont"
+    },
+    "icon": "Google Font API.png",
+    "website": "https://google.com/fonts"
+  },
+  {
+    "name": "Google Forms",
+    "category": "Form builders",
+    "categoryPriority": 8,
+    "definition": {
+      "description": "Google Forms is a free online form builder that allows you to create and publish online forms, surveys, quizzes, order forms, and more.",
+      "dom": "form[action*='docs.google.com/forms/']"
+    },
+    "icon": "Google Forms.png",
+    "website": "https://www.google.com/forms/about/"
+  },
+  {
+    "name": "Google Hosted Libraries",
+    "category": "CDN",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Google Hosted Libraries is a stable, reliable, high-speed, globally available content distribution network for the most popular, open-source JavaScript libraries.",
+      "dom": "link[href*='ajax.googleapis.com/ajax/libs']",
+      "scriptSrc": "ajax\\.googleapis\\.com/ajax/libs/"
+    },
+    "icon": "Google Developers.png",
+    "website": "https://developers.google.com/speed/libraries"
+  },
+  {
+    "name": "Google Maps",
+    "category": "Maps",
+    "categoryPriority": 6,
+    "definition": {
+      "description": "Google Maps is a web mapping service.",
+      "dom": "iframe[src*='google.com/maps']",
+      "js": {
+        "GoogleMap": "",
+        "googleMapsConfig": ""
+      },
+      "scriptSrc": [
+        "(?:maps\\.google\\.com/maps\\?file=api(?:&v=([\\d.]+))?|maps\\.google\\.com/maps/api/staticmap)\\;version:API v\\1",
+        "//maps\\.google(?:apis)?\\.com/maps/api/js"
+      ]
+    },
+    "icon": "Google Maps.png",
+    "website": "https://maps.google.com"
+  },
+  {
+    "name": "Google My Business",
+    "category": "CMS",
+    "categoryPriority": 1,
+    "definition": {
+      "url": "https?://[^.]+\\.business\\.site"
+    },
+    "icon": "Google.png",
+    "website": "https://www.google.com/business/website-builder"
+  },
+  {
+    "name": "Google Optimize",
+    "category": "A/B Testing",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Google Optimize allows you to test variants of web pages and see how they perform.",
+      "js": {
+        "google_optimize": ""
+      },
+      "scriptSrc": "googleoptimize\\.com/optimize\\.js"
+    },
+    "icon": "Google Optimize.png",
+    "website": "https://optimize.google.com"
+  },
+  {
+    "name": "Google PageSpeed",
+    "category": "Caching",
+    "categoryPriority": 7,
+    "definition": {
+      "description": "Google PageSpeed is a family of tools designed to help websites performance optimizations.",
+      "headers": {
+        "X-Mod-Pagespeed": "([\\d.]+)\\;version:\\1",
+        "X-Page-Speed": "(.+)\\;version:\\1"
+      }
+    },
+    "icon": "Google PageSpeed.png",
+    "website": "https://developers.google.com/speed/pagespeed/mod"
+  },
+  {
+    "name": "Google Pay",
+    "category": "Payment processors",
+    "categoryPriority": 8,
+    "definition": {
+      "description": "Google Pay is a digital wallet platform and online payment system developed by Google to power in-app and tap-to-pay purchases on mobile devices, enabling users to make payments with Android phones, tablets or watches.",
+      "dom": "[aria-labelledby='pi-google_pay'], ul[data-shopify-buttoncontainer] li",
+      "scriptSrc": [
+        "pay\\.google\\.com/([a-z/]+)/pay\\.js"
+      ]
+    },
+    "icon": "Google.png",
+    "website": "https://pay.google.com"
+  },
+  {
+    "name": "Google Publisher Tag",
+    "category": "Advertising",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Google Publisher Tag (GPT) is an ad tagging library for Google Ad Manager which is used to dynamically build ad requests.",
+      "scriptSrc": [
+        "googletagservices\\.com/tag/js/gpt\\.js",
+        "securepubads\\.g\\.doubleclick.net/tag/js/gpt\\.js",
+        "pagead2\\.googlesyndication\\.com/tag/js/gpt\\.js"
+      ]
+    },
+    "icon": "Google Developers.png",
+    "website": "https://developers.google.com/publisher-tag/guides/get-started"
+  },
+  {
+    "name": "Google Sign-in",
+    "category": "Authentication",
+    "categoryPriority": 6,
+    "definition": {
+      "description": "Google Sign-In is a secure authentication system that reduces the burden of login for users, by enabling them to sign in with their Google account.",
+      "dom": "iframe[src*='accounts.google.com/o/oauth2'], a[href*='accounts.google.com/o/oauth2']",
+      "js": {
+        "googleSignInClientId": ""
+      },
+      "meta": {
+        "google-signin-client_id": "",
+        "google-signin-scope": ""
+      },
+      "scriptSrc": "accounts\\.google\\.com/gsi/client"
+    },
+    "icon": "Google.png",
+    "website": "https://developers.google.com/identity/sign-in/web"
+  },
+  {
+    "name": "Google Sites",
+    "category": "CMS",
+    "categoryPriority": 1,
+    "definition": {
+      "dom": "[data-abuse-proto*='https://sites.google.com/']",
+      "url": "^https?://sites\\.google\\.com"
+    },
+    "icon": "Google Sites.png",
+    "website": "https://sites.google.com"
+  },
+  {
+    "name": "Google Tag Manager",
+    "category": "Tag managers",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Google Tag Manager is a tag management system for deploying analytics and marketing tags without editing site code.",
+      "js": {
+        "google_tag_manager": "",
+        "googletag": ""
+      },
+      "saas": true,
+      "scriptSrc": "\\.googletagmanager\\.com/(gtm\\.js)?"
+    },
+    "icon": "Google Tag Manager.png",
+    "website": "https://www.google.com/tagmanager"
+  },
+  {
+    "name": "Google Tag Manager for WordPress",
+    "category": "WordPress plugins",
+    "categoryPriority": 8,
+    "definition": {
+      "description": "Google Tag Manager for WordPress plugin places the GTM container code snippets onto your wordpress website so that you do not need to add this manually.",
+      "dom": "link[href*='/wp-content/plugins/duracelltomi-google-tag-manager/']",
+      "implies": "Google Tag Manager",
+      "oss": true,
+      "requires": "WordPress",
+      "scriptSrc": "/wp-content/plugins/duracelltomi-google-tag-manager/.+\\.js(?:\\?ver=(\\d+(?:\\.\\d+)+))?\\;version:\\1"
+    },
+    "icon": "Google Tag Manager for WordPress.png",
+    "website": "https://gtm4wp.com"
+  },
+  {
+    "name": "Google Wallet",
+    "category": "Payment processors",
+    "categoryPriority": 8,
+    "definition": {
+      "saas": true,
+      "scriptSrc": [
+        "checkout\\.google\\.com",
+        "wallet\\.google\\.com"
+      ]
+    },
+    "icon": "Google Wallet.png",
+    "website": "https://wallet.google.com"
+  },
+  {
+    "name": "Google Web Server",
+    "category": "Web servers",
+    "categoryPriority": 8,
+    "definition": {
+      "headers": {
+        "Server": "gws"
+      }
+    },
+    "icon": "Google.png",
+    "website": "https://en.wikipedia.org/wiki/Google_Web_Server"
+  },
+  {
+    "name": "Google Web Toolkit",
+    "category": "Web frameworks",
+    "categoryPriority": 7,
+    "definition": {
+      "description": "Google Web Toolkit (GWT) is an open-source Java software development framework that makes writing AJAX applications.",
+      "implies": "Java",
+      "js": {
+        "__gwt_": "",
+        "__gwt_activeModules": "",
+        "__gwt_getMetaProperty": "",
+        "__gwt_isKnownPropertyValue": "",
+        "__gwt_stylesLoaded": "",
+        "__gwtlistener": ""
+      },
+      "meta": {
+        "gwt:property": ""
+      }
+    },
+    "icon": "Google Web Toolkit.png",
+    "website": "https://developers.google.com/web-toolkit"
+  },
+  {
+    "name": "Google Workspace",
+    "category": "Webmail",
+    "categoryPriority": 2,
+    "definition": {
+      "description": "Google Workspace, formerly G Suite, is a collection of cloud computing, productivity and collaboration tools.",
+      "dns": {
+        "MX": [
+          "aspmx\\.l\\.google\\.com",
+          "googlemail\\.com"
+        ]
+      }
+    },
+    "icon": "Google.png",
+    "website": "https://workspace.google.com/"
+  },
+  {
+    "name": "Goope",
+    "category": "Page builders",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "Goope is a Japanese homepage design system that provides tools for creating and managing websites.",
+      "dom": "link[href*='cdn.goope.jp/']",
+      "pricing": [
+        "low",
+        "recurring"
+      ],
+      "saas": true
+    },
+    "icon": "Goope.png",
+    "website": "https://goope.jp"
+  },
+  {
+    "name": "GOrendezvous",
+    "category": "Appointment scheduling",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "GOrendezvous is an online scheduling and appointment booking software for managing availability, bookings, and calendar coordination across services and users.",
+      "saas": true,
+      "scriptSrc": "www\\.gorendezvous\\.com"
+    },
+    "icon": "GOrendezvous.png",
+    "website": "https://gorendezvous.com"
+  },
+  {
+    "name": "Gorgias",
+    "category": "Live chat",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Gorgias is a helpdesk and chat solution designed for ecommerce stores.",
+      "js": {
+        "gorgiasChat": ""
+      },
+      "pricing": [
+        "recurring",
+        "mid"
+      ],
+      "saas": true
+    },
+    "icon": "Gorgias.png",
+    "website": "https://www.gorgias.com/"
+  },
+  {
+    "name": "Gorilla Dash",
+    "category": "CRM",
+    "categoryPriority": 5,
+    "definition": {
+      "description": "Gorilla Dash is a tool for franchises and businesses with multiple locations, providing management and operational support.",
+      "pricing": [
+        "low",
+        "recurring"
+      ],
+      "saas": true,
+      "scriptSrc": "//gorilladash\\.com/",
+      "scripts": "\\.gorilladash\\.com"
+    },
+    "icon": "GorillaDash.png",
+    "website": "https://gorilladash.com"
+  },
+  {
+    "name": "GoSquared",
+    "category": "Analytics",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "GoSquared is a web analytics platform positioned as an alternative to Google Analytics.",
+      "js": {
+        "GoSquared": ""
+      },
+      "pricing": [
+        "low",
+        "recurring"
+      ],
+      "saas": true,
+      "scripts": "gosquared\\.js"
+    },
+    "icon": "GoSquared.png",
+    "website": "https://www.gosquared.com"
+  },
+  {
+    "name": "GoStats",
+    "category": "Analytics",
+    "categoryPriority": 9,
+    "definition": {
+      "js": {
+        "_goStatsRun": "",
+        "_go_track_src": "",
+        "go_msie": ""
+      }
+    },
+    "icon": "GoStats.png",
+    "website": "https://gostats.com/"
+  },
+  {
+    "name": "Gosuslugi",
+    "category": "Surveys",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Gosuslugi is a government-provided feedback widget that enables citizens to submit appeals and participate in polls directly on official agency websites through the Russian Public Services portal.",
+      "saas": true,
+      "scriptSrc": "pos\\.gosuslugi\\.ru/"
+    },
+    "icon": "Gosuslugi.png",
+    "website": "https://www.gosuslugi.ru"
+  },
+  {
+    "name": "GotiPath",
+    "category": "CDN",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "GotiPath is a content delivery network (CDN) provider that is associated with telecom giant Telekom Malaysia Berhad.",
+      "dom": "img[src*='.gotipath.com/'], link[href*='.gpcdn.net/']",
+      "headers": {
+        "X-Cache": "\\.swiftserve\\.com"
+      },
+      "pricing": [
+        "recurring",
+        "poa",
+        "payg"
+      ]
+    },
+    "icon": "GotiPath.png",
+    "website": "https://gotipath.com"
+  },
+  {
+    "name": "GOV.UK Frontend",
+    "category": "UI frameworks",
+    "categoryPriority": 7,
+    "definition": {
+      "description": "GOV.UK Frontend is the design system and component library for GOV.UK services.",
+      "html": [
+        "<link[^>]* href=[^>]*?govuk-frontend(?:[^>]*?([0-9a-fA-F]{7,40}|[\\d]+(?:.[\\d]+(?:.[\\d]+)?)?)|)[^>]*?(?:\\.min)?\\.css\\;version:\\1",
+        "<body[^>]+govuk-template__body\\;confidence:80",
+        "<a[^>]+govuk-link\\;confidence:10"
+      ],
+      "js": {
+        "GOVUKFrontend": ""
+      },
+      "scriptSrc": [
+        "govuk-frontend(?:[^>]*?([0-9a-fA-F]{7,40}|[\\d]+(?:.[\\d]+(?:.[\\d]+)?)?)|)[^>]*?(?:\\.min)?\\.js\\;version:\\1"
+      ]
+    },
+    "icon": "govuk.png",
+    "website": "https://design-system.service.gov.uk/"
+  },
+  {
+    "name": "GOV.UK Template",
+    "category": "UI frameworks",
+    "categoryPriority": 7,
+    "definition": {
+      "description": "GOV.UK Template provides the base HTML, CSS, and assets for GOV.UK-style pages.",
+      "html": [
+        "<link[^>]+govuk-template[^>\"]+css",
+        "<link[^>]+govuk-template-print[^>\"]+css",
+        "<link[^>]+govuk-template-ie6[^>\"]+css",
+        "<link[^>]+govuk-template-ie7[^>\"]+css",
+        "<link[^>]+govuk-template-ie8[^>\"]+css"
+      ],
+      "js": {
+        "GOVUK": ""
+      },
+      "scriptSrc": [
+        "govuk-template\\.js"
+      ]
+    },
+    "icon": "govuk.png",
+    "website": "https://github.com/alphagov/govuk_template/"
+  },
+  {
+    "name": "GOV.UK Toolkit",
+    "category": "UI frameworks",
+    "categoryPriority": 7,
+    "definition": {
+      "description": "GOV.UK Toolkit is a set of front-end utilities and helpers for GOV.UK-style services.",
+      "js": {
+        "GOVUK.details": "",
+        "GOVUK.modules": "",
+        "GOVUK.primaryLinks": ""
+      }
+    },
+    "icon": "govuk.png",
+    "website": "https://github.com/alphagov/govuk_frontend_toolkit"
+  },
+  {
+    "name": "Govalo",
+    "category": "Shopify apps",
+    "categoryPriority": 8,
+    "definition": {
+      "description": "Govalo is a software startup company that builds a Shopify app.",
+      "implies": "Shopify",
+      "js": {
+        "Govalo.meta": ""
+      },
+      "pricing": [
+        "freemium",
+        "payg",
+        "mid",
+        "recurring"
+      ],
+      "saas": true,
+      "scriptSrc": "cdn\\.shopify\\.com/extensions/.+/([\\d\\.]+)/assets/govalo\\.min\\.js\\;version:\\1"
+    },
+    "icon": "Govalo.png",
+    "website": "https://govalo.com"
+  },
+  {
+    "name": "govCMS",
+    "category": "CMS",
+    "categoryPriority": 1,
+    "definition": {
+      "implies": "Drupal",
+      "meta": {
+        "generator": "Drupal ([\\d]+) \\(https?:\\/\\/drupal\\.org\\) \\+ (?:GovCMS|govCMS)(?: \\(https?:\\/\\/(?:www\\.)?govcms\\.gov\\.au\\))?\\;version:\\1"
+      }
+    },
+    "icon": "govCMS.png",
+    "website": "https://www.govcms.gov.au"
+  },
+  {
+    "name": "GoVedia",
+    "category": "Ecommerce",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "GoVedia is a provider of custom ecommerce development solutions tailored to specific business needs.",
+      "saas": true,
+      "scripts": "\\.govedia\\.com"
+    },
+    "icon": "GoVedia.png",
+    "website": "https://govedia.com"
+  },
+  {
+    "name": "GoVoto",
+    "category": "A/B Testing",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "GoVoto is a platform that improves website performance through conversion rate optimization, increasing the likelihood that visitors complete desired actions and become customers.",
+      "saas": true,
+      "scriptSrc": "app\\.govoto\\.com"
+    },
+    "icon": "GoVoto.png",
+    "website": "https://www.govoto.com"
+  },
+  {
+    "name": "GoZen Forms",
+    "category": "Form builders",
+    "categoryPriority": 8,
+    "definition": {
+      "description": "GoZen Forms is an AI-based no-code form builder that automates form creation, collects signup data, payments, and e-signatures.",
+      "js": {
+        "GzFormAjax.send": "",
+        "GzFormMain": "",
+        "GzFormPopup": "",
+        "GzForms": ""
+      },
+      "pricing": [
+        "freemium",
+        "low",
+        "recurring"
+      ],
+      "saas": true,
+      "scriptSrc": "signup-forms-cdn\\.app\\.gozen\\.io/"
+    },
+    "icon": "GoZenForms.png",
+    "website": "https://gozen.io/forms/"
+  },
+  {
+    "name": "GPT AI Power",
+    "category": "WordPress plugins",
+    "categoryPriority": 8,
+    "definition": {
+      "description": "GPT AI Power is a WordPress plugin that offers an AI package.",
+      "pricing": [
+        "freemium",
+        "low",
+        "recurring"
+      ],
+      "requires": "WordPress",
+      "scriptSrc": "/wp-content/plugins/gpt3-ai-content-generator/.+\\.js(?:\\?ver=(\\d+(?:\\.\\d+)+))?\\;version:\\1"
+    },
+    "icon": "GPT AI Power.png",
+    "website": "https://gptaipower.com"
+  },
+  {
+    "name": "Grab Pay Later",
+    "category": "Payment processors",
+    "categoryPriority": 8,
+    "definition": {
+      "description": "Grab Pay Later is a buy now pay later solution offered by Grab.",
+      "js": {
+        "GrabWidget": "",
+        "grab_widget_money_format": ""
+      },
+      "saas": true,
+      "scriptSrc": "grab-paylater\\.js"
+    },
+    "icon": "Grab.png",
+    "website": "https://www.grab.com/sg/finance/pay-later/"
+  },
+  {
+    "name": "Grade.us",
+    "category": "Marketing automation",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Grade.us is a review management platform for marketing agencies.",
+      "dom": "script#gradeus-wjs, iframe[src*='www.grade.us']",
+      "pricing": [
+        "freemium",
+        "mid",
+        "recurring"
+      ],
+      "saas": true,
+      "scriptSrc": "\\.grade\\.us"
+    },
+    "icon": "GradeUs.png",
+    "website": "https://www.grade.us"
+  },
+  {
+    "name": "Grafana",
+    "category": "Analytics",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Grafana is a multi-platform open source analytics and interactive visualization web application.",
+      "implies": [
+        "Go",
+        "Macaron"
+      ],
+      "js": {
+        "__grafana_public_path__": ""
+      },
+      "oss": true,
+      "scriptSrc": "grafana\\..+\\.com/public/build/",
+      "scripts": ".+latestVersion\":\"[\\d\\.\\w\\-]+\"\\,\"version\":\"([\\d\\.]+)\\;version:\\1\\;confidence:75"
+    },
+    "icon": "Grafana.png",
+    "website": "https://grafana.com"
+  },
+  {
+    "name": "Graffiti CMS",
+    "category": "CMS",
+    "categoryPriority": 1,
+    "definition": {
+      "cookies": {
+        "graffitibot": ""
+      },
+      "implies": "Microsoft ASP.NET",
+      "meta": {
+        "generator": "Graffiti CMS ([^\"]+)\\;version:\\1"
+      },
+      "scriptSrc": "/graffiti\\.js"
+    },
+    "icon": "Graffiti CMS.png",
+    "website": "https://graffiticms.codeplex.com"
+  },
+  {
+    "name": "Grain Harvest",
+    "category": "Development",
+    "categoryPriority": 2,
+    "definition": {
+      "description": "Grain Harvest is an online platform that provides data science tools and resources for professionals and learners in the field.",
+      "saas": true,
+      "scriptSrc": "cdn\\.harvest\\.graindata\\.com"
+    },
+    "icon": "GrainData.png",
+    "website": "https://graindata.com"
+  },
+  {
+    "name": "GrandNode",
+    "category": "Ecommerce",
+    "categoryPriority": 1,
+    "definition": {
+      "cookies": {
+        "Grand.customer": ""
+      },
+      "html": "(?:<!--GrandNode |<a[^>]+grandnode - Powered by |Powered by: <a[^>]+nopcommerce)",
+      "implies": "Microsoft ASP.NET",
+      "meta": {
+        "generator": "grandnode"
+      }
+    },
+    "icon": "GrandNode.png",
+    "website": "https://grandnode.com"
+  },
+  {
+    "name": "Granim.js",
+    "category": "JavaScript libraries",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Granim.js is a lightweight javascript library to create fluid and interactive gradients animations.",
+      "js": {
+        "Granim": ""
+      },
+      "oss": true
+    },
+    "icon": "default.png",
+    "website": "https://sarcadass.github.io/granim.js"
+  },
+  {
+    "name": "GrapesJS",
+    "category": "Page builders",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "GrapesJS is an open-source, multi-purpose page builder which combines different plugins and intuitive drag and drop interface.",
+      "js": {
+        "grapesjs.version": "^([\\d\\.]+)$\\;version:\\1"
+      },
+      "oss": true
+    },
+    "icon": "GrapesJS.png",
+    "website": "https://grapesjs.com"
+  },
+  {
+    "name": "GraphCMS",
+    "category": "CMS",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "GraphCMS is a GraphQL headless CMS for content federation and omnichannel headless content management.",
+      "dom": {
+        ".graphcms-image-wrapper": {
+          "text": ""
+        },
+        "img[src*='media.graphcms.com']": {
+          "text": ""
+        }
+      },
+      "implies": [
+        "GraphQL",
+        "PostgreSQL",
+        "Go",
+        "TypeScript"
+      ],
+      "pricing": [
+        "mid",
+        "recurring",
+        "freemium"
+      ],
+      "xhr": "\\.graphcms\\.com"
+    },
+    "icon": "GraphCMS.png",
+    "website": "https://graphcms.com"
+  },
+  {
+    "name": "Graphene",
+    "category": "WordPress themes",
+    "categoryPriority": 7,
+    "definition": {
+      "description": "Graphene is a WordPress theme created by Graphene Themes.",
+      "js": {
+        "grapheneGetInfScrollBtnLbl": "",
+        "grapheneJS.templateUrl": ""
+      },
+      "pricing": [
+        "freemium",
+        "onetime"
+      ],
+      "requires": "WordPress",
+      "scriptSrc": "/wp-content/themes/graphene(?:-plus)?/.+graphene\\.js(?:\\?ver=(\\d+(?:\\.\\d+)+))?\\;version:\\1"
+    },
+    "icon": "Graphene Themes.png",
+    "website": "https://www.graphene-theme.com/graphene-theme"
+  },
+  {
+    "name": "GraphicsFlow",
+    "category": "Digital asset management",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "GraphicsFlow is an online tool that enables print shops to create, manage, and approve customer artwork.",
+      "dom": "iframe[src*='app.graphicsflow.com']",
+      "headers": {
+        "Set-Cookie": "graphicsflowprodapi\\.azurewebsites\\.net"
+      },
+      "pricing": [
+        "mid",
+        "recurring"
+      ],
+      "saas": true
+    },
+    "icon": "GraphicsFlow.png",
+    "website": "https://www.graphicsflow.com"
+  },
+  {
+    "name": "Graphly",
+    "category": "Analytics",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Graphly is a visual reporting and business intelligence platform.",
+      "js": {
+        "GraphlyTracking": ""
+      },
+      "pricing": [
+        "mid",
+        "recurring"
+      ],
+      "saas": true
+    },
+    "icon": "Graphly.png",
+    "website": "https://graphly.io"
+  },
+  {
+    "name": "GraphQL",
+    "category": "Programming languages",
+    "categoryPriority": 5,
+    "definition": {
+      "description": "GraphQL is a query language for APIs and a runtime for fulfilling those queries with your existing data.",
+      "meta": {
+        "store-config": "graphqlMethod"
+      },
+      "oss": true,
+      "xhr": "graphql\\.[\\w]+\\.(?:com|net)/"
+    },
+    "icon": "GraphQL.png",
+    "website": "https://graphql.org"
+  },
+  {
+    "name": "Graphy",
+    "category": "LMS",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "Graphy is a platform that enables the creation and scaling of courses, communities, and digital products using AI tools.",
+      "js": {
+        "getGraphyCookie": ""
+      },
+      "pricing": [
+        "low",
+        "recurring"
+      ],
+      "saas": true
+    },
+    "icon": "Graphy.png",
+    "website": "https://graphy.com"
+  },
+  {
+    "name": "Grappos",
+    "category": "Ecommerce",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "Grappos is a feature-rich product locator that helps users find products through structured search and location-based discovery.",
+      "js": {
+        "grapposConfig.autoSearch": "",
+        "grapposLoadLocator": ""
+      },
+      "pricing": [
+        "mid",
+        "recurring"
+      ],
+      "saas": true,
+      "scriptSrc": "locator\\.grappos\\.com"
+    },
+    "icon": "Grappos.png",
+    "website": "https://www.grappos.com/"
+  },
+  {
+    "name": "Grasp",
+    "category": "Live chat",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Grasp is a customer support software company that offers a cloud-based helpdesk and live chat solution for businesses of all sizes.",
+      "js": {
+        "CASENGO.widget": "",
+        "CASENGO_INLINE_COOKIE": "",
+        "casengoUpdateWidget": ""
+      },
+      "pricing": [
+        "low",
+        "recurring"
+      ],
+      "saas": true
+    },
+    "icon": "Grasp.png",
+    "website": "https://www.getgrasp.com"
+  },
+  {
+    "name": "Grav",
+    "category": "CMS",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "Grav is a modern, open-source flat-file CMS designed for speed and flexibility, enabling easy website creation and management without needing a database.",
+      "implies": "PHP",
+      "meta": {
+        "generator": "GravCMS(?:\\s([\\d.]+))?\\;version:\\1"
+      },
+      "oss": true
+    },
+    "icon": "Grav.png",
+    "website": "https://getgrav.org"
+  },
+  {
+    "name": "Gravatar",
+    "category": "Miscellaneous",
+    "categoryPriority": 10,
+    "definition": {
+      "description": "Gravatar is a service for providing globally unique avatars.",
+      "html": "<[^>]+gravatar\\.com/avatar/",
+      "js": {
+        "Gravatar": ""
+      }
+    },
+    "icon": "Gravatar.png",
+    "website": "https://gravatar.com"
+  },
+  {
+    "name": "Gravitec",
+    "category": "Widgets",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Gravitec is a push notification tool.",
+      "js": {
+        "Gravitec": "",
+        "gravitecWebpackJsonp": ""
+      },
+      "pricing": [
+        "freemium",
+        "low",
+        "recurring"
+      ],
+      "saas": true,
+      "scriptSrc": "(?:cdn|id)\\.gravitec\\.(?:media|net)"
+    },
+    "icon": "Gravitec.png",
+    "website": "https://gravitec.net"
+  },
+  {
+    "name": "Gravito",
+    "category": "Customer data platform",
+    "categoryPriority": 9,
+    "definition": {
+      "cookies": {
+        "gravitoSync": ""
+      },
+      "description": "Gravito is a service that enables centralized consumer consent and the collection of observed data from multiple digital touchpoints, securely integrating it with personal data.",
+      "js": {
+        "gravito.init": "",
+        "gravitoCMP": ""
+      },
+      "pricing": [
+        "poa"
+      ],
+      "saas": true
+    },
+    "icon": "Gravito.png",
+    "website": "https://www.gravito.net"
+  },
+  {
+    "name": "Gravity",
+    "category": "Live chat",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Gravity is a live chat solution designed to facilitate real-time communication for businesses.",
+      "js": {
+        "gravi_api.chatMode": "",
+        "gravi_init": "",
+        "gravi_version": "^([\\d\\.]+[a-z]?)$\\;version:\\1"
+      },
+      "pricing": [
+        "freemium",
+        "low",
+        "recurring"
+      ],
+      "saas": true,
+      "scriptSrc": "\\.gravi\\.org/"
+    },
+    "icon": "Gravity.png",
+    "website": "https://gravi.org"
+  },
+  {
+    "name": "Gravity Forms",
+    "category": "WordPress plugins",
+    "categoryPriority": 8,
+    "definition": {
+      "html": [
+        "<div class=(?:\"|')[^>]*gform_wrapper",
+        "<div class=(?:\"|')[^>]*gform_body",
+        "<ul [^>]*class=(?:\"|')[^>]*gform_fields",
+        "<link [^>]*href=(?:\"|')[^>]*wp-content/plugins/gravityforms/css/"
+      ],
+      "requires": "WordPress",
+      "scriptSrc": "/wp-content/plugins/gravityforms/js/[^/]+\\.js\\?ver=([\\d.]+)$\\;version:\\1"
+    },
+    "icon": "gravityforms.png",
+    "website": "https://gravityforms.com"
+  },
+  {
+    "name": "GreatPages",
+    "category": "Page builders",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "GreatPages is a multi-purpose page builder software developed in Brazil.",
+      "pricing": [
+        "low",
+        "recurring"
+      ],
+      "saas": true,
+      "scriptSrc": "\\.greatpages\\.com\\.br/"
+    },
+    "icon": "GreatPages.png",
+    "website": "https://www.greatpages.com.br"
+  },
+  {
+    "name": "Green Valley CMS",
+    "category": "CMS",
+    "categoryPriority": 1,
+    "definition": {
+      "html": "<img[^>]+/dsresource\\?objectid=",
+      "implies": "Apache Tomcat",
+      "meta": {
+        "DC.identifier": "/content\\.jsp\\?objectid="
+      }
+    },
+    "icon": "Green Valley CMS.png",
+    "website": "https://www.greenvalley.nl/Public/Producten/Content_Management/CMS"
+  },
+  {
+    "name": "Greenhouse",
+    "category": "Recruitment & staffing",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Greenhouse is an applicant tracking and hiring tool.",
+      "dom": "link[href*='cdn\\.greenhouse\\.io/']",
+      "js": {
+        "populateGreenhouseJobs": ""
+      },
+      "pricing": [
+        "mid",
+        "recurring"
+      ],
+      "saas": true,
+      "scriptSrc": "\\.greenhouse\\.io/"
+    },
+    "icon": "Greenhouse.png",
+    "website": "https://www.greenhouse.io"
+  },
+  {
+    "name": "GreenRope",
+    "category": "CRM",
+    "categoryPriority": 5,
+    "definition": {
+      "description": "GreenRope is a CRM platform that integrates sales, marketing, and operational tools into a single system for business management.",
+      "js": {
+        "bfpd": "app\\.greenrope\\.com"
+      },
+      "pricing": [
+        "mid",
+        "recurring",
+        "poa"
+      ],
+      "saas": true,
+      "scriptSrc": "app\\.greenrope\\.com/"
+    },
+    "icon": "GreenRope.png",
+    "website": "https://www.greenrope.com"
+  },
+  {
+    "name": "GreenStory",
+    "category": "Analytics",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "GreenStory is a supply chain transparency analytics tool that helps businesses track and report on their supply chain operations.",
+      "js": {
+        "webpackJsonpGreenStoryWidgets": ""
+      },
+      "pricing": [
+        "poa"
+      ],
+      "saas": true,
+      "scriptSrc": "\\.greenstory\\.ca/"
+    },
+    "icon": "GreenStory.png",
+    "website": "https://www.greenstory.io"
+  },
+  {
+    "name": "GReminders",
+    "category": "Appointment scheduling",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "GReminders is an end-to-end meeting management platform designed for professionals to schedule, organize, and manage meetings.",
+      "dom": "iframe[src*='app.greminders.com/']",
+      "pricing": [
+        "freemium",
+        "low",
+        "recurring",
+        "poa"
+      ],
+      "saas": true,
+      "scriptSrc": "app\\.greminders\\.com/"
+    },
+    "icon": "GReminders.png",
+    "website": "https://www.greminders.com"
+  },
+  {
+    "name": "Greyd.Suite",
+    "category": "WordPress plugins",
+    "categoryPriority": 8,
+    "definition": {
+      "description": "Greyd. Suite is a platform designed to streamline WordPress business operations, integrating site management, design, and marketing tools into a unified system.",
+      "js": {
+        "greyd.animations": "",
+        "greydFormSettings": ""
+      },
+      "pricing": [
+        "onetime",
+        "mid",
+        "recurring"
+      ],
+      "requires": "WordPress",
+      "saas": true,
+      "scripts": "\\.greyd\\.io"
+    },
+    "icon": "GreydSuite.png",
+    "website": "https://greyd.io/"
+  },
+  {
+    "name": "Griddo",
+    "category": "CMS",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "Griddo is a Martech Experience Platform for creating custom digital experiences.",
+      "implies": [
+        "React",
+        "Gatsby"
+      ],
+      "meta": {
+        "generator": "^Griddo$"
+      },
+      "pricing": [
+        "high",
+        "poa"
+      ],
+      "saas": true
+    },
+    "icon": "Griddo.png",
+    "website": "https://griddo.io"
+  },
+  {
+    "name": "Gridsome",
+    "category": "Static site generator",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "Gridsome is a free and open-source Vue-powered static site generator for building static websites.",
+      "implies": "Vue.js",
+      "meta": {
+        "generator": "^Gridsome v([\\d.]+)$\\;version:\\1"
+      }
+    },
+    "icon": "Gridsome.png",
+    "website": "https://gridsome.org"
+  },
+  {
+    "name": "Gridster",
+    "category": "JavaScript frameworks",
+    "categoryPriority": 8,
+    "definition": {
+      "description": "Gridster is a jQuery plugin used to draw dashboards with drag-and-drop widgets.",
+      "implies": "jQuery",
+      "js": {
+        "Gridster": "",
+        "GridsterCollision": "",
+        "GridsterCoords": "",
+        "GridsterDraggable": ""
+      },
+      "oss": true,
+      "saas": true
+    },
+    "icon": "",
+    "website": "https://dsmorse.github.io/gridster.js"
+  },
+  {
+    "name": "Grin",
+    "category": "Marketing automation",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Grin is an influence marketing platform.",
+      "js": {
+        "Grin": ""
+      },
+      "saas": true,
+      "scriptSrc": "grin-sdk\\.js"
+    },
+    "icon": "Grin.png",
+    "website": "https://grin.co/"
+  },
+  {
+    "name": "Grivy",
+    "category": "Marketing automation",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Grivy is a platform that connects brands with consumers, facilitating engagement and interaction.",
+      "dom": "link[href*='cdn.grivy.com/']",
+      "saas": true
+    },
+    "icon": "Grivy.png",
+    "website": "https://business.grivy.com"
+  },
+  {
+    "name": "GrocerKey",
+    "category": "Ecommerce",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "GrocerKey is an ecommerce platform that helps grocery stores build an online store.",
+      "pricing": [
+        "poa"
+      ],
+      "saas": true,
+      "scriptSrc": [
+        "\\.grocerywebsite\\.com/",
+        "grocerkey-widget\\.s3\\.amazonaws\\.com/"
+      ]
+    },
+    "icon": "GrocerKey.png",
+    "website": "https://grocerkey.com"
+  },
+  {
+    "name": "Groobee",
+    "category": "Personalization",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Groobee is a solution for personalized ecommerce marketing, offering features to support customer personalization.",
+      "js": {
+        "groobee": ""
+      },
+      "saas": true,
+      "scriptSrc": "static\\.groobee\\.io/"
+    },
+    "icon": "Groobee.png",
+    "website": "https://groobee.net"
+  },
+  {
+    "name": "Groove",
+    "category": "CRM",
+    "categoryPriority": 5,
+    "definition": {
+      "description": "Groove is a help desk software offering a shared inbox, knowledge base, and chat features.",
+      "js": {
+        "Groove": "",
+        "GrooveWidget": ""
+      },
+      "pricing": [
+        "low",
+        "recurring"
+      ],
+      "saas": true,
+      "scriptSrc": "\\.groovehq\\.com/"
+    },
+    "icon": "Groove.png",
+    "website": "https://www.groovehq.com"
+  },
+  {
+    "name": "Groove.cm",
+    "category": "Marketing automation",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Groove.cm is a platform providing marketing, sales, and business tools without upfront costs, enabling businesses to focus on scaling.",
+      "dom": "iframe[src*='app.groove.cm']",
+      "saas": true
+    },
+    "icon": "GrooveCM.png",
+    "website": "https://groove.cm"
+  },
+  {
+    "name": "GrooveKart",
+    "category": "Ecommerce",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "GrooveKart is an ecommerce platform for building and managing online stores, offering tools for product listing, payments, and marketing with no additional transaction fees.",
+      "excludes": "PrestaShop",
+      "meta": {
+        "generator": "^GrooveKart$"
+      },
+      "pricing": [
+        "freemium",
+        "low",
+        "onetime"
+      ]
+    },
+    "icon": "GrooveKart.png",
+    "website": "https://groove.cm/store"
+  },
+  {
+    "name": "GroovePages",
+    "category": "Page builders",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "GroovePages is a cloud-based drag-and-drop website and funnel builder that enables users to create responsive websites, landing pages, and sales funnels without coding.",
+      "dom": "link[href*='//app.groove.cm/groovepages/']",
+      "pricing": [
+        "freemium",
+        "low",
+        "onetime"
+      ],
+      "saas": true,
+      "scriptSrc": "//app\\.groove\\.cm/groovepages/"
+    },
+    "icon": "GrooveKart.png",
+    "website": "https://groove.cm/pages"
+  },
+  {
+    "name": "GroupBy",
+    "category": "Search engines",
+    "categoryPriority": 4,
+    "definition": {
+      "description": "GroupBy is a search enging for eCommerce sites.",
+      "saas": true,
+      "scriptSrc": "cdn\\.groupbycloud\\.com"
+    },
+    "icon": "Groupby.png",
+    "website": "https://groupbyinc.com/"
+  },
+  {
+    "name": "Growave",
+    "category": "Authentication",
+    "categoryPriority": 6,
+    "definition": {
+      "description": "Growave is the app: social login and sharing, reviews, wishlists, instagram feed, automated emails and more.",
+      "pricing": [
+        "low",
+        "recurring"
+      ],
+      "requires": "Shopify",
+      "saas": true,
+      "scriptSrc": "\\.socialshopwave\\.com/"
+    },
+    "icon": "Growave.png",
+    "website": "https://growave.io"
+  },
+  {
+    "name": "Growform",
+    "category": "Form builders",
+    "categoryPriority": 8,
+    "definition": {
+      "description": "Growform is a multi-step form builder that includes email alerts, Zapier integrations, and built-in templates.",
+      "js": {
+        "embedGrowform": "",
+        "growform.setHiddenField": ""
+      },
+      "pricing": [
+        "low",
+        "recurring"
+      ],
+      "saas": true
+    },
+    "icon": "Growform.png",
+    "website": "https://www.growform.co"
+  },
+  {
+    "name": "Growing Good",
+    "category": "Ecommerce",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "Growing Good is a software platform for local veg box schemes, providing tools to manage operations.",
+      "pricing": [
+        "payg"
+      ],
+      "saas": true,
+      "scripts": "growinggood\\.ams3\\.digitaloceanspaces"
+    },
+    "icon": "GrowingGood.png",
+    "website": "https://growing-good.co.uk"
+  },
+  {
+    "name": "GrowingIO",
+    "category": "Analytics",
+    "categoryPriority": 9,
+    "definition": {
+      "cookies": {
+        "gr_user_id": "",
+        "grwng_uid": ""
+      },
+      "scriptSrc": "assets\\.growingio\\.com/([\\d.]+)/gio\\.js\\;version:\\1"
+    },
+    "icon": "GrowingIO.png",
+    "website": "https://www.growingio.com/"
+  },
+  {
+    "name": "GrowSurf",
+    "category": "Marketing automation",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "GrowSurf is a referral marketing software designed to automate viral growth for websites.",
+      "js": {
+        "growsurf.init": ""
+      },
+      "pricing": [
+        "mid",
+        "recurring",
+        "poa"
+      ],
+      "saas": true,
+      "scriptSrc": "\\.growsurf\\.com/"
+    },
+    "icon": "GrowSurf.png",
+    "website": "https://growsurf.com"
+  },
+  {
+    "name": "GrowthBook",
+    "category": "A/B Testing",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "GrowthBook is a platform for product teams to run and track experiments, analyze results, and make data-driven decisions to optimize their products for growth.",
+      "dom": "link[href*='cdn.growthbook.io']",
+      "js": {
+        "_growthbook.version": "([\\d\\.]+)\\;version:\\1",
+        "_siteSetting.growthBookApiHost": "",
+        "growthbook": ""
+      },
+      "pricing": [
+        "freemium",
+        "low",
+        "recurring"
+      ],
+      "saas": true
+    },
+    "icon": "GrowthBook.png",
+    "website": "https://www.growthbook.io"
+  },
+  {
+    "name": "Growthstack",
+    "category": "Marketing automation",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Growthstack is a growth management platform for healthcare practices, providing centralized tools to manage operations, patient engagement, and practice growth within a single system.",
+      "meta": {
+        "generator": "^Growthstack by Influx$"
+      },
+      "saas": true
+    },
+    "icon": "Growthstack.png",
+    "website": "https://www.growthstack.app"
+  },
+  {
+    "name": "Gruvi",
+    "category": "Marketing automation",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Gruvi is a movie marketing network that provides promotional tools and services to the film industry, facilitating audience engagement and increasing visibility for films through targeted campaigns and digital strategies.",
+      "dom": "link[href*='.gruvi.tv/movies/']",
+      "pricing": [
+        "poa"
+      ],
+      "saas": true
+    },
+    "icon": "Gruvi.png",
+    "website": "https://www.gruvi.tv"
+  },
+  {
+    "name": "GSAP",
+    "category": "JavaScript frameworks",
+    "categoryPriority": 8,
+    "definition": {
+      "description": "GSAP is an animation library that allows you to create animations with JavaScript.",
+      "js": {
+        "TweenLite.version": "([\\d.]+)\\;version:\\1",
+        "TweenMax.version": "([\\d.]+)\\;version:\\1",
+        "gsap.version": "([\\d.]+)\\;version:\\1",
+        "gsapVersions": ""
+      },
+      "pricing": [
+        "freemium",
+        "low",
+        "recurring"
+      ],
+      "scriptSrc": "TweenMax(?:\\.min)?\\.js"
+    },
+    "icon": "GSAP.png",
+    "website": "https://greensock.com/gsap"
+  },
+  {
+    "name": "GTranslate",
+    "category": "WordPress plugins",
+    "categoryPriority": 8,
+    "definition": {
+      "description": "GTranslate is a website translator which can translate any website to any language automatically.",
+      "dom": "link[href*='/wp-content/plugins/gtranslate/'], img[src*='/wp-content/plugins/gtranslate/']",
+      "pricing": [
+        "freemium",
+        "low",
+        "recurring"
+      ],
+      "requires": "WordPress"
+    },
+    "icon": "GTranslate.png",
+    "website": "https://gtranslate.io"
+  },
+  {
+    "name": "GTranslate app",
+    "category": "Shopify apps",
+    "categoryPriority": 8,
+    "definition": {
+      "description": "GTranslate app is a website translator which can translate any website to any language automatically.",
+      "dom": "img[src*='gtranslate.io/shopify']",
+      "pricing": [
+        "freemium",
+        "low",
+        "recurring"
+      ],
+      "requires": "Shopify",
+      "scriptSrc": "gtranslate\\.io/shopify/"
+    },
+    "icon": "GTranslate.png",
+    "website": "https://apps.shopify.com/multilingual-shop-by-gtranslate"
+  },
+  {
+    "name": "GuardFlame",
+    "category": "CDN",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "GuardFlame is a provider of CDN acceleration services that enhance website performance.",
+      "headers": {
+        "server": "^GuardFlame$"
+      },
+      "saas": true
+    },
+    "icon": "GuardFlame.png",
+    "website": "https://hydun.com"
+  },
+  {
+    "name": "Gubagoo",
+    "category": "Live chat",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Gubagoo is a website chat software platform that provides messaging and engagement tools designed to interact with visitors and support conversion of web traffic.",
+      "saas": true,
+      "scriptSrc": "cdn\\.gubagoo\\.io"
+    },
+    "icon": "Gubagoo.png",
+    "website": "https://www.gubagoo.com"
+  },
+  {
+    "name": "Guest Suite",
+    "category": "Surveys",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Guest Suite is a tool that collects customer opinions during their stay, directly from the reception of the establishment.",
+      "js": {
+        "guestsuite": ""
+      },
+      "saas": true,
+      "scriptSrc": "js\\.guestapp\\.me"
+    },
+    "icon": "GuestSuite.png",
+    "website": "https://guestapp.me"
+  },
+  {
+    "name": "Guestonline",
+    "category": "Reservations & delivery",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Guestonline is a restaurant table booking widget.",
+      "dom": "iframe[src*='ib.guestonline.']",
+      "pricing": [
+        "low",
+        "recurring"
+      ],
+      "saas": true,
+      "scriptSrc": "ib\\.guestonline\\.\\w+"
+    },
+    "icon": "Guestonline.png",
+    "website": "https://www.guestonline.io"
+  },
+  {
+    "name": "Guesty",
+    "category": "Reservations & delivery",
+    "categoryPriority": 9,
+    "definition": {
+      "cookies": {
+        "guesty-muid": "",
+        "guesty-utms": ""
+      },
+      "description": "Guesty is a cloud-based platform, designed exclusively for Airbnb and vacation rental managers.",
+      "dom": "script[id*='guesty-js-extra']",
+      "pricing": [
+        "low",
+        "recurring",
+        "poa"
+      ],
+      "saas": true
+    },
+    "icon": "Guesty.png",
+    "website": "https://www.guesty.com/"
+  },
+  {
+    "name": "Guidap",
+    "category": "Ticket booking",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Guidap is a platform enabling online activity sales, streamlining booking, scheduling, and payment collection processes across all devices, without commissions.",
+      "dom": "link[href*='//cart.guidap.net/']",
+      "js": {
+        "GUIDAP": "",
+        "GUIDAPInitConfig": ""
+      },
+      "saas": true
+    },
+    "icon": "Guidap.png",
+    "website": "https://guidap.com"
+  },
+  {
+    "name": "GuildQuality",
+    "category": "Surveys",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "GuildQuality is a customer satisfaction surveying and performance reporting platform that collects feedback, measures service quality, and provides structured insights for operational improvement.",
+      "dom": "iframe[src*='guildquality.com']",
+      "headers": {
+        "Access-Control-Allow-Origin": "www\\.guildquality\\.com"
+      },
+      "saas": true
+    },
+    "icon": "GuildQuality.png",
+    "website": "https://www.guildquality.com"
+  },
+  {
+    "name": "GumGum",
+    "category": "Advertising",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "GumGum is a technology and media company specializing in contextual intelligence.",
+      "dom": "iframe[src*='gumgum.com'], img[src*='gumgum.com']",
+      "pricing": [
+        "low",
+        "recurring"
+      ],
+      "saas": true,
+      "xhr": "\\.gumgum\\.com"
+    },
+    "icon": "GumGum.png",
+    "website": "https://gumgum.com"
+  },
+  {
+    "name": "Gumlet",
+    "category": "Performance",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Gumlet is a solution to optimize images.",
+      "js": {
+        "gumlet": ""
+      },
+      "saas": true,
+      "scriptSrc": "cdn\\.gumlet\\.com"
+    },
+    "icon": "Gumlet.png",
+    "website": "https://www.gumlet.com/"
+  },
+  {
+    "name": "Gumroad",
+    "category": "Ecommerce",
+    "categoryPriority": 1,
+    "definition": {
+      "cookies": {
+        "_gumroad_app_session": "",
+        "_gumroad_guid": ""
+      },
+      "description": "Gumroad is a self-publishing digital marketplace platform to sell digital services such as books, memberships, courses and other digital services.",
+      "dns": {
+        "CNAME": "\\.gumroad\\.com"
+      },
+      "dom": [
+        "iframe[src^='https://gumroad.com/l/']"
+      ],
+      "js": {
+        "GumroadOverlay": "",
+        "createGumroadOverlay": ""
+      },
+      "pricing": [
+        "payg"
+      ],
+      "saas": true,
+      "scriptSrc": [
+        "gumroad\\.com/js/gumroad\\.js",
+        "gumroad\\.com/js/gumroad-embed\\.js",
+        "gumroad\\.com/packs/js/"
+      ]
+    },
+    "icon": "Gumroad.png",
+    "website": "https://gumroad.com"
+  },
+  {
+    "name": "Gumstack",
+    "category": "Widgets",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Gumstack provides a live video shopping solution for eCommerce.",
+      "js": {
+        "Gumstack": ""
+      },
+      "saas": true,
+      "scriptSrc": "w\\.gumstack\\.com"
+    },
+    "icon": "Gumstack.png",
+    "website": "https://gumstack.com/"
+  },
+  {
+    "name": "gunicorn",
+    "category": "Web servers",
+    "categoryPriority": 8,
+    "definition": {
+      "headers": {
+        "Server": "gunicorn(?:/([\\d.]+))?\\;version:\\1"
+      },
+      "implies": "Python"
+    },
+    "icon": "gunicorn.png",
+    "website": "https://gunicorn.org"
+  },
+  {
+    "name": "Gunosy",
+    "category": "Advertising",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Gunosy is a Japan-based readable news summary advertising system that delivers sponsored content in a format designed to resemble concise news articles within digital media platforms.",
+      "saas": true,
+      "scripts": "ad\\.gunosy\\.com"
+    },
+    "icon": "Gunosy.png",
+    "website": "https://gunosy.com"
+  },
+  {
+    "name": "GuppY",
+    "category": "Static site generator",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "Guppy is a platform for generating an interactive website using a database-free architecture.",
+      "meta": {
+        "Author": "^GuppY$",
+        "Generator": "^GuppY$"
+      },
+      "saas": true
+    },
+    "icon": "Guppy.png",
+    "website": "https://www.freeguppy.org"
+  },
+  {
+    "name": "Gupy",
+    "category": "Recruitment & staffing",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Gupy is a Brazilian-based recruitment software platform that provides tools for managing hiring processes, including candidate sourcing, selection, and recruitment workflow automation.",
+      "pricing": [
+        "poa"
+      ],
+      "saas": true,
+      "scripts": "\\.gupy\\.io"
+    },
+    "icon": "Gupy.png",
+    "website": "https://www.gupy.io"
+  },
+  {
+    "name": "Gurucan",
+    "category": "LMS",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "Gurucan is a platform that enables users to create and sell online courses through a single interface.",
+      "pricing": [
+        "mid",
+        "recurring"
+      ],
+      "saas": true,
+      "scriptSrc": "assets\\.gurucan\\.com"
+    },
+    "icon": "Gurucan.png",
+    "website": "https://www.gurucan.com"
+  },
+  {
+    "name": "Gutenberg",
+    "category": "Editors",
+    "categoryPriority": 4,
+    "definition": {
+      "description": "Gutenberg is the code name for the new block based editor introduced in WordPress 5.",
+      "dom": {
+        "link[href*='/wp-content/plugins/gutenberg/']": {
+          "attributes": {
+            "href": "/wp-content/plugins/gutenberg/.+\\.css(?:\\?ver=(\\d+(?:\\.\\d+)+))?\\;version:\\1"
+          }
+        }
+      },
+      "oss": true,
+      "requires": "WordPress",
+      "scriptSrc": "/wp-content/plugins/gutenberg/"
+    },
+    "icon": "Gutenberg.png",
+    "website": "https://github.com/WordPress/gutenberg"
+  },
+  {
+    "name": "Guuru",
+    "category": "Referral marketing",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Guuru is a platform that connects shoppers with customers who share their enthusiasm for specific products or services.",
+      "js": {
+        "Guuru": "",
+        "guuru.init": ""
+      },
+      "pricing": [
+        "poa"
+      ],
+      "saas": true
+    },
+    "icon": "Guuru.png",
+    "website": "https://www.guuru.com"
+  },
+  {
+    "name": "GX WebManager",
+    "category": "CMS",
+    "categoryPriority": 1,
+    "definition": {
+      "meta": {
+        "generator": "GX WebManager(?: ([\\d.]+))?\\;version:\\1"
+      }
+    },
+    "icon": "GX WebManager.png",
+    "website": "https://www.gxsoftware.com/en/products/web-content-management.htm"
+  }
+]

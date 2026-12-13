@@ -1,0 +1,2036 @@
+[
+  {
+    "name": "U-KOMI",
+    "category": "Reviews",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "U-KOMI is a user generated content review marketing tool.",
+      "js": {
+        "GetUkomiSliderItemInfo": "",
+        "installUkomiShimsDebug": "",
+        "ukomiInstaLikeStep01": ""
+      },
+      "pricing": [
+        "low",
+        "recurring"
+      ],
+      "saas": true
+    },
+    "icon": "U-KOMI.png",
+    "website": "https://u-komi.com/en/"
+  },
+  {
+    "name": "Uappi",
+    "category": "Ecommerce",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "Uappi is an ecommerce platform for B2C, B2B, and marketplace operations.",
+      "dom": "a[href*='uappi.com.br/'][href*='utm_content=footersite']",
+      "pricing": [
+        "poa"
+      ],
+      "saas": true,
+      "scriptSrc": "/sdk/uappi/loader\\.js"
+    },
+    "icon": "Uappi.png",
+    "website": "https://uappi.com.br/"
+  },
+  {
+    "name": "Ubercart",
+    "category": "Ecommerce",
+    "categoryPriority": 1,
+    "definition": {
+      "implies": "Drupal",
+      "scriptSrc": "uc_cart/uc_cart_block\\.js"
+    },
+    "icon": "Ubercart.png",
+    "website": "https://www.ubercart.org"
+  },
+  {
+    "name": "Ubiliz",
+    "category": "Ecommerce",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "Ubiliz is a gift voucher ecommerce solution.",
+      "js": {
+        "ubilizSettings": ""
+      },
+      "pricing": [
+        "freemium",
+        "mid",
+        "recurring"
+      ],
+      "saas": true
+    },
+    "icon": "Ubiliz.png",
+    "website": "https://www.ubiliz.com"
+  },
+  {
+    "name": "Ubuntu",
+    "category": "Operating systems",
+    "categoryPriority": 6,
+    "definition": {
+      "description": "Ubuntu is a free and open-source operating system on Linux for the enterprise server, desktop, cloud, and IoT.",
+      "headers": {
+        "Server": "Ubuntu",
+        "X-Powered-By": "Ubuntu"
+      }
+    },
+    "icon": "Ubuntu.png",
+    "website": "https://www.ubuntu.com/server"
+  },
+  {
+    "name": "Ucalc",
+    "category": "Form builders",
+    "categoryPriority": 8,
+    "definition": {
+      "description": "Ucalc is a platform offering calculators and form building tools, facilitating efficient computation and streamlined data collection processes.",
+      "js": {
+        "uCalc": ""
+      },
+      "pricing": [
+        "low",
+        "recurring"
+      ],
+      "saas": true,
+      "scriptSrc": "ucalc\\.pro/api/"
+    },
+    "icon": "Ucalc.png",
+    "website": "https://ucalc.pro"
+  },
+  {
+    "name": "Ucommerce",
+    "category": "Ecommerce",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "Ucommerce is an ecommerce platform for enterprise-level online businesses.",
+      "js": {
+        "uCommerce": ""
+      },
+      "pricing": [
+        "poa"
+      ],
+      "saas": true,
+      "scriptSrc": "uCommerce\\.facets\\.js"
+    },
+    "icon": "Ucommerce.png",
+    "website": "https://ucommerce.net"
+  },
+  {
+    "name": "Ucraft",
+    "category": "Page builders",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "Ucraft is a website building platform that enables the creation of websites or online stores.",
+      "meta": {
+        "generator": "^Ucraft$"
+      },
+      "pricing": [
+        "freemium",
+        "low",
+        "recurring"
+      ],
+      "saas": true,
+      "scriptSrc": "static\\.ucraft\\.net"
+    },
+    "icon": "Ucraft.png",
+    "website": "https://www.ucraft.com"
+  },
+  {
+    "name": "Ueeshop",
+    "category": "Ecommerce",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "Ueeshop is an ecommerce platform from China.",
+      "js": {
+        "ueeshop_config": ""
+      },
+      "pricing": [
+        "mid",
+        "recurring"
+      ],
+      "saas": true
+    },
+    "icon": "Ueeshop.png",
+    "website": "https://www.ueeshop.com"
+  },
+  {
+    "name": "UGC Creative",
+    "category": "Reviews",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "UGC Creative is a tool that uses reviews, Instagram, and TikTok user-generated content on websites to enhance conversion rates and customer lifetime value.",
+      "js": {
+        "UgcCreativeReview": "",
+        "ugcReview.prototype._display_item_count": ""
+      },
+      "pricing": [
+        "poa"
+      ],
+      "saas": true
+    },
+    "icon": "",
+    "website": "https://ugc-creative.com/"
+  },
+  {
+    "name": "uhChat",
+    "category": "Live chat",
+    "categoryPriority": 9,
+    "definition": {
+      "cookies": {
+        "uhchatrelock": ""
+      },
+      "description": "uhChat is a tool that enables the creation of an embedded chat box on websites for real-time communication.",
+      "js": {
+        "getuhchatCookie": "",
+        "uhchatClick": ""
+      },
+      "pricing": [
+        "poa"
+      ],
+      "saas": true
+    },
+    "icon": "uhChat.png",
+    "website": "https://uhchat.net"
+  },
+  {
+    "name": "UIKit",
+    "category": "UI frameworks",
+    "categoryPriority": 7,
+    "definition": {
+      "description": "UIKit is the framework used for developing iOS applications.",
+      "scriptSrc": "uikit.*\\.js"
+    },
+    "icon": "UIKit.png",
+    "website": "https://getuikit.com"
+  },
+  {
+    "name": "uKnowva",
+    "category": "DMS",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "uKnowva is a mobile-enabled HRMS software.",
+      "headers": {
+        "X-Content-Encoded-By": "uKnowva ([\\d.]+)\\;version:\\1"
+      },
+      "implies": "PHP",
+      "meta": {
+        "generator": "uKnowva (?: ([\\d.]+))?\\;version:\\1"
+      },
+      "scriptSrc": "/media/conv/js/jquery\\.js"
+    },
+    "icon": "uKnowva.png",
+    "website": "https://uknowva.com"
+  },
+  {
+    "name": "uLogin",
+    "category": "Authentication",
+    "categoryPriority": 6,
+    "definition": {
+      "description": "uLogin is a tool that enables its users to get unified access to various Internet services.",
+      "js": {
+        "uLogin.version": "^([\\d\\.]+)$\\;version:\\1"
+      },
+      "pricing": [
+        "freemium"
+      ],
+      "saas": true
+    },
+    "icon": "uLogin.png",
+    "website": "https://ulogin.ru"
+  },
+  {
+    "name": "Ultimate",
+    "category": "CRM",
+    "categoryPriority": 5,
+    "definition": {
+      "description": "Ultimate is a platform for automating customer service using conversational and generative AI technology.",
+      "js": {
+        "ultimateAiLogin": "",
+        "ultimateAiUpdateUser": ""
+      },
+      "pricing": [
+        "poa"
+      ],
+      "saas": true
+    },
+    "icon": "Ultimate.png",
+    "website": "https://www.ultimate.ai"
+  },
+  {
+    "name": "Ultimate Addons for Elementor",
+    "category": "WordPress plugins",
+    "categoryPriority": 8,
+    "definition": {
+      "description": "Ultimate Addons for Elementor is a plugin that adds new widgets and modules to the Elementor page builder for WordPress, providing additional design options and functionality.",
+      "dom": {
+        "link[href*='/wp-content/plugins/ultimate-elementor/']": {
+          "attributes": {
+            "href": "/wp-content/plugins/ultimate-elementor/.+\\.css(?:\\?ver=(\\d+(?:\\.\\d+)+))?\\;version:\\1"
+          }
+        }
+      },
+      "implies": "Elementor",
+      "js": {
+        "uael_particles_script.particles_url": "/wp-content/plugins/ultimate-elementor/"
+      },
+      "pricing": [
+        "onetime",
+        "low",
+        "recurring"
+      ],
+      "requires": "WordPress"
+    },
+    "icon": "Ultimate Addons for Elementor.png",
+    "website": "https://ultimateelementor.com"
+  },
+  {
+    "name": "Ultimate Bulletin Board",
+    "category": "Message boards",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "Ultimate Bulletin Board is an internet forum software designed for online communities.",
+      "implies": "PHP",
+      "meta": {
+        "generator": "^UBB\\.threads\\s([\\d\\.]+)$\\;version:\\1"
+      },
+      "pricing": [
+        "onetime"
+      ]
+    },
+    "icon": "",
+    "website": "https://www.ubbcentral.com"
+  },
+  {
+    "name": "Ultimate GDPR & CCPA",
+    "category": "WordPress plugins",
+    "categoryPriority": 8,
+    "definition": {
+      "description": "Ultimate GDPR & CCPA is a compliance toolkit for WordPress by createIT.",
+      "js": {
+        "ct_ultimate_gdpr_cookie": ""
+      },
+      "pricing": [
+        "low"
+      ],
+      "requires": "WordPress"
+    },
+    "icon": "Ultimate GDPR & CCPA.png",
+    "website": "https://www.createit.com/gdpr"
+  },
+  {
+    "name": "Ultimate Tables",
+    "category": "WordPress plugins",
+    "categoryPriority": 8,
+    "definition": {
+      "description": "Ultimate Tables is a tool for creating, managing, and designing tables without writing HTML code.",
+      "requires": "WordPress",
+      "saas": true,
+      "scriptSrc": "/wp-content/plugins/ultimate-tables/"
+    },
+    "icon": "UltimateTables.png",
+    "website": "https://wphive.com/plugins/ultimate-tables"
+  },
+  {
+    "name": "UltimatelySocial",
+    "category": "WordPress plugins",
+    "categoryPriority": 8,
+    "definition": {
+      "description": "Ultimately Social (Share Buttons & Sharing Icons) is a plugin that allows you to place fancy social media icons and buttons on your WordPress website.",
+      "pricing": [
+        "freemium",
+        "onetime"
+      ],
+      "requires": "WordPress",
+      "scriptSrc": "/wp-content/plugins/ultimate-social-media-icons/"
+    },
+    "icon": "UltimatelySocial.png",
+    "website": "https://www.ultimatelysocial.com"
+  },
+  {
+    "name": "UltraCart",
+    "category": "Ecommerce",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "UltraCart is an ecommerce platform offering shopping cart and payment processing solutions for online stores.",
+      "dom": "a[href*='/cgi-bin/UCEditor?merchantId']",
+      "js": {
+        "ucCatalog": "",
+        "ultracart": ""
+      },
+      "pricing": [
+        "low",
+        "recurring"
+      ],
+      "saas": true,
+      "scriptSrc": "cgi-bin\\/UCJavaScript\\?",
+      "url": "/cgi-bin/UCEditor\\?"
+    },
+    "icon": "UltraCart.png",
+    "website": "https://ultracart.com"
+  },
+  {
+    "name": "UMAI",
+    "category": "Analytics",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "UMAI is an analytics-based software using state-of-the-art technology to improve the experiences & performance for hospitality based businesses and their guests.",
+      "js": {
+        "umaiWidget.config": ""
+      },
+      "saas": true
+    },
+    "icon": "UMAI.png",
+    "website": "https://www.umai.io"
+  },
+  {
+    "name": "Umami",
+    "category": "Analytics",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Umami is a self-hosted web analytics solution.",
+      "js": {
+        "umami": ""
+      },
+      "oss": true,
+      "scriptSrc": [
+        "(?:^|[./])umami\\.[^/]+/(?:script|u)\\.js",
+        "umami\\.js"
+      ]
+    },
+    "icon": "umami.png",
+    "website": "https://umami.is/"
+  },
+  {
+    "name": "uMarketingSuite",
+    "category": "Analytics",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "uMarketingSuite is a set of diverse features that together form a full marketing suite for the Umbraco platform.",
+      "implies": "Umbraco",
+      "js": {
+        "uMarketingSuite": ""
+      },
+      "pricing": [
+        "poa"
+      ]
+    },
+    "icon": "uMarketingSuite.png",
+    "website": "https://www.umarketingsuite.com"
+  },
+  {
+    "name": "Umbraco",
+    "category": "CMS",
+    "categoryPriority": 1,
+    "definition": {
+      "cookies": {
+        "merchello": "\\;version:7"
+      },
+      "description": "Umbraco is an open-source Microsoft ASP.",
+      "dom": [
+        "script[src*='/UmbracoForms/']",
+        "a[data-udi^='umb://']",
+        "form[action^='/umbraco/Surface/']",
+        "a[href^='/umbraco/Surface/']",
+        "fieldset.umbraco-forms-fieldset",
+        "base[href*='/umbraco/']"
+      ],
+      "headers": {
+        "X-Umbraco-Version": "^(.+)$\\;version:\\1"
+      },
+      "implies": "Microsoft ASP.NET",
+      "js": {
+        "ITEM_INFO_SERVICE": "",
+        "UC_IMAGE_SERVICE": "",
+        "UC_ITEM_INFO_SERVICE": "",
+        "UC_SETTINGS": "",
+        "Umbraco": ""
+      },
+      "meta": {
+        "generator": "umbraco"
+      },
+      "oss": true,
+      "pricing": [
+        "freemium",
+        "recurring",
+        "low"
+      ],
+      "saas": true,
+      "scriptSrc": "/assets/umbracoforms_custom\\.[a-f0-9]+\\.js",
+      "scripts": "\\.umbraco\\.io|/Umbraco\\/Api",
+      "url": "/umbraco/login\\.aspx(?:$|\\?)",
+      "xhr": "/umbraco/api/"
+    },
+    "icon": "Umbraco.png",
+    "website": "https://umbraco.com/"
+  },
+  {
+    "name": "UMI.CMS",
+    "category": "CMS",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "UMI. CMS is a content management system (CMS) that provides tools for creating and managing websites, including features for design customization, content management, and site optimization.",
+      "headers": {
+        "X-Generated-By": "UMI\\.CMS"
+      },
+      "implies": "PHP",
+      "pricing": [
+        "onetime",
+        "high"
+      ],
+      "saas": true
+    },
+    "icon": "UMI.CMS.png",
+    "website": "https://www.umi-cms.ru"
+  },
+  {
+    "name": "UmiJs",
+    "category": "JavaScript frameworks",
+    "categoryPriority": 8,
+    "definition": {
+      "description": "UmiJs is a scalable, enterprise-class frontend application framework that supports both configuration and conventional routing while maintaining functional completeness, such as dynamic routing, nested routing, and permission routing.",
+      "implies": "Node.js",
+      "js": {
+        "g_umi.version": "([\\d\\.]+)\\;version:\\1"
+      },
+      "oss": true,
+      "scriptSrc": "/umi(\\.[\\w\\d]{8})?\\.js"
+    },
+    "icon": "UmiJs.png",
+    "website": "https://umijs.org"
+  },
+  {
+    "name": "Umni",
+    "category": "Live chat",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Umni is a platform that provides an AI chatbot designed to automate and improve customer service, sales interactions, and marketing processes.",
+      "saas": true,
+      "scriptSrc": "widget\\.umni\\.bg"
+    },
+    "icon": "Umni.png",
+    "website": "https://umni.bg"
+  },
+  {
+    "name": "Umso",
+    "category": "Page builders",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "Umso is a website builder for Startups.",
+      "dom": "link[href*='.umso.co/'], img[src*='.umso.co/'], video[poster*='.umso.co/']",
+      "pricing": [
+        "low",
+        "recurring"
+      ],
+      "saas": true,
+      "scripts": "isPriorBlockingEnabled\\;confidence:75"
+    },
+    "icon": "Umso.png",
+    "website": "https://www.umso.com"
+  },
+  {
+    "name": "UNA CMS",
+    "category": "CMS",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "UNA CMS is an open-source platform designed for building social networking sites and online communities with a modular architecture, responsive design, and privacy features.",
+      "js": {
+        "BxArtificerMenuMoreAuto": "",
+        "bx_autocomplete_fields": "",
+        "bx_redirect_for_external_links": "",
+        "bx_search_extnded_sort": "",
+        "bx_site_search_complet": ""
+      },
+      "oss": true,
+      "pricing": [
+        "freemium",
+        "mid",
+        "recurring"
+      ],
+      "saas": true
+    },
+    "icon": "Una CMS.png",
+    "website": "https://unacms.com"
+  },
+  {
+    "name": "Unas",
+    "category": "Ecommerce",
+    "categoryPriority": 1,
+    "definition": {
+      "cookies": {
+        "UnasID": "",
+        "UnasServiceProxyID": ""
+      },
+      "description": "Unas is an ecommerce platform from Hungary.",
+      "js": {
+        "UNAS.shop": "",
+        "unas_shop_url": ""
+      },
+      "pricing": [
+        "low",
+        "recurring"
+      ],
+      "saas": true
+    },
+    "icon": "Unas.png",
+    "website": "https://unas.hu"
+  },
+  {
+    "name": "Unblu Virtual Agent",
+    "category": "Live chat",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Unblu Virtual Agent is a platform that provides customers with 24/7 access to intelligent, automated conversations designed to feel human.",
+      "saas": true,
+      "scripts": "\\.unblu\\.com/"
+    },
+    "icon": "Unblu.png",
+    "website": "https://www.unblu.com"
+  },
+  {
+    "name": "Unbounce",
+    "category": "Page builders",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "Unbounce is a tool to build landing pages.",
+      "headers": {
+        "X-Unbounce-PageId": ""
+      },
+      "scriptSrc": "ubembed\\.com"
+    },
+    "icon": "Unbounce.png",
+    "website": "https://unbounce.com"
+  },
+  {
+    "name": "Unbox",
+    "category": "Ecommerce",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "Unbox is an ecommerce platform for D2C brands.",
+      "dom": "link[imagesrcset*='unbox-customer-images-production'], img[srcset*='unbox-customer-images-production']",
+      "js": {
+        "__NEXT_DATA__.props.pageProps.shop.storeTemplateUrl": "unbox-store-production"
+      },
+      "pricing": [
+        "low",
+        "recurring",
+        "freemium"
+      ],
+      "requires": "Next.js",
+      "saas": true
+    },
+    "icon": "unbox.png",
+    "website": "https://unbox.com.br"
+  },
+  {
+    "name": "Unbxd",
+    "category": "Search engines",
+    "categoryPriority": 4,
+    "definition": {
+      "description": "Unbxd is an ecommerce product discovery platform that applies artificial intelligence and advanced data sciences to connect shoppers to the products they are most likely to buy.",
+      "js": {
+        "Unbxd.version": "^([\\d\\.]+)$\\;version:\\1"
+      },
+      "pricing": [
+        "mid",
+        "recurring"
+      ],
+      "saas": true,
+      "scriptSrc": [
+        "\\.cloudfront\\.net/unbxdAnalytics\\.js",
+        "unbxd\\.s\\d\\.amazonaws\\.com"
+      ]
+    },
+    "icon": "Unbxd.png",
+    "website": "https://unbxd.com"
+  },
+  {
+    "name": "Underscore.js",
+    "category": "JavaScript libraries",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Underscore.js is a JavaScript library which provides utility functions for common programming tasks.",
+      "excludes": "Lodash",
+      "js": {
+        "_.VERSION": "^(.+)$\\;confidence:0\\;version:\\1",
+        "_.restArguments": ""
+      },
+      "scriptSrc": "underscore.*\\.js(?:\\?ver=([\\d.]+))?\\;version:\\1"
+    },
+    "icon": "Underscore.js.png",
+    "website": "https://underscorejs.org"
+  },
+  {
+    "name": "Understrap",
+    "category": "WordPress themes",
+    "categoryPriority": 7,
+    "definition": {
+      "description": "Understrap is a renowned WordPress starter theme framework that combined Underscores and Bootstrap.",
+      "implies": [
+        "Bootstrap",
+        "Underscore.js"
+      ],
+      "pricing": [
+        "freemium"
+      ],
+      "requires": "WordPress",
+      "scriptSrc": "wp-content/themes/understrap(?:[masterchild-]+)?(?:[masterchild-]+)?/"
+    },
+    "icon": "Understrap.png",
+    "website": "https://understrap.com"
+  },
+  {
+    "name": "Uniconsent",
+    "category": "Cookie compliance",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Uniconsent is a Consent Management Platform.",
+      "pricing": [
+        "low",
+        "recurring"
+      ],
+      "saas": true,
+      "scriptSrc": "cmp\\.uniconsent\\.mgr\\.consensu\\.org/"
+    },
+    "icon": "Uniconsent.png",
+    "website": "https://www.uniconsent.com/"
+  },
+  {
+    "name": "Unicorn Platform",
+    "category": "CMS",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "Unicorn Platform is a drag and drop website and blog builder for startups, mobile apps, and SaaS.",
+      "js": {
+        "unicornplatform": ""
+      },
+      "pricing": [
+        "freemium",
+        "low",
+        "recurring"
+      ],
+      "saas": true
+    },
+    "icon": "Unicorn Platform.png",
+    "website": "https://unicornplatform.com"
+  },
+  {
+    "name": "UniFi OS",
+    "category": "Operating systems",
+    "categoryPriority": 6,
+    "definition": {
+      "description": "UniFi OS is the operating system for UniFi products, which provides a user interface.",
+      "js": {
+        "unifiConstant.VERSION": "^([\\d+\\.]+)$\\;version:\\1"
+      },
+      "requires": "AngularJS"
+    },
+    "icon": "UniFi_OS.png",
+    "website": "https://www.ui.com/"
+  },
+  {
+    "name": "Uniform Digital Experience",
+    "category": "CMS",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "Uniform Digital Experience is a digital experience platform (DXP) designed to manage, deliver, and optimize content and interactions across multiple digital channels.",
+      "js": {
+        "__UNIFORM_CONTEXTUAL_EDITING_CONTEXT__": "",
+        "__UNIFORM_DEVTOOLS_CONTEXT_INSTANCE__": "",
+        "isUniform": ""
+      },
+      "pricing": [
+        "poa"
+      ],
+      "saas": true
+    },
+    "icon": "UniformDigitalExperience.png",
+    "website": "https://www.uniform.dev"
+  },
+  {
+    "name": "UnifyDesk",
+    "category": "CMS",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "UnifyDesk is a content management system for building and managing websites and mobile apps from a single dashboard.",
+      "meta": {
+        "generator": "^UnifyDesk CMS$"
+      },
+      "saas": true
+    },
+    "icon": "UnifyDesk.png",
+    "website": "https://bookmi.ca"
+  },
+  {
+    "name": "Unilog",
+    "category": "Ecommerce",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "Unilog is a cloud-based ecommerce platform, designed specifically for B2B businesses.",
+      "js": {
+        "Unilog": ""
+      },
+      "saas": true,
+      "scriptSrc": "\\.unilogcorp\\.com/"
+    },
+    "icon": "",
+    "website": "https://unilogcorp.com"
+  },
+  {
+    "name": "Unipag",
+    "category": "Marketing automation",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Unipag is a universal sales promotion platform designed to streamline and manage promotional campaigns across various channels.",
+      "js": {
+        "Unipag": ""
+      },
+      "saas": true,
+      "scriptSrc": "cdn\\.unipag\\.com"
+    },
+    "icon": "Unipag.png",
+    "website": "https://www.unipag.com"
+  },
+  {
+    "name": "Uniqodo",
+    "category": "Marketing automation",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Uniqodo is a promotion engine that delivers engaging onsite experiences designed to support marketing campaigns and enhance user interaction across digital platforms.",
+      "pricing": [
+        "poa"
+      ],
+      "saas": true,
+      "scriptSrc": "track\\.uniqodo\\.com/"
+    },
+    "icon": "Uniqodo.png",
+    "website": "https://www.uniqodo.com"
+  },
+  {
+    "name": "Unito Hub",
+    "category": "Customer data platform",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Unito Hub is a unified data platform that integrates and consolidates data from multiple sources.",
+      "js": {
+        "Unito": "",
+        "Unito.app_version": "^(.+)$\\;version:\\1"
+      },
+      "pricing": [
+        "high",
+        "recurring",
+        "poa"
+      ],
+      "saas": true,
+      "scriptSrc": "/unito\\.min\\.js"
+    },
+    "icon": "UnitoHub.png",
+    "website": "https://unitohub.com"
+  },
+  {
+    "name": "Unity",
+    "category": "Widgets",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Unity is a gaming widget that enables the playing of games developed using 3D gaming engine.",
+      "js": {
+        "UnityLoader": "",
+        "createUnityInstance": ""
+      },
+      "pricing": [
+        "low",
+        "recurring"
+      ],
+      "saas": true
+    },
+    "icon": "Unity.png",
+    "website": "https://unity.com"
+  },
+  {
+    "name": "Universe Soft",
+    "category": "CRM",
+    "categoryPriority": 5,
+    "definition": {
+      "description": "Universe-Soft is a business automation platform for salons, clinics, and fitness centers in Russia.",
+      "pricing": [
+        "low",
+        "recurring"
+      ],
+      "saas": true,
+      "scriptSrc": "\\.universe-soft\\.ru/"
+    },
+    "icon": "UniverseSoft.png",
+    "website": "https://universe-soft.ru"
+  },
+  {
+    "name": "UNIX",
+    "category": "Operating systems",
+    "categoryPriority": 6,
+    "definition": {
+      "description": "Unix is a family of multitasking, multiuser computer operating systems.",
+      "headers": {
+        "Server": "Unix"
+      }
+    },
+    "icon": "UNIX.png",
+    "website": "https://unix.org"
+  },
+  {
+    "name": "Unless",
+    "category": "CRM",
+    "categoryPriority": 5,
+    "definition": {
+      "description": "Unless is an AI-driven solution to enhance customer success.",
+      "dom": "script[data-unless]",
+      "js": {
+        "unlessComponentCleanUp": ""
+      },
+      "pricing": [
+        "high",
+        "recurring",
+        "poa"
+      ],
+      "saas": true,
+      "scriptSrc": "\\.unless\\.com/"
+    },
+    "icon": "Unless.png",
+    "website": "https://unless.com/"
+  },
+  {
+    "name": "UnoCSS",
+    "category": "UI frameworks",
+    "categoryPriority": 7,
+    "definition": {
+      "css": "--un-(?:rotate|translate|space-x|text-opacity|border-opacity)",
+      "description": "UnoCSS is instant on-demand Atomic CSS engine.",
+      "dom": {
+        "style[data-unocss]": {
+          "attributes": {
+            "data-unocss": "([\\d\\.]+)\\;version:\\1"
+          }
+        }
+      },
+      "oss": true
+    },
+    "icon": "UnoCSS.png",
+    "website": "https://uno.antfu.me/"
+  },
+  {
+    "name": "Unpkg",
+    "category": "CDN",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Unpkg is a content delivery network for everything on npm.",
+      "dom": "link[href*='unpkg.com']",
+      "oss": true,
+      "scriptSrc": "unpkg\\.com/"
+    },
+    "icon": "Unpkg.png",
+    "website": "https://unpkg.com"
+  },
+  {
+    "name": "Unpoly",
+    "category": "JavaScript frameworks",
+    "categoryPriority": 8,
+    "definition": {
+      "cookies": {
+        "_unpoly_demo_layers_session": ""
+      },
+      "description": "Unpoly is a unobtrusive JavaScript framework for applications that render on the server.",
+      "js": {
+        "up.CompilerPass": "\\;confidence:25",
+        "up.framework": "\\;confidence:26",
+        "up.version": "([\\d\\.]+)\\;version:\\1\\;confidence:0"
+      },
+      "oss": true,
+      "scriptSrc": "/unpoly@([\\d\\.]+)/unpoly\\.min\\.js\\;version:\\1"
+    },
+    "icon": "Unpoly.png",
+    "website": "https://unpoly.com"
+  },
+  {
+    "name": "Unruly",
+    "category": "Advertising",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Unruly is a video advertising platform.",
+      "dom": "link[href*='.unrulymedia.com']",
+      "js": {
+        "unruly.native": ""
+      },
+      "pricing": [
+        "payg"
+      ],
+      "saas": true
+    },
+    "icon": "Unruly.png",
+    "website": "https://unruly.co"
+  },
+  {
+    "name": "Unstack",
+    "category": "CMS",
+    "categoryPriority": 1,
+    "definition": {
+      "cookies": {
+        "unstack_sid": ""
+      },
+      "description": "Unstack is a no-code CMS enabling the deployment of high-performance ecommerce storefronts and websites without engineering overhead.",
+      "saas": true,
+      "scriptSrc": "cdn\\.unstack\\.com/"
+    },
+    "icon": "Unstack.png",
+    "website": "https://www.unstack.com"
+  },
+  {
+    "name": "Untree",
+    "category": "Page builders",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "Untree is a provider of free Bootstrap templates for building responsive websites.",
+      "meta": {
+        "author": "Untree\\.co"
+      },
+      "requires": "Bootstrap",
+      "saas": true
+    },
+    "icon": "Untree.png",
+    "website": "https://untree.co"
+  },
+  {
+    "name": "UpCloud Object Storage",
+    "category": "IaaS",
+    "categoryPriority": 8,
+    "definition": {
+      "description": "UpCloud Object Storage is an S3-compatible managed object storage service for static hosting and unstructured data.",
+      "dns": {
+        "CNAME": "^[a-z0-9]+\\.upcloudobjects\\.com\\.?$"
+      },
+      "pricing": [
+        "low",
+        "recurring"
+      ],
+      "saas": true
+    },
+    "icon": "UpCloud.png",
+    "website": "https://upcloud.com/products/object-storage/"
+  },
+  {
+    "name": "UpContent",
+    "category": "Content curation",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "UpContent is a content discovery tool that identifies, curates, and surfaces relevant articles and media from across the web for use in digital publishing and marketing workflows.",
+      "pricing": [
+        "mid",
+        "recurring",
+        "poa"
+      ],
+      "saas": true,
+      "scripts": "\\.upcontent\\.com"
+    },
+    "icon": "UpContent.png",
+    "website": "https://www.upcontent.com"
+  },
+  {
+    "name": "Upfluence",
+    "category": "Affiliate programs",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Upfluence is the affiliate and influencer marketing platform for ecommerce and direct-to-consumer brands.",
+      "dom": "link[href*='//uploader-upfluence-assets.s3']",
+      "pricing": [
+        "poa"
+      ],
+      "saas": true,
+      "scriptSrc": "\\.upfluence\\.co/"
+    },
+    "icon": "Upfluence.png",
+    "website": "https://www.upfluence.com"
+  },
+  {
+    "name": "Upgates",
+    "category": "Ecommerce",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "Upgates is a subscription-based ecommerce software used to build eshops.",
+      "js": {
+        "upgates": ""
+      },
+      "meta": {
+        "web_author": "^UPgates$"
+      },
+      "pricing": [
+        "freemium",
+        "low",
+        "recurring"
+      ],
+      "saas": true
+    },
+    "icon": "Upgates.png",
+    "website": "https://www.upgates.com"
+  },
+  {
+    "name": "Uplifter",
+    "category": "CRM",
+    "categoryPriority": 5,
+    "definition": {
+      "description": "Uplifter is a membership management software that organizes member data, tracks participation, processes payments, and supports communication within organizations.",
+      "js": {
+        "UPLIFTER_STRTOTIME_SETTINGS": ""
+      },
+      "saas": true,
+      "scripts": "\\.uplifterinc\\.com"
+    },
+    "icon": "Uplifter.png",
+    "website": "https://www.uplifterinc.com"
+  },
+  {
+    "name": "Uploadcare",
+    "category": "CDN",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Uploadcare is a complete file handling platform for online business.",
+      "dom": "img[src*='.ucarecdn.com/'], link[href*='ucarecdn.com'], img[data-src*='.ucarecdn.com/']",
+      "js": {
+        "uploadcare.version": "^([\\d\\.]+)$\\;version:\\1"
+      },
+      "pricing": [
+        "freemium",
+        "payg"
+      ]
+    },
+    "icon": "Uploadcare.png",
+    "website": "https://uploadcare.com"
+  },
+  {
+    "name": "uPlot",
+    "category": "JavaScript graphics",
+    "categoryPriority": 6,
+    "definition": {
+      "description": "uPlot is a small, fast chart for time series, lines, areas, ohlc and bars.",
+      "js": {
+        "uPlot": ""
+      },
+      "oss": true
+    },
+    "icon": "uPlot.png",
+    "website": "https://leeoniya.github.io/uPlot"
+  },
+  {
+    "name": "Uplynk",
+    "category": "Media servers",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "Uplynk is a video streaming platform that provides tools for live and on-demand video delivery, including encoding, transcoding, and content management.",
+      "dom": "video[src*='.uplynk.com/'], img[data-thumbnailurl*='.uplynk.com/']",
+      "headers": {
+        "content-security-policy": "\\.uplynk\\.com"
+      },
+      "js": {
+        "UPLYNK": "",
+        "_uplynk_async_wget2_data": ""
+      },
+      "pricing": [
+        "payg",
+        "recurring",
+        "high"
+      ]
+    },
+    "icon": "Uplynk.png",
+    "website": "https://www.uplynk.com"
+  },
+  {
+    "name": "uPortal",
+    "category": "LMS",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "uPortal is an open source enterprise portal framework built by and for higher education institutions.",
+      "implies": "Java",
+      "js": {
+        "uportal": ""
+      },
+      "meta": {
+        "description": " uPortal "
+      },
+      "oss": true
+    },
+    "icon": "uPortal.png",
+    "website": "https://www.apereo.org/projects/uportal"
+  },
+  {
+    "name": "Upptime",
+    "category": "Issue trackers",
+    "categoryPriority": 2,
+    "definition": {
+      "description": "Upptime is the open-source uptime monitor and status page, powered entirely by GitHub Actions, Issues, and Pages.",
+      "dom": {
+        "p > a[href*='upptime.js.org']": {
+          "text": "^Upptime$"
+        }
+      },
+      "oss": true
+    },
+    "icon": "Upptime.png",
+    "website": "https://upptime.js.org"
+  },
+  {
+    "name": "Uppy",
+    "category": "JavaScript libraries",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Uppy is an open-source, modular JavaScript file uploader designed for integration and file management across web applications.",
+      "js": {
+        "Uppy.Audio": "",
+        "UppyUploader": ""
+      },
+      "oss": true
+    },
+    "icon": "Uppy.png",
+    "website": "https://uppy.io"
+  },
+  {
+    "name": "UPS",
+    "category": "Shipping carriers",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "UPS is an American multinational shipping & receiving and supply chain management company.",
+      "requiresCategory": 6,
+      "text": [
+        "\\b(?<!-)UPS\\b"
+      ]
+    },
+    "icon": "UPS.png",
+    "website": "https://www.ups.com"
+  },
+  {
+    "name": "Upsales",
+    "category": "CRM",
+    "categoryPriority": 5,
+    "definition": {
+      "description": "Upsales is an enterprise CRM and marketing automation tool.",
+      "pricing": [
+        "poa"
+      ],
+      "saas": true,
+      "scriptSrc": "img\\.upsales\\.com/"
+    },
+    "icon": "Upsales.png",
+    "website": "https://www.upsales.com"
+  },
+  {
+    "name": "UpScale Systems",
+    "category": "Marketing automation",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "UpScale Systems is a platform to enhance local businesses.",
+      "meta": {
+        "title": "^UpScale$"
+      },
+      "saas": true,
+      "scripts": "app\\.upscale-systems\\.com"
+    },
+    "icon": "UpScale.png",
+    "website": "https://upscale-systems.com"
+  },
+  {
+    "name": "Upscope",
+    "category": "Remote access",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "Upscope is a cobrowsing software enabling real-time website navigation with others, facilitating teamwork and improved customer support.",
+      "js": {
+        "Upscope": "",
+        "Upscope._version": "^(.+)$\\;version:\\1"
+      },
+      "pricing": [
+        "low",
+        "recurring"
+      ],
+      "saas": true,
+      "scriptSrc": "js\\.upscope\\.io/"
+    },
+    "icon": "Upscope.png",
+    "website": "https://upscope.com"
+  },
+  {
+    "name": "Upscribe",
+    "category": "Email",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Upscribe is a platform offering tools to create newsletter signup forms.",
+      "js": {
+        "Upscribe.c": ""
+      },
+      "pricing": [
+        "low",
+        "recurring"
+      ],
+      "saas": true
+    },
+    "icon": "Upscribe.png",
+    "website": "https://upscribe.net"
+  },
+  {
+    "name": "UpSellit",
+    "category": "Cart abandonment",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "UpSellit is a performance based lead and cart abandonment recovery solutions.",
+      "js": {
+        "usi_analytics": "\\;confidence:25",
+        "usi_app": "\\;confidence:25",
+        "usi_commons": "\\;confidence:25",
+        "usi_cookies": "\\;confidence:25"
+      },
+      "pricing": [
+        "poa",
+        "mid"
+      ],
+      "saas": true,
+      "scriptSrc": "www\\.upsellit\\.com/"
+    },
+    "icon": "UpSellit.png",
+    "website": "https://us.upsellit.com"
+  },
+  {
+    "name": "UpsellPlus",
+    "category": "Ecommerce",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "Upsell is an app that provides checkout upsells, post-purchase pages, and customization options to improve sales and customer experience.",
+      "js": {
+        "upsellplusapp": ""
+      },
+      "pricing": [
+        "mid",
+        "recurring"
+      ],
+      "saas": true,
+      "scripts": "app\\.upsellplus\\.com"
+    },
+    "icon": "UpsellPlus.png",
+    "website": "https://www.upsellplus.com"
+  },
+  {
+    "name": "Upserve",
+    "category": "Reservations & delivery",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Upserve is a restaurant management solution featuring an Android or iOS-based point-of-sale system, online ordering, contactless payments, automated inventory management, sales analytics, and more.",
+      "dom": "a[href*='app.upserve.com/']",
+      "pricing": [
+        "payg"
+      ],
+      "saas": true,
+      "scriptSrc": "app\\.upserve\\.com/"
+    },
+    "icon": "Upserve.png",
+    "website": "https://onlineordering.upserve.com"
+  },
+  {
+    "name": "UpSolution Zephyr",
+    "category": "WordPress themes",
+    "categoryPriority": 7,
+    "definition": {
+      "description": "Zephyr is a WordPress theme developed by UpSolution, a software development company based in Ukraine that specializes in creating themes and plugins for WordPress.",
+      "pricing": [
+        "onetime"
+      ],
+      "requires": "WordPress",
+      "scriptSrc": "/wp-content/themes/Zephyr/.+us\\.theme\\.js(?:\\?ver=(\\d+(?:\\.\\d+)+))?\\;version:\\1"
+    },
+    "icon": "UpSolution.png",
+    "website": "https://zephyr.us-themes.com"
+  },
+  {
+    "name": "Upstack Data",
+    "category": "Marketing automation",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Upstack Data is a toolkit for data-driven marketing that includes multi-touch attribution, advanced C-API integration, and identity resolution capabilities.",
+      "js": {
+        "_upstack": ""
+      },
+      "saas": true
+    },
+    "icon": "UpstackData.png",
+    "website": "https://www.upstackdata.com"
+  },
+  {
+    "name": "Upsy",
+    "category": "Personalization",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Upsy is a platform that provides personalized product recommendations for ecommerce stores.",
+      "js": {
+        "_upsyAbTest": "",
+        "parseUpsyQuery": "",
+        "upsy_sdk.getCookie": ""
+      },
+      "pricing": [
+        "mid",
+        "recurring",
+        "poa"
+      ],
+      "requiresCategory": 6,
+      "saas": true
+    },
+    "icon": "Upsy.png",
+    "website": "https://upsyshopping.com"
+  },
+  {
+    "name": "Uptain",
+    "category": "Cart abandonment",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Uptain is a software solution designed to reduce shopping cart abandonment in ecommerce by utilizing AI-based tools like exit-intent popups and trigger emails.",
+      "js": {
+        "uptainUpdateUrl": ""
+      },
+      "pricing": [
+        "payg",
+        "poa"
+      ],
+      "requiresCategory": 6,
+      "saas": true,
+      "scriptSrc": "\\.uptain\\.de/"
+    },
+    "icon": "Uptain.png",
+    "website": "https://uptain.de"
+  },
+  {
+    "name": "UptimeRobot",
+    "category": "Issue trackers",
+    "categoryPriority": 2,
+    "definition": {
+      "description": "UptimeRobot is a web-based software that is designed to monitor the sites frequently to check whether any site is down owing to server problem or any bug in coding.",
+      "dom": {
+        "a[href*='uptimerobot.com']": {
+          "attributes": {
+            "href": "(?:\\.|//)uptimerobot\\.com/"
+          }
+        }
+      },
+      "headers": {
+        "content-security-policy": "\\.uptimerobot\\.com"
+      },
+      "pricing": [
+        "freemium",
+        "low",
+        "recurring"
+      ],
+      "saas": true,
+      "scriptSrc": "\\.uptimerobot\\.com/"
+    },
+    "icon": "UptimeRobot.png",
+    "website": "https://uptimerobot.com"
+  },
+  {
+    "name": "Uptrends",
+    "category": "Issue trackers",
+    "categoryPriority": 2,
+    "definition": {
+      "description": "Uptrends is a website and web performance monitoring solution.",
+      "js": {
+        "UTBOOMR.version": "([\\d\\.]+)\\;version:\\1"
+      },
+      "pricing": [
+        "payg"
+      ],
+      "saas": true,
+      "scriptSrc": "\\.uptrendsdata\\.com/"
+    },
+    "icon": "Uptrends.png",
+    "website": "https://www.uptrends.com"
+  },
+  {
+    "name": "Upvoty",
+    "category": "Feature management",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Upvoty is a platform for collecting and managing user feedback and feature requests.",
+      "dom": {
+        "div.upvotyContainer": {
+          "text": ""
+        }
+      },
+      "implies": "PHP",
+      "js": {
+        "upvoty": ""
+      },
+      "pricing": [
+        "low",
+        "recurring"
+      ],
+      "saas": true
+    },
+    "icon": "upvoty.png",
+    "website": "https://upvoty.com"
+  },
+  {
+    "name": "uRemediate",
+    "category": "Accessibility",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "uRemediate provides web accessibility testing tools and accessibility overlays.",
+      "scriptSrc": "fecdn\\.user1st\\.info/Loader/head"
+    },
+    "icon": "User1st.png",
+    "website": "https://www.user1st.com/uremediate/"
+  },
+  {
+    "name": "Ureserv",
+    "category": "Reservations & delivery",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Ureserv is an online restaurant reservation and table management system that enables booking, availability tracking, and seating coordination for dining establishments.",
+      "dom": "iframe[src*='www.ureserv.com/']",
+      "pricing": [
+        "poa"
+      ],
+      "saas": true
+    },
+    "icon": "Ureserv.png",
+    "website": "https://ureserv.com"
+  },
+  {
+    "name": "Urllo",
+    "category": "Reverse proxies",
+    "categoryPriority": 7,
+    "definition": {
+      "description": "Urllo is a URL redirection service designed for businesses to manage and streamline link forwarding.",
+      "dom": "iframe[src*='www.urllo-cdn.com']",
+      "pricing": [
+        "mid",
+        "recurring",
+        "poa"
+      ],
+      "saas": true
+    },
+    "icon": "Urllo.png",
+    "website": "https://www.urllo.com"
+  },
+  {
+    "name": "UsableNet",
+    "category": "Accessibility",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "UsableNet is a technology for web accessibility and digital transformation, providing end-to-end services.",
+      "dom": "iframe[src*='.usablenet.com/pt/']",
+      "js": {
+        "enableUsableNetAssistive": ""
+      },
+      "pricing": [
+        "poa",
+        "recurring"
+      ],
+      "saas": true,
+      "scriptSrc": "\\.usablenet\\.com/pt/"
+    },
+    "icon": "UsableNet.png",
+    "website": "https://usablenet.com"
+  },
+  {
+    "name": "Uscreen",
+    "category": "Video players",
+    "categoryPriority": 7,
+    "definition": {
+      "description": "Uscreen is a CMS to monetize VOD and live content.",
+      "dom": {
+        ".powered-by-uscreen": {
+          "text": ""
+        }
+      },
+      "js": {
+        "analyticsHost": "stats\\.uscreen\\.io"
+      },
+      "pricing": [
+        "mid",
+        "recurring"
+      ],
+      "saas": true
+    },
+    "icon": "Uscreen.png",
+    "website": "https://uscreen.tv/"
+  },
+  {
+    "name": "Useberry",
+    "category": "Analytics",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Useberry is a platform that provides tools for conducting and analyzing user testing in a single integrated environment.",
+      "js": {
+        "useberryLive": ""
+      },
+      "pricing": [
+        "freemium",
+        "low",
+        "recurring"
+      ],
+      "saas": true,
+      "scriptSrc": "api\\.useberry\\.com"
+    },
+    "icon": "Useberry.png",
+    "website": "https://www.useberry.com"
+  },
+  {
+    "name": "User Accessibility",
+    "category": "Accessibility",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "User Accessibility is a solution incorporating automated site scanning and machine learning for future updates, while using JS to conform to WECAG standards for improved website and application accessibility.",
+      "pricing": [
+        "recurring"
+      ],
+      "saas": true,
+      "scriptSrc": "//system\\.user-a\\.co\\.il/"
+    },
+    "icon": "User Accessibility.png",
+    "website": "https://user-a.co.il"
+  },
+  {
+    "name": "user.com",
+    "category": "Analytics",
+    "categoryPriority": 9,
+    "definition": {
+      "dom": "div[id*='ue_widget']",
+      "js": {
+        "UserEngage": ""
+      }
+    },
+    "icon": "user.com.png",
+    "website": "https://user.com"
+  },
+  {
+    "name": "Userback",
+    "category": "Issue trackers",
+    "categoryPriority": 2,
+    "definition": {
+      "description": "Userback is a platform offering visual feedback and bug tracking solutions for websites and web applications, allowing users to provide feedback through screenshots and annotations.",
+      "js": {
+        "Userback.access_token": ""
+      },
+      "pricing": [
+        "mid",
+        "recurring"
+      ],
+      "saas": true
+    },
+    "icon": "Userback.png",
+    "website": "https://userback.io"
+  },
+  {
+    "name": "Userbase",
+    "category": "Authentication",
+    "categoryPriority": 6,
+    "definition": {
+      "description": "Userbase is a tool facilitating login integration and user data persistence for static websites.",
+      "js": {
+        "userbase": ""
+      },
+      "oss": true,
+      "pricing": [
+        "freemium",
+        "low",
+        "recurring"
+      ],
+      "saas": true
+    },
+    "icon": "Userbase.png",
+    "website": "https://userbase.com"
+  },
+  {
+    "name": "Usercentrics",
+    "category": "Cookie compliance",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Usercentrics is a SaaS enterprise solution for Consent Management (CMP) that helps enterprise customers to obtain, manage and document the user consent.",
+      "dom": "link[href*='app.usercentrics.eu'], script[data-usercentrics]",
+      "js": {
+        "usercentrics.appVersion": "([\\d.]+)\\;version:\\1"
+      },
+      "pricing": [
+        "freemium",
+        "low",
+        "recurring"
+      ],
+      "saas": true,
+      "scriptSrc": "\\.usercentrics\\.eu/.+\\.js"
+    },
+    "icon": "Usercentrics.png",
+    "website": "https://usercentrics.com"
+  },
+  {
+    "name": "UseResponse",
+    "category": "Live chat",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "UseResponse is a multi-channel customer support software suite that provides tools for managing customer inquiries, reducing response times, and supporting improved service workflows across communication channels.",
+      "pricing": [
+        "low",
+        "recurring",
+        "poa"
+      ],
+      "saas": true,
+      "scriptSrc": "static\\.useresponse\\.com/"
+    },
+    "icon": "UseResponse.png",
+    "website": "https://www.useresponse.com"
+  },
+  {
+    "name": "Userflow",
+    "category": "User onboarding",
+    "categoryPriority": 8,
+    "definition": {
+      "description": "Userflow is a user onboarding software for building product tours and onboarding checklists, tailored to your app and your users.",
+      "js": {
+        "USERFLOWJS_QUEUE": "",
+        "userflow.endAllFlows": "\\;confidence:50",
+        "userflow.endChecklist": "\\;confidence:50"
+      },
+      "pricing": [
+        "mid",
+        "recurring"
+      ],
+      "saas": true,
+      "scriptSrc": "\\.userflow\\.com/"
+    },
+    "icon": "Userflow.png",
+    "website": "https://userflow.com"
+  },
+  {
+    "name": "Userlane",
+    "category": "User onboarding",
+    "categoryPriority": 8,
+    "definition": {
+      "description": "Userlane is a platform that provides an interactive step-by-step guide system designed to help users navigate software applications.",
+      "js": {
+        "Userlane": "",
+        "UserlaneCommandObject": ""
+      },
+      "saas": true
+    },
+    "icon": "Userlane.png",
+    "website": "https://www.userlane.com"
+  },
+  {
+    "name": "UserLike",
+    "category": "Live chat",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Userlike is a cloud-based live chat solution that can be integrated with existing websites.",
+      "js": {
+        "__USERLIKE_MOUNT_GUARD__": "",
+        "userlike": "",
+        "userlikeInit": ""
+      },
+      "pricing": [
+        "freemium",
+        "payg"
+      ],
+      "saas": true,
+      "scriptSrc": [
+        "userlike\\.min\\.js",
+        "userlikelib\\.min\\.js",
+        "//userlike-cdn-widgets\\.",
+        "api\\.userlike\\.com"
+      ]
+    },
+    "icon": "UserLike.png",
+    "website": "https://userlike.com"
+  },
+  {
+    "name": "Userlink",
+    "category": "Live chat",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Userlink is a platform that integrates AI chatbots into webshops to improve customer experience and boost sales.",
+      "js": {
+        "setUserlinkChatVisible": "",
+        "userlinkIsInAvailableTimePeriod": ""
+      },
+      "pricing": [
+        "low",
+        "recurring"
+      ],
+      "saas": true,
+      "scriptSrc": "files\\.userlink\\.ai"
+    },
+    "icon": "Userlink.png",
+    "website": "https://userlink.ai"
+  },
+  {
+    "name": "Userpilot",
+    "category": "User onboarding",
+    "categoryPriority": 8,
+    "definition": {
+      "description": "Userpilot is a cloud-based product experience platform designed for customer success and product teams to onboard users and increase product adoption through behavior-triggered experiences.",
+      "js": {
+        "userpilot.triggerById": "",
+        "userpilotInitiatorSDK": "",
+        "userpilotPako": ""
+      },
+      "pricing": [
+        "mid",
+        "recurring"
+      ],
+      "saas": true
+    },
+    "icon": "Userpilot.png",
+    "website": "https://userpilot.com"
+  },
+  {
+    "name": "UserReport",
+    "category": "Issue trackers",
+    "categoryPriority": 2,
+    "definition": {
+      "description": "UserReport is an online survey and feedback management platform.",
+      "dom": "a[href*='feedback.userreport.com/'][target='_blank']",
+      "pricing": [
+        "freemium",
+        "poa"
+      ],
+      "saas": true,
+      "scriptSrc": "\\.userreport\\.com/"
+    },
+    "icon": "UserReport.png",
+    "website": "https://www.userreport.com"
+  },
+  {
+    "name": "UserRules",
+    "category": "Issue trackers",
+    "categoryPriority": 2,
+    "definition": {
+      "js": {
+        "_usrp": ""
+      }
+    },
+    "icon": "UserRules.png",
+    "website": "https://www.userrules.com"
+  },
+  {
+    "name": "Usersnap",
+    "category": "Issue trackers",
+    "categoryPriority": 2,
+    "definition": {
+      "description": "Usersnap is a user feedback platform for product teams to collect issues, ideas, and surveys, aiding in user testing and product decisions.",
+      "dom": "link[href*='.usersnap.com/']",
+      "js": {
+        "onUsersnapCXLoad": ""
+      },
+      "pricing": [
+        "mid",
+        "recurring",
+        "poa"
+      ],
+      "saas": true,
+      "scriptSrc": "\\.usersnap\\.com/"
+    },
+    "icon": "Usersnap.png",
+    "website": "https://usersnap.com"
+  },
+  {
+    "name": "UserVoice",
+    "category": "Issue trackers",
+    "categoryPriority": 2,
+    "definition": {
+      "description": "UserVoice is a management to collect and analyze feedback from customers.",
+      "js": {
+        "UserVoice": ""
+      },
+      "pricing": [
+        "mid",
+        "recurring"
+      ],
+      "saas": true,
+      "scriptSrc": "\\.uservoice\\.com/"
+    },
+    "icon": "UserVoice.png",
+    "website": "https://uservoice.com"
+  },
+  {
+    "name": "UserWay",
+    "category": "Accessibility",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "UserWay is a web accessibility overlay for websites that claims to improve compliance with accessibility standards.",
+      "scriptSrc": "cdn\\.userway\\.org/widget.*\\.js"
+    },
+    "icon": "UserWay.png",
+    "website": "https://userway.org/"
+  },
+  {
+    "name": "UserZoom",
+    "category": "A/B Testing",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "UserZoom is a cloud-based user experience solution.",
+      "pricing": [
+        "poa",
+        "high",
+        "recurring"
+      ],
+      "saas": true,
+      "scriptSrc": "\\.userzoom\\.com/"
+    },
+    "icon": "UserZoom.png",
+    "website": "https://www.userzoom.com"
+  },
+  {
+    "name": "Ushahidi",
+    "category": "CMS",
+    "categoryPriority": 1,
+    "definition": {
+      "cookies": {
+        "ushahidi": ""
+      },
+      "description": "Ushahidi is a tool that collects crowdsourced data and targeted survey responses from multiple data sources.",
+      "implies": [
+        "PHP",
+        "MySQL",
+        "OpenLayers"
+      ],
+      "js": {
+        "Ushahidi": ""
+      },
+      "scriptSrc": "/js/ushahidi\\.js$"
+    },
+    "icon": "Ushahidi.png",
+    "website": "https://www.ushahidi.com"
+  },
+  {
+    "name": "Usizy",
+    "category": "Personalization",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Usizy is the top size recommendation and prediction solution for ecommerce using machine learning, big data, and isomoprhic algorythms.",
+      "js": {
+        "uSizyUniversal": ""
+      },
+      "pricing": [
+        "poa"
+      ],
+      "saas": true,
+      "scriptSrc": "static\\.usizy\\.es/"
+    },
+    "icon": "Usizy.png",
+    "website": "https://usizy.com"
+  },
+  {
+    "name": "uSocial",
+    "category": "Widgets",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "uSocial is a tool that generates customizable Share and Like buttons for websites, enabling quick integration of social interaction features.",
+      "js": {
+        "uSocial.init": "",
+        "uSocialLogin": "",
+        "uSocialShare": ""
+      },
+      "pricing": [
+        "low",
+        "recurring"
+      ],
+      "saas": true
+    },
+    "icon": "uSocial.png",
+    "website": "https://usocial.pro"
+  },
+  {
+    "name": "USPS",
+    "category": "Shipping carriers",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "The United States Postal Service (USPS) is an independent agency of the executive branch of the United States federal government responsible for providing postal service in the United States.",
+      "requiresCategory": 6,
+      "text": [
+        "\\bUSPS\\b",
+        "\\bUnited States Postal Service\\b"
+      ]
+    },
+    "icon": "USPS.png",
+    "website": "https://www.usps.com"
+  },
+  {
+    "name": "USWDS",
+    "category": "UI frameworks",
+    "categoryPriority": 7,
+    "definition": {
+      "description": "USWDS is a design system for the federal government.",
+      "js": {
+        "uswdsPresent": ""
+      },
+      "oss": true,
+      "scriptSrc": "\\buswds\\b"
+    },
+    "icon": "USWDS.png",
+    "website": "https://designsystem.digital.gov"
+  },
+  {
+    "name": "utterances",
+    "category": "Comment systems",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Utterances is a lightweight comments widget built on GitHub issues.",
+      "dom": "iframe[src*='utteranc.es']",
+      "oss": true,
+      "xhr": "\\.utteranc\\.es"
+    },
+    "icon": "utterances.png",
+    "website": "https://utteranc.es/"
+  },
+  {
+    "name": "Uvicorn",
+    "category": "Web servers",
+    "categoryPriority": 8,
+    "definition": {
+      "description": "Uvicorn is an ASGI server implementation for Python web applications, commonly used with frameworks like FastAPI to enable asynchronous and high-performance handling of web requests.",
+      "headers": {
+        "Server": "uvicorn"
+      },
+      "implies": "Python",
+      "oss": true
+    },
+    "icon": "uvicorn.png",
+    "website": "https://www.uvicorn.org"
+  },
+  {
+    "name": "UXSniff",
+    "category": "Analytics",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "UXSniff is an UX analysis tool that automatically detects usability issues by analyzing user behavior, including layout shifts and rage clicks, to identify potential conversion problems early.",
+      "js": {
+        "__UXS_BEACON_COOLDOWN_MS": "",
+        "__uxs_beaconInCooldown": ""
+      },
+      "pricing": [
+        "low",
+        "recurring"
+      ],
+      "saas": true,
+      "scriptSrc": "api\\.uxsniff\\.com"
+    },
+    "icon": "UXSniff.png",
+    "website": "https://uxsniff.com"
+  },
+  {
+    "name": "Uzerly",
+    "category": "Retargeting",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Uzerly is a technology-focused company specializing in retargeting.",
+      "headers": {
+        "content-security-policy": "\\.u(?:s|z)erly\\.net"
+      },
+      "pricing": [
+        "poa",
+        "recurring"
+      ],
+      "saas": true,
+      "scriptSrc": "\\.userly\\.net/"
+    },
+    "icon": "Uzerly.png",
+    "website": "https://uzerly.fr"
+  }
+]

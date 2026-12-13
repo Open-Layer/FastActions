@@ -1,0 +1,5765 @@
+[
+  {
+    "name": "Raaft",
+    "category": "Customer data platform",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Raaft is a tool designed to help SaaS companies lower customer churn and gather feedback from users who choose to cancel their subscriptions.",
+      "js": {
+        "RAAFT_APP_ID": "",
+        "raaft": ""
+      },
+      "pricing": [
+        "freemium",
+        "low",
+        "recurring",
+        "poa"
+      ],
+      "saas": true
+    },
+    "icon": "Raaft.png",
+    "website": "https://raaft.io"
+  },
+  {
+    "name": "RabbitLoader",
+    "category": "Caching",
+    "categoryPriority": 7,
+    "definition": {
+      "description": "RabbitLoader is a plugin designed to enhance PageSpeed Insights Score by addressing Core Web Vitals issues including FID, LCP, & CLS.",
+      "dom": "link[href*='cfw.rabbitloader.xyz']",
+      "pricing": [
+        "low",
+        "freemium"
+      ],
+      "saas": true
+    },
+    "icon": "RabbitLoader.png",
+    "website": "https://rabbitloader.com"
+  },
+  {
+    "name": "Race Roster",
+    "category": "Ticket booking",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Race Roster is an event organization platform that provides tools for planning, managing, and tracking endurance events such as races and fundraisers.",
+      "pricing": [
+        "poa"
+      ],
+      "saas": true,
+      "scripts": "\\.raceroster\\.com/"
+    },
+    "icon": "RaceRoster.png",
+    "website": "https://raceroster.com"
+  },
+  {
+    "name": "RackCache",
+    "category": "Caching",
+    "categoryPriority": 7,
+    "definition": {
+      "description": "RackCache is a quick drop-in component to enable HTTP caching for Rack-based applications.",
+      "headers": {
+        "X-Rack-Cache": ""
+      },
+      "implies": "Ruby"
+    },
+    "icon": "RackCache.png",
+    "website": "https://github.com/rtomayko/rack-cache"
+  },
+  {
+    "name": "Rackspace",
+    "category": "Hosting",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Rackspace is a cloud computing and managed hosting provider.",
+      "dns": {
+        "NS": "\\.rackspace\\.com"
+      },
+      "pricing": [
+        "recurring",
+        "poa"
+      ]
+    },
+    "icon": "Rackspace.png",
+    "website": "https://www.rackspace.com"
+  },
+  {
+    "name": "Ractive.js",
+    "category": "JavaScript libraries",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Ractive.js is a template-driven UI library.",
+      "saas": true,
+      "scriptSrc": "ractive/ractive\\.min\\.js"
+    },
+    "icon": "Ractive.png",
+    "website": "https://www.ractivejs.org"
+  },
+  {
+    "name": "Radancy",
+    "category": "Recruitment & staffing",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Radancy is an online platform facilitating virtual hiring events and career fairs.",
+      "js": {
+        "brazenTechnologies": ""
+      },
+      "pricing": [
+        "poa"
+      ],
+      "saas": true,
+      "scriptSrc": "app\\.brazenconnect\\.com/js"
+    },
+    "icon": "Radancy.png",
+    "website": "https://www.radancy.com"
+  },
+  {
+    "name": "Radar",
+    "category": "Geolocation",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Radar is a platform that integrates geofencing, maps, and geolocation.",
+      "js": {
+        "IsRadarInitialized": "",
+        "Radar.autocomplete": ""
+      },
+      "pricing": [
+        "poa"
+      ],
+      "saas": true,
+      "scriptSrc": "js\\.radar\\.com/v([\\d.]+)/radar\\.min\\.js\\;version:\\1"
+    },
+    "icon": "Radar.png",
+    "website": "https://radar.com"
+  },
+  {
+    "name": "Radario",
+    "category": "Ticket booking",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Radario is a Russia-based ticketing system designed for event management and ticket sales.",
+      "js": {
+        "radario.accentColor": "",
+        "radarioButtonScript": ""
+      },
+      "pricing": [
+        "low",
+        "recurring"
+      ],
+      "saas": true
+    },
+    "icon": "Radario.png",
+    "website": "https://business.radario.ru"
+  },
+  {
+    "name": "Radial Ecommerce",
+    "category": "Ecommerce",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "Radial Ecommerce is a platform that streamlines order processing, from checkout to final delivery, to support customer fulfillment.",
+      "saas": true,
+      "scriptSrc": "\\.radial\\.com",
+      "scripts": "\\.radial\\.com"
+    },
+    "icon": "Radial.png",
+    "website": "https://www.radial.com"
+  },
+  {
+    "name": "Radix UI",
+    "category": "UI frameworks",
+    "categoryPriority": 7,
+    "definition": {
+      "css": [
+        "--radix-accordion-content-height",
+        "--radix-toast-swipe-end-x",
+        "--radix-toast-swipe-move-x",
+        "--radix-navigation-menu-viewport-width",
+        "--radix-navigation-menu-viewport-height",
+        "--radix-select-trigger-width",
+        "--radix-select-trigger-height",
+        "--radix-context-menu-content-transform-origin",
+        "--radix-context-menu-content-available-height",
+        "--radix-dropdown-menu-content-available-height",
+        "--radix-dropdown-menu-content-transform-origin",
+        "--radix-hover-card-content-transform-origin",
+        "--radix-popover-trigger-width",
+        "--radix-popover-content-transform-origin",
+        "--radix-select-trigger-width",
+        "--radix-select-content-available-height",
+        "--radix-select-content-transform-origin",
+        "--radix-tooltip-content-transform-origin"
+      ],
+      "description": "Radix UI is a React-based user interface component library that offers accessible, responsive, and customizable components for building web applications.",
+      "dom": "a[data-radix-collection-item], button[data-radix-collection-item]",
+      "oss": true,
+      "requires": "React"
+    },
+    "icon": "Radix UI.png",
+    "website": "https://www.radix-ui.com"
+  },
+  {
+    "name": "RafflePress",
+    "category": "WordPress plugins",
+    "categoryPriority": 8,
+    "definition": {
+      "description": "RafflePress is a WordPress plugin designed for creating and managing giveaways to boost website engagement and grow audiences.",
+      "js": {
+        "rafflepress_api_url": "",
+        "rafflepress_cookies": ""
+      },
+      "pricing": [
+        "onetime",
+        "low",
+        "recurring"
+      ],
+      "saas": true,
+      "scripts": "\\.rafflepress\\.com"
+    },
+    "icon": "RafflePress.png",
+    "website": "https://rafflepress.com"
+  },
+  {
+    "name": "Railway",
+    "category": "PaaS",
+    "categoryPriority": 8,
+    "definition": {
+      "description": "Railway is a cloud platform that simplifies building, deploying, and managing applications with easy setup and scalable infrastructure.",
+      "headers": {
+        "Server": "^railway(?:-edge)?$",
+        "x-railway-edge": "^railway/"
+      },
+      "pricing": [
+        "low",
+        "recurring"
+      ],
+      "saas": false,
+      "scripts": "railway\\.app"
+    },
+    "icon": "Railway.png",
+    "website": "https://railway.app"
+  },
+  {
+    "name": "Rain",
+    "category": "Ecommerce",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "Rain is a cloud-based point of sale (POS) system for small to midsized retailers.",
+      "pricing": [
+        "poa"
+      ],
+      "saas": true,
+      "scriptSrc": "\\.rainpos\\.com/"
+    },
+    "icon": "Rain.png",
+    "website": "https://www.rainpos.com"
+  },
+  {
+    "name": "RainLoop",
+    "category": "Webmail",
+    "categoryPriority": 2,
+    "definition": {
+      "description": "RainLoop is a web-based email client.",
+      "dom": "link[href*='rainloop/v/']",
+      "headers": {
+        "Server": "^RainLoop"
+      },
+      "implies": "PHP",
+      "js": {
+        "rainloop": "",
+        "rainloopI18N": ""
+      },
+      "meta": {
+        "rlAppVersion": "^([0-9.]+)$\\;version:\\1"
+      },
+      "scriptSrc": "^rainloop/v/([0-9.]+)/\\;version:\\1"
+    },
+    "icon": "RainLoop.png",
+    "website": "https://www.rainloop.net/"
+  },
+  {
+    "name": "RaiseDonors",
+    "category": "Fundraising & donations",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "RaiseDonors is for anyone raising money and cultivating donor relationships online.",
+      "dom": "a[href*='//raisedonors.com/'][target='_blank']",
+      "meta": {
+        "author": "^RaiseDonors$"
+      },
+      "pricing": [
+        "poa"
+      ],
+      "saas": true
+    },
+    "icon": "RaiseDonors.png",
+    "website": "https://explore.raisedonors.com"
+  },
+  {
+    "name": "Raisely",
+    "category": "Fundraising & donations",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Raisely is a cloud-based fundraising platform that helps non-profits and charities drive fundraising campaigns and collect donations.",
+      "js": {
+        "RaiselyComponents": "",
+        "__raiselyDebug": "",
+        "wpRaisely": ""
+      },
+      "pricing": [
+        "freemium",
+        "low",
+        "recurring"
+      ],
+      "saas": true
+    },
+    "icon": "Raisely.png",
+    "website": "https://raisely.com"
+  },
+  {
+    "name": "Rake",
+    "category": "Live chat",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Rake is a messaging platform and conversion optimization solution designed for communication between customers, visitors, and co-workers.",
+      "pricing": [
+        "freemium",
+        "low",
+        "recurring"
+      ],
+      "saas": true,
+      "scriptSrc": "widget\\.rake\\.ai/"
+    },
+    "icon": "Rake.png",
+    "website": "https://www.rake.ai"
+  },
+  {
+    "name": "Raku-uru Cart",
+    "category": "Ecommerce",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "Raku-uru Cart is an ecommerce platform from Japan.",
+      "pricing": [
+        "low",
+        "recurring"
+      ],
+      "saas": true,
+      "scriptSrc": "\\.raku-uru\\.jp/cms"
+    },
+    "icon": "Raku-uru Cart.png",
+    "website": "https://business.kuronekoyamato.co.jp/raku-uru/"
+  },
+  {
+    "name": "Rakuten",
+    "category": "Affiliate programs",
+    "categoryPriority": 9,
+    "definition": {
+      "cookies": {
+        "rakuten-source": ""
+      },
+      "description": "Rakuten (formerly Ebates) allows you to earn cash-back rewards.",
+      "js": {
+        "rakutenRanMID": "",
+        "rakutenSource": ""
+      },
+      "scriptSrc": [
+        "tag\\.rmp\\.rakuten\\.com",
+        "\\.linksynergy\\.com"
+      ]
+    },
+    "icon": "Rakuten.png",
+    "website": "https://www.rakuten.com/"
+  },
+  {
+    "name": "Rakuten Advertising",
+    "category": "Advertising",
+    "categoryPriority": 9,
+    "definition": {
+      "scriptSrc": "tag\\.rmp\\.rakuten\\.com"
+    },
+    "icon": "Rakuten Advertising.png",
+    "website": "https://rakutenadvertising.com/"
+  },
+  {
+    "name": "Rakuten Digital Commerce",
+    "category": "Ecommerce",
+    "categoryPriority": 1,
+    "definition": {
+      "js": {
+        "RakutenApplication": ""
+      }
+    },
+    "icon": "RakutenDigitalCommerce.png",
+    "website": "https://digitalcommerce.rakuten.com.br"
+  },
+  {
+    "name": "Rally",
+    "category": "CMS",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "Rally is a CMS designed for K-12 schools, enabling the development of websites and apps.",
+      "saas": true,
+      "scriptSrc": "analytics\\.rallycms\\.ca"
+    },
+    "icon": "Rally.png",
+    "website": "https://www.rallyonline.co"
+  },
+  {
+    "name": "Rambler",
+    "category": "Analytics",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Rambler is a site rating system and visitor counter developed in Russia.",
+      "dom": "a[href*='.rambler.ru/'] > img[src*='counter.rambler.ru/']",
+      "saas": true,
+      "scriptSrc": "counter\\.rambler\\.ru"
+    },
+    "icon": "Rambler.png",
+    "website": "https://www.rambler.ru"
+  },
+  {
+    "name": "Ramda",
+    "category": "JavaScript libraries",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Ramda is a practical functional programming library for JavaScript that emphasizes immutability, currying, and function composition to facilitate writing more declarative and modular code.",
+      "oss": true,
+      "scriptSrc": "ramda.*\\.js"
+    },
+    "icon": "Ramda.png",
+    "website": "https://ramdajs.com"
+  },
+  {
+    "name": "RAMP Interactive",
+    "category": "CMS",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "RAMP Interactive is a sports website management tool that enables organizations to create, update, and maintain team websites, schedules, registrations, and related content through a centralized online platform.",
+      "meta": {
+        "author": "RAMPInterActive\\.com"
+      },
+      "saas": true,
+      "scriptSrc": "api\\.rampinteractive\\.com"
+    },
+    "icon": "RAMPInteractive.png",
+    "website": "https://rampinteractive.com"
+  },
+  {
+    "name": "Ramper",
+    "category": "Marketing automation",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Ramper is a B2B marketing and sales platform designed to streamline business operations.",
+      "js": {
+        "LaharApp.criacao_elementos": "",
+        "PopupLahar.create": "",
+        "SourceLahar.init": "",
+        "TrackingLahar.create": ""
+      },
+      "saas": true
+    },
+    "icon": "Ramper.png",
+    "website": "https://ramper.com.br"
+  },
+  {
+    "name": "RandemRetail",
+    "category": "Ecommerce",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "RandemRetail is a platform that centralizes multichannel selling operations into a single interface.",
+      "saas": true,
+      "scriptSrc": "\\.cc\\.randemcommerce\\.com"
+    },
+    "icon": "RandemRetail.png",
+    "website": "https://www.randemretail.com"
+  },
+  {
+    "name": "Raneto",
+    "category": "Documentation",
+    "categoryPriority": 2,
+    "definition": {
+      "description": "Raneto is a Markdown-powered open-source Knowledgebase for Node.js that uses static files to manage and serve structured documentation.",
+      "pricing": [
+        "freemium"
+      ],
+      "saas": true,
+      "scriptSrc": "/scripts/raneto\\.js"
+    },
+    "icon": "Raneto.png",
+    "website": "https://raneto.com"
+  },
+  {
+    "name": "RankMath SEO",
+    "category": "WordPress plugins",
+    "categoryPriority": 8,
+    "definition": {
+      "description": "RankMath SEO is a search engine optimization plugin for WordPress.",
+      "dom": "link[href*='/wp-content/plugins/seo-by-rank-math/'], script.rank-math-schema-pro, script.rank-math-schema",
+      "pricing": [
+        "freemium",
+        "low",
+        "recurring"
+      ],
+      "requires": "WordPress",
+      "scriptSrc": "/wp-content/plugins/seo-by-rank-math(?:-pro)?/.+\\.js(?:\\?ver=(\\d+(?:\\.\\d+)+))?\\;version:\\1"
+    },
+    "icon": "RankMath SEO.png",
+    "website": "https://rankmath.com"
+  },
+  {
+    "name": "RankScience",
+    "category": "A/B Testing",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "RankScience is a split testing platform that uses data science to optimize search traffic.",
+      "saas": true,
+      "scriptSrc": "cdn\\.ranksci\\.com"
+    },
+    "icon": "RankScience.png",
+    "website": "https://www.rankscience.com"
+  },
+  {
+    "name": "Raphael",
+    "category": "JavaScript graphics",
+    "categoryPriority": 6,
+    "definition": {
+      "description": "Raphael is a cross-browser JavaScript library that draws Vector graphics for websites.",
+      "js": {
+        "Raphael.version": "^(.+)$\\;version:\\1"
+      },
+      "scriptSrc": "raphael(?:-([\\d.]+))?(?:\\.min)?\\.js\\;version:\\1"
+    },
+    "icon": "Raphael.png",
+    "website": "https://dmitrybaranovskiy.github.io/raphael/"
+  },
+  {
+    "name": "Rapid Active CRM",
+    "category": "CRM",
+    "categoryPriority": 5,
+    "definition": {
+      "description": "Rapid Active CRM is a sales and marketing automation platform designed to drive business growth.",
+      "pricing": [
+        "low",
+        "recurring"
+      ],
+      "saas": true,
+      "scripts": "app\\.rapidactivecrm\\.com"
+    },
+    "icon": "RapidActiveCRM.png",
+    "website": "https://rapidactivecrm.com"
+  },
+  {
+    "name": "Rapid Search",
+    "category": "Shopify apps",
+    "categoryPriority": 8,
+    "definition": {
+      "description": "Rapid Search is an AI-based Shopify search tool that enhances store conversions through an advanced search bar, product filters, and instant search functionality.",
+      "pricing": [
+        "mid",
+        "recurring"
+      ],
+      "requires": "Shopify",
+      "saas": true,
+      "scripts": "\\.rapidsearch\\.dev"
+    },
+    "icon": "RapidSearch.png",
+    "website": "https://www.rapidsearch.app"
+  },
+  {
+    "name": "RapiDoc",
+    "category": "Documentation",
+    "categoryPriority": 2,
+    "definition": {
+      "description": "RapiDoc is an open-source web component that generates interactive API documentation from OpenAPI specifications.",
+      "dom": "rapi-doc",
+      "oss": true,
+      "scriptSrc": "(?:^|/)rapidoc(?:-min)?\\.js(?:[?#]|$)"
+    },
+    "icon": "RapiDoc.png",
+    "website": "https://rapidocweb.com"
+  },
+  {
+    "name": "RapidSec",
+    "category": "Security",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "RapidSec offers automated client-side security and monitoring.",
+      "headers": {
+        "Content-Security-Policy": "\\.rapidsec\\.net",
+        "Content-Security-Policy-Report-Only": "\\.rapidsec\\.net",
+        "report-to": "\\.rapidsec\\.net"
+      },
+      "pricing": [
+        "mid",
+        "freemium",
+        "recurring"
+      ],
+      "saas": true
+    },
+    "icon": "RapidSec.png",
+    "website": "https://rapidsec.com"
+  },
+  {
+    "name": "RapidSpike",
+    "category": "Issue trackers",
+    "categoryPriority": 2,
+    "definition": {
+      "description": "RapidSpike is an uptime and performance monitoring service for web sites and applications.",
+      "js": {
+        "rspike_timing": ""
+      },
+      "pricing": [
+        "poa",
+        "recurring"
+      ],
+      "saas": true,
+      "scriptSrc": "\\.rapidspike\\.com/"
+    },
+    "icon": "RapidSpike.png",
+    "website": "https://www.rapidspike.com"
+  },
+  {
+    "name": "RapidWeaver",
+    "category": "Page builders",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "RapidWeaver is a web design software for Mac that enables users to create and publish websites using a visual interface with templates and plugins.",
+      "meta": {
+        "generator": "^RapidWeaver$"
+      },
+      "pricing": [
+        "low",
+        "recurring"
+      ],
+      "saas": true
+    },
+    "icon": "RapidWeaver.png",
+    "website": "https://www.realmacsoftware.com/rapidweaver/"
+  },
+  {
+    "name": "Raptive",
+    "category": "Advertising",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Raptive is a company formed from the merger of CafeMedia, AdThrive, and CafeMedia Ad Management, focusing on supporting digital creators and publishers​.",
+      "js": {
+        "adthrive": "",
+        "adthriveVideosInjected": ""
+      },
+      "saas": true,
+      "scriptSrc": "ads\\.adthrive\\.com"
+    },
+    "icon": "Raptive.png",
+    "website": "https://raptive.com"
+  },
+  {
+    "name": "Raptor",
+    "category": "Personalization",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Raptor is a personalization engine based on machine learning that analyzes and learns about the user's behavior and unique browser history.",
+      "js": {
+        "Raptor": "",
+        "onRaptorLoaded": "",
+        "raptorBase64": ""
+      },
+      "pricing": [
+        "poa"
+      ],
+      "saas": true,
+      "scriptSrc": [
+        "api\\.raptorsmartadvisor\\.com",
+        "msecnd\\.net/script/raptor-([\\d.]+)\\.js\\;version:\\1"
+      ]
+    },
+    "icon": "Raptor.png",
+    "website": "https://raptorsmartadvisor.com"
+  },
+  {
+    "name": "Rasayel",
+    "category": "Message boards",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "Rasayel is a customer communication platform that helps businesses sell to and support their customers over WhatsApp and other social messaging channels.",
+      "js": {
+        "RasayelOmniWidget": "",
+        "RasayelWabaWidget": "",
+        "RasayelWhatsAppWidget": ""
+      },
+      "pricing": [
+        "low",
+        "recurring",
+        "poa"
+      ],
+      "saas": true
+    },
+    "icon": "Rasayel.png",
+    "website": "https://www.rasayel.io"
+  },
+  {
+    "name": "Raspbian",
+    "category": "Operating systems",
+    "categoryPriority": 6,
+    "definition": {
+      "description": "Raspbian is a free operating system for the Raspberry Pi hardware.",
+      "headers": {
+        "Server": "Raspbian",
+        "X-Powered-By": "Raspbian"
+      }
+    },
+    "icon": "Raspbian.png",
+    "website": "https://www.raspbian.org/"
+  },
+  {
+    "name": "RateAbiz",
+    "category": "Reviews",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "RateABiz is a reviews widgets for local service providers.",
+      "saas": true,
+      "scripts": "cdn\\.rateabiz\\.com"
+    },
+    "icon": "RateAbiz.png",
+    "website": "https://rateabiz.com"
+  },
+  {
+    "name": "RateParity",
+    "category": "Widgets",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "RateParity is a conversion rate optimization platform for hotels.",
+      "pricing": [
+        "recurring",
+        "mid"
+      ],
+      "saas": true,
+      "scriptSrc": "code\\.rateparity\\.com/"
+    },
+    "icon": "RateParity.png",
+    "website": "https://www.rateparity.com"
+  },
+  {
+    "name": "Ratesight",
+    "category": "Reviews",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Ratesight is an online review management software that helps businesses collect and track online reviews.",
+      "dom": "script#ratesight-sidebar-widget",
+      "pricing": [
+        "poa"
+      ],
+      "saas": true,
+      "scriptSrc": "\\.ratesight\\.com/"
+    },
+    "icon": "RateSight.png",
+    "website": "https://ratesight.com"
+  },
+  {
+    "name": "RaveCapture",
+    "category": "Reviews",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "RaveCapture is a platform for ecommerce stores to collect customer reviews, user-generated content, and survey responses in a single system to support trust-building and customer feedback management.",
+      "js": {
+        "trustspot_key": ""
+      },
+      "saas": true,
+      "scriptSrc": "trustspot\\.io"
+    },
+    "icon": "RaveCapture.png",
+    "website": "https://ravecapture.com"
+  },
+  {
+    "name": "Rawabit",
+    "category": "Page builders",
+    "categoryPriority": 1,
+    "definition": {
+      "cookies": {
+        "rawabit_session": ""
+      },
+      "description": "Rawabit is a website builder that lets small businesses design landing pages, modify sections, and embed content links using a drag and drop editor.",
+      "meta": {
+        "powered-by": "^Rawabit$"
+      },
+      "pricing": [
+        "freemium",
+        "recurring",
+        "low"
+      ],
+      "saas": true
+    },
+    "icon": "Rawabit.png",
+    "website": "https://www.rawabit.me"
+  },
+  {
+    "name": "RawGit",
+    "category": "CDN",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "RawGit is a service that delivers raw files directly from GitHub, Bitbucket, or GitLab with correct Content-Type headers.",
+      "oss": true,
+      "scriptSrc": "cdn\\.rawgit\\.com"
+    },
+    "icon": "RawGit.png",
+    "website": "https://rawgit.com"
+  },
+  {
+    "name": "Raychat",
+    "category": "Live chat",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Raychat is a free customer messaging platform.",
+      "js": {
+        "Raychat": ""
+      },
+      "scriptSrc": "app\\.raychat\\.io/scripts/js"
+    },
+    "icon": "raychat.png",
+    "website": "https://raychat.io"
+  },
+  {
+    "name": "Raygun",
+    "category": "Issue trackers",
+    "categoryPriority": 2,
+    "definition": {
+      "description": "Raygun is a cloud-based networking monitoring and bug tracking application.",
+      "js": {
+        "Raygun": "",
+        "raygunEnabled": "",
+        "raygunFactory": ""
+      },
+      "pricing": [
+        "payg",
+        "recurring"
+      ],
+      "saas": true,
+      "scriptSrc": "\\.raygun\\.io"
+    },
+    "icon": "Raygun.png",
+    "website": "https://raygun.com"
+  },
+  {
+    "name": "Rayo",
+    "category": "CMS",
+    "categoryPriority": 1,
+    "definition": {
+      "implies": [
+        "AngularJS",
+        "Microsoft ASP.NET"
+      ],
+      "js": {
+        "Rayo": ""
+      },
+      "meta": {
+        "generator": "^Rayo"
+      }
+    },
+    "icon": "Rayo.png",
+    "website": "https://www.rayo.ir"
+  },
+  {
+    "name": "Razorpay",
+    "category": "Payment processors",
+    "categoryPriority": 8,
+    "definition": {
+      "description": "Razorpay is a provider of an online payment gateway that allows businesses to accept, process, and disburse payments.",
+      "js": {
+        "Razorpay": ""
+      },
+      "pricing": [
+        "payg"
+      ],
+      "scriptSrc": "checkout\\.razorpay\\.com"
+    },
+    "icon": "Razorpay.png",
+    "website": "https://razorpay.com/"
+  },
+  {
+    "name": "RBS Change",
+    "category": "CMS",
+    "categoryPriority": 1,
+    "definition": {
+      "dom": "html[xmlns\\:change*='www.rbs.fr']",
+      "implies": "PHP",
+      "meta": {
+        "generator": "RBS Change"
+      }
+    },
+    "icon": "RBS Change.png",
+    "website": "https://www.rbschange.fr"
+  },
+  {
+    "name": "RCMS",
+    "category": "CMS",
+    "categoryPriority": 1,
+    "definition": {
+      "meta": {
+        "generator": "^(?:RCMS|ReallyCMS)"
+      }
+    },
+    "icon": "Valve.png",
+    "website": "https://www.valve.fi"
+  },
+  {
+    "name": "RD Station",
+    "category": "Marketing automation",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "RD Station is a platform that helps medium and small businesses manage and automate their Digital Marketing strategy.",
+      "js": {
+        "RDStation": "",
+        "RDStationTrackingCodeChecker": ""
+      },
+      "scriptSrc": "d335luupugsy2\\.cloudfront\\.net/js/loader-scripts/.*-loader\\.js"
+    },
+    "icon": "RD Station.png",
+    "website": "https://rdstation.com.br"
+  },
+  {
+    "name": "RDoc",
+    "category": "Documentation",
+    "categoryPriority": 2,
+    "definition": {
+      "description": "RDoc produces HTML and command-line documentation for Ruby projects.",
+      "dom": "link[href*='rdoc-style.css']",
+      "implies": "Ruby",
+      "js": {
+        "rdoc_rel_prefix": ""
+      }
+    },
+    "icon": "RDoc.png",
+    "website": "https://github.com/ruby/rdoc"
+  },
+  {
+    "name": "RE-OS.com",
+    "category": "CRM",
+    "categoryPriority": 5,
+    "definition": {
+      "description": "RE-OS.com is a platform providing multiple listing service (MLS) functionality and customer relationship management (CRM) tools for managing real estate data and client interactions.",
+      "dom": "link[href*='cdnc.re-os.com/']",
+      "pricing": [
+        "mid",
+        "recurring"
+      ],
+      "saas": true
+    },
+    "icon": "RE-OS.png",
+    "website": "https://re-os.com"
+  },
+  {
+    "name": "Re:amaze",
+    "category": "Live chat",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Re:amaze is a multi-brand customer service, live chat, and help desk solution.",
+      "js": {
+        "reamaze.version": "^([\\d\\.]+)$\\;version:\\1"
+      },
+      "pricing": [
+        "payg",
+        "recurring"
+      ],
+      "saas": true,
+      "scriptSrc": "\\.reamaze\\.com/"
+    },
+    "icon": "Re-amaze.png",
+    "website": "https://www.reamaze.com"
+  },
+  {
+    "name": "RE:Guest",
+    "category": "Marketing automation",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Re:Guest is a digital room seller that helps hoteliers increase their online visibility and reach more guests.",
+      "pricing": [
+        "low",
+        "recurring",
+        "poa"
+      ],
+      "saas": true,
+      "scriptSrc": "\\.reguest-hub-api\\.reguest\\.io"
+    },
+    "icon": "REGuest.png",
+    "website": "https://www.reguest.io"
+  },
+  {
+    "name": "Re:plain",
+    "category": "Live chat",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Re:plain is a live chat integration for WhatsApp, Facebook Messenger, and Telegram, allowing you to connect live chat to a website.",
+      "js": {
+        "replainInitialized": ""
+      },
+      "pricing": [
+        "freemium",
+        "low",
+        "recurring"
+      ],
+      "saas": true,
+      "scriptSrc": "\\.replain\\.cc/"
+    },
+    "icon": "Replain.png",
+    "website": "https://replain.cc"
+  },
+  {
+    "name": "React",
+    "category": "JavaScript frameworks",
+    "categoryPriority": 8,
+    "definition": {
+      "description": "React is an open-source JavaScript library for building user interfaces with reusable components.",
+      "dom": {
+        "body > div": {
+          "properties": {
+            "_reactRootContainer": ""
+          }
+        },
+        "div[id*='react-root'], div[id*='appReactRoot'], span[id*='react-'], style[id*='react-tooltip-core-styles']": {
+          "exists": ""
+        }
+      },
+      "js": {
+        "React.version": "^([\\d\\.]+)$\\;version:\\1",
+        "ReactOnRails": "",
+        "__REACT_ON_RAILS_EVENT_HANDLERS_RAN_ONCE__": "",
+        "__isReactFizzContext": ""
+      },
+      "meta": {
+        "description": "^Web site created using create-react-app$",
+        "og:image": "%REACT_APP_SEO_IMAGE_URL%"
+      },
+      "scriptSrc": [
+        "react(?:-with-addons)?[.-](\\d+(?:\\.\\d+)+)[^/]*\\.js\\;version:\\1",
+        "/([\\d\\.]+)/react(?:\\.min)?\\.js\\;version:\\1",
+        "^react\\b.*\\.js"
+      ],
+      "scripts": [
+        "react\\.js",
+        "@license React\\s.{0,80}react(?:\\.production(?:\\.min)?|\\.development)?\\.js",
+        "https://react\\.dev/errors/.{0,250}Minified React error #"
+      ]
+    },
+    "icon": "React.png",
+    "website": "https://reactjs.org"
+  },
+  {
+    "name": "React Bricks",
+    "category": "CMS",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "React Bricks is a visual editing CMS based on React components.",
+      "dom": {
+        "img[src*='react']": {
+          "attributes": {
+            "src": "react(?:-)?bricks\\."
+          }
+        }
+      },
+      "implies": "React",
+      "pricing": [
+        "mid",
+        "recurring"
+      ],
+      "requires": "React",
+      "saas": true
+    },
+    "icon": "React Bricks.png",
+    "website": "https://reactbricks.com"
+  },
+  {
+    "name": "React Flow",
+    "category": "JavaScript libraries",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "React Flow is a library for building node-based applications.",
+      "dom": {
+        "style[type='text/css']": {
+          "text": "react-flow"
+        }
+      },
+      "oss": true,
+      "requires": "React"
+    },
+    "icon": "React Flow.png",
+    "website": "https://reactflow.dev"
+  },
+  {
+    "name": "React Native for Web",
+    "category": "JavaScript libraries",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "React Native for Web is a library that allows developers to use React Native components and patterns to build cross-platform web applications alongside native mobile applications.",
+      "dom": "style#react-native-stylesheet",
+      "implies": "React",
+      "oss": true
+    },
+    "icon": "React.png",
+    "website": "https://necolas.github.io/react-native-web/"
+  },
+  {
+    "name": "React Redux",
+    "category": "JavaScript frameworks",
+    "categoryPriority": 8,
+    "definition": {
+      "description": "React Redux is the official React binding for Redux.",
+      "implies": [
+        "React",
+        "Redux"
+      ],
+      "scriptSrc": [
+        "/react-redux(@|/)([\\d.]+)(?:/[a-z]+)?/react-redux(?:.min)?\\.js\\;version:\\2"
+      ]
+    },
+    "icon": "Redux.png",
+    "website": "https://react-redux.js.org/"
+  },
+  {
+    "name": "React Router",
+    "category": "JavaScript frameworks",
+    "categoryPriority": 8,
+    "definition": {
+      "description": "React Router provides declarative routing for React.",
+      "implies": "React",
+      "js": {
+        "__reactRouterVersion": "^([\\d\\.]+)$\\;version:\\1"
+      },
+      "oss": true,
+      "scriptSrc": [
+        "(?:/react-router(@|/)([\\d.]+)(?:/[a-z]+)?)?/react-router(?:\\.min)?\\.js\\;version:\\2"
+      ]
+    },
+    "icon": "React Router.png",
+    "website": "https://reactrouter.com"
+  },
+  {
+    "name": "Reactful",
+    "category": "Analytics",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Reactful is a platform that responds to visitor intent in real time to enhance engagement and optimize website interactions.",
+      "saas": true,
+      "scriptSrc": "visitor\\.reactful\\.com"
+    },
+    "icon": "Reactful.png",
+    "website": "https://app.reactful.com"
+  },
+  {
+    "name": "Reactive",
+    "category": "CMS",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "Reactive is a subscription-based software that allows you to set up an online store and website.",
+      "implies": [
+        "Ruby on Rails"
+      ],
+      "meta": {
+        "generator": "Reactive"
+      },
+      "pricing": [
+        "low",
+        "recurring"
+      ],
+      "saas": true,
+      "url": "^https?//.+\\.reactiveonline\\.io"
+    },
+    "icon": "Reactive.png",
+    "website": "https://reactiveonline.io"
+  },
+  {
+    "name": "Read the Docs",
+    "category": "Documentation",
+    "categoryPriority": 2,
+    "definition": {
+      "description": "Read the Docs is a documentation platform that uses a Docs-as-Code workflow to provide versioned content, integrated previews, and secure authentication directly within standard Git development processes.",
+      "js": {
+        "ReadTheDocsEventData._data": ""
+      },
+      "pricing": [
+        "mid",
+        "recurring",
+        "poa"
+      ],
+      "saas": true,
+      "scriptSrc": "\\.readthedocs\\.io"
+    },
+    "icon": "ReadtheDocs.png",
+    "website": "https://about.readthedocs.com"
+  },
+  {
+    "name": "ReadAloud",
+    "category": "Widgets",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "The SiteSpeaker text-to-speech widget is embedded into your posts and give users an alternate way to consume your content as audio.",
+      "dom": "div#ra-player, div[data-skin*='assets\\.sitespeaker\\.link/embed/skins']",
+      "xhr": "assets\\.sitespeaker\\.link"
+    },
+    "icon": "default.png",
+    "website": "https://www.readaloudwidget.com"
+  },
+  {
+    "name": "Readdy",
+    "category": "Page builders",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "Readdy is an AI website builder for generating and editing website layouts and content through automated design and content suggestions.",
+      "pricing": [
+        "freemium",
+        "low",
+        "recurring"
+      ],
+      "saas": true,
+      "scriptSrc": "public\\.readdy\\.ai"
+    },
+    "icon": "Readdy.png",
+    "website": "https://readdy.ai"
+  },
+  {
+    "name": "ReadMe",
+    "category": "CMS",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "ReadMe is a content management system that businesses use to create and manage technical or API documentation.",
+      "meta": {
+        "readme-deploy": "^[\\d\\.]+$",
+        "readme-version": "^[\\d\\.]+$"
+      },
+      "pricing": [
+        "freemium",
+        "mid",
+        "recurring"
+      ],
+      "scriptSrc": "/cdn\\.readme\\.io/js/"
+    },
+    "icon": "readme.png",
+    "website": "https://readme.com"
+  },
+  {
+    "name": "ReadSpeaker",
+    "category": "Widgets",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "ReadSpeaker is an intuitive text-to-speech API that converts text into natural-sounding audio files for websites and applications.",
+      "js": {
+        "ReadSpeaker": "",
+        "ReadSpeaker.meta.version": "^([\\d\\.]+)_.+$\\;version:\\1"
+      },
+      "pricing": [
+        "poa",
+        "low",
+        "recurring"
+      ],
+      "saas": true,
+      "scriptSrc": "\\.readspeaker\\.com/"
+    },
+    "icon": "ReadSpeaker.png",
+    "website": "https://www.readspeaker.com"
+  },
+  {
+    "name": "Readymag",
+    "category": "Page builders",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "Readymag is a browser-based design tool that helps create websites, portfolios and all kinds of online publications without coding.",
+      "meta": {
+        "generator": "^Readymag$"
+      },
+      "pricing": [
+        "freemium",
+        "low",
+        "recurring"
+      ],
+      "saas": true
+    },
+    "icon": "Readymag.png",
+    "website": "https://readymag.com"
+  },
+  {
+    "name": "ReadyPlanet",
+    "category": "Marketing automation",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "ReadyPlanet is a marketing platform from Thailand, offering various widgets to support businesses in their online marketing efforts.",
+      "dom": "link[href*='rwidget.readyplanet.com']",
+      "pricing": [
+        "poa"
+      ],
+      "saas": true,
+      "scriptSrc": "\\.readyplanet\\.com/"
+    },
+    "icon": "ReadyPlanet.png",
+    "website": "https://www.readyplanet.com"
+  },
+  {
+    "name": "Reaktion",
+    "category": "Ecommerce",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "Reaktion is a provider of ecommerce solutions designed to help businesses enhance their online profits.",
+      "js": {
+        "reaktionLock": ""
+      },
+      "pricing": [
+        "mid",
+        "recurring",
+        "payg",
+        "poa"
+      ],
+      "saas": true,
+      "scripts": "api\\.reaktion\\.com"
+    },
+    "icon": "Reaktion.png",
+    "website": "https://reaktion.com"
+  },
+  {
+    "name": "Real Geeks",
+    "category": "Page builders",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "Real Geeks is a SaaS platform for real estate professionals that combines CRM, lead generation, and website building tools.",
+      "js": {
+        "realgeeks": ""
+      },
+      "meta": {
+        "og:image": "\\.realgeeks\\.media/"
+      },
+      "pricing": [
+        "high",
+        "recurring"
+      ],
+      "requires": "React",
+      "saas": true,
+      "scriptSrc": "\\.realgeeks\\.com/"
+    },
+    "icon": "Real Geeks.png",
+    "website": "https://www.realgeeks.com"
+  },
+  {
+    "name": "Really Simple CAPTCHA",
+    "category": "WordPress plugins",
+    "categoryPriority": 8,
+    "definition": {
+      "description": "Really Simple CAPTCHA does not work alone and is intended to work with other plugins.",
+      "dom": "img[src*='/wp-content/plugins/really-simple-captcha/']",
+      "oss": true,
+      "requires": "WordPress"
+    },
+    "icon": "Really Simple CAPTCHA.png",
+    "website": "https://wordpress.org/plugins/really-simple-captcha"
+  },
+  {
+    "name": "RealNex MarketPlace",
+    "category": "Ecommerce",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "RealNex Marketplace is a platform for buying, selling, leasing, and transacting in commercial real estate, offering advanced search tools, alerts for new listings, and automated matching based on user-defined criteria.",
+      "js": {
+        "NEX_MAP_ID": ""
+      },
+      "pricing": [
+        "freemium",
+        "mid",
+        "recurring"
+      ],
+      "saas": true
+    },
+    "icon": "RealNex.png",
+    "website": "https://realnex.com"
+  },
+  {
+    "name": "RealSatisfied",
+    "category": "Reviews",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "RealSatisfied is a platform that enables the collection of client feedback and facilitates its promotion across online channels to enhance credibility and visibility.",
+      "pricing": [
+        "freemium",
+        "low",
+        "recurring",
+        "poa"
+      ],
+      "saas": true,
+      "scriptSrc": "app\\.realsatisfied\\.com"
+    },
+    "icon": "RealSatisfied.png",
+    "website": "https://www.realsatisfied.com"
+  },
+  {
+    "name": "Realytics",
+    "category": "Analytics",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Realytics is a platform for real-time tracking and analysis of TV advertisements.",
+      "saas": true,
+      "scripts": "www\\.realytics\\.io"
+    },
+    "icon": "Realytics.png",
+    "website": "https://www.realytics.io"
+  },
+  {
+    "name": "RebelMouse",
+    "category": "CMS",
+    "categoryPriority": 1,
+    "definition": {
+      "headers": {
+        "x-rebelmouse-cache-control": "",
+        "x-rebelmouse-surrogate-control": ""
+      },
+      "js": {
+        "REBELMOUSE_ACTIVE_TASKS_QUEUE": ""
+      }
+    },
+    "icon": "RebelMouse.png",
+    "website": "https://www.rebelmouse.com/"
+  },
+  {
+    "name": "Rebuy",
+    "category": "Shopify apps",
+    "categoryPriority": 8,
+    "definition": {
+      "description": "Rebuy offers personlisation solutions for ecommerce sites.",
+      "implies": [
+        "Cart Functionality"
+      ],
+      "js": {
+        "rebuyConfig": ""
+      },
+      "pricing": [
+        "recurring",
+        "payg",
+        "low"
+      ],
+      "scriptSrc": "rebuyengine\\.com"
+    },
+    "icon": "Rebuy.png",
+    "website": "https://rebuyengine.com/"
+  },
+  {
+    "name": "REC",
+    "category": "CMS",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "REC is a customizable content management and ecommerce platform.",
+      "meta": {
+        "generator": "^REC$"
+      },
+      "pricing": [
+        "poa"
+      ],
+      "saas": true
+    },
+    "icon": "REC.png",
+    "website": "https://www.recplus.co.uk"
+  },
+  {
+    "name": "reCAPTCHA",
+    "category": "Security",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "reCAPTCHA is a free service from Google that helps protect websites from spam and abuse.",
+      "dom": "#recaptcha_image, iframe[src*='.google.com/recaptcha/'], div.g-recaptcha",
+      "js": {
+        "Recaptcha": "",
+        "recaptcha": ""
+      },
+      "pricing": [
+        "freemium",
+        "payg",
+        "poa"
+      ],
+      "saas": true,
+      "scriptSrc": [
+        "api-secure\\.recaptcha\\.net",
+        "recaptcha_ajax\\.js",
+        "/recaptcha/(?:api|enterprise)\\.js"
+      ]
+    },
+    "icon": "reCAPTCHA.png",
+    "website": "https://www.google.com/recaptcha/"
+  },
+  {
+    "name": "ReCaptcha v2 for Contact Form 7",
+    "category": "WordPress plugins",
+    "categoryPriority": 8,
+    "definition": {
+      "description": "Contact Form 7 v5.1 dropped support for reCaptcha v2 along with the [recaptcha] tag December 2018.",
+      "implies": "Contact Form 7",
+      "pricing": [
+        "freemium"
+      ],
+      "requires": "WordPress",
+      "scriptSrc": "/wp-content/plugins/wpcf7-recaptcha/.+\\.js(?:\\?ver=(\\d+(?:\\.\\d+)+))?\\;version:\\1"
+    },
+    "icon": "ReCaptcha v2 for Contact Form 7.png",
+    "website": "https://wordpress.org/plugins/wpcf7-recaptcha/"
+  },
+  {
+    "name": "Recapture",
+    "category": "Cart abandonment",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Recapture is an abandoned cart recovery and email marketing solution.",
+      "pricing": [
+        "payg"
+      ],
+      "saas": true,
+      "scriptSrc": "cdn\\.recapture\\.io/.+\\?v=\\d+(?:&ver=([\\d\\.]+)?)?\\;version:\\1"
+    },
+    "icon": "Recapture.png",
+    "website": "https://recapture.io"
+  },
+  {
+    "name": "Recart",
+    "category": "Cart abandonment",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Recart is a tool to engage users who abandoned their shopping cart via Facebook Messenger.",
+      "js": {
+        "__recart": "",
+        "recart": ""
+      },
+      "scriptSrc": "api\\.recart\\.com"
+    },
+    "icon": "Recart.png",
+    "website": "https://recart.com/"
+  },
+  {
+    "name": "Recent Posts Widget With Thumbnails",
+    "category": "WordPress plugins",
+    "categoryPriority": 8,
+    "definition": {
+      "description": "Recent Posts Widget With Thumbnails is based on the well-known WordPress default widget 'Recent Posts' and extended to display more informations about the posts.",
+      "dom": {
+        "link[href*='/wp-content/plugins/recent-posts-widget-with-thumbnails/']": {
+          "attributes": {
+            "href": "/wp-content/plugins/recent-posts-widget-with-thumbnails/.+\\.css(?:\\?ver=(\\d+(?:\\.\\d+)+))?\\;version:\\1"
+          }
+        }
+      },
+      "pricing": [
+        "freemium"
+      ],
+      "requires": "WordPress"
+    },
+    "icon": "Recent Posts Widget With Thumbnails.png",
+    "website": "https://wordpress.org/plugins/recent-posts-widget-with-thumbnails/"
+  },
+  {
+    "name": "Recharge",
+    "category": "Payment processors",
+    "categoryPriority": 8,
+    "definition": {
+      "description": "Recharge is the a subscription payments platform designed for merchants to set up and manage dynamic recurring billing across web and mobile.",
+      "implies": [
+        "Cart Functionality"
+      ],
+      "js": {
+        "ReChargeWidget": ""
+      },
+      "pricing": [
+        "recurring",
+        "payg",
+        "mid"
+      ],
+      "saas": true,
+      "scriptSrc": [
+        "rechargeassets-bootstrapheroes-rechargeapps\\.netdna-ssl\\.com",
+        "\\.rechargecdn\\.com/"
+      ]
+    },
+    "icon": "Recharge.png",
+    "website": "https://rechargepayments.com"
+  },
+  {
+    "name": "Recharts",
+    "category": "JavaScript graphics",
+    "categoryPriority": 6,
+    "definition": {
+      "description": "Recharts is a component-based charting library, which is exclusively built for React applications.",
+      "dom": {
+        "div > div > svg.recharts-surface": {
+          "attributes": {
+            "class": ""
+          }
+        }
+      },
+      "implies": "React",
+      "oss": true
+    },
+    "icon": "Recharts.png",
+    "website": "https://recharts.org/"
+  },
+  {
+    "name": "Recite Me",
+    "category": "Accessibility",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Recite Me is a web accessibility overlay that claims to allow website visitors to customize a site in a way that works for them.",
+      "scriptSrc": "api\\.reciteme\\.com/asset/js"
+    },
+    "icon": "Recite Me.png",
+    "website": "https://reciteme.com/"
+  },
+  {
+    "name": "Recolize",
+    "category": "Personalization",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Recolize is a system that provides personalized product recommendations for ecommerce stores based on customer behavior and preferences.",
+      "js": {
+        "Recolize.Recommendation": "",
+        "RecolizeParameters": ""
+      },
+      "saas": true
+    },
+    "icon": "Recolize.png",
+    "website": "https://www.recolize.com"
+  },
+  {
+    "name": "Recombee",
+    "category": "Personalization",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Recombee is a Recommender as a Service offering a RESTful API and SDKs, custom-tailored by data scientists.",
+      "js": {
+        "obsPostRecombee": "",
+        "obsRecombee": "",
+        "recombee": "",
+        "recombeeClient": ""
+      },
+      "oss": true,
+      "pricing": [
+        "freemium",
+        "recurring",
+        "payg",
+        "poa"
+      ],
+      "saas": true
+    },
+    "icon": "Recombee.png",
+    "website": "https://www.recombee.com"
+  },
+  {
+    "name": "Recomify",
+    "category": "Shopify apps",
+    "categoryPriority": 8,
+    "definition": {
+      "description": "Recomify is a 1-click install, cost-effective smart product recommendation engine.",
+      "implies": "Shopify",
+      "pricing": [
+        "low",
+        "recurring"
+      ],
+      "saas": true,
+      "scriptSrc": "app\\.recomify\\.com/"
+    },
+    "icon": "Recomify.png",
+    "website": "https://www.recomify.com"
+  },
+  {
+    "name": "Recommy",
+    "category": "Surveys",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Recommy is a customer feedback gathering tool designed to collect, organize, and analyze user input to support service evaluation and improvement.",
+      "js": {
+        "RecommyFeedbackWidget": ""
+      },
+      "pricing": [
+        "mid",
+        "recurring",
+        "poa"
+      ],
+      "saas": true,
+      "scripts": "app\\.recommy\\.com"
+    },
+    "icon": "Recommy.png",
+    "website": "https://recommy.com"
+  },
+  {
+    "name": "Reconline",
+    "category": "Reservations & delivery",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Reconline is a cloud-based online reservation system designed for hotels and hotel groups to manage bookings and availability.",
+      "saas": true,
+      "scripts": "www\\.reconline\\.com"
+    },
+    "icon": "Reconline.png",
+    "website": "http://reconline.com"
+  },
+  {
+    "name": "ReConvert",
+    "category": "Shopify apps",
+    "categoryPriority": 8,
+    "definition": {
+      "description": "ReConvert is a post-purchase upsell & thank you page.",
+      "implies": "Shopify",
+      "pricing": [
+        "low",
+        "payg",
+        "freemium",
+        "recurring"
+      ],
+      "saas": true,
+      "scriptSrc": "\\.stilyoapps\\.com/reconvert/assets/js/store_reconvert_node\\.js"
+    },
+    "icon": "ReConvert.png",
+    "website": "https://www.reconvert.io"
+  },
+  {
+    "name": "Recooty Job Widget",
+    "category": "Recruitment & staffing",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Recooty Job Widget is a web integration tool that allows businesses to embed live job listings directly onto their websites.",
+      "js": {
+        "RecootyWidget.init": ""
+      },
+      "pricing": [
+        "mid",
+        "recurring",
+        "poa"
+      ],
+      "saas": true,
+      "scriptSrc": "jobwidget\\.recooty\\.com"
+    },
+    "icon": "Recooty.png",
+    "website": "https://recooty.com/job-widget-tool"
+  },
+  {
+    "name": "Recop",
+    "category": "Recruitment & staffing",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Recop is a recruitment optimization system from Japan.",
+      "js": {
+        "$recop.Event": ""
+      },
+      "pricing": [
+        "low",
+        "recurring"
+      ],
+      "saas": true
+    },
+    "icon": "Recop.png",
+    "website": "https://recop.jp"
+  },
+  {
+    "name": "RecoverMyCart",
+    "category": "Shopify apps",
+    "categoryPriority": 8,
+    "definition": {
+      "description": "RecoverMyCart is a Shopify app for abandoned basket recovery.",
+      "implies": "Shopify",
+      "pricing": [
+        "low",
+        "freemium",
+        "recurring"
+      ],
+      "saas": true,
+      "scriptSrc": "cdn\\.recovermycart\\.com"
+    },
+    "icon": "RecoverMyCart.png",
+    "website": "https://app.recovermycart.com/"
+  },
+  {
+    "name": "Recranet",
+    "category": "Appointment scheduling",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Recranet is a software solution for booking and sales, providing businesses with tools to manage trips and activities in an organized and centralized system.",
+      "js": {
+        "recranetConfig": ""
+      },
+      "pricing": [
+        "mid",
+        "recurring",
+        "poa"
+      ],
+      "saas": true,
+      "scriptSrc": "static\\.recranet\\.com"
+    },
+    "icon": "Recranet.png",
+    "website": "https://recranet.com"
+  },
+  {
+    "name": "Recras",
+    "category": "Appointment scheduling",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Recras is a Dutch-based booking engine that manages reservations, schedules, and operational data for service providers.",
+      "js": {
+        "RecrasBooking": "",
+        "submitRecrasForm": ""
+      },
+      "pricing": [
+        "low",
+        "recurring",
+        "payg"
+      ],
+      "saas": true,
+      "scriptSrc": "\\.recras\\.nl/"
+    },
+    "icon": "Recras.png",
+    "website": "https://www.recras.com"
+  },
+  {
+    "name": "Recruitee",
+    "category": "Recruitment & staffing",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Recruitee is an integrated cloud-based recruitment management and applicant tracking system.",
+      "dom": "a[href*='.recruitee.com']",
+      "js": {
+        "RtApp.mapBoxToken": ""
+      },
+      "pricing": [
+        "mid",
+        "recurring"
+      ],
+      "saas": true
+    },
+    "icon": "Recruitee.png",
+    "website": "https://recruitee.com"
+  },
+  {
+    "name": "Recruitics",
+    "category": "Recruitment & staffing",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Recruitics is an AI-based recruitment marketing platform that supports job advertising, candidate targeting, performance analytics, and optimization across multiple hiring channels.",
+      "saas": true,
+      "scriptSrc": "\\.recruitics\\.com/",
+      "scripts": "\\.recruitics\\.com/"
+    },
+    "icon": "Recruitics.png",
+    "website": "https://www.recruitics.com"
+  },
+  {
+    "name": "Recruition",
+    "category": "Recruitment & staffing",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Recruition is a software platform designed to streamline and manage the recruitment process.",
+      "meta": {
+        "publisher": "^Recruition"
+      },
+      "pricing": [
+        "mid",
+        "recurring"
+      ],
+      "saas": true
+    },
+    "icon": "Recruition.png",
+    "website": "https://recruition.nl"
+  },
+  {
+    "name": "Recurate",
+    "category": "Miscellaneous",
+    "categoryPriority": 10,
+    "definition": {
+      "description": "Recurate is a tech-enabled resale service that empowers brands & retailers to establish their own integrated resale platforms directly on their ecommerce sites.",
+      "dom": {
+        "a[href*='support@recurate.com']": {
+          "attributes": {
+            "href": "mailto\\:support\\@recurate\\.com"
+          }
+        },
+        "link[href*='/recurate-site.css']": {
+          "attributes": {
+            "href": "cdn\\.shopify\\.com/.+/recurate-site\\.css"
+          }
+        }
+      },
+      "requires": "Shopify",
+      "scripts": "\"(?:vendor|title)?\"\\:\"Recurate\""
+    },
+    "icon": "Recurate.png",
+    "website": "https://www.recurate.com"
+  },
+  {
+    "name": "Recurly",
+    "category": "Payment processors",
+    "categoryPriority": 8,
+    "definition": {
+      "description": "Recurly provides enterprise-class subscription billing and recurring payment management for thousands of businesses worldwide.",
+      "dom": "input[data-recurly]",
+      "js": {
+        "recurly.version": "^(.+)$\\;version:\\1"
+      },
+      "scriptSrc": "js\\.recurly\\.com"
+    },
+    "icon": "Recurly.png",
+    "website": "https://recurly.com"
+  },
+  {
+    "name": "Red Hat",
+    "category": "Operating systems",
+    "categoryPriority": 6,
+    "definition": {
+      "description": "Red Hat is an open-source Linux operating system.",
+      "headers": {
+        "Server": "Red Hat",
+        "X-Powered-By": "Red Hat"
+      }
+    },
+    "icon": "Red Hat.png",
+    "website": "https://www.redhat.com"
+  },
+  {
+    "name": "Red je Pakketje",
+    "category": "Shipping carriers",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Red je Pakketje is a Dutch company specialized in same-day-delivery.",
+      "requiresCategory": 6,
+      "text": [
+        "\\bRed je Pakketje\\b"
+      ]
+    },
+    "icon": "Red je Pakketje.png",
+    "website": "https://redjepakketje.nl"
+  },
+  {
+    "name": "REDAXO",
+    "category": "CMS",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "REDAXO is a content management system that provides business optimization through web projects and output codes.",
+      "implies": "PHP",
+      "js": {
+        "redaxo": "\\;confidence:50"
+      },
+      "oss": true,
+      "url": "^https?://(?:www\\.)?[\\d\\w\\-]+\\.[\\w]+/redaxo/\\;confidence:50"
+    },
+    "icon": "REDAXO.png",
+    "website": "https://redaxo.org"
+  },
+  {
+    "name": "RedCart",
+    "category": "Ecommerce",
+    "categoryPriority": 1,
+    "definition": {
+      "cookies": {
+        "rc2c-erotica": "\\d+"
+      },
+      "description": "RedCart is an ecommerce platform from Poland.",
+      "js": {
+        "RC_SHOP_ID": ""
+      },
+      "pricing": [
+        "low",
+        "recurring"
+      ],
+      "saas": true
+    },
+    "icon": "RedCart.png",
+    "website": "https://redcart.pl"
+  },
+  {
+    "name": "Reddit",
+    "category": "Message boards",
+    "categoryPriority": 1,
+    "definition": {
+      "implies": "Python",
+      "js": {
+        "reddit": ""
+      },
+      "url": "^https?://(?:www\\.)?reddit\\.com"
+    },
+    "icon": "Reddit.png",
+    "website": "https://code.reddit.com"
+  },
+  {
+    "name": "Reddit Ads",
+    "category": "Advertising",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Reddit Ads is an online advertising offering from Reddit.",
+      "scriptSrc": "www\\.redditstatic\\.com"
+    },
+    "icon": "Reddit.png",
+    "website": "https://advertising.reddithelp.com/"
+  },
+  {
+    "name": "Redicom",
+    "category": "Ecommerce",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "Redicom is a Portuguese-based platform specializing in ecommerce solutions.",
+      "meta": {
+        "generator": "^Redicom Prolepse$"
+      },
+      "saas": true
+    },
+    "icon": "Redicom.png",
+    "website": "https://www.redicom.pt"
+  },
+  {
+    "name": "RediRedi",
+    "category": "Ecommerce",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "RediRedi is a platform that combines product catalog, customer management, and AI-based sales intelligence to help businesses increase sales from existing customers.",
+      "pricing": [
+        "freemium",
+        "low",
+        "recurring"
+      ],
+      "saas": true,
+      "url": "\\.rdi\\.store"
+    },
+    "icon": "RediRedi.png",
+    "website": "https://rediredi.com"
+  },
+  {
+    "name": "Redis",
+    "category": "Databases",
+    "categoryPriority": 5,
+    "definition": {
+      "description": "Redis is an in-memory data store used as a database, cache, and message broker."
+    },
+    "icon": "Redis.png",
+    "website": "https://redis.io"
+  },
+  {
+    "name": "Redis Object Cache",
+    "category": "Caching",
+    "categoryPriority": 7,
+    "definition": {
+      "implies": [
+        "Redis",
+        "WordPress"
+      ]
+    },
+    "icon": "RedisObjectCache.png",
+    "website": "https://wprediscache.com"
+  },
+  {
+    "name": "Reditus",
+    "category": "Affiliate programs",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Reditus is a partner management tool for B2B SaaS companies.",
+      "pricing": [
+        "mid",
+        "recurring",
+        "poa"
+      ],
+      "saas": true,
+      "scriptSrc": "\\.getreditus\\.com/"
+    },
+    "icon": "Reditus.png",
+    "website": "https://www.getreditus.com"
+  },
+  {
+    "name": "Redmine",
+    "category": "Issue trackers",
+    "categoryPriority": 2,
+    "definition": {
+      "cookies": {
+        "_redmine_session": ""
+      },
+      "description": "Redmine is a free and open-source, web-based project management and issue tracking tool.",
+      "implies": "Ruby on Rails",
+      "meta": {
+        "description": "Redmine"
+      }
+    },
+    "icon": "Redmine.png",
+    "website": "https://www.redmine.org"
+  },
+  {
+    "name": "ReDoc",
+    "category": "Documentation",
+    "categoryPriority": 2,
+    "definition": {
+      "description": "Redoc is an open-source tool that generates API documentation from OpenAPI specifications.",
+      "implies": "React",
+      "js": {
+        "Redoc.version": "^(.+)$\\;version:\\1"
+      },
+      "scriptSrc": "/redoc\\.(?:min\\.)?js"
+    },
+    "icon": "redoc.png",
+    "website": "https://github.com/Rebilly/ReDoc"
+  },
+  {
+    "name": "Redonner",
+    "category": "Loyalty & rewards",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "This company promotes the collection and recycling of textiles by rewarding each donation of clothing made on its website with 'Re' points, allowing you to benefit from advantages and discounts at more than 70 partner brands.",
+      "scriptSrc": "\\.redonner\\.fr/"
+    },
+    "icon": "Redonner.png",
+    "website": "https://www.redonner.fr"
+  },
+  {
+    "name": "Redrive",
+    "category": "Marketing automation",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Redrive is a sales platform for WhatsApp that provides automation tools to help companies increase sales through the messaging app.",
+      "pricing": [
+        "low",
+        "recurring"
+      ],
+      "saas": true,
+      "scripts": "app\\.redrive\\.com\\.br"
+    },
+    "icon": "Redrive.png",
+    "website": "https://redrive.com.br"
+  },
+  {
+    "name": "Redux",
+    "category": "JavaScript frameworks",
+    "categoryPriority": 8,
+    "definition": {
+      "description": "Redux is a predictable state container for JavaScript applications.",
+      "dom": "link[href*='//redux.js.org']",
+      "js": {
+        "ReactRedux": "",
+        "Redux.applyMiddleware": ""
+      },
+      "oss": true,
+      "scriptSrc": [
+        "/redux(@|/)([\\d.]+)(?:/[a-z]+)?/redux(?:.min)?\\.js\\;version:\\2"
+      ]
+    },
+    "icon": "Redux.png",
+    "website": "https://redux.js.org"
+  },
+  {
+    "name": "Redux Framework",
+    "category": "WordPress plugins",
+    "categoryPriority": 8,
+    "definition": {
+      "description": "Redux Framework is a modular PHP library that allows developers to create customizable settings panels and controls for WordPress projects, providing a consistent user interface for managing options and settings.",
+      "meta": {
+        "framework": "Redux\\s([\\d\\.]+)\\;version:\\1",
+        "generator": "Redux\\s([\\d\\.]+)\\;version:\\1"
+      },
+      "oss": true,
+      "requires": "WordPress"
+    },
+    "icon": "Redux Framework.png",
+    "website": "https://redux.io"
+  },
+  {
+    "name": "RedwoodJS",
+    "category": "Web frameworks",
+    "categoryPriority": 7,
+    "definition": {
+      "description": "RedwoodJS is a full-stack serverless web application framework built by Tom Preston Werner (co-founder of Github) et al.",
+      "dom": "div#redwood-app",
+      "implies": [
+        "React",
+        "GraphQL",
+        "TypeScript"
+      ],
+      "oss": true
+    },
+    "icon": "RedwoodJS.png",
+    "website": "https://redwoodjs.com"
+  },
+  {
+    "name": "Reelevant",
+    "category": "Personalization",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Reelevant is a visual content platform that helps businesses to create on-demand content for their viewers in order to increase conversion rates.",
+      "headers": {
+        "Content-Security-Policy": "\\.reelevant\\.com"
+      },
+      "js": {
+        "reel.companyId": ""
+      },
+      "pricing": [
+        "poa"
+      ],
+      "saas": true
+    },
+    "icon": "Reelevant.png",
+    "website": "https://try.reelevant.com"
+  },
+  {
+    "name": "Reevoo",
+    "category": "Reviews",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Reevoo is a provider of UGC solutions like reviews.",
+      "js": {
+        "ReevooApi": "",
+        "reevooAccessCode": "",
+        "reevooLoader.tracking": "",
+        "reevooUrl": "\\.reevoo\\.com/"
+      },
+      "pricing": [
+        "poa"
+      ],
+      "saas": true,
+      "scriptSrc": "\\.reevoo\\.com/"
+    },
+    "icon": "Reevoo.png",
+    "website": "https://www.reevoo.com"
+  },
+  {
+    "name": "Refari",
+    "category": "Recruitment & staffing",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Refari is a platform that provides digital tools designed to streamline and support recruitment processes for hiring teams and agencies.",
+      "js": {
+        "refari.load": ""
+      },
+      "saas": true,
+      "scriptSrc": "\\.refari\\.co/"
+    },
+    "icon": "Refari.png",
+    "website": "https://www.refari.co"
+  },
+  {
+    "name": "Refericon",
+    "category": "Referral marketing",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Refericon is a tool that enhances conversion and sales by using referral marketing.",
+      "pricing": [
+        "low",
+        "recurring"
+      ],
+      "saas": true,
+      "scriptSrc": "//app\\.refericon\\.pl/"
+    },
+    "icon": "Refericon.png",
+    "website": "https://refericon.pl/"
+  },
+  {
+    "name": "Referral Rocket",
+    "category": "Referral marketing",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Referral Rocket is a software solution for referral and affiliate marketing.",
+      "pricing": [
+        "freemium",
+        "low",
+        "recurring"
+      ],
+      "saas": true,
+      "scriptSrc": "app\\.referralrocket\\.io"
+    },
+    "icon": "ReferralRocket.png",
+    "website": "https://referralrocket.io"
+  },
+  {
+    "name": "ReferralCandy",
+    "category": "Referral marketing",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "ReferralCandy is a marketing platform that gets shoppers to refer their friends.",
+      "dom": "iframe[src*='.referralcandy.com/'],li > a[href*='.referralcandy.com/'],div > a[href*='.referralcandy.com/'] ",
+      "pricing": [
+        "low",
+        "recurring"
+      ],
+      "saas": true,
+      "scriptSrc": "\\.referralcandy\\.com/"
+    },
+    "icon": "ReferralCandy.png",
+    "website": "https://www.referralcandy.com"
+  },
+  {
+    "name": "Referrizer",
+    "category": "Marketing automation",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Referrizer is a local business marketing automation solution that supports customer engagement, referral management, and campaign execution across digital channels.",
+      "js": {
+        "referrizerWidget": ""
+      },
+      "saas": true,
+      "scriptSrc": "\\.referrizer\\.com"
+    },
+    "icon": "Referrizer.png",
+    "website": "https://business.referrizer.com"
+  },
+  {
+    "name": "Refersion",
+    "category": "Affiliate programs",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Refersion is an affiliate management app.",
+      "dom": {
+        "a[href*='.refersion.com']": {
+          "attributes": {
+            "href": ""
+          }
+        },
+        "img[src*='cdn.refersion.com'],img[src*='s3.amazonaws.com/refersion_client/']": {
+          "attributes": {
+            "src": ""
+          }
+        }
+      },
+      "pricing": [
+        "low",
+        "recurring"
+      ],
+      "saas": true,
+      "scriptSrc": "\\.refersion\\.com"
+    },
+    "icon": "Refersion.png",
+    "website": "https://refersion.com"
+  },
+  {
+    "name": "Refiner",
+    "category": "Surveys",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Refiner provides a survey solution designed to help SaaS companies get more survey responses and gain a better understanding of their users.",
+      "dom": "div#refiner-widget-wrapper",
+      "js": {
+        "_refiner": "",
+        "_refinerAlreadyBooted": "",
+        "_refinerQueue": "",
+        "_refinerTracker": ""
+      },
+      "pricing": [
+        "freemium",
+        "mid",
+        "recurring",
+        "poa"
+      ],
+      "saas": true,
+      "scriptSrc": "js\\.refiner\\.io/v([\\d]+)/client\\.js\\;version:\\1"
+    },
+    "icon": "Refiner.png",
+    "website": "https://refiner.io"
+  },
+  {
+    "name": "Refix",
+    "category": "Analytics",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Refix is a tracking tool that monitors clicks, views, scrolls, and other key user engagement metrics through a single script.",
+      "pricing": [
+        "low",
+        "recurring",
+        "poa"
+      ],
+      "saas": true,
+      "scriptSrc": "script\\.refix\\.ai"
+    },
+    "icon": "Refix.png",
+    "website": "https://www.refix.ai"
+  },
+  {
+    "name": "Reflektion",
+    "category": "Personalization",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Reflektion is a customer centric personalization platform that optimizes customer experiences on an individual basis in real time.",
+      "js": {
+        "RFK_DEPLOY_TIME": "",
+        "RfkParams": ""
+      },
+      "pricing": [
+        "poa"
+      ],
+      "saas": true,
+      "scriptSrc": "\\.cloudfront\\.net/js/reflektion\\.js"
+    },
+    "icon": "Reflektion.png",
+    "website": "https://reflektion.com"
+  },
+  {
+    "name": "Reflex",
+    "category": "Web frameworks",
+    "categoryPriority": 7,
+    "definition": {
+      "description": "Reflex is an open-source framework to build and deploy web apps.",
+      "js": {
+        "__reflex.react": ""
+      },
+      "meta": {
+        "application-name": "^Reflex$"
+      },
+      "oss": true,
+      "pricing": [
+        "freemium",
+        "low",
+        "recurring",
+        "poa"
+      ],
+      "requires": "React"
+    },
+    "icon": "Reflex.png",
+    "website": "https://reflex.dev"
+  },
+  {
+    "name": "Reform",
+    "category": "Form builders",
+    "categoryPriority": 8,
+    "definition": {
+      "description": "Reform is a conversion-focused form builder designed to optimize data collection.",
+      "js": {
+        "Reform": "",
+        "ReformHandlers": ""
+      },
+      "pricing": [
+        "low",
+        "recurring"
+      ],
+      "saas": true
+    },
+    "icon": "Reform.png",
+    "website": "https://www.reform.app"
+  },
+  {
+    "name": "Refundid",
+    "category": "Returns",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Refundid provides ecommerce customers instant refunds for their online returns.",
+      "dom": "a[href*='.refundid.com/']",
+      "js": {
+        "launchRefundidPopup": ""
+      },
+      "pricing": [
+        "poa"
+      ],
+      "requiresCategory": 6,
+      "saas": true
+    },
+    "icon": "Refundid.png",
+    "website": "https://refundid.com"
+  },
+  {
+    "name": "REG.RU",
+    "category": "Hosting",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "REG. RU is a web hosting provider and internet domain registrar.",
+      "dns": {
+        "SOA": "(?:\\.hosting)?\\.reg\\.ru"
+      },
+      "pricing": [
+        "low",
+        "recurring"
+      ]
+    },
+    "icon": "REG.RU.png",
+    "website": "https://www.reg.ru"
+  },
+  {
+    "name": "Regiondo",
+    "category": "Widgets",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Regiondo is an online booking system for tour and activity providers.",
+      "pricing": [
+        "low",
+        "recurring"
+      ],
+      "saas": true,
+      "scriptSrc": "cdn\\.regiondo\\.net"
+    },
+    "icon": "Regiondo.png",
+    "website": "https://www.regiondo.com"
+  },
+  {
+    "name": "RegistrationMagic",
+    "category": "WordPress plugins",
+    "categoryPriority": 8,
+    "definition": {
+      "description": "RegistrationMagic is a WordPress plugin that enables the creation and management of customized user registration forms and associated submission workflows.",
+      "pricing": [
+        "freemium",
+        "onetime"
+      ],
+      "requires": "WordPress",
+      "saas": true,
+      "scriptSrc": "/wp-content/plugins/custom-registration-form-builder-with-submission-manager/public/js/"
+    },
+    "icon": "",
+    "website": "https://registrationmagic.com"
+  },
+  {
+    "name": "Registria",
+    "category": "Customer data platform",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Registria is a platform that enables durable product companies to engage with customers and deliver personalized experiences.",
+      "js": {
+        "Registria.Cases": "",
+        "getRegistriaData": "",
+        "getRegistriaDateData": ""
+      },
+      "saas": true
+    },
+    "icon": "Registria.png",
+    "website": "https://www.registria.com"
+  },
+  {
+    "name": "Regula",
+    "category": "Security",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Regula is a provider of identity verification and document authentication solutions for various industries.",
+      "js": {
+        "Regula.AuthenticityResultType": ""
+      },
+      "requires": "Unpkg",
+      "saas": true,
+      "scriptSrc": "unpkg\\.com/@regulaforensics/"
+    },
+    "icon": "Regula.png",
+    "website": "https://regulaforensics.com"
+  },
+  {
+    "name": "REI Chat",
+    "category": "Live chat",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "REI Chat is an AI-based chatbot designed to understand and communicate within the real estate domain.",
+      "pricing": [
+        "mid",
+        "recurring"
+      ],
+      "saas": true,
+      "scriptSrc": "my\\.reichat\\.ai"
+    },
+    "icon": "REIChat.png",
+    "website": "https://reichat.ai"
+  },
+  {
+    "name": "Reinvigorate",
+    "category": "Analytics",
+    "categoryPriority": 9,
+    "definition": {
+      "js": {
+        "reinvigorate": ""
+      }
+    },
+    "icon": "Reinvigorate.png",
+    "website": "https://www.reinvigorate.net"
+  },
+  {
+    "name": "Rela",
+    "category": "Marketing automation",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Rela is a set of property marketing tools for real estate professionals to enhance listings, attract potential buyers, and streamline the sales process.",
+      "js": {
+        "relaAjaxLink": "",
+        "relaAjaxPost": ""
+      },
+      "pricing": [
+        "low",
+        "recurring"
+      ],
+      "saas": true
+    },
+    "icon": "Rela.png",
+    "website": "https://www.relahq.com"
+  },
+  {
+    "name": "Relais Colis",
+    "category": "Shipping carriers",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Relais Colis is a French parcel delivery network.",
+      "requiresCategory": 6,
+      "text": [
+        "\\bRelais Colis\\b"
+      ]
+    },
+    "icon": "Relais Colis.png",
+    "website": "https://www.relaiscolis.com"
+  },
+  {
+    "name": "Relap",
+    "category": "Advertising",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Relap is an advertising effectiveness system that focuses on optimizing content recommendations and increasing user engagement.",
+      "pricing": [
+        "low",
+        "recurring"
+      ],
+      "saas": true,
+      "scriptSrc": "//relap\\.io/v([\\d]+)/relap\\.js\\;version:\\1"
+    },
+    "icon": "Relap.png",
+    "website": "https://relap.io"
+  },
+  {
+    "name": "Released",
+    "category": "Documentation",
+    "categoryPriority": 2,
+    "definition": {
+      "description": "Released is a tool that generates release notes from Jira tickets, reducing the time required to craft and publish release notes.",
+      "pricing": [
+        "freemium",
+        "low",
+        "recurring"
+      ],
+      "saas": true,
+      "scriptSrc": "embed\\.released\\.so/"
+    },
+    "icon": "Released.png",
+    "website": "https://www.released.so"
+  },
+  {
+    "name": "Releasit COD Form & Upsells",
+    "category": "Shopify apps",
+    "categoryPriority": 8,
+    "definition": {
+      "description": "Releasit COD Form & Upsells is a Shopify app that replaces the standard checkout with a customizable cash-on-delivery order form and supports upsell features to increase average order value.",
+      "dom": "script#rsi-cod-form-product-cache",
+      "js": {
+        "RSI_CSS_LOADER": ""
+      },
+      "pricing": [
+        "freemium",
+        "low",
+        "recurring"
+      ],
+      "requires": "Shopify",
+      "saas": true
+    },
+    "icon": "Releasit.png",
+    "website": "https://www.releas.it/products/releasit-cod-form-upsells"
+  },
+  {
+    "name": "Releva",
+    "category": "Marketing automation",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Releva is a marketing automation platform for ecommerce that uses AI to manage revenue in real time and automate brand communication.",
+      "js": {
+        "Releva.clearCookies": ""
+      },
+      "saas": true
+    },
+    "icon": "Releva.png",
+    "website": "https://releva.ai"
+  },
+  {
+    "name": "Relewise",
+    "category": "Personalization",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Relewise is a platform that uses personalization technology to provide customized online experiences through personalized search and recommendations.",
+      "dom": "link[href*='api.relewise.com/']",
+      "js": {
+        "relewiseConfig": "",
+        "relewiseTracking": ""
+      },
+      "pricing": [
+        "payg"
+      ],
+      "saas": true
+    },
+    "icon": "Relewise.png",
+    "website": "https://relewise.com"
+  },
+  {
+    "name": "RELOOP",
+    "category": "Ecommerce",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "RELOOP is a platform for buying and selling clothing items through a personal network of contacts.",
+      "saas": true,
+      "scriptSrc": "\\.reloop\\.com\\.au/"
+    },
+    "icon": "Reloop.png",
+    "website": "https://www.reloop.com.au"
+  },
+  {
+    "name": "Remarkable Commerce",
+    "category": "Ecommerce",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "Remarkable Commerce is a technology and services company which provides an ecommerce platform for mid-sized retailers.",
+      "headers": {
+        "x-powered-by": "Remarkable Commerce"
+      },
+      "js": {
+        "Remarkable.BasketItems": ""
+      },
+      "pricing": [
+        "poa"
+      ],
+      "saas": true
+    },
+    "icon": "Remarkable.png",
+    "website": "https://remarkable.net/"
+  },
+  {
+    "name": "Remedo",
+    "category": "Marketing automation",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Remedo is a digital healthcare marketing platform that helps doctors improve their Google search visibility through advanced strategies and technology.",
+      "headers": {
+        "Content-Security-Policy": "\\.remedo\\.io"
+      },
+      "saas": true,
+      "scripts": "\\.remedo\\.io"
+    },
+    "icon": "Remedo.png",
+    "website": "https://www.remedo.io"
+  },
+  {
+    "name": "Remind",
+    "category": "Message boards",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "Remind is a communication tool designed to connect educators with students and parents for timely updates and messages.",
+      "saas": true,
+      "scripts": "www\\.remind\\.com"
+    },
+    "icon": "Remind.png",
+    "website": "https://www.remind.com/chat"
+  },
+  {
+    "name": "Remix",
+    "category": "Web frameworks",
+    "categoryPriority": 7,
+    "definition": {
+      "description": "Remix is a React framework used for server-side rendering (SSR).",
+      "implies": [
+        "React"
+      ],
+      "js": {
+        "__remixContext": "",
+        "__remixRouteModules": "",
+        "__remixRouter": ""
+      },
+      "oss": true
+    },
+    "icon": "Remix.png",
+    "website": "https://remix.run/"
+  },
+  {
+    "name": "Remixd",
+    "category": "Widgets",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Remixd is a platform that enables podcast creators to efficiently produce and share their podcasts with a worldwide audience.",
+      "scriptSrc": "tags\\.remixd\\.com/player"
+    },
+    "icon": "remixd.png",
+    "website": "https://www.remixd.com"
+  },
+  {
+    "name": "Remotion",
+    "category": "Video players",
+    "categoryPriority": 7,
+    "definition": {
+      "description": "Remotion is a software tool that enables the creation of videos through React programming.",
+      "implies": "React",
+      "js": {
+        "remotion_imported": "^([\\d\\.]+)$\\;version:\\1",
+        "remotion_renderReady": ""
+      },
+      "pricing": [
+        "low",
+        "freemium",
+        "recurring"
+      ]
+    },
+    "icon": "Remotion.png",
+    "website": "https://remotion.dev"
+  },
+  {
+    "name": "Render",
+    "category": "PaaS",
+    "categoryPriority": 8,
+    "definition": {
+      "description": "Render is a cloud computing platform that provides a wide range of services, including web hosting, cloud computing, and application development.",
+      "headers": {
+        "x-render-origin-server": "Render"
+      },
+      "pricing": [
+        "low",
+        "freemium",
+        "payg",
+        "recurring"
+      ]
+    },
+    "icon": "Render.png",
+    "website": "https://render.com"
+  },
+  {
+    "name": "Render Better",
+    "category": "Shopify apps",
+    "categoryPriority": 8,
+    "definition": {
+      "description": "Render Better is automated site speed and core web vital optimization platform for Shopify.",
+      "dns": {
+        "CNAME": "\\.renderbetter\\.app"
+      },
+      "js": {
+        "renderbetter": ""
+      },
+      "requires": "Shopify"
+    },
+    "icon": "renderbetter.png",
+    "website": "https://www.renderbetter.com"
+  },
+  {
+    "name": "Reniwn",
+    "category": "Page builders",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "Reniwn is a website builder that enables the creation of professional-looking websites through customizable design and publishing tools.",
+      "saas": true,
+      "scriptSrc": "www\\.myreniwn\\.com/"
+    },
+    "icon": "",
+    "website": "http://myreniwn.com"
+  },
+  {
+    "name": "Rent Syst",
+    "category": "CRM",
+    "categoryPriority": 5,
+    "definition": {
+      "description": "Rent Syst is a CRM system designed to manage customer relationships, bookings, and communication for car rental businesses.",
+      "js": {
+        "RentsystFrame": "",
+        "Rentsyst_Activate": ""
+      },
+      "pricing": [
+        "low",
+        "recurring",
+        "poa"
+      ],
+      "saas": true
+    },
+    "icon": "RentSyst.png",
+    "website": "https://rentsyst.com"
+  },
+  {
+    "name": "RentCafe",
+    "category": "CRM",
+    "categoryPriority": 5,
+    "definition": {
+      "description": "RentCafe is a residential rent management platform.",
+      "pricing": [
+        "low",
+        "recurring"
+      ],
+      "saas": true,
+      "scriptSrc": "\\.rentcafe\\.com/"
+    },
+    "icon": "RentCafe.png",
+    "website": "https://www.rentcafe.com"
+  },
+  {
+    "name": "Rep.co",
+    "category": "Reviews",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Rep.co is a review generation platform that helps businesses and agencies manage their online reputation through automated tools.",
+      "pricing": [
+        "mid",
+        "recurring"
+      ],
+      "saas": true,
+      "scriptSrc": "app\\.rep\\.co"
+    },
+    "icon": "Repco.png",
+    "website": "https://rep.co"
+  },
+  {
+    "name": "RepairDesk",
+    "category": "CRM",
+    "categoryPriority": 5,
+    "definition": {
+      "description": "RepairDesk is a repair shop management software.",
+      "pricing": [
+        "mid",
+        "recurring",
+        "poa"
+      ],
+      "saas": true,
+      "scriptSrc": "\\.repairdesk\\.co/"
+    },
+    "icon": "RepairDesk.png",
+    "website": "https://www.repairdesk.co"
+  },
+  {
+    "name": "Replit",
+    "category": "Development",
+    "categoryPriority": 2,
+    "definition": {
+      "description": "Replit is a platform for creating and sharing software.",
+      "headers": {
+        "expect-ct": "\\.repl\\.it/",
+        "replit-cluster": ""
+      },
+      "pricing": [
+        "freemium",
+        "low",
+        "recurring"
+      ]
+    },
+    "icon": "Replit.png",
+    "website": "https://replit.com"
+  },
+  {
+    "name": "Replo",
+    "category": "Page builders",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "Replo is a platform offering customizable landing pages designed for ecommerce teams.",
+      "dom": [
+        "div[id='replo-fullpage-element']",
+        "script[id='replo-deps-element-id']"
+      ],
+      "pricing": [
+        "mid",
+        "recurring"
+      ],
+      "requires": "Shopify",
+      "saas": true,
+      "scriptSrc": "replocdn\\.com/"
+    },
+    "icon": "replo.png",
+    "website": "https://www.replo.app"
+  },
+  {
+    "name": "ReplyBox",
+    "category": "Comment systems",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "ReplyBox is a privacy-focused comment system designed to collect, store, and display user feedback while minimizing data exposure and supporting secure interaction.",
+      "js": {
+        "replybox.site": ""
+      },
+      "pricing": [
+        "low",
+        "recurring"
+      ],
+      "saas": true,
+      "scriptSrc": "cdn\\.getreplybox\\.com"
+    },
+    "icon": "ReplyBox.png",
+    "website": "https://getreplybox.com"
+  },
+  {
+    "name": "Replyco",
+    "category": "Live chat",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Replyco is a helpdesk software designed for ecommerce sellers to manage and centralise inbox messages across various marketplaces.",
+      "js": {
+        "replycoChat": ""
+      },
+      "pricing": [
+        "mid",
+        "recurring",
+        "poa"
+      ],
+      "saas": true,
+      "scriptSrc": "app\\.replyco\\.com/"
+    },
+    "icon": "Replyco.png",
+    "website": "https://replyco.com"
+  },
+  {
+    "name": "Replyment",
+    "category": "Widgets",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Engage with customers effortlessly on their preferred messaging app using Replyment, including WhatsApp, Messenger, and more.",
+      "pricing": [
+        "low",
+        "recurring",
+        "onetime"
+      ],
+      "saas": true,
+      "scriptSrc": "widget\\.replyment\\.com/"
+    },
+    "icon": "Replyment.png",
+    "website": "https://replyment.com"
+  },
+  {
+    "name": "ReplySuite",
+    "category": "Live chat",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "ReplySuite is an AI-powered customer engagement platform for automated website chat and response management.",
+      "js": {
+        "ReplySuite": ""
+      },
+      "pricing": [
+        "low",
+        "freemium",
+        "recurring"
+      ],
+      "saas": true,
+      "scriptSrc": "replysuite\\.app/embed\\.js"
+    },
+    "icon": "ReplySuite.png",
+    "website": "https://replysuite.app"
+  },
+  {
+    "name": "Repro",
+    "category": "Analytics",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Repro is a growth platform for mobile apps offering flexible analytics, user studies with play-by-play action videos, and marketing strategies like push notifications and in-app messages.",
+      "js": {
+        "reproio": ""
+      },
+      "pricing": [
+        "poa"
+      ],
+      "saas": true,
+      "scriptSrc": "cdn\\.reproio\\.com/web/v([\\d\\.]+)/repro-sdk\\.min\\.js\\;version:\\1"
+    },
+    "icon": "Repro.png",
+    "website": "https://repro.io"
+  },
+  {
+    "name": "Repuso",
+    "category": "Reviews",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Repuso is a tool that collects, displays, and manages customer reviews across multiple platforms to support brand reputation and engagement.",
+      "pricing": [
+        "low",
+        "recurring"
+      ],
+      "saas": true,
+      "scriptSrc": "//repuso\\.com/"
+    },
+    "icon": "Repuso.png",
+    "website": "https://repuso.com"
+  },
+  {
+    "name": "Reputon",
+    "category": "Shopify apps",
+    "categoryPriority": 8,
+    "definition": {
+      "description": "Reputon is a customer reviews Shopify app.",
+      "pricing": [
+        "freemium",
+        "low",
+        "recurring"
+      ],
+      "requires": "Shopify",
+      "saas": true,
+      "scriptSrc": "\\.reputon\\.com/"
+    },
+    "icon": "Reputon.png",
+    "website": "https://reputon.com"
+  },
+  {
+    "name": "ReQruiting",
+    "category": "Recruitment & staffing",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "ReQruiting is a platform that automates core HR and recruitment processes, including job postings, candidate tracking, and hiring workflow management.",
+      "js": {
+        "reqruiting.buildUrl": "",
+        "reqruitingApplyButtonText": ""
+      },
+      "pricing": [
+        "freemium",
+        "low",
+        "recurring",
+        "poa"
+      ],
+      "saas": true,
+      "scriptSrc": "api\\.reqruiting\\.com/"
+    },
+    "icon": "ReQruiting.png",
+    "website": "https://www.reqruiting.com"
+  },
+  {
+    "name": "Request Metrics",
+    "category": "Performance",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Request Metrics is a tool that tracks and analyzes website performance, measuring speed, uptime, and overall responsiveness.",
+      "pricing": [
+        "freemium",
+        "low",
+        "recurring",
+        "poa"
+      ],
+      "saas": true,
+      "scriptSrc": "cdn\\.requestmetrics\\.com",
+      "scripts": "cdn\\.requestmetrics\\.com"
+    },
+    "icon": "RequestMetrics.png",
+    "website": "https://requestmetrics.com"
+  },
+  {
+    "name": "RequireJS",
+    "category": "JavaScript frameworks",
+    "categoryPriority": 8,
+    "definition": {
+      "description": "RequireJS is a JavaScript library and file loader which manages the dependencies between JavaScript files and in modular programming.",
+      "js": {
+        "requirejs.version": "^(.+)$\\;version:\\1"
+      },
+      "scriptSrc": "require.*\\.js"
+    },
+    "icon": "RequireJS.png",
+    "website": "https://requirejs.org"
+  },
+  {
+    "name": "ResDiary",
+    "category": "Reservations & delivery",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "ResDiary, is an online reservation system for hospitality operators.",
+      "dom": {
+        "iframe[src*='resdiary']": {
+          "attributes": {
+            "src": "\\.resdiary\\.\\w+/"
+          }
+        }
+      },
+      "pricing": [
+        "mid",
+        "recurring"
+      ],
+      "saas": true,
+      "scriptSrc": "\\.resdiary\\.\\w+/"
+    },
+    "icon": "ResDiary.png",
+    "website": "https://www.resdiary.com"
+  },
+  {
+    "name": "Resengo",
+    "category": "Reservations & delivery",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Resengo is a restaurant table booking widget.",
+      "dom": {
+        "iframe[src*='resengo']": {
+          "attributes": {
+            "src": "www\\.resengo\\.\\w+"
+          }
+        }
+      },
+      "js": {
+        "wpJsonpResengoReservationWidget": ""
+      },
+      "scriptSrc": "www\\.resengo\\.\\w+"
+    },
+    "icon": "Resengo.png",
+    "website": "https://wwc.resengo.com"
+  },
+  {
+    "name": "Reserva INK",
+    "category": "Ecommerce",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "Reserva INK is a platform that enables users to sell personalized t-shirts without the need for stock, offering nationwide delivery and a professional online store for easy management of orders and sales.",
+      "pricing": [
+        "freemium",
+        "mid",
+        "recurring"
+      ],
+      "saas": true,
+      "scripts": "www\\.reserva\\.ink"
+    },
+    "icon": "ReservaINK.png",
+    "website": "https://reserva.ink"
+  },
+  {
+    "name": "Reserve In-Store",
+    "category": "Shopify apps",
+    "categoryPriority": 8,
+    "definition": {
+      "description": "Reserve In-Store app will allow customers to reserve an item in a store online to come to pick it up or view the item before making the purchase.",
+      "implies": "Shopify",
+      "js": {
+        "reserveInStore.version": "([\\d\\.]+)\\;version:\\1",
+        "reserveInStoreJsUrl": "/reserveinstore\\.js.+\\.myshopify\\.com"
+      },
+      "pricing": [
+        "low",
+        "recurring"
+      ],
+      "saas": true
+    },
+    "icon": "Reserve In-Store.png",
+    "website": "https://www.reserveinstore.com"
+  },
+  {
+    "name": "Reservio",
+    "category": "Reservations & delivery",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Reservio is a cloud-based appointment scheduling and online booking solution.",
+      "dom": [
+        ".reservio-booking-button",
+        "a[href*='.reservio.com'][target='_blank']",
+        "a[href*='bookings.reservio.com']"
+      ],
+      "pricing": [
+        "freemium",
+        "recurring",
+        "low"
+      ],
+      "saas": true,
+      "scriptSrc": "static\\.reservio\\.com"
+    },
+    "icon": "Reservio.png",
+    "website": "https://www.reservio.com"
+  },
+  {
+    "name": "Reshop",
+    "category": "Returns",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Reshop is a returns platform that integrates with Shopify to streamline and manage product return processes.",
+      "requires": "Shopify",
+      "saas": true,
+      "scriptSrc": "(?:https?:)?//[^\"']*/widgets/reshop-tooltip(?:\\.min)?\\.js(?:\\?[^\"']*)?"
+    },
+    "icon": "Reshop.png",
+    "website": "https://www.reshop.com"
+  },
+  {
+    "name": "REsimpli",
+    "category": "CRM",
+    "categoryPriority": 5,
+    "definition": {
+      "description": "REsimpli is a customer relationship management platform designed for real estate investors, providing integrated tools for managing sales, marketing, and business operations.",
+      "js": {
+        "resimpli_iframe_stop_comman_callback": ""
+      },
+      "pricing": [
+        "mid",
+        "recurring"
+      ],
+      "saas": true
+    },
+    "icon": "REsimpli.png",
+    "website": "https://resimpli.com"
+  },
+  {
+    "name": "Resin",
+    "category": "Web servers",
+    "categoryPriority": 8,
+    "definition": {
+      "headers": {
+        "Server": "^Resin(?:/(\\S*))?\\;version:\\1"
+      },
+      "implies": "Java"
+    },
+    "icon": "Resin.png",
+    "website": "https://caucho.com"
+  },
+  {
+    "name": "Resmio",
+    "category": "Reservations & delivery",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Resmio is a restaurant table booking widget.",
+      "js": {
+        "ResmioButton": ""
+      },
+      "pricing": [
+        "low",
+        "freemium",
+        "recurring",
+        "payg"
+      ],
+      "saas": true,
+      "scriptSrc": "static\\.resmio\\.\\w+/static/"
+    },
+    "icon": "Resmio.png",
+    "website": "https://www.resmio.com"
+  },
+  {
+    "name": "ResolvePay",
+    "category": "Buy now pay later",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Resolve Pay is a platform that provides 30 to 60 day net terms financing for B2B merchants and buyers.",
+      "js": {
+        "as_resolveEnvironmentURL": ""
+      },
+      "saas": true
+    },
+    "icon": "ResolvePay.png",
+    "website": "https://resolvepay.com/b2b-payments"
+  },
+  {
+    "name": "Resonate",
+    "category": "Analytics",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Resonate is a consumer intelligence platform that collects, analyzes, and interprets audience data to provide insights into consumer behavior, preferences, and motivations for strategic decision-making.",
+      "js": {
+        "resonateAnalytics": ""
+      },
+      "saas": true,
+      "scriptSrc": "cdn\\.resonate\\.com"
+    },
+    "icon": "Resonate.png",
+    "website": "https://www.resonate.com"
+  },
+  {
+    "name": "Resova",
+    "category": "Appointment scheduling",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Resova is an online booking software.",
+      "dom": {
+        "a[href*='.resova.']": {
+          "attributes": {
+            "href": "\\.resova\\.(?:us|eu|co\\.uk)"
+          }
+        }
+      },
+      "js": {
+        "baseUrl": "\\.resova\\.(?:us|eu|co\\.uk)",
+        "initResova": ""
+      },
+      "pricing": [
+        "low",
+        "recurring"
+      ],
+      "saas": true
+    },
+    "icon": "Resova.png",
+    "website": "https://resova.com"
+  },
+  {
+    "name": "ReSpec",
+    "category": "Documentation",
+    "categoryPriority": 2,
+    "definition": {
+      "description": "ReSpec is a technical documentation generator that simplifies the creation and maintenance of structured technical specifications and standards documents.",
+      "js": {
+        "respecConfig": "",
+        "respecVersion": "([\\d.]+)?\\;version:\\1"
+      },
+      "meta": {
+        "generator": "ReSpec ([\\d.]+)?\\;version:\\1",
+        "monetization": "respec\\.org"
+      },
+      "pricing": [],
+      "saas": true
+    },
+    "icon": "ReSpec.png",
+    "website": "https://respec.org"
+  },
+  {
+    "name": "Respond.io",
+    "category": "Live chat",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Respond.io is an AI-based customer conversation management software.",
+      "dom": "script#respondio__growth_tool",
+      "js": {
+        "$__respond": "",
+        "$respond": ""
+      },
+      "pricing": [
+        "mid",
+        "recurring",
+        "poa"
+      ],
+      "saas": true
+    },
+    "icon": "RespondIO.png",
+    "website": "https://www.respond.io"
+  },
+  {
+    "name": "Respondi",
+    "category": "Form builders",
+    "categoryPriority": 8,
+    "definition": {
+      "description": "Respondi is a tool for creating forms, including surveys, questionnaires, quizzes, and other custom data collection formats.",
+      "js": {
+        "respondiElement": ""
+      },
+      "pricing": [
+        "freemium",
+        "mid",
+        "recurring"
+      ],
+      "saas": true,
+      "scriptSrc": "embed\\.respondi\\.app"
+    },
+    "icon": "Respondi.png",
+    "website": "https://respondi.app"
+  },
+  {
+    "name": "Responsa",
+    "category": "Live chat",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Responsa is a conversational AI platform designed to increase sales and reduce operational costs by automating customer interactions and streamlining communication processes.",
+      "pricing": [
+        "low",
+        "recurring"
+      ],
+      "saas": true,
+      "scripts": "//goresponsa\\.com/"
+    },
+    "icon": "Responsa.png",
+    "website": "https://responsa.ai"
+  },
+  {
+    "name": "Responsive Lightbox & Gallery",
+    "category": "Photo galleries",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "Responsive Lightbox & Gallery plugin is a lightweight WordPress gallery plugin by Digital Factory.",
+      "js": {
+        "rlArgs.activeGalleries": "",
+        "rl_hide_image": "",
+        "rl_view_image": ""
+      },
+      "pricing": [
+        "freemium",
+        "onetime"
+      ],
+      "requires": "WordPress",
+      "scriptSrc": "/wp-content/plugins/responsive-lightbox/.+front\\.js(?:\\?ver=(\\d+(?:\\.\\d+)+))?\\;version:\\1"
+    },
+    "icon": "Digital Factory.png",
+    "website": "https://dfactory.eu/products/responsive-lightbox-gallery-extensions/"
+  },
+  {
+    "name": "ResponsiveVoice",
+    "category": "Miscellaneous",
+    "categoryPriority": 10,
+    "definition": {
+      "description": "ResponsiveVoice is a Text-To-Speech API supported in 51 languages.",
+      "js": {
+        "responsiveVoice.version": "^([\\d\\.]+)$\\;version:\\1"
+      },
+      "pricing": [
+        "low",
+        "freemium",
+        "recurring"
+      ],
+      "saas": true
+    },
+    "icon": "ResponsiveVoice.png",
+    "website": "https://responsivevoice.org"
+  },
+  {
+    "name": "Restaumatic",
+    "category": "Ecommerce",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "Restaumatic is an ecommerce online restaurant ordering system.",
+      "js": {
+        "RestaumaticRegistry": ""
+      },
+      "pricing": [
+        "poa"
+      ],
+      "saas": true
+    },
+    "icon": "Restaumatic.png",
+    "website": "https://www.restaumatic.com"
+  },
+  {
+    "name": "Resupply",
+    "category": "Fundraising & donations",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Resupply is a service that offers 24-hour furniture donation pickups, supporting local nonprofits by facilitating the collection and redistribution of donated items.",
+      "saas": true,
+      "scriptSrc": "widget\\.resupplyapp\\.com"
+    },
+    "icon": "Resupply.png",
+    "website": "https://resupplyapp.com"
+  },
+  {
+    "name": "Resy",
+    "category": "Reservations & delivery",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Resy is a technology and media company that provides an app and back-end management software for restaurant reservations.",
+      "js": {
+        "resyWidget": ""
+      },
+      "pricing": [
+        "mid",
+        "recurring"
+      ],
+      "saas": true,
+      "scriptSrc": "widgets\\.resy\\.\\w+"
+    },
+    "icon": "Resy.png",
+    "website": "https://resy.com"
+  },
+  {
+    "name": "Retail Rocket",
+    "category": "Personalization",
+    "categoryPriority": 9,
+    "definition": {
+      "cookies": {
+        "rr-testCookie": "testvalue",
+        "rrpvid": "^\\d+$"
+      },
+      "description": "Retail Rocket is a big data-based personalization platform for ecommerce websites.",
+      "js": {
+        "retailrocket": "",
+        "rrAddToBasket": "\\;confidence:25",
+        "rrApiOnReady": "\\;confidence:25",
+        "rrLibrary": "\\;confidence:25",
+        "rrPartnerId": "\\;confidence:25"
+      },
+      "pricing": [
+        "poa"
+      ],
+      "saas": true,
+      "scriptSrc": "cdn\\.retailrocket\\.net"
+    },
+    "icon": "Retail Rocket.png",
+    "website": "https://retailrocket.net"
+  },
+  {
+    "name": "Retain",
+    "category": "Live chat",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Retain is an online conversation system developed in Iran designed to facilitate digital communication.",
+      "saas": true,
+      "scriptSrc": "\\.retain\\.ir/"
+    },
+    "icon": "",
+    "website": "https://retain.ir"
+  },
+  {
+    "name": "Retention.com",
+    "category": "Shopify apps",
+    "categoryPriority": 8,
+    "definition": {
+      "description": "Retention.com's identity resolution software helps Shopify merchants recover lost shoppers.",
+      "js": {
+        "B2BRetention": "",
+        "addedToCartRetentionButton": "",
+        "viewedProductRetention": ""
+      },
+      "pricing": [
+        "mid",
+        "payg",
+        "recurring"
+      ],
+      "saas": true
+    },
+    "icon": "Retention.com.png",
+    "website": "https://retention.com"
+  },
+  {
+    "name": "Retina.js",
+    "category": "JavaScript libraries",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Retina.js is an open-source script designed to facilitate the delivery of high-resolution images to devices with retina displays.",
+      "js": {
+        "RetinaImage": "",
+        "retinajs": ""
+      },
+      "oss": true,
+      "scriptSrc": "/js/retina(\\.min)?\\.js\\?ver=([\\d\\.]+)\\;version:\\2"
+    },
+    "icon": "",
+    "website": "https://imulus.github.io/retinajs"
+  },
+  {
+    "name": "Retisio",
+    "category": "Ecommerce",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "Retisio is a digital commerce platform that enables retailers to increase sales, reduce costs, and manage risk through ecommerce software solutions.",
+      "pricing": [
+        "low",
+        "recurring"
+      ],
+      "saas": true,
+      "scriptSrc": "\\.retisio\\.io/retisio-sdk\\.js"
+    },
+    "icon": "Retisio.png",
+    "website": "https://www.retisio.com"
+  },
+  {
+    "name": "Retool",
+    "category": "Development",
+    "categoryPriority": 2,
+    "definition": {
+      "description": "Retool is a development platform that enables the rapid creation and customization of internal tools, including admin dashboards and database interfaces, through a combination of drag-and-drop components and code.",
+      "js": {
+        "RETOOL_PAGE_SUSPEND_DETECTED": ""
+      },
+      "pricing": [
+        "low",
+        "freemium",
+        "recurring"
+      ],
+      "url": "^https://retool\\.[\\d\\w\\-]+\\.(?:com|io)/"
+    },
+    "icon": "Retool.png",
+    "website": "https://retool.com"
+  },
+  {
+    "name": "Retrina Builder",
+    "category": "Page builders",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "Retrina Builder is a drag-and-drop page builder for OpenCart that enables website creation without requiring coding skills.",
+      "dom": "link[href*='/retrina-builder.min.css'], link[href*='/retrina_builder_custom.css']",
+      "saas": true
+    },
+    "icon": "RetrinaBuilder.png",
+    "website": "https://retrina.com/ronixa-product"
+  },
+  {
+    "name": "Returnflows",
+    "category": "Returns",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Returnflows is a platform that supports businesses in managing product returns and reducing revenue loss associated with refunds.",
+      "saas": true,
+      "scriptSrc": "static\\.returnflows\\.com"
+    },
+    "icon": "Returnflows.png",
+    "website": "https://www.returnflows.com"
+  },
+  {
+    "name": "ReturnGO",
+    "category": "Returns",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "ReturnGO's AI-driven returns management platform significantly improves customer lifetime value and post-purchase experience.",
+      "js": {
+        "returnGoCanBeRun": "",
+        "returnGoIntegrationData": ""
+      },
+      "pricing": [
+        "low",
+        "recurring"
+      ],
+      "saas": true,
+      "scriptSrc": "\\.returngo\\.ai/"
+    },
+    "icon": "ReturnGO.png",
+    "website": "https://returngo.ai"
+  },
+  {
+    "name": "Returnly",
+    "category": "Returns",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Returnly is the provider of digital return experiences for direct-to-consumer brands.",
+      "dom": "a[href*='.returnly.com/']",
+      "js": {
+        "Returnly.ContainerSwitcher": "",
+        "Returnly.InternalEventTracker": ""
+      },
+      "pricing": [
+        "low",
+        "recurring"
+      ],
+      "saas": true
+    },
+    "icon": "Returnly.png",
+    "website": "https://returnly.com"
+  },
+  {
+    "name": "Retype",
+    "category": "Static site generator",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "Retype is an open-source static site generator built with Node.js that allows users to create and manage websites with ease using Markdown as the primary content format.",
+      "implies": "Node.js",
+      "meta": {
+        "generator": "Retype\\s([\\d\\.]+)?\\;version:\\1"
+      },
+      "oss": true,
+      "pricing": [
+        "freemium",
+        "low",
+        "recurring",
+        "onetime"
+      ]
+    },
+    "icon": "retype.png",
+    "website": "https://retype.com"
+  },
+  {
+    "name": "Reunion Marketing",
+    "category": "Marketing automation",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Reunion Marketing is a digital marketing platform for automotive dealerships.",
+      "js": {
+        "reunionMarketingApiDomain": ""
+      },
+      "saas": true
+    },
+    "icon": "ReunionMarketing.png",
+    "website": "https://reunionmarketing.com"
+  },
+  {
+    "name": "Reuzenpanda",
+    "category": "Marketing automation",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Tossdown is an automated software solution that generates more leads and customers without repetitive tasks.",
+      "js": {
+        "_reuzenpandaWidget": ""
+      },
+      "pricing": [
+        "low",
+        "recurring"
+      ],
+      "saas": true,
+      "scriptSrc": "\\.reuzenpanda\\.nl"
+    },
+    "icon": "Reuzenpanda.png",
+    "website": "https://www.reuzenpanda.nl"
+  },
+  {
+    "name": "RevBid",
+    "category": "Advertising",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "RevBid is a header bidding platform designed for publishers to optimize ad revenue.",
+      "saas": true,
+      "scriptSrc": "\\.revbid\\.net/"
+    },
+    "icon": "RevBid.png",
+    "website": "https://revbid.net"
+  },
+  {
+    "name": "RevCent",
+    "category": "Payment processors",
+    "categoryPriority": 8,
+    "definition": {
+      "description": "RevCent is a payment processing solution designed to manage and facilitate online transactions for businesses across various platforms.",
+      "pricing": [
+        "payg"
+      ],
+      "saas": true,
+      "scriptSrc": "cdn\\.revcent\\.com"
+    },
+    "icon": "RevCent.png",
+    "website": "https://revcent.com"
+  },
+  {
+    "name": "REVE Chat",
+    "category": "Live chat",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "REVE Chat is an AI-based platform that automates and enhances customer service interactions through chatbots and live chat support.",
+      "js": {
+        "$REVECHAT_MEDIA_GALLERY": ""
+      },
+      "pricing": [
+        "low",
+        "recurring",
+        "poa"
+      ],
+      "saas": true,
+      "scriptSrc": "static\\.revechat\\.com"
+    },
+    "icon": "REVEChat.png",
+    "website": "https://www.revechat.com"
+  },
+  {
+    "name": "Reveal.js",
+    "category": "JavaScript frameworks",
+    "categoryPriority": 8,
+    "definition": {
+      "description": "Reveal.js is a JavaScript framework for building dynamic and interactive presentations using web technologies like HTML, CSS, and JavaScript.",
+      "implies": "Highlight.js",
+      "js": {
+        "Reveal.VERSION": "^(.+)$\\;version:\\1"
+      },
+      "oss": true,
+      "scriptSrc": "(?:^|/)reveal(?:\\.min)?\\.js"
+    },
+    "icon": "reveal.js.png",
+    "website": "https://revealjs.com"
+  },
+  {
+    "name": "Revel",
+    "category": "Web frameworks",
+    "categoryPriority": 7,
+    "definition": {
+      "cookies": {
+        "REVEL_FLASH": "",
+        "REVEL_SESSION": ""
+      },
+      "implies": "Go"
+    },
+    "icon": "Revel.png",
+    "website": "https://revel.github.io"
+  },
+  {
+    "name": "Revenue Roll",
+    "category": "Retargeting",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Revenue Roll is an identification and retargeting service designed to recognize website visitors and deliver targeted advertising based on user behavior.",
+      "pricing": [
+        "high",
+        "recurring"
+      ],
+      "saas": true,
+      "scriptSrc": "\\.revenueroll\\.com"
+    },
+    "icon": "RevenueRoll.png",
+    "website": "https://www.revenueroll.com"
+  },
+  {
+    "name": "RevenueHunt",
+    "category": "Affiliate programs",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "RevenueHunt is an affiliate marketing and advertising company specializing in paid surveys and cost per lead campaigns.",
+      "scriptSrc": "admin\\.revenuehunt\\.com/"
+    },
+    "icon": "RevenueHunt.png",
+    "website": "https://revenuehunt.com"
+  },
+  {
+    "name": "Reverse Market Insight",
+    "category": "Analytics",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Reverse Market Insight is a provider of performance data and analytics solutions for the reverse mortgage industry.",
+      "pricing": [
+        "poa"
+      ],
+      "saas": true,
+      "scriptSrc": "widget\\.rminsight\\.net"
+    },
+    "icon": "ReverseMarketInsight.png",
+    "website": "https://www.rminsight.net"
+  },
+  {
+    "name": "Reviefy",
+    "category": "Reviews",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Reviefy is a product review collection solution designed for integration with the MyCashFlow ecommerce platform.",
+      "js": {
+        "Reviefy": ""
+      },
+      "pricing": [
+        "low",
+        "recurring"
+      ],
+      "requires": "MyCashFlow",
+      "saas": true,
+      "scriptSrc": "api\\.reviefy\\.com/"
+    },
+    "icon": "Reviefy.png",
+    "website": "https://www.reviefy.com"
+  },
+  {
+    "name": "Revieve",
+    "category": "Personalization",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Revieve is a technology company delivering consumer-centric personalized digital brand experiences powered by AI/AR.",
+      "js": {
+        "Revieve.__esModule": "",
+        "revieveConfig.onClickProduct": ""
+      },
+      "pricing": [
+        "poa"
+      ],
+      "saas": true
+    },
+    "icon": "Revieve.png",
+    "website": "https://www.revieve.com"
+  },
+  {
+    "name": "Review Stars",
+    "category": "Reviews",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Review Stars is a digital marketing boutique that assists businesses in enhancing their positive online reputation using review generation technology.",
+      "pricing": [
+        "mid",
+        "recurring"
+      ],
+      "saas": true,
+      "scriptSrc": "\\.reviewstars\\.com/"
+    },
+    "icon": "ReviewStars.png",
+    "website": "https://reviewstars.com/"
+  },
+  {
+    "name": "Review Wave",
+    "category": "Reviews",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Review Wave is reputation management software that helps business owners obtain reviews on trusted websites to boost growth.",
+      "js": {
+        "RWEmbedJS": "",
+        "_rwReviewEmbed": ""
+      },
+      "pricing": [
+        "mid",
+        "recurring"
+      ],
+      "saas": true,
+      "scriptSrc": "cdn\\.reviewwave\\.com/"
+    },
+    "icon": "ReviewWave.png",
+    "website": "https://www.reviewwave.com"
+  },
+  {
+    "name": "Reviewdoku",
+    "category": "Reviews",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Reviewdoku is a review management platform that integrates with eCommerce stores to analyze customer feedback and optimize conversion rates.",
+      "saas": true,
+      "scripts": "api\\.reviewdoku\\.com"
+    },
+    "icon": "Reviewdoku.png",
+    "website": "https://reviewdoku.com"
+  },
+  {
+    "name": "ReviewForest",
+    "category": "Reviews",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "ReviewForest is a service that facilitates the collection of product reviews, contributing to environmental efforts.",
+      "pricing": [
+        "low",
+        "recurring",
+        "poa"
+      ],
+      "saas": true,
+      "scriptSrc": "\\.reviewforest\\.org/"
+    },
+    "icon": "ReviewForest.png",
+    "website": "https://reviewforest.org/"
+  },
+  {
+    "name": "Reviewgrower",
+    "category": "Reviews",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Reviewgrower is a white-label reputation management platform that provides tools and services to improve online presence, increase reviews, convert prospects, and boost Google rankings.",
+      "pricing": [
+        "freemium",
+        "low",
+        "recurring"
+      ],
+      "saas": true,
+      "scriptSrc": "app\\.reviewgrower\\.com"
+    },
+    "icon": "ReviewGrower.png",
+    "website": "https://reviewgrower.com"
+  },
+  {
+    "name": "ReviewLead",
+    "category": "Reviews",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "ReviewLead is a platform that boosts reputation by systematically requesting reviews from past customers.",
+      "dom": "div[data-url*='www.reviewlead.com/']",
+      "pricing": [
+        "poa"
+      ],
+      "saas": true
+    },
+    "icon": "ReviewLead.png",
+    "website": "https://get.reviewlead.com"
+  },
+  {
+    "name": "ReviewPro",
+    "category": "Reviews",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "ReviewPro is a hotel guest review system designed to collect and analyze guest feedback.",
+      "saas": true,
+      "scriptSrc": "sapi\\.reviewpro\\.com/"
+    },
+    "icon": "ReviewPro.png",
+    "website": "https://reviewpro.shijigroup.com"
+  },
+  {
+    "name": "ReviewRail",
+    "category": "Reviews",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "ReviewRail is an online review system designed to collect, manage, and display customer feedback.",
+      "pricing": [
+        "low",
+        "recurring"
+      ],
+      "saas": true,
+      "scriptSrc": "app\\.reviewrail\\.com/"
+    },
+    "icon": "ReviewRail.png",
+    "website": "https://reviewrail.com/"
+  },
+  {
+    "name": "Reviews Up",
+    "category": "CRM",
+    "categoryPriority": 5,
+    "definition": {
+      "description": "Reviews Up is a platform that collects and displays user ratings and feedback to evaluate products, services, or experiences.",
+      "js": {
+        "ReviewsUpWidgets": ""
+      },
+      "pricing": [
+        "mid",
+        "recurring",
+        "poa"
+      ],
+      "saas": true,
+      "scriptSrc": "app\\.getreviewsup\\.com"
+    },
+    "icon": "ReviewsUp.png",
+    "website": "https://reviewsup.com"
+  },
+  {
+    "name": "Reviews.io",
+    "category": "Reviews",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Reviews.io is a review collection tool for companies to collect merchant (company) & product reviews from genuine customers, then share these on Google.",
+      "dom": "a[href*='.reviews.io/company-reviews/']",
+      "js": {
+        "reviewsio_hasVoted": "",
+        "reviewsio_shareLink": ""
+      },
+      "pricing": [
+        "mid",
+        "recurring"
+      ],
+      "saas": true
+    },
+    "icon": "Reviews.io.png",
+    "website": "https://www.reviews.io"
+  },
+  {
+    "name": "Reviewshake",
+    "category": "Reviews",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Reviewshake is a reputation management tool that generates reviews, enhances your brand, and monitors your reputation.",
+      "js": {
+        "Rails.appUrl": "app\\.reviewshake\\.com"
+      },
+      "pricing": [
+        "mid",
+        "recurring"
+      ],
+      "saas": true,
+      "scriptSrc": "\\.reviewshake\\.com/"
+    },
+    "icon": "Reviewshake.png",
+    "website": "https://www.reviewshake.com/"
+  },
+  {
+    "name": "ReviewSolicitors",
+    "category": "Reviews",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "ReviewSolicitors is a free and independent client-led review platform focusing on the UK legal market.",
+      "js": {
+        "rs.getWidgetHtml": ""
+      },
+      "pricing": [
+        "freemium"
+      ],
+      "saas": true,
+      "scriptSrc": "\\.reviewsolicitors\\.co\\.uk/"
+    },
+    "icon": "ReviewSolicitors.png",
+    "website": "https://www.reviewsolicitors.co.uk"
+  },
+  {
+    "name": "Revinate",
+    "category": "Reservations & delivery",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Revinate is a direct booking platform used in the hospitality industry to help hotels increase reservations and manage guest engagement.",
+      "saas": true,
+      "scriptSrc": "contact-api\\.inguest\\.com/.*/revinate-form\\.js",
+      "scripts": "contact-api\\.inguest\\.com/.*/revinate-form\\.js"
+    },
+    "icon": "Revinate.png",
+    "website": "https://www.revinate.com"
+  },
+  {
+    "name": "Revize",
+    "category": "Page builders",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "Revize is a platform designed to create and manage websites for government agencies.",
+      "js": {
+        "RZ.MSIE": "",
+        "RZabsoluteUrl": ""
+      },
+      "saas": true
+    },
+    "icon": "Revize.png",
+    "website": "https://www.revize.com"
+  },
+  {
+    "name": "RevLifter",
+    "category": "Personalization",
+    "categoryPriority": 9,
+    "definition": {
+      "cookies": {
+        "REVLIFTER": ""
+      },
+      "description": "RevLifter is an AI-based coupon technology which allows brands to offer personalized incentives to their customers based on real-time basket data.",
+      "js": {
+        "RevLifterObject": "",
+        "revlifter": ""
+      },
+      "pricing": [
+        "poa"
+      ],
+      "saas": true,
+      "scriptSrc": "assets\\.revlifter\\.io"
+    },
+    "icon": "RevLifter.png",
+    "website": "https://www.revlifter.com"
+  },
+  {
+    "name": "RevolverMaps",
+    "category": "Maps",
+    "categoryPriority": 6,
+    "definition": {
+      "description": "RevolverMaps is a collection of real-time visitor statistics widgets for website or blog.",
+      "scriptSrc": "\\.revolvermaps\\.com"
+    },
+    "icon": "RevolverMaps.png",
+    "website": "https://www.revolvermaps.com"
+  },
+  {
+    "name": "Revotas",
+    "category": "Marketing automation",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Revotas is a digital marketing platform based in Turkey.",
+      "saas": true,
+      "scriptSrc": "\\.revotas\\.com"
+    },
+    "icon": "Revotas.png",
+    "website": "https://www.revotas.com"
+  },
+  {
+    "name": "Revv",
+    "category": "Fundraising & donations",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Revv is a lead optimization and donation platform.",
+      "meta": {
+        "revv-api-domain": ""
+      },
+      "pricing": [
+        "freemium",
+        "low",
+        "recurring"
+      ],
+      "saas": true
+    },
+    "icon": "Revv.png",
+    "website": "https://revv.com"
+  },
+  {
+    "name": "Revy",
+    "category": "Shopify apps",
+    "categoryPriority": 8,
+    "definition": {
+      "description": "Revy is dedicated to build Shopify Apps to generate more sales for merchants.",
+      "js": {
+        "RevyApp": "",
+        "RevyBundle": "",
+        "RevyUpsell": ""
+      },
+      "pricing": [
+        "freemium",
+        "low",
+        "recurring"
+      ],
+      "requires": "Shopify",
+      "saas": true,
+      "scriptSrc": "api\\.revy\\.io/"
+    },
+    "icon": "Revy.png",
+    "website": "https://revy.io"
+  },
+  {
+    "name": "Rewardful",
+    "category": "Affiliate programs",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Rewardful is a way for SaaS companies to setup affiliate and referral programs with Stripe.",
+      "js": {
+        "Rewardful": ""
+      },
+      "scriptSrc": "r\\.wdfl\\.co"
+    },
+    "icon": "Rewardful.png",
+    "website": "https://www.getrewardful.com/"
+  },
+  {
+    "name": "Rewix",
+    "category": "Ecommerce",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "Rewix is a B2B ecommerce platform that offers flexible and secure solutions to increase sales through data-driven tools.",
+      "js": {
+        "Rewix.trackUpdateCart": ""
+      },
+      "saas": true
+    },
+    "icon": "Rewix.png",
+    "website": "https://www.rewixecommerce.com"
+  },
+  {
+    "name": "Rezdy",
+    "category": "Widgets",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Rezdy is an online booking software for tours and attractions.",
+      "pricing": [
+        "low",
+        "recurring"
+      ],
+      "saas": true,
+      "scriptSrc": "rezdy\\.\\w+/pluginJs"
+    },
+    "icon": "Rezdy.png",
+    "website": "https://www.rezdy.com"
+  },
+  {
+    "name": "Rezgo",
+    "category": "Widgets",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Rezgo is a tour operator software that provides online booking system.",
+      "dom": "iframe[id*='rezgo_content_frame'], link[href*='wp-content/plugins/rezgo/rezgo/templates']",
+      "pricing": [
+        "payg"
+      ],
+      "saas": true,
+      "scriptSrc": "\\.rezgo\\.com"
+    },
+    "icon": "Rezgo.png",
+    "website": "https://www.rezgo.com"
+  },
+  {
+    "name": "Rezku",
+    "category": "Ecommerce",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "Rezku is a point-of-sale system for restaurants, designed by hospitality experts to manage orders, payments, inventory, and day-to-day operations.",
+      "dom": "iframe[src*='rezku.com/']",
+      "pricing": [
+        "mid",
+        "recurring"
+      ],
+      "saas": true
+    },
+    "icon": "Rezku.png",
+    "website": "https://rezku.com"
+  },
+  {
+    "name": "RhinoFit",
+    "category": "CMS",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "RhinoFit is a gym management software that supports membership management, billing, scheduling, and reporting for fitness businesses.",
+      "dom": "iframe[src*='my.rhinofit.ca/']",
+      "pricing": [
+        "freemium",
+        "low",
+        "recurring"
+      ],
+      "saas": true,
+      "scripts": "my\\.rhinofit\\.ca/"
+    },
+    "icon": "RhinoFit.png",
+    "website": "https://rhinofit.ca"
+  },
+  {
+    "name": "Rhymix",
+    "category": "CMS",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "Rhymix is an open-source CMS and web application framework designed for building dynamic websites and managing content.",
+      "meta": {
+        "generator": "^Rhymix$"
+      },
+      "oss": true
+    },
+    "icon": "Rhymix.png",
+    "website": "https://rhymix.org"
+  },
+  {
+    "name": "Rich Plugins Reviews",
+    "category": "WordPress plugins",
+    "categoryPriority": 8,
+    "definition": {
+      "description": "Rich Plugins Reviews is a WordPress plugin that integrates verified reviews from trusted sources such as Google and Facebook.",
+      "dom": "link[href*='/wp-content/plugins/widget-google-reviews/']",
+      "pricing": [
+        "freemium",
+        "low",
+        "recurring"
+      ],
+      "requires": "WordPress",
+      "saas": true,
+      "scriptSrc": "/wp-content/plugins/widget-google-reviews/"
+    },
+    "icon": "Rich Plugins.png",
+    "website": "https://richplugins.com/business-reviews-bundle-wordpress-plugin"
+  },
+  {
+    "name": "Richpanel",
+    "category": "CRM",
+    "categoryPriority": 5,
+    "definition": {
+      "description": "Richpanel is a purpose-built CRM and customer support platform for ecommerce and DTC brands.",
+      "js": {
+        "Richpanel.PLUGIN_API_URL": "",
+        "RichpanelAppProxy": "",
+        "richpanel_messenger_url": ""
+      },
+      "pricing": [
+        "freemium",
+        "mid",
+        "recurring"
+      ],
+      "saas": true,
+      "scriptSrc": "\\.richpanel\\.com/"
+    },
+    "icon": "Richpanel.png",
+    "website": "https://www.richpanel.com"
+  },
+  {
+    "name": "RichRelevance",
+    "category": "Personalization",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "RichRelevance is a cloud-based omnichannel personalization platform built to help Retailers, B2B, financial services, travel and hospitality, and branded manufacturers personalize their customer experiences.",
+      "js": {
+        "RR.U": "\\;confidence:50",
+        "rr_v": "([\\d.]+)\\;version:\\1\\;confidence:50"
+      },
+      "pricing": [
+        "poa"
+      ],
+      "saas": true,
+      "scriptSrc": "\\.richrelevance\\.com/"
+    },
+    "icon": "RichRelevance.png",
+    "website": "https://richrelevance.com"
+  },
+  {
+    "name": "Rickshaw",
+    "category": "JavaScript graphics",
+    "categoryPriority": 6,
+    "definition": {
+      "implies": "D3",
+      "js": {
+        "Rickshaw": ""
+      },
+      "scriptSrc": "rickshaw(?:\\.min)?\\.js"
+    },
+    "icon": "",
+    "website": "https://code.shutterstock.com/rickshaw/"
+  },
+  {
+    "name": "Riddle",
+    "category": "Surveys",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Riddle is a platform enabling creation of lists, polls, and quizzes.",
+      "js": {
+        "riddleAPI": ""
+      },
+      "pricing": [
+        "mid",
+        "recurring"
+      ],
+      "saas": true
+    },
+    "icon": "Riddle.png",
+    "website": "https://www.riddle.com"
+  },
+  {
+    "name": "RideBits",
+    "category": "Appointment scheduling",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "RideBits is a provider of trip booking apps for ground transportation companies, offering solutions for managing bookings.",
+      "pricing": [
+        "mid",
+        "recurring"
+      ],
+      "saas": true,
+      "scriptSrc": "\\.ridebitsapp\\.com/"
+    },
+    "icon": "RideBits.png",
+    "website": "https://ridebits.com"
+  },
+  {
+    "name": "RightJS",
+    "category": "JavaScript frameworks",
+    "categoryPriority": 8,
+    "definition": {
+      "description": "RightJS is a modular JavaScript framework.",
+      "js": {
+        "RightJS": ""
+      },
+      "oss": true
+    },
+    "icon": "RightJS.png",
+    "website": "https://github.com/rightjs"
+  },
+  {
+    "name": "RightMessage",
+    "category": "Personalization",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "RightMessage is a real-time content personalization tool.",
+      "pricing": [
+        "mid",
+        "recurring"
+      ],
+      "saas": true,
+      "scriptSrc": "tag\\.rightmessage\\.com/"
+    },
+    "icon": "RightMessage.png",
+    "website": "https://rightmessage.com"
+  },
+  {
+    "name": "Ringba",
+    "category": "Analytics",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Ringba is a platform that offers call tracking solutions to businesses, pay-per-call networks, brokers, agencies, and performance marketers of all sizes.",
+      "js": {
+        "ringba.release": "",
+        "ringba_known_numbers": ""
+      },
+      "pricing": [
+        "mid",
+        "recurring",
+        "poa"
+      ],
+      "saas": true
+    },
+    "icon": "Ringba.png",
+    "website": "https://www.ringba.com"
+  },
+  {
+    "name": "RingCaptcha",
+    "category": "Authentication",
+    "categoryPriority": 6,
+    "definition": {
+      "description": "RingCaptcha is a full stack service that lets you onboard and verify users with SMS.",
+      "js": {
+        "RingCaptcha.Widget": ""
+      },
+      "pricing": [
+        "low",
+        "recurring",
+        "poa"
+      ],
+      "saas": true,
+      "scriptSrc": "cdn\\.ringcaptcha\\.com"
+    },
+    "icon": "RingCaptcha.png",
+    "website": "https://ringcaptcha.com"
+  },
+  {
+    "name": "Ringostat",
+    "category": "Marketing automation",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Ringostat is an AI-based platform designed for business phone systems and marketing performance.",
+      "js": {
+        "ringostatAPI": "",
+        "ringostatAnalytics": "",
+        "ringostatRestartSubstitution": ""
+      },
+      "pricing": [
+        "freemium",
+        "low",
+        "recurring"
+      ],
+      "saas": true,
+      "scriptSrc": "script\\.ringostat\\.com/"
+    },
+    "icon": "Ringostat.png",
+    "website": "https://ringostat.com"
+  },
+  {
+    "name": "Rinsed",
+    "category": "CRM",
+    "categoryPriority": 5,
+    "definition": {
+      "description": "Rinsed is a customer relationship management software tailored for the car wash industry.",
+      "js": {
+        "isRinsedScriptLoaded": ""
+      },
+      "pricing": [
+        "mid",
+        "recurring"
+      ],
+      "saas": true,
+      "scriptSrc": "\\.app\\.rinsed\\.co/"
+    },
+    "icon": "Rinsed.png",
+    "website": "https://www.rinsed.com"
+  },
+  {
+    "name": "RioSEO",
+    "category": "SEO",
+    "categoryPriority": 8,
+    "definition": {
+      "description": "RioSEO is a provider of management and local search marketing solutions operating at a global scale.",
+      "saas": true,
+      "scripts": "rlscdn\\.rioseo\\.com"
+    },
+    "icon": "RioSEO.png",
+    "website": "https://www.rioseo.com"
+  },
+  {
+    "name": "Riot.js",
+    "category": "JavaScript frameworks",
+    "categoryPriority": 8,
+    "definition": {
+      "description": "Riot.js is a minimalistic, component-based UI library that enables developers to create custom elements in modern browsers with a small footprint and simple API.",
+      "js": {
+        "riot": "",
+        "riot.version": "v([\\d\\.]+)\\;version:\\1"
+      },
+      "oss": true,
+      "scriptSrc": "riot(?:\\+compiler)?(?:\\.min)?\\.js"
+    },
+    "icon": "Riot.js.png",
+    "website": "https://riot.js.org"
+  },
+  {
+    "name": "Ripple",
+    "category": "JavaScript frameworks",
+    "categoryPriority": 8,
+    "definition": {
+      "description": "Ripple is the frontend framework for Single Digital Presence, delivered using Nuxt and Vue.js.",
+      "headers": {
+        "x-sdp-app-type": "ripple"
+      },
+      "implies": [
+        "Nuxt.js",
+        "Vue.js",
+        "Drupal"
+      ],
+      "oss": true
+    },
+    "icon": "ripple.png",
+    "website": "https://dpc-sdp.github.io/sdp-docs/ripple/"
+  },
+  {
+    "name": "Rise.ai",
+    "category": "Loyalty & rewards",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Rise.ai is a strategic re-engagement solution that provides brands and retailers with a unique currency of their own.",
+      "js": {
+        "Rise.shop": "",
+        "RiseStoreFront": ""
+      },
+      "pricing": [
+        "payg",
+        "recurring"
+      ],
+      "requires": "Shopify",
+      "saas": true,
+      "scriptSrc": "strn\\.rise-ai\\.com/"
+    },
+    "icon": "Rise.ai.png",
+    "website": "https://rise.ai"
+  },
+  {
+    "name": "Riskified",
+    "category": "Analytics",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Riskified is a privately held company that provides SaaS fraud and chargeback prevention technology.",
+      "headers": {
+        "server": "Riskified Server"
+      },
+      "js": {
+        "RISKX": "",
+        "riskifiedBeaconLoad": ""
+      },
+      "pricing": [
+        "poa"
+      ],
+      "saas": true,
+      "scriptSrc": "\\.riskified\\.com"
+    },
+    "icon": "Riskified.png",
+    "website": "https://www.riskified.com/"
+  },
+  {
+    "name": "Rispose",
+    "category": "Live chat",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Rispose is a platform for building and embedding AI agents across websites and applications to automate support, sales, and user engagement through AI-based assistants.",
+      "js": {
+        "__risposeAgent": ""
+      },
+      "pricing": [
+        "freemium",
+        "low",
+        "recurring"
+      ],
+      "saas": true,
+      "scripts": "rispose\\.com/cdn/"
+    },
+    "icon": "Rispose.png",
+    "website": "https://rispose.com"
+  },
+  {
+    "name": "RiteKit",
+    "category": "Marketing automation",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "RiteKit is a tool that enhances social media engagement by optimizing calls-to-action (CTAs), generating relevant hashtags, and integrating with social media management systems to streamline content distribution and audience interaction.",
+      "dom": "iframe[src*='cdn.ritekit.com/']",
+      "pricing": [
+        "low",
+        "recurring"
+      ],
+      "saas": true
+    },
+    "icon": "RiteKit.png",
+    "website": "https://ritekit.com"
+  },
+  {
+    "name": "Rive",
+    "category": "JavaScript graphics",
+    "categoryPriority": 6,
+    "definition": {
+      "description": "Rive is a real-time interactive design and animation tool.",
+      "dom": "link[href*='rive.app/'][rel='canonical']",
+      "js": {
+        "rive.Rive": ""
+      },
+      "pricing": [
+        "freemium",
+        "payg",
+        "recurring"
+      ],
+      "saas": true
+    },
+    "icon": "Rive.png",
+    "website": "https://rive.app"
+  },
+  {
+    "name": "Rivo",
+    "category": "Loyalty & rewards",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Rivo is a Shopify loyalty and referrals platform.",
+      "requires": "Shopify",
+      "saas": true,
+      "scriptSrc": "cdn\\.shopify\\.com/extensions/[^/]+/rivo-loyalty-rewards-referrals-\\d+/assets/rivo-app-embed\\.js"
+    },
+    "icon": "Rivo.png",
+    "website": "https://www.rivo.io"
+  },
+  {
+    "name": "Rivyo",
+    "category": "Shopify apps",
+    "categoryPriority": 8,
+    "definition": {
+      "description": "Rivyo is a Shopify app for product reviews, loyalty programs, referrals, and user-generated content.",
+      "dom": "meta#th_rivyo_shop_url, meta#wc_rivyo_shop_url",
+      "pricing": [
+        "freemium",
+        "low",
+        "recurring"
+      ],
+      "requires": "Shopify",
+      "saas": true,
+      "scriptSrc": "cdn\\.shopify\\.com/extensions/[^/]+/rivyo-product-review-\\d+/assets/rivyo-script\\.js",
+      "scripts": "\\brivyoCustomerDetails\\b"
+    },
+    "icon": "Rivyo.png",
+    "website": "https://rivyo.com"
+  },
+  {
+    "name": "riyo.ai",
+    "category": "Analytics",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "riyo.ai (formerly known as Traek) is a website insights, analytics and lead generation tool.",
+      "js": {
+        "Traek": ""
+      },
+      "pricing": [
+        "payg",
+        "recurring"
+      ],
+      "saas": true
+    },
+    "icon": "Riyo.AI.png",
+    "website": "https://www.riyo.ai"
+  },
+  {
+    "name": "RMZ",
+    "category": "Ecommerce",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "RMZ is a platform that allows users to create a store with features including payment processing, management tools, and access to statistics.",
+      "pricing": [
+        "freemium",
+        "low",
+        "recurring"
+      ],
+      "saas": true,
+      "scriptSrc": "assets\\.rmz\\.gg/"
+    },
+    "icon": "RMZ.png",
+    "website": "https://rmz.gg"
+  },
+  {
+    "name": "RND",
+    "category": "Ecommerce",
+    "categoryPriority": 1,
+    "definition": {
+      "cookies": {
+        ".RND.Antiforgery": "",
+        ".RND.Customer": "",
+        "rnd_csid": ""
+      },
+      "description": "RND is a software technology used for companies to set up ecommerce infrastructure.",
+      "dom": "div#rnd-mobile-menu, a[href*='www.rnd.com.tr/?utm_source='][target='_blank'], a[href*='www.rndecommerce.com/'] > span > svg[title*='RND']",
+      "headers": {
+        "X-Powered-By": "RND"
+      },
+      "js": {
+        "rndImgConfiguration": ""
+      },
+      "meta": {
+        "apple-mobile-web-app-title": "^Rnd Commerce$",
+        "generator": "^RND Ecommerce$"
+      },
+      "pricing": [
+        "recurring"
+      ],
+      "saas": true,
+      "scriptSrc": "/Scripts/plugins/rnd-mobilemenu/"
+    },
+    "icon": "RND.png",
+    "website": "https://www.rnd.com.tr/en/"
+  },
+  {
+    "name": "Roadiz CMS",
+    "category": "CMS",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "Roadiz CMS is a polymorphic CMS based on Symfony Flex, Doctrine ORM, API Platform, and Twig.",
+      "headers": {
+        "X-Powered-By": "Roadiz CMS"
+      },
+      "implies": [
+        "PHP",
+        "Symfony"
+      ],
+      "meta": {
+        "generator": "^Roadiz ?(?:master|develop)? v?([0-9\\.]+)\\;version:\\1"
+      },
+      "oss": true
+    },
+    "icon": "Roadiz CMS.png",
+    "website": "https://www.roadiz.io"
+  },
+  {
+    "name": "RoadRunner",
+    "category": "Web servers",
+    "categoryPriority": 8,
+    "definition": {
+      "description": "RoadRunner is a high-performance PHP application server, load balancer, and process manager written in Golang.",
+      "headers": {
+        "Server": "RoadRunner"
+      },
+      "implies": "PHP",
+      "oss": true
+    },
+    "icon": "RoadRunner.png",
+    "website": "https://roadrunner.dev"
+  },
+  {
+    "name": "Roas Funnels",
+    "category": "Marketing automation",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Roas Funnels is a digital marketing platform designed to support business growth through tools and strategies.",
+      "pricing": [
+        "mid",
+        "recurring"
+      ],
+      "saas": true,
+      "scripts": "app\\.roasfunnels\\.com"
+    },
+    "icon": "RoasFunnels.png",
+    "website": "https://roasfunnels.com"
+  },
+  {
+    "name": "Robarov",
+    "category": "Marketing automation",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Robarov is an online marketing platform that delivers customized online strategies designed to attract and engage new customers.",
+      "js": {
+        "ROBAROV_CSRF_TOKEN": ""
+      },
+      "saas": true
+    },
+    "icon": "Robarov.png",
+    "website": "https://robarov.be"
+  },
+  {
+    "name": "Robin",
+    "category": "Ecommerce",
+    "categoryPriority": 1,
+    "definition": {
+      "js": {
+        "_robin_getRobinJs": "",
+        "robin_settings": "",
+        "robin_storage_settings": ""
+      }
+    },
+    "icon": "Robin.png",
+    "website": "https://www.robinhq.com"
+  },
+  {
+    "name": "Robly",
+    "category": "Marketing automation",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Robly is an email marketing platform designed to simplify campaign creation and management for businesses.",
+      "dom": "form[action*='list.robly.com/']",
+      "pricing": [
+        "low",
+        "recurring"
+      ],
+      "saas": true
+    },
+    "icon": "Robly.png",
+    "website": "https://www.robly.com"
+  },
+  {
+    "name": "Robocote",
+    "category": "Marketing automation",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Robocote is an artificial intelligence–driven platform that supports lead management and digital marketing processes.",
+      "pricing": [
+        "mid",
+        "recurring"
+      ],
+      "saas": true,
+      "scriptSrc": "app\\.robocote\\.com"
+    },
+    "icon": "Robocote.png",
+    "website": "https://robocote.com"
+  },
+  {
+    "name": "Robofy",
+    "category": "Live chat",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Robofy is a platform providing AI chatbots for websites, enabling the creation of custom ChatGPT models trained on user-specific content.",
+      "pricing": [
+        "low",
+        "recurring"
+      ],
+      "saas": true,
+      "scriptSrc": "\\.robofy\\.ai/"
+    },
+    "icon": "Robofy.png",
+    "website": "https://www.robofy.ai"
+  },
+  {
+    "name": "RoboReception",
+    "category": "Live chat",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "RoboReception is a digital assistant that manages patient inquiries, reduces queues, and tracks new leads to ease the workload on reception staff.",
+      "saas": true,
+      "scriptSrc": "\\.bot\\.roboreception\\.co\\.uk",
+      "scripts": "\\.bot\\.roboreception\\.co\\.uk"
+    },
+    "icon": "RoboReception.png",
+    "website": "https://www.roboreception.co.uk"
+  },
+  {
+    "name": "ROC Commerce",
+    "category": "Ecommerce",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "ROC Commerce is an omni-channel commerce solution designed for B2B and B2C businesses, enabling streamlined ecommerce operations across multiple platforms.",
+      "headers": {
+        "Content-Security-Policy": "search\\.roccommerce\\.com"
+      },
+      "js": {
+        "RocConfig.api": "",
+        "RocTemplates": ""
+      },
+      "saas": true
+    },
+    "icon": "ROCCommerce.png",
+    "website": "https://www.roccommerce.com"
+  },
+  {
+    "name": "Rock Content",
+    "category": "Content curation",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Rock Content is a content marketing platform.",
+      "saas": true,
+      "scriptSrc": "\\.rockcontent\\.com/"
+    },
+    "icon": "RockContent.png",
+    "website": "https://rockcontent.com"
+  },
+  {
+    "name": "Rockee",
+    "category": "Reviews",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Rockee is a content feedback and performance platform that provides insights into audience perceptions of content.",
+      "pricing": [
+        "mid",
+        "recurring"
+      ],
+      "saas": true,
+      "scriptSrc": "app\\.rockee\\.io/"
+    },
+    "icon": "Rockee.png",
+    "website": "https://rockee.io"
+  },
+  {
+    "name": "Rockerbox",
+    "category": "Marketing automation",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Rockerbox is a provider of multi-touch attribution software.",
+      "js": {
+        "RB.source": "\\;confidence:50"
+      },
+      "pricing": [
+        "poa"
+      ],
+      "saas": true,
+      "scriptSrc": "wxyz\\.rb\\.js"
+    },
+    "icon": "Rockerbox.png",
+    "website": "https://www.rockerbox.com"
+  },
+  {
+    "name": "Rocket Tools",
+    "category": "Customer data platform",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Rocket Tools is an AI platform that connects brands with customers, transforming mall data into actionable insights for marketing performance.",
+      "saas": true,
+      "scripts": "script\\.rocket-tools\\.io"
+    },
+    "icon": "RocketTools.png",
+    "website": "https://www.rocket-tools.io"
+  },
+  {
+    "name": "Rocket.Chat",
+    "category": "Live chat",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Rocket. Chat is a communication hub that facilitates team collaboration and organizes conversations.",
+      "js": {
+        "RocketChat.livechat": ""
+      },
+      "meta": {
+        "application-name": "^Rocket.Chat$"
+      },
+      "pricing": [
+        "freemium",
+        "low",
+        "recurring"
+      ],
+      "saas": true
+    },
+    "icon": "Rocket.Chat.png",
+    "website": "https://rocket.chat"
+  },
+  {
+    "name": "Rocketspark",
+    "category": "Page builders",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "Rocketspark is a website builder that enables users to design and manage professional-looking websites without coding, offering customizable templates and integrated ecommerce features.",
+      "pricing": [
+        "low",
+        "recurring"
+      ],
+      "saas": true,
+      "scriptSrc": "cdn\\.rocketspark\\.com"
+    },
+    "icon": "Rocketspark.png",
+    "website": "https://www.rocketspark.com"
+  },
+  {
+    "name": "RockRMS",
+    "category": "CMS",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "Rock RMS is a free, open-source Relationship Management System (RMS) built for churches and businesses.",
+      "implies": [
+        "Windows Server",
+        "IIS",
+        "Microsoft ASP.NET"
+      ],
+      "meta": {
+        "generator": "^Rock v([0-9.]+)\\;version:\\1"
+      }
+    },
+    "icon": "RockRMS.png",
+    "website": "https://www.rockrms.com"
+  },
+  {
+    "name": "Roistat",
+    "category": "Analytics",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Roistat is a marketing analytics system.",
+      "js": {
+        "roistatHost": "",
+        "roistatProjectId": ""
+      },
+      "pricing": [
+        "mid",
+        "recurring",
+        "poa"
+      ]
+    },
+    "icon": "roistat.png",
+    "website": "https://roistat.com/"
+  },
+  {
+    "name": "Rokt",
+    "category": "Personalization",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Rokt is an ecommerce marketing technology that gives customers a personalized and relevant experience while buying online.",
+      "headers": {
+        "Content-Security-Policy": "\\.rokt\\.com"
+      },
+      "pricing": [
+        "poa"
+      ],
+      "saas": true,
+      "scriptSrc": "\\.rokt\\.com/"
+    },
+    "icon": "Rokt.png",
+    "website": "https://www.rokt.com"
+  },
+  {
+    "name": "Rollbar",
+    "category": "Issue trackers",
+    "categoryPriority": 2,
+    "definition": {
+      "scriptSrc": [
+        "rollbar\\.js/([0-9.]+)\\;version:\\1"
+      ]
+    },
+    "icon": "Rollbar.png",
+    "website": "https://rollbar.com/"
+  },
+  {
+    "name": "Roller",
+    "category": "CRM",
+    "categoryPriority": 5,
+    "definition": {
+      "description": "Roller is a software that helps operators boost revenue and deliver a better guest experience.",
+      "dom": "iframe#roller-widget, template[data-nitro-marker-id='roller-checkout']",
+      "js": {
+        "RollerCheckout": "",
+        "RollerConstants": "",
+        "rollerDL": ""
+      },
+      "pricing": [
+        "low",
+        "recurring"
+      ],
+      "saas": true
+    },
+    "icon": "Roller.png",
+    "website": "https://www.roller.software"
+  },
+  {
+    "name": "Rollick",
+    "category": "CRM",
+    "categoryPriority": 5,
+    "definition": {
+      "description": "Rollick is a lead management solution that connects manufacturers and dealers in the powersports, RV, marine, and industrial equipment industries.",
+      "saas": true,
+      "scriptSrc": "widget\\.rollick\\.io"
+    },
+    "icon": "Rollick.png",
+    "website": "https://rollick.io"
+  },
+  {
+    "name": "RomanCart",
+    "category": "Ecommerce",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "RomanCart is a shopping cart and internet marketing system designed to support online sales, manage product listings, process transactions, and facilitate basic digital marketing functions for ecommerce websites.",
+      "saas": true,
+      "scriptSrc": "\\.romancart\\.com/"
+    },
+    "icon": "RomanCart.png",
+    "website": "https://www.romancart.com"
+  },
+  {
+    "name": "Ronin Sport",
+    "category": "Analytics",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Ronin Sport is a provider of sports TV data solutions that enhance engagement and drive revenue.",
+      "saas": true,
+      "scripts": "\\.roninsport\\.io"
+    },
+    "icon": "RoninSport.png",
+    "website": "https://www.roninsport.io"
+  },
+  {
+    "name": "Rontar",
+    "category": "Advertising",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Rontar is a provider of ad management solutions catering to businesses seeking effective advertising strategies and optimization tools.",
+      "js": {
+        "RontarAddToCartFunction": ""
+      },
+      "pricing": [
+        "freemium",
+        "payg"
+      ],
+      "saas": true,
+      "scriptSrc": "\\.rontar\\.com/"
+    },
+    "icon": "Rontar.png",
+    "website": "https://www.rontar.com"
+  },
+  {
+    "name": "Roof",
+    "category": "Marketing automation",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Roof is a platform that supports real estate companies in increasing online revenue through integrated digital solutions powered by artificial intelligence and online marketing services.",
+      "js": {
+        "RoofWebMessenger": "",
+        "openRoofChat": ""
+      },
+      "saas": true,
+      "scriptSrc": "cdn\\.roof\\.ai/"
+    },
+    "icon": "Roof.png",
+    "website": "https://www.roofai.com"
+  },
+  {
+    "name": "Roojoom",
+    "category": "Marketing automation",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Roojoom is a content marketing platform that converts content into revenue, designed for guided browsing.",
+      "js": {
+        "RoojoomsGridCtrl": ""
+      },
+      "saas": true,
+      "scriptSrc": "\\.roojoom\\.com/"
+    },
+    "icon": "Roojoom.png",
+    "website": "https://www.roojoom.com"
+  },
+  {
+    "name": "Rosana",
+    "category": "Marketing automation",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Rosana is a platform that converts customer interactions into measurable business outcomes through automated conversation management.",
+      "pricing": [
+        "mid",
+        "recurring"
+      ],
+      "saas": true,
+      "scriptSrc": "app\\.rosana\\.io"
+    },
+    "icon": "Rosana.png",
+    "website": "https://rosana.io"
+  },
+  {
+    "name": "Rosti",
+    "category": "Hosting",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Rosti is a hosting service suitable for development and production deployment of web applications.",
+      "headers": {
+        "X-Rosti": ""
+      },
+      "pricing": [
+        "low",
+        "recurring"
+      ]
+    },
+    "icon": "Rosti.png",
+    "website": "https://rosti.cz"
+  },
+  {
+    "name": "RoundCube",
+    "category": "Webmail",
+    "categoryPriority": 2,
+    "definition": {
+      "description": "RoundCube is free and open-source web-based IMAP email client.",
+      "implies": "PHP",
+      "js": {
+        "rcmail": "",
+        "roundcube": ""
+      },
+      "oss": true
+    },
+    "icon": "RoundCube.png",
+    "website": "https://roundcube.net"
+  },
+  {
+    "name": "Route",
+    "category": "Fulfilment",
+    "categoryPriority": 6,
+    "definition": {
+      "description": "Route is a delivery and shipping tracking app.",
+      "js": {
+        "Routeapp": ""
+      },
+      "pricing": [
+        "freemium",
+        "mid",
+        "recurring"
+      ],
+      "saas": true,
+      "scriptSrc": "\\.routeapp\\.io/"
+    },
+    "icon": "route.png",
+    "website": "https://route.com"
+  },
+  {
+    "name": "Roya",
+    "category": "CMS",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "Roya is a digital platform designed to enhance online presence through streamlined tools and structured content management.",
+      "saas": true,
+      "scripts": "static\\.royacdn\\.com"
+    },
+    "icon": "Roya.png",
+    "website": "https://www.roya.com"
+  },
+  {
+    "name": "Royal Mail",
+    "category": "Shipping carriers",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Royal Mail is a British multinational postal service and courier company.",
+      "requiresCategory": 6,
+      "text": [
+        "\\bRoyal Mail\\b"
+      ]
+    },
+    "icon": "Royal Mail.png",
+    "website": "https://www.royalmail.com"
+  },
+  {
+    "name": "rSchoolToday",
+    "category": "CMS",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "rSchoolToday is a platform for managing high school activities.",
+      "pricing": [
+        "poa"
+      ],
+      "saas": true,
+      "scriptSrc": "\\.rschooltoday\\.com"
+    },
+    "icon": "rSchoolToday.png",
+    "website": "https://rschooltoday.com"
+  },
+  {
+    "name": "Rspack",
+    "category": "Miscellaneous",
+    "categoryPriority": 10,
+    "definition": {
+      "description": "Rspack is a JavaScript bundler written in Rust, offering faster build times and compatibility with the Webpack ecosystem​.",
+      "implies": "Rust",
+      "oss": true
+    },
+    "icon": "Rspack.png",
+    "website": "https://www.rspack.dev"
+  },
+  {
+    "name": "Rspress",
+    "category": "Static site generator",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "Rspress is a static site generator built on Rspack, offering features like MDX support, full-text search, internationalization, and customizable themes​.",
+      "implies": "Rspack",
+      "meta": {
+        "generator": "Rspress\\sv([\\d\\.]+)\\;version:\\1"
+      },
+      "oss": true
+    },
+    "icon": "Rspress.png",
+    "website": "https://rspress.dev"
+  },
+  {
+    "name": "RSS",
+    "category": "Miscellaneous",
+    "categoryPriority": 10,
+    "definition": {
+      "description": "RSS is a family of web feed formats used to publish frequently updated works—such as blog entries, news headlines, audio, and video—in a standardized format.",
+      "dom": {
+        "link[type*='application']": {
+          "attributes": {
+            "type": "application/(?:rss|atom)\\+xml"
+          }
+        },
+        "rss": {
+          "attributes": {
+            "version": "([\\d\\.]+)\\;version:\\1"
+          }
+        }
+      }
+    },
+    "icon": "RSS.png",
+    "website": "https://www.rssboard.org/rss-specification"
+  },
+  {
+    "name": "RTB House",
+    "category": "Retargeting",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "RTB House is a company that provides learning-powered retargeting solutions for brands and agencies.",
+      "pricing": [
+        "payg"
+      ],
+      "saas": true,
+      "xhr": "\\.creativecdn\\.com"
+    },
+    "icon": "RTB House.png",
+    "website": "https://www.rtbhouse.com"
+  },
+  {
+    "name": "Rtoaster",
+    "category": "Personalization",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Rtoaster is a high-precision personalization platform developed in Japan that enables tailored user experiences across digital channels.",
+      "saas": true,
+      "scriptSrc": "js\\.rtoaster\\.jp"
+    },
+    "icon": "Rtoaster.png",
+    "website": "https://www.brainpad.co.jp/rtoaster"
+  },
+  {
+    "name": "Rual",
+    "category": "Development",
+    "categoryPriority": 2,
+    "definition": {
+      "description": "Rual is a software development platform that designs and builds tailor-made digital solutions to meet specific business or operational requirements.",
+      "js": {
+        "RUALCONFIG.api": ""
+      },
+      "pricing": [
+        "high",
+        "recurring"
+      ],
+      "saas": true
+    },
+    "icon": "Rual.png",
+    "website": "https://rual.nl"
+  },
+  {
+    "name": "Rubedo",
+    "category": "CMS",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "Rubedo is an open-source PHP CMS powered by the Zend Framework, NoSQL MongoDB, Elasticsearch, and AngularJS, offering advanced features for content management and development.",
+      "implies": [
+        "MongoDB",
+        "Elasticsearch",
+        "PHP"
+      ],
+      "js": {
+        "rubedoConfig": ""
+      },
+      "oss": true
+    },
+    "icon": "",
+    "website": "https://github.com/WebTales/rubedo"
+  },
+  {
+    "name": "Rubic",
+    "category": "CRM",
+    "categoryPriority": 5,
+    "definition": {
+      "description": "Rubic is an association management software designed to support organizations in handling membership, events, and administrative tasks.",
+      "saas": true,
+      "scriptSrc": "app\\.rubic\\.no",
+      "scripts": "app\\.rubic\\.no"
+    },
+    "icon": "Rubic.png",
+    "website": "https://rubic.no"
+  },
+  {
+    "name": "Rubicon Project",
+    "category": "Advertising",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Rubicon Project is an advertising automation platform enabling publishers to transact advertising brands.",
+      "dom": {
+        "iframe[src*='.rubiconproject.com']": {
+          "attributes": {
+            "src": ""
+          }
+        },
+        "img[src*='.rubiconproject.com']": {
+          "attributes": {
+            "src": ""
+          }
+        }
+      },
+      "saas": true,
+      "scriptSrc": "https?://[^/]*\\.rubiconproject\\.com",
+      "xhr": "\\.rubiconproject\\.com"
+    },
+    "icon": "Rubicon Project.png",
+    "website": "https://rubiconproject.com/"
+  },
+  {
+    "name": "Ruby",
+    "category": "Programming languages",
+    "categoryPriority": 5,
+    "definition": {
+      "description": "Ruby is an open-source object-oriented programming language.",
+      "headers": {
+        "Server": "(?:Mongrel|Ruby(?:/([\\d\\.]+))?)\\;version:\\1"
+      }
+    },
+    "icon": "Ruby.png",
+    "website": "https://ruby-lang.org"
+  },
+  {
+    "name": "Ruby Chat",
+    "category": "Live chat",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Ruby Chat is a service offering live virtual receptionists and live chat to assist businesses in managing customer interactions and inquiries in real-time.",
+      "js": {
+        "rubyChatLoading": ""
+      },
+      "pricing": [
+        "mid",
+        "recurring"
+      ],
+      "saas": true,
+      "scriptSrc": "chatwidget\\.ruby\\.com/"
+    },
+    "icon": "RubyChat.png",
+    "website": "https://www.ruby.com/solutions/live-chat"
+  },
+  {
+    "name": "Ruby on Rails",
+    "category": "Web frameworks",
+    "categoryPriority": 7,
+    "definition": {
+      "cookies": {
+        "_session_id": "\\;confidence:75"
+      },
+      "description": "Ruby on Rails is a server-side web application framework written in Ruby under the MIT License.",
+      "headers": {
+        "Server": "mod_(?:rails|rack)",
+        "X-Powered-By": "mod_(?:rails|rack)"
+      },
+      "implies": "Ruby",
+      "js": {
+        "ReactOnRails": "",
+        "__REACT_ON_RAILS_EVENT_HANDLERS_RAN_ONCE__": "",
+        "_rails_loaded": ""
+      },
+      "meta": {
+        "csrf-param": "^authenticity_token$\\;confidence:50"
+      },
+      "scriptSrc": "/assets/application-[a-z\\d]{32}/\\.js\\;confidence:50"
+    },
+    "icon": "Ruby on Rails.png",
+    "website": "https://rubyonrails.org"
+  },
+  {
+    "name": "Ruby Receptionists",
+    "category": "Widgets",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Ruby Receptionists is a Portland, Oregon based virtual answering service for small businesses.",
+      "js": {
+        "rubyApi": ""
+      },
+      "pricing": [
+        "mid",
+        "recurring"
+      ],
+      "saas": true,
+      "scriptSrc": "chatwidget\\.ruby\\.com"
+    },
+    "icon": "Ruby Receptionists.png",
+    "website": "https://www.ruby.com"
+  },
+  {
+    "name": "Rudderstack",
+    "category": "Customer data platform",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Rudderstack is a customer data platform (CDP) that helps you collect, clean, and control your customer data.",
+      "js": {
+        "rudderanalytics": ""
+      },
+      "saas": true,
+      "scriptSrc": [
+        "cdn\\.rudderlabs\\.com"
+      ]
+    },
+    "icon": "Rudderstack.png",
+    "website": "https://rudderstack.com/"
+  },
+  {
+    "name": "Ruffle",
+    "category": "Video players",
+    "categoryPriority": 7,
+    "definition": {
+      "description": "Ruffle is an open-source Flash Player emulator that allows users to view and play Flash content on modern web browsers without requiring the original Adobe Flash Player.",
+      "oss": true,
+      "scriptSrc": "[\\/@]?ruffle(?:-rs)?/ruffle\\.js"
+    },
+    "icon": "Ruffle.png",
+    "website": "https://ruffle.rs"
+  },
+  {
+    "name": "Ruler Analytics",
+    "category": "Analytics",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Ruler Analytics is a sales and marketing analytics tool designed to track performance, optimize campaigns, and provide data-driven insights.",
+      "pricing": [
+        "mid",
+        "recurring",
+        "poa"
+      ],
+      "saas": true,
+      "scriptSrc": "ruler\\.nyltx\\.com"
+    },
+    "icon": "RulerAnalytics.png",
+    "website": "https://www.ruleranalytics.com"
+  },
+  {
+    "name": "Rumble",
+    "category": "Video players",
+    "categoryPriority": 7,
+    "definition": {
+      "description": "Rumble is a Canadian video-streaming platform that presents itself as an alternative to YouTube.",
+      "dom": "iframe[src*='//rumble.com/']",
+      "js": {
+        "Rumble.gdpr": "",
+        "Rumble.resize": ""
+      }
+    },
+    "icon": "Rumble.png",
+    "website": "https://rumble.com"
+  },
+  {
+    "name": "RunKit",
+    "category": "Development",
+    "categoryPriority": 2,
+    "definition": {
+      "description": "RunKit is a tool for prototyping server-side JavaScript.",
+      "js": {
+        "RunKit": "",
+        "RunKit.version": "([\\d\\.]+)\\;version:\\1"
+      },
+      "oss": true,
+      "scriptSrc": "\\.runkit\\.com"
+    },
+    "icon": "RunKit.png",
+    "website": "https://runkit.com"
+  },
+  {
+    "name": "Rust",
+    "category": "Programming languages",
+    "categoryPriority": 5,
+    "definition": {
+      "description": "Rust is a multi-paradigm, general-purpose programming language designed for performance and safety, especially safe concurrency.",
+      "oss": true,
+      "scripts": "TrunkApplicationStarted\\;confidence:100"
+    },
+    "icon": "Rust.png",
+    "website": "https://www.rust-lang.org"
+  },
+  {
+    "name": "Ruttl",
+    "category": "Issue trackers",
+    "categoryPriority": 2,
+    "definition": {
+      "description": "Ruttl is a platform that enables visual and design feedback by allowing users to review layouts, content, and bugs across websites, applications, PDFs, and images.",
+      "js": {
+        "__RUTTL_PRODUCT__": "",
+        "webpackChunkruttl": ""
+      },
+      "pricing": [
+        "freemium",
+        "low",
+        "recurring"
+      ],
+      "saas": true,
+      "scriptSrc": "app\\.ruttl\\.com"
+    },
+    "icon": "Ruttl.png",
+    "website": "https://ruttl.com"
+  },
+  {
+    "name": "Ruzuku",
+    "category": "LMS",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "Ruzuku is a platform for creating and managing online courses and communities, enabling instructors to organize content, engage learners, and deliver educational programs through a web-based interface.",
+      "js": {
+        "ruzukuGlobal": ""
+      },
+      "pricing": [
+        "freemium",
+        "mid",
+        "recurring"
+      ],
+      "saas": true
+    },
+    "icon": "Ruzuku.png",
+    "website": "https://www.ruzuku.com"
+  },
+  {
+    "name": "RVGlobalSoft",
+    "category": "CMS",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "RVGlobalSoft is a cPanel-based content management system that enables users to manage website content, files, and configurations through a hosting control panel interface.",
+      "meta": {
+        "generator": "^RVGlobalsoft$"
+      },
+      "pricing": [
+        "onetime"
+      ],
+      "saas": true
+    },
+    "icon": "RVGlobalSoft.png",
+    "website": "https://www.rvglobalsoft.com"
+  },
+  {
+    "name": "RxJS",
+    "category": "JavaScript frameworks",
+    "categoryPriority": 8,
+    "definition": {
+      "description": "RxJS is a reactive library used to implement reactive programming to deal with async implementation, callbacks, and event-based programs.",
+      "js": {
+        "Rx.CompositeDisposable": "",
+        "Rx.Symbol": ""
+      },
+      "oss": true,
+      "scriptSrc": "rx(?:\\.\\w+)?(?:\\.compat|\\.global)?(?:\\.min)?\\.js"
+    },
+    "icon": "RxJS.png",
+    "website": "https://reactivex.io"
+  },
+  {
+    "name": "Rybbit",
+    "category": "Analytics",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Rybbit is a privacy-focused, open-source web analytics platform that provides real-time tracking without cookies using a modular architecture and ClickHouse backend.",
+      "js": {
+        "rybbit": ""
+      },
+      "oss": true,
+      "pricing": [
+        "freemium",
+        "payg",
+        "recurring"
+      ],
+      "saas": true,
+      "scriptSrc": "\\.rybbit\\.io/"
+    },
+    "icon": "Rybbit.png",
+    "website": "https://www.rybbit.io"
+  },
+  {
+    "name": "Ryviu",
+    "category": "Reviews",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Ryviu is customer product reviews app for building social proof for store.",
+      "js": {
+        "ryviu_global_settings": ""
+      },
+      "pricing": [
+        "recurring",
+        "payg",
+        "low"
+      ],
+      "saas": true,
+      "scriptSrc": "cdn\\.ryviu\\.com"
+    },
+    "icon": "Ryviu.png",
+    "website": "https://www.ryviu.com/"
+  },
+  {
+    "name": "Ryzeo",
+    "category": "Personalization",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Ryzeo is an AI-based platform that delivers personalized product recommendations to help convert website visitors into customers.",
+      "dom": "link[href*='stats.ryzeo.com']",
+      "js": {
+        "ryzeoSubmit": ""
+      },
+      "saas": true
+    },
+    "icon": "Ryzeo.png",
+    "website": "https://ryzeo.com"
+  }
+]

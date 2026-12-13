@@ -1,0 +1,104 @@
+name: CI
+on:
+  pull_request:
+    types: [opened, synchronize, reopened, edited, ready_for_review]
+  push:
+    branches: [main]
+    tags: ["v*"]
+permissions:
+  contents: read
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+jobs:
+  governance:
+    uses: Open-Layer/.github/.github/workflows/governance.yml@c304d3a3e1f9955ded9fc84acd16a3aa7a4ec115
+    with:
+      required-files: |
+        README.md
+        AGENTS.md
+  secrets:
+    uses: Open-Layer/.github/.github/workflows/secret-scan.yml@c304d3a3e1f9955ded9fc84acd16a3aa7a4ec115
+  checks:
+    name: Extension checks
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4
+        with:
+          node-version: "24"
+      - run: node scripts/check.mjs
+  package:
+    name: Package extension
+    needs: [governance, secrets, checks]
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    outputs:
+      version: ${{ steps.package.outputs.version }}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          ref: ${{ github.sha }}
+          persist-credentials: false
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4
+        with:
+          node-version: "24"
+      - name: Create extension ZIP
+        id: package
+        run: node scripts/package.mjs
+      - name: Upload extension ZIP
+        id: upload
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          path: ${{ steps.package.outputs.path }}
+          archive: false
+          if-no-files-found: error
+          retention-days: 14
+      - name: Link package in run summary
+        env:
+          ARTIFACT_URL: ${{ steps.upload.outputs.artifact-url }}
+        run: printf '[Download extension ZIP](%s)\n' "$ARTIFACT_URL" >> "$GITHUB_STEP_SUMMARY"
+  release:
+    name: Publish release
+    if: github.event_name == 'push' && startsWith(github.ref, 'refs/tags/v')
+    needs: package
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          ref: ${{ github.sha }}
+          fetch-depth: 0
+          persist-credentials: false
+      - name: Validate release tag and main ancestry
+        env:
+          RELEASE_TAG: ${{ github.ref_name }}
+          RELEASE_VERSION: ${{ needs.package.outputs.version }}
+        run: |
+          test "$RELEASE_TAG" = "v$RELEASE_VERSION" || { echo "Tag must match the manifest version."; exit 1; }
+          git merge-base --is-ancestor HEAD origin/main || { echo "Release commit must be part of main."; exit 1; }
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4
+        with:
+          node-version: "24"
+      - name: Recreate the validated extension ZIP
+        id: package
+        run: node scripts/package.mjs
+      - name: Publish versioned ZIP in GitHub Releases
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+          RELEASE_TAG: ${{ github.ref_name }}
+          RELEASE_VERSION: ${{ needs.package.outputs.version }}
+          RELEASE_ARCHIVE: ${{ steps.package.outputs.path }}
+        run: |
+          remote_object="$(gh api "repos/$GH_REPO/git/ref/tags/$RELEASE_TAG" --jq '[.object.type, .object.sha] | @tsv')"
+          read -r remote_type remote_sha <<< "$remote_object"
+          while [ "$remote_type" = tag ]; do
+            remote_object="$(gh api "repos/$GH_REPO/git/tags/$remote_sha" --jq '[.object.type, .object.sha] | @tsv')"
+            read -r remote_type remote_sha <<< "$remote_object"
+          done
+          test "$remote_type" = commit && test "$remote_sha" = "$(git rev-parse HEAD)" || { echo "Remote tag must still point to the packaged commit."; exit 1; }
+          gh release create "$RELEASE_TAG" "$RELEASE_ARCHIVE" --verify-tag --title "Fast Actions $RELEASE_VERSION" --generate-notes
+  # Update reusable workflow and action pins after reviewing upstream changes.

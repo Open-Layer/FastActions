@@ -1,0 +1,2858 @@
+[
+  {
+    "name": "k-eCommerce",
+    "category": "Ecommerce",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "k-eCommerce is mdf commerce’s platform for SMBs, providing ecommerce and digital payment solutions integrated to Microsoft Dynamics and SAP Business One.",
+      "dom": "a[href*='.k-ecommerce.com/'][target='_blank']",
+      "meta": {
+        "generator": "k-eCommerce"
+      },
+      "pricing": [
+        "poa"
+      ],
+      "saas": true
+    },
+    "icon": "k-eCommerce.png",
+    "website": "https://www.k-ecommerce.com"
+  },
+  {
+    "name": "K-Sup",
+    "category": "CMS",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "K-Sup is an open-source CMS/portal solution dedicated to higher education and research created by Kosmos Education.",
+      "implies": "Java",
+      "meta": {
+        "generator": "^K-Sup \\(([\\d.R]+)\\)$\\;version:\\1"
+      },
+      "oss": true
+    },
+    "icon": "Kosmos.png",
+    "website": "https://www.ksup.org/"
+  },
+  {
+    "name": "K2",
+    "category": "Miscellaneous",
+    "categoryPriority": 10,
+    "definition": {
+      "description": "K2 is a content management extension for Joomla, developed by JoomlaWorks, that enhances Joomla's capabilities by providing features like rich content forms, nested categories, tags, comments, and more.",
+      "implies": "Joomla",
+      "js": {
+        "K2RatingURL": ""
+      }
+    },
+    "icon": "K2.png",
+    "website": "https://getk2.org"
+  },
+  {
+    "name": "K50",
+    "category": "Marketing automation",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "K50 is a platform that automates online advertising and the promotion of products and services across digital channels.",
+      "pricing": [
+        "low",
+        "recurring"
+      ],
+      "saas": true,
+      "scriptSrc": "k50-a\\.akamaihd\\.net/k50/k50tracker2\\.js"
+    },
+    "icon": "K50.png",
+    "website": "https://k50.ru"
+  },
+  {
+    "name": "Kadence WP Blocks",
+    "category": "WordPress plugins",
+    "categoryPriority": 8,
+    "definition": {
+      "description": "Kadence WP Blocks is a plugin for WordPress that provides a collection of custom blocks for the Gutenberg editor, allowing users to create custom layouts and designs for their website without needing to know how to code.",
+      "dom": "link[href*='/wp-content/plugins/kadence-blocks/']",
+      "implies": "Gutenberg",
+      "pricing": [
+        "freemium",
+        "low",
+        "recurring"
+      ],
+      "requires": "WordPress",
+      "scriptSrc": "/wp-content/plugins/kadence-blocks/dist/.+/kb-form-block\\.min\\.js(?:\\?ver=([\\d\\.]+))?\\;version:\\1"
+    },
+    "icon": "Kadence WP.png",
+    "website": "https://www.kadencewp.com/kadence-blocks/"
+  },
+  {
+    "name": "Kadence WP Kadence",
+    "category": "WordPress themes",
+    "categoryPriority": 7,
+    "definition": {
+      "description": "Kadence WP Kadence is a multipurpose WordPress theme that is available for free download and also offers a pro version.",
+      "dom": "link#kadence-global-css",
+      "js": {
+        "kadence": "",
+        "kadenceConfig": ""
+      },
+      "pricing": [
+        "freemium",
+        "onetime",
+        "mid",
+        "recurring"
+      ],
+      "requires": "WordPress",
+      "scriptSrc": "/wp-content/themes/kadence/.+navigation\\.min\\.js(?:\\?ver=([\\d\\.]+))?\\;version:\\1"
+    },
+    "icon": "Kadence WP.png",
+    "website": "https://www.kadencewp.com/kadence-theme"
+  },
+  {
+    "name": "Kadence WP Virtue",
+    "category": "WordPress themes",
+    "categoryPriority": 7,
+    "definition": {
+      "description": "Kadence WP Virtue is a multipurpose WordPress theme that is available for free download and also offers a pro version.",
+      "dom": "link[href*='/wp-content/themes/virtue/']",
+      "pricing": [
+        "freemium",
+        "low",
+        "recurring"
+      ],
+      "requires": "WordPress",
+      "scriptSrc": "/wp-content/themes/virtue/.+main-min\\.js(?:\\?ver=([\\d\\.]+))?\\;version:\\1"
+    },
+    "icon": "Kadence WP.png",
+    "website": "https://www.kadencewp.com/product/virtue-free-theme"
+  },
+  {
+    "name": "Kaily.ai",
+    "category": "Marketing automation",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Kaily.ai is a conversational AI agent platform that connects to your data, APIs, and business tools to answer queries, execute actions, and automate workflows in real time.",
+      "pricing": [
+        "low",
+        "recurring"
+      ],
+      "saas": true,
+      "scriptSrc": "app\\.copilotadvisor\\.com"
+    },
+    "icon": "KailyAI.png",
+    "website": "https://www.kaily.ai/"
+  },
+  {
+    "name": "Kaira Vogue",
+    "category": "WordPress themes",
+    "categoryPriority": 7,
+    "definition": {
+      "description": "Vogue is a very multipurpose WordPress theme created by Kaira.",
+      "dom": "link#vogue-style-css",
+      "pricing": [
+        "freemium",
+        "onetime"
+      ],
+      "requires": "WordPress",
+      "scriptSrc": "/wp-content/themes/vogue(?:-child)?/"
+    },
+    "icon": "Kaira.png",
+    "website": "https://kairaweb.com/wordpress-theme/vogue"
+  },
+  {
+    "name": "Kaisa",
+    "category": "Personalization",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Kaisa is a platform that leverages data to maintain buyer and seller engagement through personalized customer experiences on a large scale.",
+      "scriptSrc": "\\.freespee\\.com/js/external/fs\\.(?:min\\.)?js"
+    },
+    "icon": "Kaisa.png",
+    "website": "https://www.kaisa.io"
+  },
+  {
+    "name": "Kajabi",
+    "category": "Ecommerce",
+    "categoryPriority": 1,
+    "definition": {
+      "cookies": {
+        "_kjb_session": ""
+      },
+      "js": {
+        "Kajabi": ""
+      },
+      "pricing": [
+        "mid"
+      ],
+      "saas": true
+    },
+    "icon": "Kajabi.png",
+    "website": "https://kajabi.com"
+  },
+  {
+    "name": "Kakao",
+    "category": "Miscellaneous",
+    "categoryPriority": 10,
+    "definition": {
+      "description": "Kakao platform provides various services such as Kakao Talk, Kakao Talk Channel, Kakao Story as well as Kakao Pay, Kakao Commerce, Kakao Page provided by the subsidiaries.",
+      "dom": "a[href*='.kakao.com/'][target='_blank']",
+      "js": {
+        "Kakao.VERSION": "^([\\d\\.]+)$\\;version:\\1"
+      },
+      "scriptSrc": "\\.kakao\\.com/"
+    },
+    "icon": "Kakao.png",
+    "website": "https://developers.kakao.com/product"
+  },
+  {
+    "name": "Kalio",
+    "category": "Ecommerce",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "Kalio is an ecommerce system designed for mid-market and enterprise stores.",
+      "meta": {
+        "Author": "^Kalio$"
+      },
+      "pricing": [
+        "poa"
+      ],
+      "saas": true
+    },
+    "icon": "Kalio.png",
+    "website": "https://www.kaliocommerce.com"
+  },
+  {
+    "name": "Kalix",
+    "category": "Appointment scheduling",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Kalix is a HIPAA-compliant electronic medical record, practice management, and telehealth platform designed for dietitians, nutritionists, and other healthcare professionals.",
+      "pricing": [
+        "low",
+        "recurring"
+      ],
+      "saas": true,
+      "scriptSrc": "app\\.kalixhealth\\.com"
+    },
+    "icon": "Kalix.png",
+    "website": "https://kalixhealth.com"
+  },
+  {
+    "name": "Kaltura",
+    "category": "Video players",
+    "categoryPriority": 7,
+    "definition": {
+      "description": "Kaltura is a video content management platform that allows users to upload, manage, share, publish, and stream videos.",
+      "dom": "link[href*='.kaltura.com'], div.kaltura-zone",
+      "js": {
+        "Kplayer": "",
+        "kGetKalturaEmbedSettings": "",
+        "kGetKalturaPlayerList": "",
+        "kalturaIframeEmbed": "",
+        "restoreKalturaKDPCallback": ""
+      },
+      "pricing": [
+        "recurring",
+        "payg",
+        "poa"
+      ],
+      "saas": true,
+      "scriptSrc": "api\\.kaltura\\.(?:nordu\\.net|com)/",
+      "scripts": "kalturaPlayer"
+    },
+    "icon": "Kaltura.png",
+    "website": "https://corp.kaltura.com"
+  },
+  {
+    "name": "Kameleoon",
+    "category": "A/B Testing",
+    "categoryPriority": 9,
+    "definition": {
+      "cookies": {
+        "kameleoonVisitorCode": ""
+      },
+      "description": "Kameleoon is a personalization technology platform for real-time omnichannel optimization and conversion.",
+      "dom": "link[href*='.kameleoon.eu/kameleoon.js']",
+      "js": {
+        "Kameleoon.Gatherer.SCRIPT_VERSION": "(.+)\\;version:\\1",
+        "kameleoonEndLoadTime": "",
+        "kameleoonIframeURL": "",
+        "kameleoonS": ""
+      },
+      "pricing": [
+        "poa"
+      ],
+      "saas": true,
+      "scriptSrc": "\\.kameleoon\\.\\w+/kameleoon\\.js"
+    },
+    "icon": "Kameleoon.png",
+    "website": "https://kameleoon.com/"
+  },
+  {
+    "name": "Kamozi",
+    "category": "Marketing automation",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Kamozi is a system designed to support brand growth and increase ecommerce revenue through integrated tools and strategies.",
+      "pricing": [
+        "low",
+        "recurring"
+      ],
+      "saas": true,
+      "scriptSrc": "trust\\.kamozi\\.io",
+      "scripts": "\\.kamozi\\.io"
+    },
+    "icon": "Kamozi.png",
+    "website": "https://kamozi.io"
+  },
+  {
+    "name": "Kamva",
+    "category": "Ecommerce",
+    "categoryPriority": 1,
+    "definition": {
+      "js": {
+        "Kamva": ""
+      },
+      "meta": {
+        "generator": "[CK]amva"
+      },
+      "scriptSrc": "cdn\\.mykamva\\.ir"
+    },
+    "icon": "Kamva.png",
+    "website": "https://kamva.ir"
+  },
+  {
+    "name": "Kangaroo Rewards",
+    "category": "Loyalty & rewards",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Kangaroo Rewards is a platform designed to help businesses grow by fostering customer loyalty and enhancing brand recognition.",
+      "js": {
+        "KangarooApps.Loyalties": ""
+      },
+      "pricing": [
+        "low",
+        "recurring"
+      ],
+      "saas": true,
+      "scriptSrc": "www\\.kangaroorewards\\.com/"
+    },
+    "icon": "KangarooRewards.png",
+    "website": "https://loyalty.kangaroorewards.com"
+  },
+  {
+    "name": "Kangle",
+    "category": "Reverse proxies",
+    "categoryPriority": 7,
+    "definition": {
+      "description": "Kangle is an open-source web server and reverse proxy software widely used in Chinese hosting environments for HTTP caching and virtual hosting.",
+      "headers": {
+        "server": "^kangle(?:/([\\d\\.]+))?\\;version:\\1",
+        "x-cache": "^MISS from (?:[\\w& ]+ )?kangle\\b"
+      },
+      "oss": true
+    },
+    "icon": "Kangle.png",
+    "website": "https://kangle.org"
+  },
+  {
+    "name": "KanzOboz",
+    "category": "Ecommerce",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "KanzOboz is a platform for online shopping and advertising, specializing in fashion and lifestyle products.",
+      "dom": "a[href*='kanzoboz.ru/'] > img[src*='rating.kanzoboz.ru']",
+      "saas": true
+    },
+    "icon": "KanzOboz.png",
+    "website": "https://kanzoboz.ru"
+  },
+  {
+    "name": "Kapa.ai",
+    "category": "Search engines",
+    "categoryPriority": 4,
+    "definition": {
+      "description": "Kapa.ai is a platform that converts documents into a LLM-powered chatbot for information retrieval and question answering.",
+      "js": {
+        "Kapa": "",
+        "KapaWidget.init": ""
+      },
+      "pricing": [
+        "poa"
+      ],
+      "saas": true,
+      "scriptSrc": "widget\\.kapa\\.ai"
+    },
+    "icon": "Kapa.png",
+    "website": "https://www.kapa.ai"
+  },
+  {
+    "name": "Kapture CRM",
+    "category": "CRM",
+    "categoryPriority": 5,
+    "definition": {
+      "description": "Kapture CRM is an enterprise-grade SaaS-based customer support automation platform.",
+      "js": {
+        "Kapchat": "",
+        "kap_chat_js": ""
+      },
+      "pricing": [
+        "payg",
+        "recurring"
+      ],
+      "saas": true,
+      "scriptSrc": "\\.kapturecrm\\.com/.+\\?ver=([\\d\\.]+)\\;version:\\1"
+    },
+    "icon": "Kapture CRM.png",
+    "website": "https://www.kapturecrm.com"
+  },
+  {
+    "name": "Karma",
+    "category": "JavaScript libraries",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Karma is a test runner for JavaScript that runs on Node.js.",
+      "implies": "Node.js",
+      "js": {
+        "karma.vars.version": "(.+)\\;version:\\1"
+      },
+      "oss": true,
+      "scriptSrc": "karma\\.mdpcdn\\.com"
+    },
+    "icon": "Karma.png",
+    "website": "https://karma-runner.github.io"
+  },
+  {
+    "name": "Karoo Chat",
+    "category": "Live chat",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Karoo Chat is a platform that combines human and automated customer service, offering online live chat for customer support.",
+      "js": {
+        "_kwp.host": "widget\\.karoo\\.com\\.br"
+      },
+      "pricing": [
+        "freemium",
+        "low",
+        "recurring"
+      ],
+      "saas": true
+    },
+    "icon": "",
+    "website": "https://karoo.com.br"
+  },
+  {
+    "name": "Karte",
+    "category": "A/B Testing",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Karte is a customer engagement and marketing automation platform that enables businesses to understand their customers, deliver personalized experiences, and optimize marketing strategies.",
+      "js": {
+        "__KARTE_REWRITE_ADMIN_CONFIG": "",
+        "__karte_live": "",
+        "__karte_loaded": "",
+        "__karte_tracker": ""
+      },
+      "pricing": [
+        "poa",
+        "recurring"
+      ],
+      "saas": true
+    },
+    "icon": "Karte.png",
+    "website": "https://karte.io"
+  },
+  {
+    "name": "Kartify",
+    "category": "Ecommerce",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "Kartify is an ecommerce platform designed to support business growth through integrated tools for online selling and management.",
+      "pricing": [
+        "freemium",
+        "low",
+        "recurring"
+      ],
+      "requires": "Shopify",
+      "saas": true,
+      "scripts": "sellup\\.herokuapp\\.com\\/kartifyjs\\/kartify\\.js"
+    },
+    "icon": "Kartify.png",
+    "website": "https://www.gokartify.com"
+  },
+  {
+    "name": "Kartmax",
+    "category": "Ecommerce",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "Kartmax is a D2C ecommerce business solution designed to support direct-to-consumer operations.",
+      "saas": true,
+      "scriptSrc": "\\.kartmax\\.in/"
+    },
+    "icon": "Kartmax.png",
+    "website": "https://kartmax.in"
+  },
+  {
+    "name": "Kartra",
+    "category": "Marketing automation",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Kartra is an online business platform that offers marketing and sales tools.",
+      "dom": "form[action*='app.kartra.com']",
+      "js": {
+        "init_kartra_tracking": "",
+        "kartra_tracking_loaded": ""
+      },
+      "pricing": [
+        "mid",
+        "recurring"
+      ],
+      "saas": true,
+      "scriptSrc": "app\\.kartra\\.com"
+    },
+    "icon": "Kartra.png",
+    "website": "https://home.kartra.com"
+  },
+  {
+    "name": "Kartris",
+    "category": "Ecommerce",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "Kartris is an open-source ecommerce platform built with ASP.",
+      "js": {
+        "AddClassUpward__Kartris": "",
+        "Hover__KartrisMenu": ""
+      },
+      "oss": true,
+      "pricing": [
+        "freemium"
+      ],
+      "requires": "Microsoft ASP.NET"
+    },
+    "icon": "Kartris.png",
+    "website": "https://www.kartris.com"
+  },
+  {
+    "name": "Kasada",
+    "category": "Security",
+    "categoryPriority": 9,
+    "definition": {
+      "cookies": {
+        "KP_UIDz": ""
+      },
+      "description": "Kasada is a cybersecurity company that provides a platform to protect websites and web applications from bot attacks and malicious activities.",
+      "js": {
+        "KPSDK.configure": ""
+      },
+      "pricing": [
+        "poa"
+      ],
+      "saas": true
+    },
+    "icon": "Kasada.png",
+    "website": "https://www.kasada.io"
+  },
+  {
+    "name": "Kasika",
+    "category": "Marketing automation",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Kasika is a Japanese marketing automation tool developed by CocoLive.",
+      "pricing": [
+        "mid",
+        "recurring",
+        "payg"
+      ],
+      "saas": true,
+      "scriptSrc": "panda\\.kasika\\.io/"
+    },
+    "icon": "Kasika.png",
+    "website": "https://cocolive.co.jp/"
+  },
+  {
+    "name": "KaTeX",
+    "category": "JavaScript graphics",
+    "categoryPriority": 6,
+    "definition": {
+      "description": "KaTeX is a cross-browser JavaScript library that displays mathematical notation in web browsers.",
+      "dom": {
+        "link[href*=katex]": {
+          "attributes": {
+            "href": "katex(?:\\.min)?\\.css"
+          }
+        }
+      },
+      "js": {
+        "katex": "",
+        "katex.version": "^(.+)$\\;version:\\1"
+      },
+      "oss": true,
+      "scriptSrc": "katex(@|/)[0-9.]+(?:/dist)?/katex(?:\\.min)?\\.(mjs|js|css)\\;version:\\1"
+    },
+    "icon": "KaTeX.png",
+    "website": "https://katex.org/"
+  },
+  {
+    "name": "Kauz",
+    "category": "Live chat",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Kauz is a self-service platform for businesses to manage and train AI assistants across different operational needs.",
+      "pricing": [
+        "mid",
+        "recurring",
+        "poa"
+      ],
+      "saas": true,
+      "scriptSrc": "\\.kauz\\.ai"
+    },
+    "icon": "Kauz.png",
+    "website": "https://kauz.ai"
+  },
+  {
+    "name": "KeaBuilder",
+    "category": "Marketing automation",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "KeaBuilder is a platform that provides intelligent insights, strategic recommendations, advanced tools, and integrations to strengthen online presence and support business growth.",
+      "dom": "link[href*='assets.keabuilder.com']",
+      "pricing": [
+        "freemium",
+        "low",
+        "recurring"
+      ],
+      "saas": true
+    },
+    "icon": "KeaBuilder.png",
+    "website": "https://keabuilder.com"
+  },
+  {
+    "name": "Keap",
+    "category": "CRM",
+    "categoryPriority": 5,
+    "definition": {
+      "description": "Keap offers an email marketing and sales platform for small businesses, including products to manage customers, customer relationship management, marketing, and ecommerce.",
+      "dom": "form[action*='property.infusionsoft.com'], link[href*='.infusionsoft.com']",
+      "pricing": [
+        "low",
+        "recurring"
+      ],
+      "saas": true,
+      "scriptSrc": "\\.infusionsoft\\.com/",
+      "xhr": "property\\.infusionsoft\\.com"
+    },
+    "icon": "Keap.png",
+    "website": "https://keap.com"
+  },
+  {
+    "name": "Keen Delivery",
+    "category": "Shipping carriers",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Keen Delivery is a Dutch shipping platform.",
+      "requiresCategory": 6,
+      "text": [
+        "\\bKeen Delivery\\b"
+      ]
+    },
+    "icon": "Keen Delivery.png",
+    "website": "https://www.keendelivery.com"
+  },
+  {
+    "name": "Keen-Slider",
+    "category": "JavaScript libraries",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Keen-Slider is a free library agnostic touch slider with native touch/swipe behavior.",
+      "dom": "div.keen-slider, div.keen-slider__slide",
+      "js": {
+        "KeenSlider": ""
+      },
+      "oss": true
+    },
+    "icon": "keen-slider.png",
+    "website": "https://keen-slider.io"
+  },
+  {
+    "name": "keep. archeevo",
+    "category": "Digital asset management",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "keep. archeevo is an archival management software that aims to support all the functional areas of an archival institution, covering activities ranging from archival description to employee performance assessment.",
+      "js": {
+        "ArcheevoSnippets.mostviewedDocumentsURL": "",
+        "embedArcheevoBasicSearch": ""
+      },
+      "pricing": [
+        "poa"
+      ]
+    },
+    "icon": "keep. archeevo.png",
+    "website": "https://www.keep.pt/en/produts/archeevo-archival-management-software"
+  },
+  {
+    "name": "Keepeek",
+    "category": "Photo galleries",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "Keepeek is a digital asset management and photo library solutions provider.",
+      "js": {
+        "keepeekScrollToName": ""
+      },
+      "requires": "jQuery",
+      "saas": true
+    },
+    "icon": "Keepeek.png",
+    "website": "https://www.keepeek.com"
+  },
+  {
+    "name": "KelonCloud",
+    "category": "CDN",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "KelonCloud offers a variety of cloud-based services, such as CDN, DDoS mitigation, cloud security, streaming, cloud compute, and more.",
+      "headers": {
+        "server": "^(?:(?:KelonCloud|KC)-Private-CDN|KelonCloud)$"
+      },
+      "pricing": [
+        "recurring"
+      ]
+    },
+    "icon": "KelonCloud.png",
+    "website": "https://www.keloncloud.com"
+  },
+  {
+    "name": "Kemal",
+    "category": "Web frameworks",
+    "categoryPriority": 7,
+    "definition": {
+      "description": "Kemal is a fast and efficient web framework for the Crystal programming language.",
+      "headers": {
+        "X-Powered-By": "Kemal"
+      },
+      "oss": true
+    },
+    "icon": "kemalcr.png",
+    "website": "https://kemalcr.com"
+  },
+  {
+    "name": "Kendo UI",
+    "category": "UI frameworks",
+    "categoryPriority": 7,
+    "definition": {
+      "description": "Kendo UI is an HTML5 user interface framework for building interactive and high-performance websites and applications.",
+      "dom": {
+        "link[href*=kendo]": {
+          "attributes": {
+            "href": "/([\\d\\.]+).*/kendo\\.common\\.min\\.css\\;version:\\1"
+          }
+        }
+      },
+      "implies": "jQuery",
+      "js": {
+        "kendo": "",
+        "kendo.version": "^(.+)$\\;version:\\1"
+      },
+      "oss": true,
+      "scriptSrc": "/kendo/.*-([\\d]{4})%20([\\d\\.]{6})\\;version:\\1.\\2"
+    },
+    "icon": "Kendo UI.png",
+    "website": "https://www.telerik.com/kendo-ui"
+  },
+  {
+    "name": "Kenect",
+    "category": "CRM",
+    "categoryPriority": 5,
+    "definition": {
+      "description": "Kenect is a platform that provides reputation management and business texting solutions for customer engagement and feedback collection.",
+      "dom": "iframe[src*='.kenect.com/']",
+      "js": {
+        "toggleKenectWidget": ""
+      },
+      "saas": true
+    },
+    "icon": "Kenect.png",
+    "website": "https://www.kenect.com"
+  },
+  {
+    "name": "Kenlo",
+    "category": "Ecommerce",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "Kenlo is a real estate system from Brazil offering houses, apartments, and more for sale.",
+      "dom": "div[class*='logo-kenlo__default'] > span[class*='logo-kenlo__text'] ",
+      "saas": true
+    },
+    "icon": "Kenlo.png",
+    "website": "https://www.kenlo.com.br"
+  },
+  {
+    "name": "Kentico CMS",
+    "category": "CMS",
+    "categoryPriority": 1,
+    "definition": {
+      "cookies": {
+        "CMSCookieLevel": "",
+        "CMSPreferredCulture": ""
+      },
+      "description": "Kentico CMS is a web content management system for building websites, online stores, intranets, and Web 2.0 community sites.",
+      "dom": "link[href*='/kentico/bundles/pageComponents/']",
+      "js": {
+        "CMS.Application": ""
+      },
+      "meta": {
+        "generator": "Kentico CMS ([\\d.R]+ \\(build [\\d.]+\\))\\;version:\\1"
+      },
+      "pricing": [
+        "high",
+        "recurring",
+        "poa"
+      ],
+      "saas": true,
+      "scriptSrc": [
+        "/CMSPages/GetResource\\.ashx",
+        "/kentico\\.resource"
+      ]
+    },
+    "icon": "Kentico CMS.png",
+    "website": "https://www.kentico.com"
+  },
+  {
+    "name": "Keptify",
+    "category": "Cart abandonment",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Keptify helps ecommerce sites of any size to increase sales and conversion rates by providing visitors with a personalized shopping experience.",
+      "js": {
+        "KEPTIFY_BASE_URL": "",
+        "_keptify.version": "^([\\d\\.]+)$\\;version:\\1"
+      },
+      "pricing": [
+        "payg"
+      ],
+      "saas": true,
+      "scriptSrc": "app\\.keptify\\.com/"
+    },
+    "icon": "Keptify.png",
+    "website": "https://keptify.com"
+  },
+  {
+    "name": "Kerberos",
+    "category": "Security",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Kerberos is an authentication method commonly used by Windows servers.",
+      "headers": {
+        "WWW-Authenticate": "^Kerberos"
+      }
+    },
+    "icon": "",
+    "website": "https://tools.ietf.org/html/rfc4559"
+  },
+  {
+    "name": "KerningJS",
+    "category": "JavaScript libraries",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Kerning.js is a JavaScript library that applies real CSS rules to style, transform, and scale web typography.",
+      "js": {
+        "FLAutoKerning": ""
+      },
+      "pricing": [
+        "low",
+        "recurring"
+      ],
+      "saas": true,
+      "scriptSrc": "jquery\\.FLAutoKerning\\.js"
+    },
+    "icon": "Kerning.png",
+    "website": "https://webupon.com/blog/what-is-kerning"
+  },
+  {
+    "name": "Kestrel",
+    "category": "Web servers",
+    "categoryPriority": 8,
+    "definition": {
+      "headers": {
+        "Server": "^Kestrel"
+      },
+      "implies": "Microsoft ASP.NET"
+    },
+    "icon": "kestrel.png",
+    "website": "https://docs.microsoft.com/en-us/aspnet/core/fundamentals/servers/kestrel"
+  },
+  {
+    "name": "Ketch",
+    "category": "Cookie compliance",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Ketch is a data control platform that manages compliance with privacy regulations.",
+      "pricing": [
+        "poa"
+      ],
+      "saas": true,
+      "scriptSrc": "\\.ketchcdn\\.com/"
+    },
+    "icon": "Ketch.png",
+    "website": "https://www.ketch.com"
+  },
+  {
+    "name": "Kevel",
+    "category": "Advertising",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Kevel (formerly Adzerk) is a developer of ad-serving APIs to help developers build server-side ad platforms.",
+      "dom": "iframe[src*='adzerk.net'], link[href*='adzerk.net']",
+      "js": {
+        "ados": "",
+        "adosResults": ""
+      },
+      "pricing": [
+        "poa"
+      ],
+      "saas": true,
+      "scriptSrc": "adzerk\\.net/"
+    },
+    "icon": "Kevel.png",
+    "website": "https://www.kevel.com"
+  },
+  {
+    "name": "Keybase",
+    "category": "Security",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Keybase is for keeping everyone's chats and files safe, from families to communities to companies.",
+      "dns": {
+        "TXT": [
+          "keybase-site-verification"
+        ]
+      },
+      "oss": true,
+      "pricing": [
+        "freemium"
+      ],
+      "saas": true
+    },
+    "icon": "Keybase.png",
+    "website": "https://keybase.io/"
+  },
+  {
+    "name": "Keymailer",
+    "category": "Marketing automation",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Keymailer is a game influencer marketing platform that integrates creators, software, and services into one portal.",
+      "js": {
+        "Keymailer": "",
+        "KeymailerJS": ""
+      },
+      "meta": {
+        "application-name": "^Keymailer$"
+      },
+      "pricing": [
+        "freemium",
+        "low",
+        "recurring",
+        "poa"
+      ],
+      "saas": true
+    },
+    "icon": "Keymailer.png",
+    "website": "https://keymailer.co"
+  },
+  {
+    "name": "KeyReply",
+    "category": "Live chat",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "KeyReply is a mobile-friendly chat widget that enables websites to provide real-time messaging and user support across devices.",
+      "pricing": [
+        "low",
+        "recurring"
+      ],
+      "saas": true,
+      "scriptSrc": "\\keyreply\\.com/chat/widget\\.js"
+    },
+    "icon": "KeyReply.png",
+    "website": "https://www.keyreply.com"
+  },
+  {
+    "name": "Keyvos",
+    "category": "Ecommerce",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "Keyvos is a Greek ecommerce platform with functionality for storefront customization, product and order management, SEO, marketplace integration, and reporting.",
+      "implies": [
+        "Laravel",
+        "MySQL",
+        "Elasticsearch"
+      ],
+      "meta": {
+        "generator": "Keyvos CMS"
+      },
+      "pricing": [
+        "poa"
+      ],
+      "saas": true
+    },
+    "icon": "Keyvos.png",
+    "website": "https://www.keyvos.gr"
+  },
+  {
+    "name": "Keywee",
+    "category": "Marketing automation",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Keywee is a platform and managed service designed to support paid media and content distribution operations.",
+      "saas": true,
+      "scriptSrc": "cdn\\.keywee\\.co"
+    },
+    "icon": "Keywee.png",
+    "website": "https://keywee.co"
+  },
+  {
+    "name": "Kibana",
+    "category": "Search engines",
+    "categoryPriority": 4,
+    "definition": {
+      "description": "Kibana is an open-source data visualization dashboard for Elasticsearch.",
+      "headers": {
+        "kbn-name": "kibana",
+        "kbn-version": "^([\\d.]+)$\\;version:\\1"
+      },
+      "implies": [
+        "Node.js",
+        "Elasticsearch"
+      ],
+      "url": "kibana#/dashboard/"
+    },
+    "icon": "kibana.png",
+    "website": "https://www.elastic.co/products/kibana"
+  },
+  {
+    "name": "Kibo Commerce",
+    "category": "Ecommerce",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "Kibo Commerce is an enterprise ecommerce platform that offers a cloud-based, end-to-end commerce solution for retailers and branded manufacturers.",
+      "pricing": [
+        "poa"
+      ],
+      "scriptSrc": "cdn-tp\\d+\\.mozu\\.com"
+    },
+    "icon": "Kibo.png",
+    "website": "https://kibocommerce.com"
+  },
+  {
+    "name": "Kibo Personalization",
+    "category": "Personalization",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Kibo Personalization is an omnichannel personalization software powered by machine learning to deliver individualized customer experiences and powered by Monetate and Certona.",
+      "js": {
+        "BaynoteAPI": "",
+        "BaynoteJSVersion": "",
+        "certona.recommendations": "",
+        "certonaRecommendations": ""
+      },
+      "pricing": [
+        "poa"
+      ],
+      "saas": true,
+      "scriptSrc": [
+        "\\.baynote\\.net",
+        "\\.certona\\.net"
+      ]
+    },
+    "icon": "Kibo.png",
+    "website": "https://kibocommerce.com/personalization-software"
+  },
+  {
+    "name": "Kickflip",
+    "category": "Ecommerce frontends",
+    "categoryPriority": 6,
+    "definition": {
+      "description": "Kickflip is a product customizer that enables visual customization of products on platforms like Shopify, WooCommerce, Wix, and via API integration.",
+      "js": {
+        "kickflip.cart": ""
+      },
+      "pricing": [
+        "low",
+        "recurring",
+        "payg"
+      ],
+      "saas": true,
+      "scripts": "gokickflip\\.com"
+    },
+    "icon": "Kickflip.png",
+    "website": "https://gokickflip.com"
+  },
+  {
+    "name": "Kicksite",
+    "category": "CRM",
+    "categoryPriority": 5,
+    "definition": {
+      "cookies": {
+        "_kicksite_session": ""
+      },
+      "description": "Kicksite is a gym and martial arts member management software with attendance tracking, automated billing, free texting, lead capture forms and more.",
+      "dom": "iframe[src*='.kicksite.net/']",
+      "pricing": [
+        "mid",
+        "recurring"
+      ],
+      "saas": true
+    },
+    "icon": "Kicksite.png",
+    "website": "https://kicksite.com"
+  },
+  {
+    "name": "Kilatech",
+    "category": "Shopify apps",
+    "categoryPriority": 8,
+    "definition": {
+      "description": "Kilatech is a Shopify ecommerce application builder.",
+      "pricing": [
+        "poa"
+      ],
+      "saas": true,
+      "scriptSrc": "cdn\\.kilatechapps\\.com/"
+    },
+    "icon": "Kilatech.png",
+    "website": "https://web.kilatechapps.com"
+  },
+  {
+    "name": "Kilkaya",
+    "category": "Analytics",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Kilkaya is a platform that simplifies analytics for publishers by consolidating data and automating reporting.",
+      "saas": true,
+      "scripts": "Kilkaya"
+    },
+    "icon": "Kilkaya.png",
+    "website": "https://www.kilkaya.com"
+  },
+  {
+    "name": "Kimonix",
+    "category": "Ecommerce",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "Kimonix is a profit-driven merchandising platform designed to optimize product listings and increase sales performance.",
+      "pricing": [
+        "mid",
+        "recurring",
+        "payg",
+        "poa"
+      ],
+      "saas": true,
+      "scriptSrc": "(?:api\\.)?kimonix\\.com/",
+      "scripts": "(?:api\\.)?kimonix\\.com"
+    },
+    "icon": "Kimonix.png",
+    "website": "https://www.kimonix.com"
+  },
+  {
+    "name": "Kindful",
+    "category": "Fundraising & donations",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Kindful is a cloud-based donor management and fundraising software and database designed for nonprofit organizations.",
+      "dom": "a[href*='.kindful.com/']",
+      "js": {
+        "Bloomerang.version": "([\\d\\.]+)\\;version:\\1",
+        "KindfulPaymentsConnect": "",
+        "bloomerangLoadStarted": "",
+        "kindful_gtag": ""
+      },
+      "pricing": [
+        "recurring",
+        "mid"
+      ],
+      "saas": true
+    },
+    "icon": "Kindful.png",
+    "website": "https://kindful.com"
+  },
+  {
+    "name": "KineticJS",
+    "category": "JavaScript graphics",
+    "categoryPriority": 6,
+    "definition": {
+      "js": {
+        "Kinetic": "",
+        "Kinetic.version": "^(.+)$\\;version:\\1"
+      },
+      "scriptSrc": "kinetic(?:-v?([\\d.]+))?(?:\\.min)?\\.js\\;version:\\1"
+    },
+    "icon": "KineticJS.png",
+    "website": "https://github.com/ericdrowell/KineticJS/"
+  },
+  {
+    "name": "Kinsta",
+    "category": "PaaS",
+    "categoryPriority": 8,
+    "definition": {
+      "description": "Kinsta is a managed WordPress hosting provider leveraging the Google Cloud Platform to offer high-performance, secure, and hosting solutions for WordPress websites.",
+      "headers": {
+        "x-kinsta-cache": ""
+      },
+      "implies": "WordPress",
+      "pricing": [
+        "freemium",
+        "low",
+        "recurring"
+      ]
+    },
+    "icon": "kinsta.png",
+    "website": "https://kinsta.com"
+  },
+  {
+    "name": "Kintone",
+    "category": "CRM",
+    "categoryPriority": 5,
+    "definition": {
+      "description": "Kintone is a cloud-based platform offering business data management, CRM, and custom app development.",
+      "dom": "iframe[src*='.kintoneapp.com/'], a[href*='.kintoneapp.com/'][target='_blank']",
+      "js": {
+        "kintoneappHost": ""
+      },
+      "pricing": [
+        "recurring",
+        "low"
+      ],
+      "saas": true
+    },
+    "icon": "Kintone.png",
+    "website": "https://kintone.cybozu.co.jp"
+  },
+  {
+    "name": "Kiosked",
+    "category": "Ecommerce",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "Kiosked is a platform that converts online content, including images, videos, and applications, into interactive digital storefronts.",
+      "pricing": [
+        "low",
+        "recurring"
+      ],
+      "saas": true,
+      "scriptSrc": "scripts\\.kiosked\\.com"
+    },
+    "icon": "Kiosked.png",
+    "website": "https://www.kiosked.com"
+  },
+  {
+    "name": "Kiprotect",
+    "category": "Security",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Kiprotect is a software platform that provides data protection and data security capabilities for safeguarding digital information.",
+      "saas": true,
+      "scriptSrc": "cdn\\.kiprotect\\.com"
+    },
+    "icon": "Kiprotect.png",
+    "website": "https://kiprotect.com"
+  },
+  {
+    "name": "Kirby",
+    "category": "CMS",
+    "categoryPriority": 1,
+    "definition": {
+      "cookies": {
+        "kirby_session": ""
+      },
+      "description": "Kirby is a file-based content management system (CMS) that simplifies website and web application development by using text files for content management instead of a traditional database.",
+      "implies": [
+        "PHP",
+        "Vue.js"
+      ],
+      "pricing": [
+        "onetime"
+      ],
+      "saas": true
+    },
+    "icon": "Kirby.png",
+    "website": "https://getkirby.com"
+  },
+  {
+    "name": "Kirki Customizer Framework",
+    "category": "WordPress plugins",
+    "categoryPriority": 8,
+    "definition": {
+      "description": "Kirki Customizer Framework is a toolkit allowing WordPress developers to use the Customizer and take advantage of its advanced features and flexibility by abstracting the code.",
+      "dom": "link[href*='/wp-content/plugins/kirki/']",
+      "pricing": [
+        "freemium",
+        "poa"
+      ],
+      "requires": "WordPress",
+      "scriptSrc": "/wp-content/plugins/kirki/"
+    },
+    "icon": "Kirki Customizer Framework.png",
+    "website": "https://kirki.org"
+  },
+  {
+    "name": "Kit",
+    "category": "Marketing automation",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Kit is a platform that provides email, mobile, and social list management tools for organizing, managing, and engaging contact audiences across digital communication channels.",
+      "pricing": [
+        "freemium",
+        "mid",
+        "recurring"
+      ],
+      "saas": true,
+      "scriptSrc": "www\\.fanbridge\\.com/"
+    },
+    "icon": "Kit.png",
+    "website": "https://kit.com/fanbridge"
+  },
+  {
+    "name": "KIT CMS",
+    "category": "CMS",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "KIT CMS is an ASP.NET-based content management system from Kontrolit.net.",
+      "meta": {
+        "generator": "^Kontrolit KIT CMS$"
+      },
+      "saas": true
+    },
+    "icon": "KITCMS.png",
+    "website": "https://www.kontrolit.net"
+  },
+  {
+    "name": "Kitcart",
+    "category": "Ecommerce",
+    "categoryPriority": 1,
+    "definition": {
+      "cookies": {
+        "kitcart_session": ""
+      },
+      "description": "KitCart is a cloud-based solution that helps businesses build ecommerce stores, manage inventory, and more.",
+      "dom": "form[action*='usekitcart.com/'], form[action*='kitcart.net/']",
+      "implies": [
+        "Laravel",
+        "PHP"
+      ],
+      "pricing": [
+        "low",
+        "recurring"
+      ],
+      "saas": true
+    },
+    "icon": "Kitcart.png",
+    "website": "https://kitcart.net"
+  },
+  {
+    "name": "Kites",
+    "category": "Page builders",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "Kites is a no-code, drag-and-drop builder for creating interactive mobile websites.",
+      "js": {
+        "kiteInstance.analytics": "",
+        "kiteJS": ""
+      },
+      "pricing": [
+        "freemium",
+        "low",
+        "recurring"
+      ],
+      "saas": true
+    },
+    "icon": "Kites.png",
+    "website": "https://www.kites.io"
+  },
+  {
+    "name": "Kiva",
+    "category": "Fundraising & donations",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Kiva is a charity organization that connects individuals through micro-lending to help alleviate poverty.",
+      "saas": true,
+      "scriptSrc": "www\\.kiva\\.org"
+    },
+    "icon": "Kiva.png",
+    "website": "https://www.kiva.org"
+  },
+  {
+    "name": "Kiwi Sizing",
+    "category": "Personalization",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Kiwi Sizing is a size chart and a recommender plugin on the Shopify platform.",
+      "js": {
+        "KiwiSizing": ""
+      },
+      "pricing": [
+        "freemium",
+        "low",
+        "recurring"
+      ],
+      "saas": true,
+      "scriptSrc": "cdn\\.static\\.kiwisizing\\.com/"
+    },
+    "icon": "Kiwi Sizing.png",
+    "website": "https://www.kiwisizing.com"
+  },
+  {
+    "name": "Kiwify",
+    "category": "LMS",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "Kiwify is an AI-based platform for creators and students that provides smart tools to support teaching, learning, and content creation.",
+      "saas": true,
+      "scripts": "\\.kiwify\\.com\\.br"
+    },
+    "icon": "Kiwify.png",
+    "website": "https://kiwify.com.br"
+  },
+  {
+    "name": "Kizen",
+    "category": "Marketing automation",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Kizen is an automation and AI personalization solution designed to simplify and accelerate the adoption of relevant AI technologies in the healthcare, insurance, and financial services industries.",
+      "dom": "a[data-kizen-track]",
+      "js": {
+        "KIZEN": ""
+      },
+      "pricing": [
+        "poa"
+      ],
+      "saas": true
+    },
+    "icon": "Kizen.png",
+    "website": "https://kizen.com"
+  },
+  {
+    "name": "KKTIX",
+    "category": "Ticket booking",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "KKTIX is a Taiwanese software platform that provides online ticketing and event management solutions.",
+      "pricing": [
+        "freemium",
+        "low",
+        "recurring"
+      ],
+      "saas": true,
+      "scriptSrc": "assets\\.kktix\\.io"
+    },
+    "icon": "KKTIX.png",
+    "website": "https://kktix.com"
+  },
+  {
+    "name": "Klangoo",
+    "category": "Content curation",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Klangoo is an AI-based audience engagement solution designed to enhance user interaction and optimize content delivery.",
+      "pricing": [
+        "freemium",
+        "payg",
+        "poa"
+      ],
+      "saas": true,
+      "scriptSrc": "\\.klangoo\\.com/"
+    },
+    "icon": "Klangoo.png",
+    "website": "https://klangoo.com"
+  },
+  {
+    "name": "Klara",
+    "category": "CRM",
+    "categoryPriority": 5,
+    "definition": {
+      "description": "Klara is a healthcare communication platform that enables staff to communicate with patients and with each other.",
+      "js": {
+        "klaraWidget": ""
+      },
+      "saas": true,
+      "scriptSrc": "\\.klara\\.com/"
+    },
+    "icon": "Klara.png",
+    "website": "https://www.klara.com"
+  },
+  {
+    "name": "Klarna Checkout",
+    "category": "Payment processors",
+    "categoryPriority": 8,
+    "definition": {
+      "cookies": {
+        "ku1-sid": "",
+        "ku1-vid": ""
+      },
+      "description": "Klarna Checkout is a complete payment solution where Klarna handles a store's entire checkout.",
+      "dom": "[aria-labelledby='pi-klarna']",
+      "headers": {
+        "content-security-policy": "\\.klarna(?:cdn|services)\\.(?:net|com)"
+      },
+      "js": {
+        "KlarnaOnsiteService": "",
+        "_klarnaCheckout": ""
+      },
+      "pricing": [
+        "payg",
+        "low",
+        "recurring"
+      ],
+      "saas": true,
+      "scriptSrc": "\\.klarnaservices\\.com/lib\\.js"
+    },
+    "icon": "Klarna.png",
+    "website": "https://www.klarna.com/international/"
+  },
+  {
+    "name": "Klarna Virtual Shopping",
+    "category": "Livestreaming",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Klarna Virtual Shopping is a service that allows online shoppers to interact with in-store retail experts via live chats and video calls, providing real-time advice and product demonstrations to enhance the online shopping experience.",
+      "implies": [
+        "Cart Functionality"
+      ],
+      "js": {
+        "HeroWebPluginSettings": ""
+      },
+      "pricing": [
+        "poa"
+      ],
+      "scriptSrc": "cdn\\.usehero\\.com"
+    },
+    "icon": "Klarna.png",
+    "website": "https://www.klarna.com/us/business/marketing-solutions/"
+  },
+  {
+    "name": "Klaro",
+    "category": "Cookie compliance",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Klaro is a simple consent management platform and privacy tool.",
+      "js": {
+        "klaro": "",
+        "klaroConfig": ""
+      },
+      "oss": true,
+      "pricing": [
+        "freemium",
+        "low",
+        "recurring"
+      ],
+      "saas": true
+    },
+    "icon": "Klaro.png",
+    "website": "https://heyklaro.com"
+  },
+  {
+    "name": "Klasha",
+    "category": "Payment processors",
+    "categoryPriority": 8,
+    "definition": {
+      "description": "Klasha is a payment solution provider that handles a store's entire checkout.",
+      "js": {
+        "KlashaClient": ""
+      },
+      "scriptSrc": "klasha-integration\\.js"
+    },
+    "icon": "Klasha.png",
+    "website": "https://www.klasha.com/"
+  },
+  {
+    "name": "Klaviyo",
+    "category": "Marketing automation",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Klaviyo is an email marketing platform for online businesses.",
+      "js": {
+        "KlaviyoSubscribe": "",
+        "klaviyo": ""
+      },
+      "pricing": [
+        "mid",
+        "recurring"
+      ],
+      "saas": true,
+      "scriptSrc": "klaviyo\\.com"
+    },
+    "icon": "Klaviyo.png",
+    "website": "https://www.klaviyo.com/"
+  },
+  {
+    "name": "Klaviyo Reviews",
+    "category": "Reviews",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Klaviyo Reviews is a built-in product review offering for Shopify and WooCommerce by Klaviyo.",
+      "implies": "Klaviyo",
+      "js": {
+        "klaviyoReviewsProductDesignMode": ""
+      },
+      "saas": true,
+      "scriptSrc": "klaviyo\\.com/onsite/js/reviews"
+    },
+    "icon": "Klaviyo.png",
+    "website": "https://www.klaviyo.com/product-reviews"
+  },
+  {
+    "name": "Kleecks",
+    "category": "Ecommerce",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "Kleecks is an ecommerce performance and UX optimization platform designed to enhance site speed, streamline user interactions, and support scalable digital operations.",
+      "meta": {
+        "generator": "^Kleecks$"
+      },
+      "pricing": [
+        "poa"
+      ],
+      "saas": true,
+      "scriptSrc": "\\.kleecks-stats\\.com"
+    },
+    "icon": "Kleecks.png",
+    "website": "https://www.kleecks.com"
+  },
+  {
+    "name": "Kleeja",
+    "category": "CMS",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "Kleeja is a PHP-based solution for managing file upload services on websites.",
+      "dom": [
+        "a[href*='go.php?go=rules']",
+        "a[href*='ucp.php?go=login']"
+      ],
+      "js": {
+        "update_kleeja_captcha": ""
+      },
+      "oss": true,
+      "pricing": [
+        "freemium"
+      ],
+      "saas": true
+    },
+    "icon": "Kleeja.png",
+    "website": "https://kleeja.net"
+  },
+  {
+    "name": "Kleer",
+    "category": "CMS",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "Kleer is a cloud-based platform that allows dentists to design and manage their own membership plans, offering them directly to uninsured patients.",
+      "saas": true,
+      "scriptSrc": "member\\.kleer\\.com/"
+    },
+    "icon": "Kleer.png",
+    "website": "https://www.kleer.com"
+  },
+  {
+    "name": "Klickly",
+    "category": "Advertising",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Klickly is an invite-only, commission-based advertising platform.",
+      "pricing": [
+        "payg"
+      ],
+      "saas": true,
+      "scriptSrc": "analytics\\.klickly\\.com/pixel\\.js\\?v=([\\d\\.]+)\\;version:\\1"
+    },
+    "icon": "Klickly.png",
+    "website": "https://www.klickly.com"
+  },
+  {
+    "name": "KlickPages",
+    "category": "Page builders",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "KlickPages is a landing page management software designed to help businesses execute email marketing campaigns and capture leads.",
+      "js": {
+        "klickart.analytics": ""
+      },
+      "meta": {
+        "klickart:url": ""
+      },
+      "pricing": [
+        "low",
+        "recurring"
+      ],
+      "saas": true,
+      "scriptSrc": "\\.klickpages\\.com\\.br/"
+    },
+    "icon": "KlickPages.png",
+    "website": "https://klickpages.com.br"
+  },
+  {
+    "name": "KlickTipp",
+    "category": "Marketing automation",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "KlickTipp is an email marketing service offering a range of features for businesses, including newsletter creation, SMS functionality, and marketing automation tools.",
+      "dom": "form[action*='app.klicktipp.com/api']",
+      "pricing": [
+        "low",
+        "recurring"
+      ],
+      "saas": true,
+      "scriptSrc": "assets\\.klicktipp\\.com/"
+    },
+    "icon": "KlickTipp.png",
+    "website": "https://www.klicktipp.com"
+  },
+  {
+    "name": "Kliken",
+    "category": "Marketing automation",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Kliken is a shopping and ads marketing platform that helps businesses create, manage, and optimize online advertising campaigns.",
+      "pricing": [
+        "freemium",
+        "mid",
+        "recurring"
+      ],
+      "saas": true,
+      "scriptSrc": "analytics\\.sitewit\\.com/"
+    },
+    "icon": "Kliken.png",
+    "website": "https://www.kliken.com/#sitewit"
+  },
+  {
+    "name": "Klip",
+    "category": "Shopify apps",
+    "categoryPriority": 8,
+    "definition": {
+      "description": "Klip is a tool for creating product page coupons designed to enhance customer engagement, boost conversions, and improve retention.",
+      "js": {
+        "KLIP_APP_DATA.ATCPath": ""
+      },
+      "saas": true
+    },
+    "icon": "Klip.png",
+    "website": "https://klipcoupons.com"
+  },
+  {
+    "name": "Klook",
+    "category": "Affiliate programs",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Klook is a travel affiliate system designed to connect users with various travel services and experiences.",
+      "pricing": [
+        "poa"
+      ],
+      "saas": true,
+      "scriptSrc": "\\.klook\\.com/"
+    },
+    "icon": "Klook.png",
+    "website": "https://www.klook.com"
+  },
+  {
+    "name": "KMK",
+    "category": "Ecommerce",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "KMK is a company that offers ecommerce software technology in C2C, B2B, B2C areas.",
+      "dns": {
+        "NS": "ns\\d\\.kmkhosting\\.net",
+        "SOA": "ns\\d\\.kmkhosting\\.net"
+      },
+      "dom": "a[href*='.kmk.net.tr/'][target='_blank'], div#kmkCopyright",
+      "pricing": [
+        "recurring",
+        "poa"
+      ],
+      "saas": true
+    },
+    "icon": "KMK.png",
+    "website": "https://www.kmk.net.tr"
+  },
+  {
+    "name": "Knack",
+    "category": "Database managers",
+    "categoryPriority": 2,
+    "definition": {
+      "description": "Knack is a tool designed to build online databases and web applications, providing a platform for creating custom applications without extensive programming knowledge.",
+      "js": {
+        "Knack": ""
+      },
+      "pricing": [
+        "mid",
+        "recurring"
+      ],
+      "saas": true,
+      "scriptSrc": "loader\\.knack\\.com/"
+    },
+    "icon": "Knack.png",
+    "website": "https://www.knack.com"
+  },
+  {
+    "name": "Knak",
+    "category": "Email",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Knak is a platform that provides customizable email and landing page templates to simplify the creation of visually appealing marketing campaigns.",
+      "dom": "img[src*='.knak.io/']",
+      "pricing": [
+        "poa",
+        "recurring"
+      ],
+      "saas": true
+    },
+    "icon": "Knak.png",
+    "website": "https://knak.com"
+  },
+  {
+    "name": "Knit pay",
+    "category": "Payment processors",
+    "categoryPriority": 8,
+    "definition": {
+      "description": "Knit Pay is a platform designed for collecting payments and managing businesses while ensuring customer data security.",
+      "js": {
+        "knit_pay_payment_button_ajax_object": ""
+      },
+      "saas": true
+    },
+    "icon": "Knitpay.png",
+    "website": "https://www.knockcrm.com"
+  },
+  {
+    "name": "Knock",
+    "category": "Marketing automation",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Knock is a platform offering insights into marketing, leasing, and renewals for the real estate sector.",
+      "js": {
+        "knockDoorway": ""
+      },
+      "pricing": [
+        "poa"
+      ],
+      "saas": true
+    },
+    "icon": "Knock.png",
+    "website": "https://www.knockcrm.com"
+  },
+  {
+    "name": "Knock Knock App",
+    "category": "Live chat",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Knock Knock App is a video call solution for instant communication with website visitors, designed to optimize inbound inquiries and increase sales from website and landing page traffic.",
+      "js": {
+        "Knock_knock_user": "",
+        "knock_widget_init": ""
+      },
+      "pricing": [
+        "low",
+        "recurring",
+        "poa"
+      ],
+      "saas": true,
+      "scriptSrc": "api\\.knock-knockapp\\.com"
+    },
+    "icon": "KnockKnockApp.png",
+    "website": "https://knockknockapp.ai"
+  },
+  {
+    "name": "Knockout.js",
+    "category": "JavaScript frameworks",
+    "categoryPriority": 8,
+    "definition": {
+      "description": "Knockout.js is basically a library written in JavaScript, based on MVVM pattern that helps developers build rich and responsive websites.",
+      "js": {
+        "ko.version": "^(.+)$\\;version:\\1"
+      },
+      "oss": true
+    },
+    "icon": "Knockout.js.png",
+    "website": "https://knockoutjs.com"
+  },
+  {
+    "name": "KnoCommerce",
+    "category": "Surveys",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "KnoCommerce is a post-purchase surveys system designed to collect customer feedback.",
+      "js": {
+        "Kno.survey": ""
+      },
+      "pricing": [
+        "mid",
+        "recurring"
+      ],
+      "saas": true,
+      "scriptSrc": "www\\.knocdn\\.com"
+    },
+    "icon": "KnoCommerce.png",
+    "website": "https://knocommerce.com"
+  },
+  {
+    "name": "Knoma",
+    "category": "LMS",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "Knoma is a platform where users can search hundreds of courses from schools and bootcamps.",
+      "pricing": [
+        "poa"
+      ],
+      "saas": true,
+      "scriptSrc": "api\\.knoma\\.io/"
+    },
+    "icon": "Knoma.png",
+    "website": "https://www.knoma.io"
+  },
+  {
+    "name": "Knorish",
+    "category": "LMS",
+    "categoryPriority": 1,
+    "definition": {
+      "cookies": {
+        "kn-antiforgery-cookie": ""
+      },
+      "description": "Knorish is a platform that enables users to create and sell online courses directly from their own websites.",
+      "pricing": [
+        "low",
+        "recurring",
+        "poa"
+      ],
+      "saas": true
+    },
+    "icon": "Knorish.png",
+    "website": "https://knorish.com"
+  },
+  {
+    "name": "Ko-fi",
+    "category": "Widgets",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Ko-fi is an online platform that helps content creators get the financial support.",
+      "dom": "a[href*='ko-fi.com/'][target='_blank']",
+      "js": {
+        "kofiwidget2": ""
+      },
+      "pricing": [
+        "freemium",
+        "low",
+        "recurring"
+      ],
+      "saas": true,
+      "scriptSrc": "ko-fi\\.com/widgets"
+    },
+    "icon": "Ko-fi.png",
+    "website": "https://ko-fi.com"
+  },
+  {
+    "name": "Koa",
+    "category": "Web frameworks",
+    "categoryPriority": 7,
+    "definition": {
+      "headers": {
+        "X-Powered-By": "^koa$"
+      },
+      "implies": "Node.js"
+    },
+    "icon": "Koa.png",
+    "website": "https://koajs.com"
+  },
+  {
+    "name": "Koala",
+    "category": "CRM",
+    "categoryPriority": 5,
+    "definition": {
+      "description": "Koala is an analytical product with CRM features that helps businesses efficiently identify and track prospects, providing valuable insights and streamlining the sales process.",
+      "js": {
+        "KoalaSDK": ""
+      },
+      "pricing": [
+        "freemium",
+        "mid",
+        "recurring"
+      ],
+      "saas": true,
+      "scriptSrc": "cdn\\.getkoala\\.com/",
+      "xhr": "api\\.getkoala\\.com"
+    },
+    "icon": "Koala.png",
+    "website": "https://getkoala.com/"
+  },
+  {
+    "name": "Koala Framework",
+    "category": "CMS",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "Koala Framework is an open-source PHP web application framework designed for scalable and modular development, emphasizing MVC architecture and component-based design.",
+      "implies": "PHP",
+      "meta": {
+        "generator": "^Koala Web Framework CMS"
+      },
+      "oss": true
+    },
+    "icon": "Koala Framework.png",
+    "website": "https://koala-framework.org"
+  },
+  {
+    "name": "Kobalte",
+    "category": "UI frameworks",
+    "categoryPriority": 7,
+    "definition": {
+      "cookies": {
+        "kb-color-mode": ""
+      },
+      "description": "Kobalte is an UI toolkit for building accessible web apps and design systems with SolidJS.",
+      "dom": "div[data-kb-top-layer], html[data-kb-theme]",
+      "implies": [
+        "SolidJS"
+      ],
+      "oss": true
+    },
+    "icon": "kobalte.png",
+    "website": "https://kobalte.dev"
+  },
+  {
+    "name": "KobiMaster",
+    "category": "Ecommerce",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "KobiMaster is an ecommerce platform from Turkey.",
+      "implies": "Microsoft ASP.NET",
+      "js": {
+        "kmGetSession": "",
+        "kmPageInfo": ""
+      },
+      "pricing": [
+        "low",
+        "recurring"
+      ],
+      "saas": true
+    },
+    "icon": "Kobimaster.png",
+    "website": "https://www.kobimaster.com.tr"
+  },
+  {
+    "name": "Kobisi",
+    "category": "Ecommerce",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "Kobisi is a Turkish ecommerce platform that provides tools for creating, managing, and operating online stores.",
+      "meta": {
+        "author": "kobisi\\.com"
+      },
+      "pricing": [
+        "low",
+        "recurring",
+        "poa"
+      ],
+      "saas": true
+    },
+    "icon": "Kobisi.png",
+    "website": "https://www.kobisi.com"
+  },
+  {
+    "name": "Kochava",
+    "category": "Marketing automation",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Kochava is a unified platform for audience attribution and analytics, enabling accurate measurement and optimization of marketing performance across channels.",
+      "saas": true,
+      "scripts": "\\.kochava\\.com"
+    },
+    "icon": "Kochava.png",
+    "website": "https://www.kochava.com"
+  },
+  {
+    "name": "Koha",
+    "category": "DMS",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "Koha is an open-source Integrated Library System (ILS).",
+      "dom": "input[name*='koha_login_context'][type='hidden'], a[href*='/cgi-bin/koha/']",
+      "implies": "Perl",
+      "js": {
+        "KOHA": ""
+      },
+      "meta": {
+        "generator": "^Koha ([\\d.]+)$\\;version:\\1"
+      }
+    },
+    "icon": "koha.png",
+    "website": "https://koha-community.org/"
+  },
+  {
+    "name": "Kohana",
+    "category": "Web frameworks",
+    "categoryPriority": 7,
+    "definition": {
+      "cookies": {
+        "kohanasession": ""
+      },
+      "description": "Kohana is an open-source PHP web framework designed for building web applications, following the Model-View-Controller (MVC) architectural pattern.",
+      "headers": {
+        "X-Powered-By": "Kohana Framework ([\\d.]+)\\;version:\\1"
+      },
+      "implies": "PHP"
+    },
+    "icon": "Kohana.png",
+    "website": "https://kohanaframework.org"
+  },
+  {
+    "name": "Koishi.js",
+    "category": "JavaScript frameworks",
+    "categoryPriority": 8,
+    "definition": {
+      "description": "Koishi.js is a cross-platform chatbot framework.",
+      "implies": "TypeScript",
+      "js": {
+        "KOISHI_CONFIG": ""
+      },
+      "oss": true
+    },
+    "icon": "Koishi.js.png",
+    "website": "https://github.com/koishijs"
+  },
+  {
+    "name": "Koken",
+    "category": "CMS",
+    "categoryPriority": 1,
+    "definition": {
+      "cookies": {
+        "koken_referrer": ""
+      },
+      "description": "Koken is a free web site publishing system developed for photographers, designers, artists and creative DIYs.",
+      "dom": "html[lang='en'][class*='k-source-essays']",
+      "implies": [
+        "PHP",
+        "MySQL"
+      ],
+      "meta": {
+        "generator": "Koken ([\\d.]+)\\;version:\\1"
+      },
+      "scriptSrc": "koken(?:\\.js\\?([\\d.]+)|/storage)\\;version:\\1"
+    },
+    "icon": "Koken.png",
+    "website": "https://koken.me"
+  },
+  {
+    "name": "KOMERO",
+    "category": "Ecommerce",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "KOMERO is an ecommerce platform and website builder for creating online stores.",
+      "meta": {
+        "generator": "^KOMERO$"
+      },
+      "saas": true
+    },
+    "icon": "KOMERO.png",
+    "website": "https://www.komero.ge"
+  },
+  {
+    "name": "Komerza",
+    "category": "Ecommerce",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "Komerza is a commerce engine designed for modern brands that provides scalable infrastructure for managing online sales and supporting growth without predefined limits.",
+      "js": {
+        "Komerza.open": "",
+        "initKomerza": ""
+      },
+      "pricing": [
+        "onetime",
+        "low",
+        "recurring"
+      ],
+      "saas": true,
+      "scriptSrc": "\\.komerza\\.com"
+    },
+    "icon": "Komerza.png",
+    "website": "https://komerza.com"
+  },
+  {
+    "name": "Kommand",
+    "category": "CMS",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "Kommand is a solution for marketing, store management, and website development.",
+      "pricing": [
+        "low",
+        "recurring"
+      ],
+      "saas": true,
+      "scriptSrc": "kommand-bundle\\.min\\.js"
+    },
+    "icon": "Kommand.png",
+    "website": "https://www.kommand.me"
+  },
+  {
+    "name": "Kommi",
+    "category": "Marketing automation",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Kommi is a provider of digital marketing services.",
+      "pricing": [
+        "poa"
+      ],
+      "saas": true,
+      "scriptSrc": "tracker\\.kommi\\.io/"
+    },
+    "icon": "Kommi.png",
+    "website": "https://kommi.io"
+  },
+  {
+    "name": "Komodo CMS",
+    "category": "CMS",
+    "categoryPriority": 1,
+    "definition": {
+      "implies": "PHP",
+      "meta": {
+        "generator": "^Komodo CMS"
+      }
+    },
+    "icon": "Komodo CMS.png",
+    "website": "https://www.komodocms.com"
+  },
+  {
+    "name": "Konduto",
+    "category": "Security",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Konduto is a fraud detection service for ecommerce.",
+      "dom": "link[href*='.konduto.com']",
+      "js": {
+        "Konduto": "",
+        "getKondutoID": ""
+      },
+      "pricing": [
+        "poa"
+      ],
+      "saas": true,
+      "scriptSrc": "\\.k-analytix\\.com"
+    },
+    "icon": "Konduto.png",
+    "website": "https://www.konduto.com"
+  },
+  {
+    "name": "Konfidency Reviews",
+    "category": "Reviews",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Konfidency Reviews is a platform that builds trust, boosts organic traffic, and supports purchasing decisions by providing reviews from customers who are familiar with the products.",
+      "js": {
+        "konfidencyCustomer": "",
+        "konfidencyLoader": ""
+      },
+      "saas": true
+    },
+    "icon": "KonfidencyReviews.png",
+    "website": "https://www.konfidency.com.br"
+  },
+  {
+    "name": "Kong",
+    "category": "Reverse proxies",
+    "categoryPriority": 7,
+    "definition": {
+      "description": "Kong is an open-source API gateway and platform that acts as middleware between compute clients and the API-centric applications.",
+      "headers": {
+        "via": "^kong/([\\d\\.]+)(?:.+)?$\\;version:\\1"
+      },
+      "oss": true,
+      "pricing": [
+        "payg",
+        "freemium"
+      ]
+    },
+    "icon": "Kong.png",
+    "website": "https://konghq.com"
+  },
+  {
+    "name": "Konget",
+    "category": "Analytics",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Konget is a platform that integrates applications for lead generation, a builder for automated outgoing calls, and a suite of marketing statistics and analytics.",
+      "js": {
+        "__KONGET_PUBLIC__": ""
+      },
+      "pricing": [
+        "low",
+        "recurring"
+      ],
+      "saas": true,
+      "scriptSrc": "\\.konget\\.ru/"
+    },
+    "icon": "Konget.png",
+    "website": "https://konget.ru"
+  },
+  {
+    "name": "Kontent.ai",
+    "category": "CMS",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "Kontent.ai is a SaaS-based modular content platform.",
+      "dom": "img[src*='.kc-usercontent.com'], link[href*='.kc-usercontent.com']",
+      "headers": {
+        "content-security-policy": "\\.kc-usercontent\\.com"
+      },
+      "pricing": [
+        "freemium",
+        "high",
+        "recurring"
+      ],
+      "saas": true
+    },
+    "icon": "Kontent.ai.png",
+    "website": "https://kontent.ai"
+  },
+  {
+    "name": "Konva.js",
+    "category": "JavaScript graphics",
+    "categoryPriority": 6,
+    "definition": {
+      "description": "Konva.js is a JavaScript library for creating 2D canvas applications on both desktop and mobile platforms, using HTML5.",
+      "js": {
+        "Konva": "",
+        "Konva.version": "^(.+)$\\;version:\\1"
+      }
+    },
+    "icon": "KonvaJS.png",
+    "website": "https://konvajs.org"
+  },
+  {
+    "name": "KoobCamp",
+    "category": "Reservations & delivery",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "KoobCamp is a provider of camping, village, and glamping holiday solutions.",
+      "js": {
+        "KOOBCAMP_WIDGETS": "",
+        "KoobCampWidgets": ""
+      },
+      "pricing": [
+        "low",
+        "recurring"
+      ],
+      "saas": true,
+      "scriptSrc": "widget\\.koobcamp\\.com"
+    },
+    "icon": "KoobCamp.png",
+    "website": "https://www.koobcamp.com/en/home-page"
+  },
+  {
+    "name": "Koobi",
+    "category": "CMS",
+    "categoryPriority": 1,
+    "definition": {
+      "meta": {
+        "generator": "Koobi"
+      }
+    },
+    "icon": "Koobi.png",
+    "website": "https://dream4.de/cms"
+  },
+  {
+    "name": "Kooboo CMS",
+    "category": "CMS",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "Kooboo is a content management system (CMS) and web development framework used for building and managing websites and web applications.",
+      "headers": {
+        "X-KoobooCMS-Version": "^(.+)$\\;version:\\1"
+      },
+      "implies": "Microsoft ASP.NET",
+      "oss": true,
+      "scriptSrc": "/Kooboo"
+    },
+    "icon": "Kooboo CMS.png",
+    "website": "https://kooboo.com"
+  },
+  {
+    "name": "Kooomo",
+    "category": "Ecommerce",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "Kooomo is a SaaS ecommerce platform with a focus on localization and internationalisation.",
+      "dom": "img[src*='.kooomo-cloud.com']",
+      "implies": [
+        "PHP",
+        "MySQL"
+      ],
+      "meta": {
+        "generator": "Kooomo(?: v([\\d.]+))?\\;version:\\1"
+      },
+      "pricing": [
+        "mid",
+        "recurring",
+        "payg"
+      ],
+      "saas": true
+    },
+    "icon": "Kooomo.png",
+    "website": "https://www.kooomo.com"
+  },
+  {
+    "name": "Kopage",
+    "category": "Page builders",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "Kopage is an AI-based website builder designed to simplify the process of creating and managing websites, offering automated tools and features that enable users to build functional websites without extensive technical knowledge.",
+      "js": {
+        "kopageBar": "",
+        "kopageChatBar": ""
+      },
+      "pricing": [
+        "low",
+        "recurring",
+        "poa"
+      ],
+      "saas": true
+    },
+    "icon": "Kopage.png",
+    "website": "https://www.kopage.com"
+  },
+  {
+    "name": "Kotisivukone",
+    "category": "CMS",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "Kotisivukone is a Finnish website builder platform.",
+      "pricing": [
+        "low",
+        "recurring"
+      ],
+      "saas": true,
+      "scriptSrc": "kotisivukone(?:\\.min)?\\.js"
+    },
+    "icon": "Kotisivukone.png",
+    "website": "https://www.kotisivukone.fi"
+  },
+  {
+    "name": "Kotlin",
+    "category": "Programming languages",
+    "categoryPriority": 5,
+    "definition": {
+      "description": "Kotlin is a general purpose, free, open-source, statically typed “pragmatic” programming language initially designed for the JVM (Java Virtual Machine) and Android that combines object-oriented and functional programming features.",
+      "oss": true
+    },
+    "icon": "Kotlin.png",
+    "website": "https://kotlinlang.org"
+  },
+  {
+    "name": "Kount",
+    "category": "Analytics",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Kount is a suite of fraud detection and prevention solutions for ecommerce businesses.",
+      "js": {
+        "ka.ClientSDK": "",
+        "ka.collectData": ""
+      },
+      "pricing": [
+        "poa"
+      ],
+      "saas": true,
+      "scriptSrc": [
+        "shopify\\.kount\\.net/js"
+      ]
+    },
+    "icon": "Kount.png",
+    "website": "https://kount.com"
+  },
+  {
+    "name": "KPA",
+    "category": "Cookie compliance",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "KPA is a compliance solutions provider offering software, training, and advisory services that support automotive dealerships and related businesses in meeting regulatory and operational requirements.",
+      "saas": true,
+      "scriptSrc": "publiccdn\\.mykpa\\.com"
+    },
+    "icon": "KPA.png",
+    "website": "https://kpa.io"
+  },
+  {
+    "name": "KPHP",
+    "category": "Programming languages",
+    "categoryPriority": 5,
+    "definition": {
+      "description": "KPHP (kPHP or KittenPHP) is a free PHP-to- C++ source-to-source translator, developed by VKontakte.",
+      "headers": {
+        "x-powered-by": "^KPHP/([\\d\\.]+)$\\;version:\\1"
+      },
+      "implies": "PHP",
+      "oss": true
+    },
+    "icon": "default.png",
+    "website": "https://vkcom.github.io/kphp"
+  },
+  {
+    "name": "KQS.store",
+    "category": "Ecommerce",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "KQS.store is an ecommerce software.",
+      "dom": [
+        "a[href*='kqsdesign.pl'][target='_blank']",
+        "a[href*='kqs.pl'][target='_blank']",
+        "#kqs-box,kqs-cookie"
+      ],
+      "js": {
+        "kqs_box": "\\;confidence:50",
+        "kqs_off": "\\;confidence:50"
+      },
+      "pricing": [
+        "onetime"
+      ],
+      "saas": false
+    },
+    "icon": "KQS.store.png",
+    "website": "https://www.kqs.pl"
+  },
+  {
+    "name": "Kreatio",
+    "category": "CMS",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "Kreatio is a content management system designed to enhance digital publishing efficiency and streamline content delivery.",
+      "meta": {
+        "Powered By": "^Kreatio Platform$"
+      },
+      "pricing": [
+        "poa"
+      ],
+      "saas": true
+    },
+    "icon": "Kreatio.png",
+    "website": "https://www.kreatio.com"
+  },
+  {
+    "name": "Krible",
+    "category": "Live chat",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Krible is a live chat management platform designed to facilitate real-time customer interactions and support.",
+      "pricing": [
+        "low",
+        "recurring"
+      ],
+      "saas": true,
+      "scriptSrc": "\\.krible\\.com",
+      "scripts": "\\.krible\\.ru"
+    },
+    "icon": "Krible.png",
+    "website": "https://krible.ru"
+  },
+  {
+    "name": "Kross Booking",
+    "category": "Reservations & delivery",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Kross Booking is a booking management system that automates reservations, scheduling, and resource allocation to streamline operational workflows.",
+      "pricing": [
+        "low",
+        "recurring",
+        "poa"
+      ],
+      "saas": true,
+      "scriptSrc": "data\\.krossbooking\\.com/"
+    },
+    "icon": "KrossBooking.png",
+    "website": "https://www.krossbooking.com"
+  },
+  {
+    "name": "Ktor",
+    "category": "Web frameworks",
+    "categoryPriority": 7,
+    "definition": {
+      "description": "Ktor is a Kotlin framework that allow developers to write asynchronous clients and servers applications, in Kotlin.",
+      "headers": {
+        "server": "^Ktor/debug$",
+        "x-engine": "^Ktor$"
+      },
+      "implies": "Kotlin",
+      "oss": true
+    },
+    "icon": "Ktor.png",
+    "website": "https://ktor.io"
+  },
+  {
+    "name": "Kubio Builder",
+    "category": "Page builders",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "Kubio Builder is a WordPress site builder that enables editing of all site elements within a single interface.",
+      "js": {
+        "kubio.frontend": "",
+        "kubioFrontendData": ""
+      },
+      "pricing": [
+        "onetime",
+        "low",
+        "recurring"
+      ],
+      "requires": "WordPress",
+      "saas": true
+    },
+    "icon": "KubioBuilder.png",
+    "website": "https://kubiobuilder.com"
+  },
+  {
+    "name": "Kudobuzz",
+    "category": "Reviews",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Kudobuzz is a tool for collecting and managing customer reviews.",
+      "implies": [
+        "Svelte"
+      ],
+      "js": {
+        "Kudos.apiServer": "api\\.kudobuzz\\.com"
+      }
+    },
+    "icon": "kudobuzz.png",
+    "website": "https://kudobuzz.com/"
+  },
+  {
+    "name": "Kueez",
+    "category": "Advertising",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Kueez is a platform offering data-driven solutions tailored for publishers to enhance advertising strategies.",
+      "saas": true,
+      "scriptSrc": "\\.kueez\\.net/"
+    },
+    "icon": "Kueez.png",
+    "website": "https://weare.kueez.com"
+  },
+  {
+    "name": "KueskiPay",
+    "category": "Payment processors",
+    "categoryPriority": 8,
+    "definition": {
+      "description": "KueskiPay is a buy-now-pay-later solution.",
+      "implies": [
+        "Cart Functionality"
+      ],
+      "js": {
+        "kueskypushhead": ""
+      },
+      "pricing": [
+        "payg"
+      ],
+      "scriptSrc": "cdn\\.kueskipay\\.com"
+    },
+    "icon": "KueskiPay.png",
+    "website": "https://kueskipay.com/"
+  },
+  {
+    "name": "KUKUI",
+    "category": "Marketing automation",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "KUKUI is a solution designed to enhance profitability, streamline lead management, and boost customer engagement for shop marketing.",
+      "pricing": [
+        "poa"
+      ],
+      "saas": true,
+      "scriptSrc": "\\.kukui\\.com/"
+    },
+    "icon": "KUKUI.png",
+    "website": "https://www.kukui.com"
+  },
+  {
+    "name": "Kulea Marketing",
+    "category": "Marketing automation",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Kulea Marketing is a provider of inbound marketing and marketing automation software designed to streamline campaign management and customer engagement.",
+      "saas": true,
+      "scriptSrc": "\\.prod\\.kulea\\.marketing/"
+    },
+    "icon": "KuleaMarketing.png",
+    "website": "https://kulea.ma"
+  },
+  {
+    "name": "Kundo",
+    "category": "CRM",
+    "categoryPriority": 5,
+    "definition": {
+      "description": "Kundo is a customer service system for all digital channels, enhanced with AI and automation to resolve inquiries.",
+      "js": {
+        "$kundo_chat.DEFAULT_AVATAR_URL": ""
+      },
+      "saas": true,
+      "scriptSrc": "static-chat\\.kundo\\.se"
+    },
+    "icon": "Kundo.png",
+    "website": "https://www.kundo.se"
+  },
+  {
+    "name": "Kuroco",
+    "category": "Development",
+    "categoryPriority": 2,
+    "definition": {
+      "description": "Kuroco is an API-centric platform that enables developers to create customizable APIs, manage content, and leverage a CDN for fast content delivery across various devices.",
+      "headers": {
+        "x-kuroco-edge-log": "",
+        "x-rcms-hash": ""
+      },
+      "pricing": [
+        "freemium",
+        "mid",
+        "recurring",
+        "payg"
+      ],
+      "saas": true
+    },
+    "icon": "Kuroco.png",
+    "website": "https://kuroco.app"
+  },
+  {
+    "name": "KuronekoServer CDN",
+    "category": "CDN",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "KuronekoServer CDN is a distributed content delivery network utilizing VPS and Cloudflare to enhance performance and reliability.",
+      "dom": "link[href*='cdn.krnk.org/']",
+      "saas": true,
+      "scripts": "cdn\\.krnk\\.org/"
+    },
+    "icon": "KuronekoServerCDN.png",
+    "website": "https://cdn.krnk.org"
+  },
+  {
+    "name": "Kustomer",
+    "category": "CRM",
+    "categoryPriority": 5,
+    "definition": {
+      "description": "Kustomer is a CRM platform.",
+      "js": {
+        "Kustomer": ""
+      },
+      "scriptSrc": [
+        "cdn\\.kustomerapp\\.com"
+      ]
+    },
+    "icon": "Kustomer.png",
+    "website": "https://www.kustomer.com/"
+  },
+  {
+    "name": "KVCore",
+    "category": "CRM",
+    "categoryPriority": 5,
+    "definition": {
+      "description": "KVCore is a real estate technology platform for agents, teams, and brokers, offering CRM, lead generation, marketing automation, and transaction tools in a single system.",
+      "saas": true,
+      "scripts": "sociallogin\\.kvcore\\.com"
+    },
+    "icon": "KVCore.png",
+    "website": "https://kvcore.com"
+  },
+  {
+    "name": "Kwai pixel",
+    "category": "Analytics",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Kwai is a social network for short videos and trends.",
+      "js": {
+        "KwaiAnalyticsObject": "",
+        "kwaiq": ""
+      }
+    },
+    "icon": "Kwai.png",
+    "website": "https://www.kwai.com"
+  },
+  {
+    "name": "Kwanko",
+    "category": "Marketing automation",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Kwanko is a digital marketing platform.",
+      "js": {
+        "kwankoDataPTAG.zone": ""
+      },
+      "saas": true
+    },
+    "icon": "Kwanko.png",
+    "website": "https://www.kwanko.com"
+  },
+  {
+    "name": "Kwanzoo",
+    "category": "Marketing automation",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Kwanzoo is an AI-based GTM automation platform that enables adaptive account-based marketing.",
+      "pricing": [
+        "freemium",
+        "mid",
+        "recurring",
+        "poa"
+      ],
+      "saas": true,
+      "scriptSrc": "ads\\.kwanzoo\\.com/"
+    },
+    "icon": "Kwanzoo.png",
+    "website": "https://www.kwanzoo.com"
+  },
+  {
+    "name": "Kwipped",
+    "category": "Ecommerce",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "Kwipped is an online marketplace connecting businesses and individuals with providers of equipment rental and leasing.",
+      "js": {
+        "init_kwipped_approve_snippet": "",
+        "kwipped_approve": ""
+      },
+      "saas": true,
+      "scriptSrc": "api\\.kwipped\\.com"
+    },
+    "icon": "Kwipped.png",
+    "website": "https://kwipped.com"
+  },
+  {
+    "name": "Kx AI Search & Discovery Agent",
+    "category": "Search engines",
+    "categoryPriority": 4,
+    "definition": {
+      "description": "Kx AI Search & Discovery Agent is an agentic search solution that interprets product data, collections, attributes, inventory, margins, and shopper intent to support product discovery and conversion optimization.",
+      "dom": "div#kxChatSearchBubbleBtn",
+      "pricing": [
+        "low",
+        "recurring"
+      ],
+      "saas": true
+    },
+    "icon": "KxAISearchDiscoveryAgent.png",
+    "website": "https://apps.shopify.com/agentic-store"
+  },
+  {
+    "name": "KYKLO",
+    "category": "Ecommerce",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "KYKLO is a cloud-based ecommerce platform designed for the automation and electrical industry.",
+      "js": {
+        "Kyklo.Branding": ""
+      },
+      "saas": true,
+      "scriptSrc": "\\.kyklo\\.co/"
+    },
+    "icon": "KYKLO.png",
+    "website": "https://www.kyklo.co"
+  },
+  {
+    "name": "Kyvio",
+    "category": "Page builders",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "Kyvio is a platform for creating membership websites and constructing marketing funnels.",
+      "pricing": [
+        "low",
+        "recurring",
+        "poa"
+      ],
+      "saas": true,
+      "scriptSrc": "\\.kyvio\\.com"
+    },
+    "icon": "Kyvio.png",
+    "website": "https://kyvio.com"
+  }
+]

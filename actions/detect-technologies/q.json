@@ -1,0 +1,1114 @@
+[
+  {
+    "name": "Q1Media",
+    "category": "Advertising",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Q1Media is a platform that facilitates the creation, demand, and supply of digital advertising.",
+      "saas": true,
+      "scriptSrc": "//q1mediahydraplatform\\.com/"
+    },
+    "icon": "Q1Media.png",
+    "website": "https://www.q1media.com"
+  },
+  {
+    "name": "Q4",
+    "category": "CRM",
+    "categoryPriority": 5,
+    "definition": {
+      "description": "Q4 is a SaaS platform that provides communication and intelligence solutions to investor relations professionals.",
+      "js": {
+        "q4App.a11yAnnouncement": "",
+        "q4Defaults.fancySignup": ""
+      },
+      "pricing": [
+        "poa"
+      ],
+      "saas": true
+    },
+    "icon": "Q4.png",
+    "website": "https://www.q4inc.com/products/investor-relations-websites/default.aspx"
+  },
+  {
+    "name": "Q4 Cookie Monster",
+    "category": "Widgets",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Q4 Cookie Monster is a cookie compliance widget built by Q4.",
+      "scriptSrc": "widgets\\.q4app\\.com/widgets/q4\\.cookiemonster\\.([\\d\\.]+)\\.min\\.js\\;version:\\1"
+    },
+    "icon": "Q4.png",
+    "website": "https://q4mobile.github.io/q4widgets-jquery-ui/doc_html/q4.cookieMonster.html"
+  },
+  {
+    "name": "Qbrick",
+    "category": "Advertising",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Qbrick is a video advertising system.",
+      "js": {
+        "Qbrick": ""
+      },
+      "pricing": [
+        "mid",
+        "recurring",
+        "poa"
+      ],
+      "saas": true,
+      "scriptSrc": "\\.qbrick\\.com/"
+    },
+    "icon": "Qbrick.png",
+    "website": "https://www.qbrick.com"
+  },
+  {
+    "name": "QForm",
+    "category": "Form builders",
+    "categoryPriority": 8,
+    "definition": {
+      "description": "QForm is a tool for designing and managing customizable forms for data collection and processing.",
+      "saas": true,
+      "scriptSrc": "cdn\\.qform(?:24\\.com|\\.io)/"
+    },
+    "icon": "QForm.png",
+    "website": "https://qform.io"
+  },
+  {
+    "name": "Qgiv",
+    "category": "Fundraising & donations",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Qgiv is an online fundraising platform helping nonprofit, faith-based, healthcare, and education organizations raise funds.",
+      "dom": "a[href*='//secure.qgiv.com/']",
+      "pricing": [
+        "mid",
+        "recurring"
+      ],
+      "saas": true,
+      "scriptSrc": "//secure\\.qgiv\\.com/"
+    },
+    "icon": "Qgiv.png",
+    "website": "https://www.qgiv.com"
+  },
+  {
+    "name": "qiankun",
+    "category": "JavaScript libraries",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "qiankun is a JS library who helps developers to build a micro frontends system.",
+      "dom": {
+        "div[id^='__qiankun_']": {
+          "attributes": {
+            "data-version": "([\\d\\.]+)\\;version:\\1"
+          }
+        }
+      },
+      "oss": true,
+      "scripts": "__POWERED_BY_QIANKUN__"
+    },
+    "icon": "qiankun.png",
+    "website": "https://qiankun.umijs.org"
+  },
+  {
+    "name": "Qikify",
+    "category": "Shopify apps",
+    "categoryPriority": 8,
+    "definition": {
+      "description": "Qikify is a trusted Shopify Expert providing services for over 35,000 Shopify merchants through Shopify Apps or custom modifications.",
+      "pricing": [
+        "freemium",
+        "low",
+        "recurring"
+      ],
+      "requires": "Shopify",
+      "saas": true,
+      "scriptSrc": "sdk\\.qikify\\.com/"
+    },
+    "icon": "Qikify.png",
+    "website": "https://qikify.com"
+  },
+  {
+    "name": "Qiscus",
+    "category": "Live chat",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Qiscus is a platform offering a Chat SDK and messaging API, enabling integration of real-time chat features into applications.",
+      "js": {
+        "QiscusSDK": "",
+        "qiscusWidgetshowBadge": ""
+      },
+      "pricing": [
+        "mid",
+        "recurring",
+        "poa"
+      ],
+      "saas": true,
+      "scriptSrc": "\\.qiscus\\.com/js/qiscus-sdk\\.([\\d\\.]+)\\.js\\?v=([\\d\\.]+)\\;version:\\1"
+    },
+    "icon": "Qiscus.png",
+    "website": "https://www.qiscus.com"
+  },
+  {
+    "name": "Qomon",
+    "category": "CRM",
+    "categoryPriority": 5,
+    "definition": {
+      "description": "Qomon is a Saas software and citizen engagement platform and mobile app for NGOs, movements, campaigns, advocacy groups, and citizen-driven organizations.",
+      "pricing": [
+        "low",
+        "recurring",
+        "poa"
+      ],
+      "saas": true,
+      "scriptSrc": "scripts\\.qomon\\.org"
+    },
+    "icon": "Qomon.png",
+    "website": "https://qomon.com"
+  },
+  {
+    "name": "Qonnex",
+    "category": "Ecommerce",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "Qonnex is a software designed to enhance customer relations and manage stock for businesses.",
+      "js": {
+        "QonnexQS": "",
+        "QonnexQSloader": ""
+      },
+      "saas": true,
+      "scriptSrc": "\\.qonnex\\.nl/"
+    },
+    "icon": "Qonnex.png",
+    "website": "https://www.qonnex.nl"
+  },
+  {
+    "name": "Qooqie",
+    "category": "Analytics",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Qooqie is a call tracking tool designed to monitor and analyze inbound phone calls.",
+      "pricing": [
+        "mid",
+        "recurring",
+        "payg"
+      ],
+      "saas": true,
+      "scriptSrc": "api\\.qooqie\\.com"
+    },
+    "icon": "Qooqie.png",
+    "website": "https://qooqie.com"
+  },
+  {
+    "name": "QoreAI",
+    "category": "CMS",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "QoreAI is a collaboration operating system designed for the automotive industry.",
+      "js": {
+        "QoreAI.execute": ""
+      },
+      "pricing": [
+        "mid",
+        "recurring"
+      ],
+      "saas": true,
+      "scriptSrc": "app\\.qoreai\\.com"
+    },
+    "icon": "QoreAI.png",
+    "website": "https://www.qoreai.com"
+  },
+  {
+    "name": "Qpien",
+    "category": "Live chat",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Qpien is a SaaS platform that provides multi-channel customer communication management with AI reply automation, smart inbox, call center integration, and workflow orchestration.",
+      "js": {
+        "QpienWidget": "",
+        "qpienIframeAction": ""
+      },
+      "pricing": [
+        "low",
+        "recurring"
+      ],
+      "saas": true
+    },
+    "icon": "Qpien.png",
+    "website": "https://qpien.com"
+  },
+  {
+    "name": "Qshop",
+    "category": "Ecommerce",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "Qshop is a Korean ecommerce platform that enables the creation of online stores.",
+      "pricing": [
+        "freemium",
+        "low",
+        "recurring"
+      ],
+      "saas": true,
+      "scripts": "cdn\\.qshop\\.ai"
+    },
+    "icon": "Qshop.png",
+    "website": "https://qshop.ai"
+  },
+  {
+    "name": "Qstomizer",
+    "category": "Personalization",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Qstomizer app is the app for Shopify and Woocomerce that allows you to add a visual custom product designer to your shop.",
+      "js": {
+        "jQueryQSMZ": "",
+        "loadScript_qsmz": "",
+        "qstomizer_script": ""
+      },
+      "pricing": [
+        "recurring",
+        "low"
+      ],
+      "saas": true,
+      "scriptSrc": "/qsmz-scripttag/qstomizer_st(?:\\.min)?\\.js"
+    },
+    "icon": "Qstomizer.png",
+    "website": "https://www.qstomizer.com"
+  },
+  {
+    "name": "Quadran",
+    "category": "Performance",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Quadran is a real-time end-user monitoring and performance analysis tool.",
+      "pricing": [
+        "poa"
+      ],
+      "saas": true,
+      "scriptSrc": "tracker\\.quadran\\.eu"
+    },
+    "icon": "Quadran.png",
+    "website": "https://www.quadran.eu"
+  },
+  {
+    "name": "Qualaroo",
+    "category": "Surveys",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Qualaroo provides surveys on websites and apps to get user feedback.",
+      "dom": "link[href*='.qualaroo.com']",
+      "js": {
+        "QUALAROO_DNT": ""
+      },
+      "pricing": [
+        "recurring",
+        "mid",
+        "payg"
+      ],
+      "saas": true,
+      "scriptSrc": "\\.qualaroo\\.com"
+    },
+    "icon": "Qualaroo.png",
+    "website": "https://qualaroo.com"
+  },
+  {
+    "name": "Qualified",
+    "category": "Live chat",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Qualified is a B2B marketer that allows buyers and sales reps to connect through real-time website conversations.",
+      "js": {
+        "QualifiedObject": "^qualified$",
+        "qualified": ""
+      },
+      "pricing": [
+        "high",
+        "recurring"
+      ],
+      "saas": true,
+      "scriptSrc": "\\.qualified\\.com/"
+    },
+    "icon": "Qualified.png",
+    "website": "https://www.qualified.com"
+  },
+  {
+    "name": "Qualitando",
+    "category": "Surveys",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Qualitando is an Italian customer satisfaction widget designed to collect, measure, and analyze user feedback to support service quality evaluation and improvement.",
+      "saas": true,
+      "scriptSrc": "\\.qualitando\\.com",
+      "scripts": "\\.qualitando\\.com"
+    },
+    "icon": "Qualitando.png",
+    "website": "https://www.qualitando.com"
+  },
+  {
+    "name": "Qualitelis",
+    "category": "Reviews",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Qualitelis is a hotel guest review system designed to collect, manage, and analyze feedback, helping hospitality providers improve services by addressing customer experiences and satisfaction levels.",
+      "js": {
+        "InitWidgetQualitelis": "",
+        "resizeWidgetQualitelis": "",
+        "showHideWidgetQualitelis": "",
+        "widgetQualitelisFixed": ""
+      },
+      "saas": true
+    },
+    "icon": "Qualitelis.png",
+    "website": "https://www.qualitelis.septeo.com"
+  },
+  {
+    "name": "Quality Unit Help Desk",
+    "category": "Live chat",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Quality Unit Help Desk is a customer support and help desk software designed to manage and streamline customer service operations.",
+      "pricing": [
+        "low",
+        "recurring"
+      ],
+      "saas": true,
+      "scripts": "\\.qualityunit\\.liveagent"
+    },
+    "icon": "QualityUnitHelpDesk.png",
+    "website": "https://www.qualityunit.com"
+  },
+  {
+    "name": "Qualtrics",
+    "category": "Surveys",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Qualtrics is a cloud-based platform for creating and distributing web-based surveys.",
+      "js": {
+        "QSI.ClientSideTargeting": ""
+      },
+      "pricing": [
+        "mid",
+        "recurring"
+      ],
+      "saas": true,
+      "scriptSrc": "\\.qualtrics\\.com/"
+    },
+    "icon": "Qualtrics.png",
+    "website": "https://www.qualtrics.com"
+  },
+  {
+    "name": "Qualva",
+    "category": "Live chat",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Qualva is a chatbot platform designed to deliver consistent, user-focused interaction and support across various applications.",
+      "js": {
+        "qualva.Widget": ""
+      },
+      "saas": true,
+      "scriptSrc": "form\\.qualva\\.com"
+    },
+    "icon": "Qualva.png",
+    "website": "https://qualva.com"
+  },
+  {
+    "name": "Quandoo",
+    "category": "Reservations & delivery",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Quandoo is a platform that allows users to find and reserve restaurants.",
+      "saas": true,
+      "scriptSrc": "booking-widget\\.quandoo\\.com"
+    },
+    "icon": "Quandoo.png",
+    "website": "https://www.quandoo.co.uk"
+  },
+  {
+    "name": "Quant",
+    "category": "CMS",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "Quant is a Japanese content and creator management system designed to organize, manage, and distribute digital content.",
+      "saas": true,
+      "scriptSrc": "\\.quant\\.jp/"
+    },
+    "icon": "Quant.png",
+    "website": "https://pf.quant.page"
+  },
+  {
+    "name": "Quanta",
+    "category": "RUM",
+    "categoryPriority": 9,
+    "definition": {
+      "cookies": {
+        "_qta_rum": ""
+      },
+      "description": "Quanta is web performance management solution.",
+      "js": {
+        "QUANTA.app_id": "",
+        "QuantaTagRUMSpeedIndex": ""
+      },
+      "pricing": [
+        "poa"
+      ],
+      "saas": true,
+      "scriptSrc": "\\.quanta\\.io/(?:.+/quanta-rum-v([\\d\\.]+)\\.min\\.js)?\\;version:\\1"
+    },
+    "icon": "Quanta.png",
+    "website": "https://www.quanta.io"
+  },
+  {
+    "name": "Quantcast Choice",
+    "category": "Cookie compliance",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Quantcast Choice is a free consent management platform to meet key privacy requirements stemming from ePrivacy Directive, GDPR, and CCPA.",
+      "pricing": [
+        "freemium",
+        "poa"
+      ],
+      "saas": true,
+      "scriptSrc": "quantcast\\.mgr\\.consensu\\.org"
+    },
+    "icon": "Quantcast.png",
+    "website": "https://www.quantcast.com/products/choice-consent-management-platform"
+  },
+  {
+    "name": "Quantcast Measure",
+    "category": "Analytics",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Quantcast Measure is an audience insights and analytics tool.",
+      "dom": "link[href*='.quantserve.com']",
+      "js": {
+        "quantserve": ""
+      },
+      "pricing": [
+        "freemium",
+        "poa"
+      ],
+      "saas": true,
+      "scriptSrc": "\\.quantserve\\.com/quant\\.js"
+    },
+    "icon": "Quantcast.png",
+    "website": "https://www.quantcast.com/products/measure-audience-insights"
+  },
+  {
+    "name": "Quantum Metric",
+    "category": "Analytics",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Quantum Metric is a continuous product design platform that helps organizations build better products faster.",
+      "saas": true,
+      "scriptSrc": "cdn\\.quantummetric\\.com"
+    },
+    "icon": "Quantummetric.png",
+    "website": "https://www.quantummetric.com/"
+  },
+  {
+    "name": "Quarto",
+    "category": "Static site generator",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "Quarto is an open-source technical publishing system.",
+      "js": {
+        "quartoOpenSearch": "",
+        "quartoToggleHeadroom": "",
+        "quartoToggleReader": ""
+      },
+      "meta": {
+        "generator": "^quarto-([\\d\\.]+)$\\;version:\\1"
+      },
+      "oss": true
+    },
+    "icon": "Quarto.png",
+    "website": "https://quarto.org"
+  },
+  {
+    "name": "Quasar",
+    "category": "JavaScript frameworks",
+    "categoryPriority": 8,
+    "definition": {
+      "description": "Quasar is an open-source Vue.js based framework.",
+      "dom": {
+        "div#q-app": {
+          "attributes": {
+            "id": "\\;confidence:50"
+          }
+        },
+        "div.q-notifications": {
+          "exists": ""
+        },
+        "div.q-page-container": {
+          "attributes": {
+            "class": "\\;confidence:50"
+          }
+        },
+        "span.q-focus-helper": {
+          "exists": ""
+        }
+      },
+      "implies": [
+        "Vue.js"
+      ],
+      "oss": true
+    },
+    "icon": "Quasar.png",
+    "website": "https://quasar.dev"
+  },
+  {
+    "name": "Qubit",
+    "category": "Personalization",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Qubit is a platform that enables personalized ecommerce experiences through data-driven insights and intelligent automation.",
+      "js": {
+        "QUBIT_WORKER": ""
+      },
+      "pricing": [
+        "low",
+        "recurring"
+      ],
+      "saas": true,
+      "scriptSrc": "\\.goqubit\\.com"
+    },
+    "icon": "Qubit.png",
+    "website": "https://www.coveo.com/en/qubit"
+  },
+  {
+    "name": "Querlo",
+    "category": "CRM",
+    "categoryPriority": 5,
+    "definition": {
+      "description": "Querlo is a provider of custom artificial intelligence solutions tailored for business applications.",
+      "dom": "#querloEmbd",
+      "pricing": [
+        "low",
+        "freemium",
+        "poa"
+      ],
+      "saas": true
+    },
+    "icon": "Querlo.png",
+    "website": "https://www.querlo.com"
+  },
+  {
+    "name": "Queryly",
+    "category": "Search engines",
+    "categoryPriority": 4,
+    "definition": {
+      "description": "Queryly is a cloud-based API providing site search and content recommendation functionalities, utilizing advanced algorithms to deliver quick, relevant search results and personalized content suggestions.",
+      "js": {
+        "queryly": ""
+      },
+      "pricing": [
+        "poa"
+      ],
+      "saas": true,
+      "scriptSrc": "\\.queryly\\.com/js/queryly\\.v([\\d\\.]+)\\.js\\;version:\\1"
+    },
+    "icon": "Queryly.png",
+    "website": "https://queryly.com/"
+  },
+  {
+    "name": "Queue-it",
+    "category": "Performance",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Queue-it is a virtual waiting room platform designed to protect a website and mobile app from slowdowns or crashes during end-user peaks.",
+      "js": {
+        "QueueIt.Javascript.Version": "([\\d\\.]+)\\;version:\\1",
+        "queueit_clientside_config": ""
+      },
+      "pricing": [
+        "poa"
+      ],
+      "saas": true,
+      "scriptSrc": "\\.queue-it\\.net/"
+    },
+    "icon": "Queue-it.png",
+    "website": "https://queue-it.com"
+  },
+  {
+    "name": "Quform",
+    "category": "Form builders",
+    "categoryPriority": 8,
+    "definition": {
+      "description": "Quform is a WordPress plugin designed for building and managing forms.",
+      "js": {
+        "Quform.captchaRefreshFormQueue": "",
+        "QuformRecaptchaLoaded": ""
+      },
+      "pricing": [
+        "onetime"
+      ],
+      "requires": "WordPress",
+      "saas": true
+    },
+    "icon": "Quform.png",
+    "website": "https://www.quform.com"
+  },
+  {
+    "name": "QUIC.cloud",
+    "category": "Caching",
+    "categoryPriority": 7,
+    "definition": {
+      "description": "QUIC.cloud is a content delivery network (CDN) and optimization service that uses the QUIC protocol, an internet transport protocol developed by Google, to deliver content faster and more securely over the internet.",
+      "dns": {
+        "SOA": "\\.quicns\\.(?:net|com)"
+      },
+      "pricing": [
+        "freemium",
+        "payg"
+      ]
+    },
+    "icon": "QUIC.cloud.png",
+    "website": "https://www.quic.cloud"
+  },
+  {
+    "name": "Quick.Cart",
+    "category": "Ecommerce",
+    "categoryPriority": 1,
+    "definition": {
+      "meta": {
+        "generator": "Quick\\.Cart(?: v([\\d.]+))?\\;version:\\1"
+      }
+    },
+    "icon": "Quick.Cart.png",
+    "website": "https://opensolution.org"
+  },
+  {
+    "name": "Quick.CMS",
+    "category": "CMS",
+    "categoryPriority": 1,
+    "definition": {
+      "meta": {
+        "generator": "Quick\\.CMS(?: v([\\d.]+))?\\;version:\\1"
+      }
+    },
+    "icon": "Quick.CMS.png",
+    "website": "https://opensolution.org"
+  },
+  {
+    "name": "Quickblog",
+    "category": "Blogs",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "Quickblog is a platform that aids bloggers and agencies in producing embedded, SEO-ready blog content compatible with any existing website.",
+      "pricing": [
+        "freemium",
+        "low",
+        "recurring"
+      ],
+      "saas": true,
+      "scriptSrc": "\\.quickblog\\.co/"
+    },
+    "icon": "Quickblog.png",
+    "website": "https://www.quickblog.co"
+  },
+  {
+    "name": "Quickbutik",
+    "category": "Ecommerce",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "Quickbutik is an ecommerce platform from Sweden.",
+      "meta": {
+        "author": "^Quickbutik$"
+      },
+      "pricing": [
+        "low",
+        "recurring"
+      ],
+      "saas": true,
+      "scriptSrc": "\\.quickbutik\\.com/"
+    },
+    "icon": "Quickbutik.png",
+    "website": "https://quickbutik.com"
+  },
+  {
+    "name": "QuickCEP",
+    "category": "Live chat",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "QuickCEP is an AI-based chatbot solution to improve business conversions, sales, and customer satisfaction through automated interactions.",
+      "pricing": [
+        "freemium",
+        "low",
+        "recurring",
+        "poa"
+      ],
+      "saas": true,
+      "scriptSrc": "\\.quickcep\\.com/",
+      "scripts": "\\.quickcep\\.com"
+    },
+    "icon": "QuickCEP.png",
+    "website": "https://www.quickcep.com"
+  },
+  {
+    "name": "Quickchat AI",
+    "category": "Live chat",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Quickchat AI is a no-code platform that lets you create custom AI Assistants for a business.",
+      "dom": "link[href*='/quickchat-files/appquickchat/']",
+      "js": {
+        "quickchat": "",
+        "quickchat_busy": ""
+      },
+      "pricing": [
+        "freemium",
+        "mid",
+        "recurring",
+        "poa"
+      ],
+      "saas": true
+    },
+    "icon": "QuickchatAI.png",
+    "website": "https://quickchat.ai"
+  },
+  {
+    "name": "Quicklink",
+    "category": "JavaScript libraries",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Quicklink is a JS library which aims to be a drop-in solution for sites to prefetch links based on what is in the user's viewport.",
+      "js": {
+        "drupalSettings.quicklink": "",
+        "quicklink": ""
+      },
+      "scriptSrc": "quicklink@([\\d.]+)/dist/quicklink.*\\.js\\;version:\\1"
+    },
+    "icon": "Quicklink.png",
+    "website": "https://getquick.link/"
+  },
+  {
+    "name": "Quickly",
+    "category": "Ecommerce",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "Quickly is an ecommerce platform that enables creation and deployment of online stores.",
+      "js": {
+        "Quickly.platform": "",
+        "Quickly.version": "([\\d\\.]+)\\;version:\\1"
+      },
+      "meta": {
+        "generator": "^Quickly$"
+      },
+      "pricing": [
+        "low",
+        "recurring",
+        "poa"
+      ],
+      "saas": true
+    },
+    "icon": "Quickly.png",
+    "website": "https://quickly.tn"
+  },
+  {
+    "name": "QuickSell",
+    "category": "Ecommerce",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "QuickSell is a sales acceleration platform helping businesses transform conversations to conversions by leveraging personal commerce.",
+      "pricing": [
+        "low",
+        "recurring"
+      ],
+      "saas": true,
+      "scriptSrc": "\\.quicksell\\.co/"
+    },
+    "icon": "QuickSell.png",
+    "website": "https://quicksell.co"
+  },
+  {
+    "name": "Quicksprout",
+    "category": "Performance",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Quicksprout is a website optimization service focused on improving site performance and user engagement.",
+      "js": {
+        "_QS.CDN": "cdn\\.quicksprout\\.com"
+      },
+      "saas": true,
+      "scripts": "cdn\\.quicksprout\\.com"
+    },
+    "icon": "Quicksprout.png",
+    "website": "https://www.quicksprout.com"
+  },
+  {
+    "name": "Quicktext",
+    "category": "Live chat",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Quicktext is an AI-based hotel chatbot and instant communication platform designed to increase direct bookings for hotels.",
+      "pricing": [
+        "mid",
+        "recurring"
+      ],
+      "saas": true,
+      "scriptSrc": "cdn\\.quicktext\\.im/"
+    },
+    "icon": "Quicktext.png",
+    "website": "https://www.quicktext.im"
+  },
+  {
+    "name": "Quicq",
+    "category": "Performance",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Quicq is an image optimization tool by Afosto.",
+      "dom": "img[src*='.qcqcdn.com/'], img[data-src*='.qcqcdn.com/'], img[src*='cdn.quicq.io/'], img[data-src*='cdn.quicq.io/']",
+      "pricing": [
+        "freemium",
+        "payg"
+      ]
+    },
+    "icon": "Quicq.png",
+    "website": "https://afosto.com/apps/quicq"
+  },
+  {
+    "name": "Quill",
+    "category": "Rich text editors",
+    "categoryPriority": 5,
+    "definition": {
+      "description": "Quill is a free open-source WYSIWYG editor.",
+      "dom": {
+        "div[class*='ql-editor'], div[class*='quill']": {
+          "exists": ""
+        },
+        "link[href*='cdn.quilljs.com/']": {
+          "attributes": {
+            "href": "cdn\\.quilljs\\.com/([\\d\\.]+)/\\;version:\\1"
+          }
+        }
+      },
+      "js": {
+        "Quill": ""
+      }
+    },
+    "icon": "Quill.png",
+    "website": "https://quilljs.com"
+  },
+  {
+    "name": "QuinBook",
+    "category": "Appointment scheduling",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "QuinBook is a booking and management platform for the leisure and events industry.",
+      "pricing": [
+        "mid",
+        "recurring",
+        "poa"
+      ],
+      "saas": true,
+      "scriptSrc": "api\\.quinbook\\.com"
+    },
+    "icon": "QuinBook.png",
+    "website": "https://quinbook.com"
+  },
+  {
+    "name": "Quintype",
+    "category": "CMS",
+    "categoryPriority": 1,
+    "definition": {
+      "cookies": {
+        "qtype-session": ""
+      },
+      "description": "Quintype is a digital publishing platform that provides content management, audience engagement, and monetization solutions for digital media organizations.",
+      "headers": {
+        "link": "fea\\.assettype\\.com/quintype-ace"
+      },
+      "pricing": [
+        "recurring",
+        "poa"
+      ],
+      "saas": true
+    },
+    "icon": "Quintype.png",
+    "website": "https://www.quintype.com"
+  },
+  {
+    "name": "Quiq Messaging",
+    "category": "Live chat",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Quiq Messaging is a business messaging solution designed to facilitate customer communication across multiple channels.",
+      "js": {
+        "Quiq": "",
+        "QuiqUtils": "",
+        "QuiqUtils._.VERSION": "([\\d.]+)\\;version:\\1"
+      },
+      "saas": true,
+      "scriptSrc": "\\.goquiq\\.com"
+    },
+    "icon": "QuiqMessaging.png",
+    "website": "https://quiq.com"
+  },
+  {
+    "name": "Quixchat",
+    "category": "Live chat",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Quixchat is a chat support widget for websites, facilitating real-time communication with visitors via WhatsApp, Facebook Messenger, Telegram, Viber, or Line.",
+      "js": {
+        "QuixChatClearChat": ""
+      },
+      "pricing": [
+        "freemium",
+        "low",
+        "recurring"
+      ],
+      "saas": true,
+      "scriptSrc": "api\\.quixchat\\.com/assets/js/quixchat\\.js\\?ver=(\\d+\\.\\d+)(?:\\.\\d+)*\\;version:\\1"
+    },
+    "icon": "Quixchat.png",
+    "website": "https://quixchat.com"
+  },
+  {
+    "name": "Quizitri",
+    "category": "Marketing automation",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Quizitri is a tool for creating unlimited quizzes aimed at increasing conversions, website traffic, lead generation, and sales.",
+      "pricing": [
+        "low",
+        "recurring",
+        "onetime"
+      ],
+      "saas": true,
+      "scriptSrc": "app\\.quizitri\\.com",
+      "scripts": "app\\.quizitri\\.com"
+    },
+    "icon": "Quizitri.png",
+    "website": "https://www.quizitri.com"
+  },
+  {
+    "name": "Qukasoft",
+    "category": "Ecommerce",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "Qukasoft is an online solution that offers integration for your ecommerce platform with online marketplaces, expanding your reach to potential customers.",
+      "dom": "link[href*='cdn.qukasoft.com/']",
+      "pricing": [
+        "low",
+        "recurring"
+      ],
+      "saas": true
+    },
+    "icon": "Qukasoft.png",
+    "website": "https://www.qukasoft.com"
+  },
+  {
+    "name": "Qumra",
+    "category": "Ecommerce",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "Qumra is a platform that enables users to create ecommerce websites without requiring any programming knowledge.",
+      "js": {
+        "Qumra.cart": "",
+        "__qumra__": ""
+      },
+      "pricing": [
+        "freemium",
+        "low",
+        "recurring"
+      ],
+      "saas": true
+    },
+    "icon": "Qumra.png",
+    "website": "https://www.qumra.cloud"
+  },
+  {
+    "name": "Quoli",
+    "category": "Shopify apps",
+    "categoryPriority": 8,
+    "definition": {
+      "description": "Quoli is a Shopify app designed to help merchants collect and showcase social proof, incorporating product reviews, photos/videos, attributes, nuggets, questions, and user-generated content (UGC).",
+      "pricing": [
+        "freemium",
+        "low",
+        "recurring"
+      ],
+      "requires": "Shopify",
+      "saas": true,
+      "scriptSrc": "\\.quoli\\.io/"
+    },
+    "icon": "Quoli.png",
+    "website": "https://quoli.io"
+  },
+  {
+    "name": "Quon",
+    "category": "Advertising",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Quon is a platform that provides control over website advertising and sales, integrating an end-to-end analytics system to optimize advertising management.",
+      "pricing": [
+        "low",
+        "recurring"
+      ],
+      "saas": true,
+      "scriptSrc": "counter\\.quon\\.ru/"
+    },
+    "icon": "",
+    "website": "https://www.quon.ru"
+  },
+  {
+    "name": "Quora Pixel",
+    "category": "Analytics",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Quora Pixel is a tool that is placed in a website code to track traffic and conversions.",
+      "js": {
+        "qp.qp": ""
+      },
+      "scriptSrc": "\\.quora\\.com/"
+    },
+    "icon": "Quora.png",
+    "website": "https://quoraadsupport.zendesk.com/hc/en-us/categories/115001573928-Pixels-Tracking"
+  },
+  {
+    "name": "Quotemedia",
+    "category": "Analytics",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Quotemedia is a provider of stock market data and research solutions for online brokerages, clearing firms, banks, media portals, public companies, and financial service corporations.",
+      "saas": true,
+      "scriptSrc": "qmod\\.quotemedia\\.com/"
+    },
+    "icon": "QuoteMedia.png",
+    "website": "https://quotemedia.com"
+  },
+  {
+    "name": "QUV",
+    "category": "Page builders",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "QUV is a Korean no-code website builder platform that enables website creation through drag-and-drop functionality.",
+      "pricing": [
+        "freemium",
+        "low",
+        "recurring"
+      ],
+      "saas": true,
+      "scriptSrc": "\\.quv\\.kr/"
+    },
+    "icon": "QUV.png",
+    "website": "https://quv.kr"
+  },
+  {
+    "name": "Qwik",
+    "category": "Web frameworks",
+    "categoryPriority": 7,
+    "definition": {
+      "description": "Qwik is designed for the fastest possible page load time, by delivering pure HTML with near 0 JavaScript.",
+      "dom": {
+        "*": {
+          "attributes": {
+            "q:version": "^([\\d\\.]+(?:-\\d+)?)\\;version:\\1"
+          }
+        }
+      },
+      "oss": true
+    },
+    "icon": "Qwik.png",
+    "website": "https://qwik.builder.io"
+  }
+]

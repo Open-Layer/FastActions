@@ -1,0 +1,1748 @@
+[
+  {
+    "name": "J2Store",
+    "category": "Ecommerce",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "J2Store is a Joomla shopping cart and ecommerce extension.",
+      "implies": "Joomla",
+      "js": {
+        "j2storeURL": ""
+      },
+      "pricing": [
+        "onetime",
+        "freemium",
+        "low"
+      ]
+    },
+    "icon": "j2store.png",
+    "website": "https://www.j2store.org"
+  },
+  {
+    "name": "Jabmo",
+    "category": "Marketing automation",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Jabmo is a software platform that automates lead generation by tracking and analyzing website visitor activity.",
+      "saas": true,
+      "scripts": "/jabmo\\.com"
+    },
+    "icon": "Jabmo.png",
+    "website": "https://jabmo.com"
+  },
+  {
+    "name": "Jacklist",
+    "category": "Page builders",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "Jacklist is a website builder system developed in Japan.",
+      "js": {
+        "homepage_api_url": "api\\.jacklist\\.jp"
+      },
+      "saas": true,
+      "scriptSrc": "api\\.jacklist\\.jp/"
+    },
+    "icon": "Jacklist.png",
+    "website": "https://jacklist.ltd"
+  },
+  {
+    "name": "Jade",
+    "category": "Miscellaneous",
+    "categoryPriority": 10,
+    "definition": {
+      "description": "Jade is a templating engine primarily used for server-side templating in NodeJS.",
+      "js": {
+        "JADE.components": ""
+      }
+    },
+    "icon": "Jade.png",
+    "website": "https://jade-lang.com"
+  },
+  {
+    "name": "Jadu Central Content",
+    "category": "CMS",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "Jadu Central Content is a low-code publishing tool for creating, publishing, and managing website content and digital assets.",
+      "meta": {
+        "Author-Template": "^Jadu CSS design$",
+        "generator": "www\\.jadu\\.net"
+      },
+      "saas": true
+    },
+    "icon": "JaduCentralContent.png",
+    "website": "https://www.jadu.net/cms"
+  },
+  {
+    "name": "Jahia DX",
+    "category": "CMS",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "Jahia DX is a digital experience platform for building and managing websites, portals, and personalized content.",
+      "dom": "script#jahia-data-ctx, script#staticAssetAggregatedJavascrip, script#staticAssetAggregatedJavascript, script[src*='/javascript/initJahiaContext.js']",
+      "scriptSrc": "/javascript/initJahiaContext\\.js"
+    },
+    "icon": "JahiaDX.png",
+    "website": "https://www.jahia.com/dx"
+  },
+  {
+    "name": "JAlbum",
+    "category": "Photo galleries",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "jAlbum is across-platform photo website software for creating and uploading galleries from images and videos.",
+      "implies": "Java",
+      "meta": {
+        "generator": "JAlbum( [\\d.]+)?\\;version:\\1"
+      }
+    },
+    "icon": "JAlbum.png",
+    "website": "https://jalbum.net/en"
+  },
+  {
+    "name": "Jalios",
+    "category": "CMS",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "Jalios provides digital workplace solutions, including collaborative intranets, enterprise social networks, and document management systems, to enhance organizational communication and productivity.",
+      "meta": {
+        "generator": "Jalios"
+      },
+      "pricing": [
+        "recurring",
+        "payg"
+      ],
+      "saas": true
+    },
+    "icon": "Jalios.png",
+    "website": "https://www.jalios.com"
+  },
+  {
+    "name": "Jameda",
+    "category": "Appointment scheduling",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Jameda is an online appointment scheduling system for doctors, enabling patients to book medical consultations.",
+      "pricing": [
+        "freemium",
+        "mid",
+        "recurring"
+      ],
+      "saas": true,
+      "scriptSrc": "cdn1.\\jameda-elements\\.de/"
+    },
+    "icon": "Jameda.png",
+    "website": "https://www.jameda.de"
+  },
+  {
+    "name": "JamFeed",
+    "category": "CMS",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "JamFeed is a web-based platform that allows users to create automated music websites.",
+      "pricing": [
+        "low",
+        "recurring"
+      ],
+      "saas": true,
+      "scriptSrc": "cdn\\.jamfeed\\.com"
+    },
+    "icon": "JamFeed.png",
+    "website": "https://www.jamfeed.com"
+  },
+  {
+    "name": "JANet",
+    "category": "Affiliate programs",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "JANet is an affiliate marketing network.",
+      "dom": "img[src*='.j-a-net.jp'],img[data-src*='.j-a-net.jp']"
+    },
+    "icon": "JANet.png",
+    "website": "https://j-a-net.jp"
+  },
+  {
+    "name": "Jarvis Analytics",
+    "category": "Analytics",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Jarvis Analytics is a dental analytics platform that collects, processes, and visualizes dental data to support clinical decision-making and operational insights.",
+      "pricing": [
+        "poa"
+      ],
+      "saas": true,
+      "scriptSrc": "schedule\\.jarvisanalytics\\.com"
+    },
+    "icon": "JarvisAnalytics.png",
+    "website": "https://www.jarvisanalytics.com"
+  },
+  {
+    "name": "Jaspr",
+    "category": "Web frameworks",
+    "categoryPriority": 7,
+    "definition": {
+      "description": "Jaspr is an open-source web framework for building websites and applications with Dart.",
+      "dom": "a.jaspr-badge-link[href='https://jaspr.site']",
+      "implies": "Dart",
+      "oss": true,
+      "scriptSrc": "/main\\.client\\.dart\\.js"
+    },
+    "icon": "",
+    "website": "https://jaspr.site"
+  },
+  {
+    "name": "Java",
+    "category": "Programming languages",
+    "categoryPriority": 5,
+    "definition": {
+      "cookies": {
+        "JSESSIONID": ""
+      },
+      "description": "Java is a class-based, object-oriented programming language that is designed to have as few implementation dependencies as possible."
+    },
+    "icon": "Java.png",
+    "website": "https://java.com"
+  },
+  {
+    "name": "Java Servlet",
+    "category": "Web frameworks",
+    "categoryPriority": 7,
+    "definition": {
+      "headers": {
+        "X-Powered-By": "Servlet(?:\\/([\\d.]+))?\\;version:\\1"
+      },
+      "implies": "Java"
+    },
+    "icon": "Java.png",
+    "website": "https://www.oracle.com/technetwork/java/index-jsp-135475.html"
+  },
+  {
+    "name": "JavaScript Infovis Toolkit",
+    "category": "JavaScript graphics",
+    "categoryPriority": 6,
+    "definition": {
+      "js": {
+        "$jit": "",
+        "$jit.version": "^(.+)$\\;version:\\1"
+      },
+      "scriptSrc": "jit(?:-yc)?\\.js"
+    },
+    "icon": "JavaScript Infovis Toolkit.png",
+    "website": "https://philogb.github.io/jit/"
+  },
+  {
+    "name": "JavaServer Faces",
+    "category": "Web frameworks",
+    "categoryPriority": 7,
+    "definition": {
+      "dom": "input[type='hidden'][name='javax.faces.ViewState']",
+      "headers": {
+        "X-Powered-By": "JSF(?:/([\\d.]+))?\\;version:\\1"
+      },
+      "implies": "Java"
+    },
+    "icon": "JavaServer Faces.png",
+    "website": "https://javaserverfaces.java.net"
+  },
+  {
+    "name": "JavaServer Pages",
+    "category": "Web frameworks",
+    "categoryPriority": 7,
+    "definition": {
+      "dom": "form[action*='/common/dispatcher.jsp']",
+      "headers": {
+        "X-Powered-By": "JSP(?:/([\\d.]+))?\\;version:\\1"
+      },
+      "implies": "Java"
+    },
+    "icon": "Java.png",
+    "website": "https://www.oracle.com/technetwork/java/javaee/jsp/index.html"
+  },
+  {
+    "name": "JazzHR",
+    "category": "Recruitment & staffing",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "JazzHR is SaaS recruiting software to source talent, conduct interviews and hires.",
+      "pricing": [
+        "mid",
+        "recurring"
+      ],
+      "saas": true,
+      "scriptSrc": "app\\.jazz\\.co/",
+      "scripts": "JazzHR"
+    },
+    "icon": "JazzHR.png",
+    "website": "https://www.jazzhr.com"
+  },
+  {
+    "name": "JBoard",
+    "category": "Recruitment & staffing",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "JBoard is a platform for creating and managing job boards with no coding required, enabling users to post, organize, and maintain job listings.",
+      "js": {
+        "$JBoardAPI": "",
+        "$jBoard.adminUserToken": ""
+      },
+      "pricing": [
+        "mid",
+        "recurring",
+        "poa"
+      ],
+      "saas": true,
+      "scriptSrc": "app\\.jboard\\.io"
+    },
+    "icon": "JBoard.png",
+    "website": "https://jboard.io"
+  },
+  {
+    "name": "JBoss Application Server",
+    "category": "Web servers",
+    "categoryPriority": 8,
+    "definition": {
+      "headers": {
+        "X-Powered-By": "JBoss(?:-([\\d.]+))?\\;version:\\1"
+      }
+    },
+    "icon": "JBoss Application Server.png",
+    "website": "https://jboss.org/jbossas.html"
+  },
+  {
+    "name": "JBoss Web",
+    "category": "Web servers",
+    "categoryPriority": 8,
+    "definition": {
+      "excludes": "Apache Tomcat",
+      "headers": {
+        "X-Powered-By": "JBossWeb(?:-([\\d.]+))?\\;version:\\1"
+      },
+      "implies": "JBoss Application Server"
+    },
+    "icon": "JBoss Web.png",
+    "website": "https://jboss.org/jbossweb"
+  },
+  {
+    "name": "jComponent",
+    "category": "JavaScript frameworks",
+    "categoryPriority": 8,
+    "definition": {
+      "description": "jComponent is a platform offering open-source web components and icons for easy integration into web projects.",
+      "implies": "jQuery",
+      "js": {
+        "MAIN.version": ".*\\;version:\\1"
+      },
+      "oss": true
+    },
+    "icon": "jComponent.png",
+    "website": "https://componentator.com"
+  },
+  {
+    "name": "Jeeng",
+    "category": "Personalization",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Jeeng is a personalized notification platform that delivers targeted updates based on user preferences and engagement patterns.",
+      "js": {
+        "jeeng_attribution": ""
+      },
+      "saas": true,
+      "scriptSrc": "sdk\\.jeeng\\.com"
+    },
+    "icon": "Jeeng.png",
+    "website": "https://www.jeeng.com"
+  },
+  {
+    "name": "Jekyll",
+    "category": "Static site generator",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "Jekyll is a blog-aware, static site generator for personal, project, or organization sites.",
+      "implies": "Ruby",
+      "js": {
+        "SimpleJekyllSearch": ""
+      },
+      "meta": {
+        "generator": "Jekyll\\sv([\\d.]+)?\\;version:\\1"
+      }
+    },
+    "icon": "Jekyll.png",
+    "website": "https://jekyllrb.com"
+  },
+  {
+    "name": "Jenkins",
+    "category": "CI",
+    "categoryPriority": 3,
+    "definition": {
+      "description": "Jenkins is an open-source automation tool written in Java with plugins built for Continuous Integration (CI) purposes.",
+      "dom": "span.jenkins_ver > a[href='https://jenkins.io/']",
+      "headers": {
+        "X-Jenkins": "([\\d.]+)\\;version:\\1"
+      },
+      "implies": "Java",
+      "js": {
+        "jenkinsCIGlobal": "",
+        "jenkinsRules": ""
+      }
+    },
+    "icon": "Jenkins.png",
+    "website": "https://jenkins.io/"
+  },
+  {
+    "name": "Jenny",
+    "category": "Live chat",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Jenny is a customer service chatbot platform.",
+      "js": {
+        "webpackJsonpget-jenny": ""
+      },
+      "pricing": [
+        "poa"
+      ],
+      "saas": true,
+      "scriptSrc": "\\.getjenny\\.com/"
+    },
+    "icon": "Jenny.png",
+    "website": "https://www.getjenny.com"
+  },
+  {
+    "name": "JET Enterprise",
+    "category": "Ecommerce",
+    "categoryPriority": 1,
+    "definition": {
+      "headers": {
+        "powered": "jet-enterprise"
+      }
+    },
+    "icon": "JET Enterprise.png",
+    "website": "https://www.jetecommerce.com.br/"
+  },
+  {
+    "name": "Jetboost",
+    "category": "Widgets",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Jetboost is a tool that enables real-time search, dynamic filtering, and other features for Webflow sites without requiring code.",
+      "js": {
+        "JETBOOST_SITE_ID": "",
+        "Jetboost.loaded": ""
+      },
+      "pricing": [
+        "freemium",
+        "low",
+        "recurring"
+      ],
+      "requires": "Webflow",
+      "saas": true
+    },
+    "icon": "Jetboost.png",
+    "website": "https://www.jetboost.io"
+  },
+  {
+    "name": "JetEngine",
+    "category": "WordPress plugins",
+    "categoryPriority": 8,
+    "definition": {
+      "description": "JetEngine is a content plugin for WordPress that allows users to create custom post types, taxonomies, and meta boxes, offering flexibility in building complex websites without requiring coding skills.",
+      "pricing": [
+        "freemium",
+        "low",
+        "recurring",
+        "onetime"
+      ],
+      "requires": "WordPress",
+      "saas": true,
+      "scriptSrc": "/wp-content/plugins/jet-engine/"
+    },
+    "icon": "JetEngine.png",
+    "website": "https://crocoblock.com/plugins/jetengine"
+  },
+  {
+    "name": "Jetimob",
+    "category": "CRM",
+    "categoryPriority": 5,
+    "definition": {
+      "description": "Jetimob is a real estate management system that centralizes customer relationship management (CRM), rental management, and sales management within a single platform.",
+      "dom": "link[href*='www.jetimob.com']",
+      "pricing": [
+        "low",
+        "recurring"
+      ],
+      "saas": true
+    },
+    "icon": "Jetimob.png",
+    "website": "https://www.jetimob.com"
+  },
+  {
+    "name": "Jetpack",
+    "category": "WordPress plugins",
+    "categoryPriority": 8,
+    "definition": {
+      "description": "Jetpack is a popular WordPress plugin created by Automattic, the people behind WordPress.com.",
+      "dom": "link[href*='/wp-content/plugins/jetpack/']",
+      "pricing": [
+        "freemium",
+        "low",
+        "recurring"
+      ],
+      "requires": "WordPress",
+      "scriptSrc": "/wp-content/plugins/jetpack/"
+    },
+    "icon": "Jetpack.png",
+    "website": "https://jetpack.com"
+  },
+  {
+    "name": "Jetpack Boost",
+    "category": "WordPress plugins",
+    "categoryPriority": 8,
+    "definition": {
+      "description": "Jetpack Boost – Website Speed, Performance and Critical CSS.",
+      "dom": "style[id='jetpack-boost-critical-css']",
+      "requires": "WordPress",
+      "scriptSrc": "/wp-content/plugins/jetpack-boost/"
+    },
+    "icon": "Jetpack.png",
+    "website": "https://jetpack.com"
+  },
+  {
+    "name": "JetTabs",
+    "category": "WordPress plugins",
+    "categoryPriority": 8,
+    "definition": {
+      "description": "JetTabs is a plugin for Elementor that enables the creation of customizable tabs and accordion widgets for organizing content within web pages.",
+      "implies": "Elementor",
+      "js": {
+        "JetTabs.accordionInit": "",
+        "JetTabsSettings": ""
+      },
+      "pricing": [
+        "low",
+        "recurring"
+      ],
+      "saas": true
+    },
+    "icon": "JetTabs.png",
+    "website": "https://crocoblock.com/plugins/jettabs"
+  },
+  {
+    "name": "Jetty",
+    "category": "Web servers",
+    "categoryPriority": 8,
+    "definition": {
+      "description": "Jetty is an open-source web server and servlet container known for its scalability and efficiency, supporting protocols like HTTP and WebSocket for various applications from development tools to cloud services.",
+      "headers": {
+        "Server": "Jetty(?:\\(([\\d\\.]*\\d+))?\\;version:\\1"
+      },
+      "implies": "Java",
+      "oss": true
+    },
+    "icon": "Jetty.png",
+    "website": "https://www.eclipse.org/jetty"
+  },
+  {
+    "name": "Jibres",
+    "category": "Ecommerce",
+    "categoryPriority": 1,
+    "definition": {
+      "cookies": {
+        "jibres": ""
+      },
+      "description": "Jibres is an ecommerce solution with an online store builder and Point-of-Sale (PoS) software.",
+      "headers": {
+        "X-Powered-By": "Jibres"
+      },
+      "js": {
+        "jibres": ""
+      },
+      "meta": {
+        "generator": "Jibres"
+      },
+      "scriptSrc": "/jibres\\.js"
+    },
+    "icon": "Jibres.png",
+    "website": "https://jibres.com"
+  },
+  {
+    "name": "Jiglu",
+    "category": "Message boards",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "Jiglu is a collaboration and communities suite that connects enterprise content with conversations to support improved communication.",
+      "pricing": [
+        "freemium",
+        "low",
+        "recurring",
+        "poa"
+      ],
+      "saas": true,
+      "scriptSrc": "\\.jiglu\\.com/"
+    },
+    "icon": "Jiglu.png",
+    "website": "https://www.jiglu.com"
+  },
+  {
+    "name": "Jilt App",
+    "category": "Shopify apps",
+    "categoryPriority": 8,
+    "definition": {
+      "description": "Jilt App helps ecommerce store owners track and recover abandoned orders.",
+      "js": {
+        "jiltStorefrontParams.platform": "^shopify$"
+      },
+      "requires": "Shopify"
+    },
+    "icon": "Jilt.png",
+    "website": "https://community.shopify.com/c/shopify-apps/jilt-is-over-what-app-to-use-for-abandoned-carts-now/td-p/1575095"
+  },
+  {
+    "name": "Jilt plugin",
+    "category": "WordPress plugins",
+    "categoryPriority": 8,
+    "definition": {
+      "description": "Jilt plugin helps ecommerce store owners track and recover abandoned orders.",
+      "requires": "WordPress",
+      "scriptSrc": "\\.jilt\\.com/.+/jilt\\.js(?:\\?ver=(\\d+(?:\\.\\d+)+))?\\;version:\\1"
+    },
+    "icon": "Jilt.png",
+    "website": "https://wordpress.org/plugins/jilt-for-woocommerce"
+  },
+  {
+    "name": "Jimdo",
+    "category": "CMS",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "Jimdo is a website-builder and hosting solution, designed to enable users to build their own websites.",
+      "headers": {
+        "X-Jimdo-Instance": "",
+        "X-Jimdo-Wid": ""
+      },
+      "js": {
+        "jimdoDolphinData": ""
+      },
+      "pricing": [
+        "low",
+        "freemium",
+        "recurring"
+      ],
+      "saas": true,
+      "url": "\\.jimdo(?:site)?\\.com/"
+    },
+    "icon": "Jimdo.png",
+    "website": "https://www.jimdo.com"
+  },
+  {
+    "name": "Jimo",
+    "category": "User onboarding",
+    "categoryPriority": 8,
+    "definition": {
+      "description": "Jimo is a digital adoption platform for building in-app onboarding, product tours, and user engagement flows.",
+      "dom": "script[src*='undercity.usejimo.com/jimo-invader.js']",
+      "js": {
+        "JIMO_PROJECT_ID": "",
+        "jimo": "\\;confidence:50"
+      },
+      "pricing": [
+        "mid",
+        "recurring"
+      ],
+      "saas": true,
+      "scriptSrc": "undercity\\.usejimo\\.com/jimo-invader\\.js"
+    },
+    "icon": "Jimo.png",
+    "website": "https://jimo.ai"
+  },
+  {
+    "name": "Jirafe",
+    "category": "Analytics",
+    "categoryPriority": 9,
+    "definition": {
+      "js": {
+        "jirafe": ""
+      },
+      "scriptSrc": "/jirafe\\.js"
+    },
+    "icon": "Jirafe.png",
+    "website": "https://docs.jirafe.com"
+  },
+  {
+    "name": "Jitsi",
+    "category": "Live chat",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Jitsi is a free and open-source multiplatform voice (VoIP), videoconferencing and instant messaging applications for the web platform.",
+      "oss": true,
+      "scriptSrc": "lib-jitsi-meet.*\\.js"
+    },
+    "icon": "Jitsi.png",
+    "website": "https://jitsi.org"
+  },
+  {
+    "name": "Jive",
+    "category": "Miscellaneous",
+    "categoryPriority": 10,
+    "definition": {
+      "headers": {
+        "X-JIVE-USER-ID": "",
+        "X-JSL": "",
+        "X-Jive-Flow-Id": "",
+        "X-Jive-Request-Id": "",
+        "x-jive-chrome-wrapped": ""
+      }
+    },
+    "icon": "Jive.png",
+    "website": "https://www.jivesoftware.com"
+  },
+  {
+    "name": "JivoChat",
+    "category": "Live chat",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "JivoChat is a live chat solution for websites offering customizable web and mobile chat widgets.",
+      "js": {
+        "jivo_api": "",
+        "jivo_version": "([\\d.]+)\\;version:\\1"
+      },
+      "pricing": [
+        "freemium",
+        "recurring",
+        "payg"
+      ],
+      "saas": true,
+      "scriptSrc": "\\.jivosite\\.com"
+    },
+    "icon": "JivoChat.png",
+    "website": "https://www.jivosite.com"
+  },
+  {
+    "name": "Jivox",
+    "category": "Personalization",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Jivox is a cloud-based, data-driven platform for delivering personalized digital advertising and marketing experiences at scale.",
+      "dom": "link[href*='.jivox.com']",
+      "pricing": [
+        "poa"
+      ],
+      "saas": true,
+      "scriptSrc": "\\.jivox\\.com/"
+    },
+    "icon": "Jivox.png",
+    "website": "https://jivox.com"
+  },
+  {
+    "name": "Job Board Fire",
+    "category": "Recruitment & staffing",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "JobBoardFire is a platform that provides software for managing job boards, connecting entrepreneurs and community members.",
+      "pricing": [
+        "mid",
+        "recurring",
+        "poa"
+      ],
+      "saas": true,
+      "scripts": "jobboardfire\\.twic\\.pics"
+    },
+    "icon": "JobBoardFire.png",
+    "website": "https://www.jobboardfire.com"
+  },
+  {
+    "name": "JobAdder",
+    "category": "Recruitment & staffing",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "JobAdder is a cloud-based recruitment management platform for staffing agencies and in-house corporate hiring teams.",
+      "dom": "a[href*='clientapps.jobadder.com/'], link[href*='jobadder.com']",
+      "pricing": [
+        "payg",
+        "recurring"
+      ],
+      "saas": true,
+      "scriptSrc": "\\.jobadder\\.com/"
+    },
+    "icon": "JobAdder.png",
+    "website": "https://jobadder.com"
+  },
+  {
+    "name": "JobberBase",
+    "category": "Recruitment & staffing",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Jobberbase is an open-source job board platform that enables the creation of job sites.",
+      "implies": "PHP",
+      "js": {
+        "Jobber": ""
+      },
+      "meta": {
+        "generator": "Jobberbase"
+      },
+      "oss": true
+    },
+    "icon": "JobberBase.png",
+    "website": "https://www.jobberbase.com"
+  },
+  {
+    "name": "Jobiqo",
+    "category": "Recruitment & staffing",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Jobiqo is a job board platform that enables publishers to expand reach and increase recruitment advertising revenue.",
+      "meta": {
+        "owner": "^Jobiqo$"
+      },
+      "pricing": [
+        "low",
+        "recurring"
+      ],
+      "saas": true
+    },
+    "icon": "Jobiqo.png",
+    "website": "https://www.jobiqo.com"
+  },
+  {
+    "name": "Jobvite",
+    "category": "Recruitment & staffing",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Jobvite is an applicant tracking software and recruiting platform.",
+      "dom": "a[href*='.jobvite.com/']",
+      "js": {
+        "Jobvite": ""
+      },
+      "pricing": [
+        "high",
+        "recurring",
+        "payg"
+      ],
+      "saas": true
+    },
+    "icon": "Jobvite.png",
+    "website": "https://www.jobvite.com"
+  },
+  {
+    "name": "Jobylon",
+    "category": "Recruitment & staffing",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Jobylon is a flexible talent acquisition platform designed to help employers streamline recruitment and manage hiring processes.",
+      "saas": true,
+      "scriptSrc": "\\.jobylon\\.com"
+    },
+    "icon": "Jobylon.png",
+    "website": "https://www.jobylon.com"
+  },
+  {
+    "name": "Join It",
+    "category": "CRM",
+    "categoryPriority": 5,
+    "definition": {
+      "description": "Join It is a membership management platform that helps nonprofits, clubs, and growing organizations manage members, track payments, and streamline administrative tasks.",
+      "saas": true,
+      "scripts": "app\\.joinit\\.com"
+    },
+    "icon": "JoinIt.png",
+    "website": "https://joinit.com"
+  },
+  {
+    "name": "Joinchat",
+    "category": "Live chat",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Joinchat is a tool that enables businesses to convert customer conversations into sales or leads through integrated communication features.",
+      "js": {
+        "joinchat_obj": ""
+      },
+      "pricing": [
+        "low",
+        "recurring"
+      ],
+      "saas": true,
+      "scriptSrc": "/js/joinchat\\.min\\.js"
+    },
+    "icon": "Joinchat.png",
+    "website": "https://join.chat"
+  },
+  {
+    "name": "Jonas Club Software",
+    "category": "CRM",
+    "categoryPriority": 5,
+    "definition": {
+      "description": "Jonas Club Software is a provider of club management solutions, facilitating relationship building with members, revenue growth, and cost reduction.",
+      "js": {
+        "jonasPrivacyPolicy": "",
+        "jonasPrivacyPolicyClassName": ""
+      },
+      "pricing": [
+        "mid",
+        "recurring"
+      ],
+      "saas": true
+    },
+    "icon": "Jonas.png",
+    "website": "https://jonasclub.com"
+  },
+  {
+    "name": "Joomla",
+    "category": "CMS",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "Joomla is an open-source CMS written in PHP for publishing websites and web applications.",
+      "dom": "div[id*='wrapper_r'], link[href*='feed/com_'], link[href*='components/com_'], table[class*='pill']",
+      "headers": {
+        "X-Content-Encoded-By": "Joomla! ([\\d.]+)\\;version:\\1"
+      },
+      "implies": "PHP",
+      "js": {
+        "Joomla": "",
+        "jcomments": ""
+      },
+      "meta": {
+        "generator": "Joomla!(?: ([\\d.]+))?\\;version:\\1"
+      },
+      "oss": true,
+      "scriptSrc": "(?:^|/)(feed/com_|components/com_)",
+      "url": "option=com_"
+    },
+    "icon": "Joomla.png",
+    "website": "https://www.joomla.org/"
+  },
+  {
+    "name": "JoomShopping",
+    "category": "Ecommerce",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "JoomShopping is an open-source ecommerce plugin for Joomla.",
+      "implies": "Joomla",
+      "js": {
+        "joomshoppingVideoHtml5": ""
+      },
+      "oss": true,
+      "pricing": [
+        "onetime"
+      ],
+      "scriptSrc": "/components/com_jshopping/"
+    },
+    "icon": "JoomShopping.png",
+    "website": "https://www.webdesigner-profi.de/joomla-webdesign/joomla-shop"
+  },
+  {
+    "name": "Joonbot",
+    "category": "Live chat",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Joonbot is a chatbot builder that enables users to create automated conversational flows without programming knowledge.",
+      "js": {
+        "JOONBOT_WIDGET_ID": "",
+        "joonbot.hide": ""
+      },
+      "pricing": [
+        "freemium",
+        "low",
+        "recurring",
+        "poa"
+      ],
+      "saas": true
+    },
+    "icon": "Joonbot.png",
+    "website": "https://joonbot.com"
+  },
+  {
+    "name": "Jotform",
+    "category": "Form builders",
+    "categoryPriority": 8,
+    "definition": {
+      "description": "Jotform is an online form builder that enables the creation of forms.",
+      "js": {
+        "JOTFORM_ENV": "",
+        "JotForm.FBCollectInformation": "",
+        "JotFormActions": ""
+      },
+      "pricing": [
+        "freemium",
+        "low",
+        "recurring",
+        "poa"
+      ],
+      "saas": true,
+      "scriptSrc": "\\.jotform\\.com/"
+    },
+    "icon": "Jotform.png",
+    "website": "https://www.jotform.com"
+  },
+  {
+    "name": "Jottful",
+    "category": "Page builders",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "Jottful is a platform that enables small businesses to create and manage professional websites.",
+      "meta": {
+        "web_author": "^Jottful"
+      },
+      "pricing": [
+        "low",
+        "recurring"
+      ],
+      "saas": true
+    },
+    "icon": "Jottful.png",
+    "website": "https://jottful.com"
+  },
+  {
+    "name": "JouwWeb",
+    "category": "CMS",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "JouwWeb is an online website builder that allows internet users to create own website.",
+      "js": {
+        "JOUWWEB": ""
+      },
+      "pricing": [
+        "freemium",
+        "low",
+        "recurring"
+      ],
+      "saas": true,
+      "scriptSrc": "(?:cdn)?\\.(?:jwwb|jouwweb)\\.nl/"
+    },
+    "icon": "JouwWeb.png",
+    "website": "https://www.jouwweb.nl"
+  },
+  {
+    "name": "jPlayer",
+    "category": "Video players",
+    "categoryPriority": 7,
+    "definition": {
+      "description": "jPlayer is a cross-browser JavaScript library developed as a jQuery plugin which facilitates the embedding of web based media, notably HTML5 audio and video in addition to Adobe Flash based media.",
+      "implies": "jQuery",
+      "js": {
+        "jPlayerPlaylist": ""
+      },
+      "oss": true,
+      "scriptSrc": "/jquery\\.jplayer\\.min\\.js",
+      "scripts": "jquery\\.jplayer\\.min\\.js"
+    },
+    "icon": "jPlayer.png",
+    "website": "https://jplayer.org"
+  },
+  {
+    "name": "jqPlot",
+    "category": "JavaScript graphics",
+    "categoryPriority": 6,
+    "definition": {
+      "implies": "jQuery",
+      "scriptSrc": "jqplot.*\\.js"
+    },
+    "icon": "jqPlot.png",
+    "website": "https://www.jqplot.com"
+  },
+  {
+    "name": "jQTouch",
+    "category": "Mobile frameworks",
+    "categoryPriority": 8,
+    "definition": {
+      "description": "jQTouch is an open-source Zepto/ jQuery plugin with native animations, automatic navigation, and themes for mobile WebKit browsers like iPhone, G1 (Android), and Palm Pre.",
+      "js": {
+        "jQT": ""
+      },
+      "scriptSrc": "jqtouch.*\\.js"
+    },
+    "icon": "jQTouch.png",
+    "website": "https://jqtouch.com"
+  },
+  {
+    "name": "jQuery",
+    "category": "JavaScript libraries",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "jQuery is a JavaScript library which is a free, open-source software designed to simplify HTML DOM tree traversal and manipulation, as well as event handling, CSS animation, and Ajax.",
+      "js": {
+        "$.fn.jquery": "([\\d.]+)\\;version:\\1",
+        "jQuery.fn.jquery": "([\\d.]+)\\;version:\\1",
+        "jQuery.prototype.jquery": "([\\d.]+)\\;version:\\1"
+      },
+      "scriptSrc": [
+        "jquery",
+        "/jquery(?:-(\\d+\\.\\d+\\.\\d+))[/.-]\\;version:\\1",
+        "/(\\d+\\.\\d+\\.\\d+)/jquery(?:\\.min)\\.js\\;version:\\1"
+      ]
+    },
+    "icon": "jQuery.png",
+    "website": "https://jquery.com"
+  },
+  {
+    "name": "jQuery BlockUI",
+    "category": "JavaScript libraries",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "jQuery BlockUI is a plugin that simulates synchronous behavior in AJAX by temporarily blocking user interaction and adding DOM elements that visually indicate restricted activity until the block is removed.",
+      "requires": "jQuery",
+      "scriptSrc": "/jquery\\.blockUI\\.js"
+    },
+    "icon": "",
+    "website": "https://jquery.malsup.com/block"
+  },
+  {
+    "name": "jQuery CDN",
+    "category": "CDN",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "jQuery CDN is a way to include jQuery in a website without actually downloading and keeping it a website's folder.",
+      "implies": "jQuery",
+      "scriptSrc": "code\\.jquery\\.com/"
+    },
+    "icon": "jQuery.png",
+    "website": "https://code.jquery.com/"
+  },
+  {
+    "name": "jQuery DevBridge Autocomplete",
+    "category": "JavaScript libraries",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Ajax Autocomplete for jQuery allows you to easily create autocomplete/autosuggest boxes for text input fields.",
+      "implies": "jQuery",
+      "js": {
+        "$.devbridgeAutocomplete": "",
+        "jQuery.devbridgeAutocomplete": ""
+      },
+      "scriptSrc": [
+        "/devbridgeAutocomplete(?:-min)?\\.js",
+        "/jquery\\.devbridge-autocomplete/([0-9.]+)/jquery\\.autocomplete(?:.min)?\\.js\\;version:\\1"
+      ]
+    },
+    "icon": "jQuery.png",
+    "website": "https://www.devbridge.com/sourcery/components/jquery-autocomplete/"
+  },
+  {
+    "name": "jQuery Migrate",
+    "category": "JavaScript libraries",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Query Migrate is a javascript library that allows you to preserve the compatibility of your jQuery code developed for versions of jQuery older than 1.9.",
+      "implies": "jQuery",
+      "js": {
+        "jQuery.migrateVersion": "([\\d.]+)\\;version:\\1",
+        "jQuery.migrateWarnings": "",
+        "jqueryMigrate": ""
+      },
+      "scriptSrc": "jquery[.-]migrate(?:-([\\d.]+))?(?:\\.min)?\\.js(?:\\?ver=([\\d.]+))?\\;version:\\1?\\1:\\2"
+    },
+    "icon": "jQuery.png",
+    "website": "https://github.com/jquery/jquery-migrate"
+  },
+  {
+    "name": "jQuery Mobile",
+    "category": "Mobile frameworks",
+    "categoryPriority": 8,
+    "definition": {
+      "description": "jQuery Mobile is an HTML5-based user interface system designed to make responsive web sites and apps that are accessible on all smartphone, tablet and desktop devices.",
+      "implies": "jQuery",
+      "js": {
+        "jQuery.mobile.version": "^(.+)$\\;version:\\1"
+      },
+      "scriptSrc": "jquery[.-]mobile(?:-([\\d.]))?(?:\\.min)?\\.js(?:\\?ver=([\\d.]+))?\\;version:\\1?\\1:\\2"
+    },
+    "icon": "jQuery Mobile.png",
+    "website": "https://jquerymobile.com"
+  },
+  {
+    "name": "jQuery Modal",
+    "category": "JavaScript libraries",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "jQuery Modal is an overlay dialog box or in other words, a popup window that is made to display on the top or 'overlayed' on the current page.",
+      "dom": "link[href*='jquery.modal.min.css']",
+      "implies": "jQuery",
+      "oss": true,
+      "scriptSrc": "jquery-modal/([\\d\\.]+)/jquery\\.modal\\.min\\.js\\;version:\\1"
+    },
+    "icon": "jQuery Modal.png",
+    "website": "https://jquerymodal.com"
+  },
+  {
+    "name": "jQuery Payment",
+    "category": "Payment processors",
+    "categoryPriority": 8,
+    "definition": {
+      "description": "jQuery Payment is a general-purpose library for building credit card forms, validating input fields, and formatting card numbers.",
+      "oss": true,
+      "requires": "jQuery",
+      "scriptSrc": "/jquery-payment/jquery\\.payment\\.min\\.js"
+    },
+    "icon": "jQuery.png",
+    "website": "https://plugins.jquery.com/payment"
+  },
+  {
+    "name": "jQuery Sparklines",
+    "category": "JavaScript graphics",
+    "categoryPriority": 6,
+    "definition": {
+      "description": "jQuery Sparklines is a plugin that generates sparklines (small inline charts) directly in the browser using data supplied either inline in the HTML, or via javascript.",
+      "implies": "jQuery",
+      "scriptSrc": "jquery\\.sparkline.*\\.js"
+    },
+    "icon": "",
+    "website": "https://omnipotent.net/jquery.sparkline/"
+  },
+  {
+    "name": "jQuery UI",
+    "category": "JavaScript libraries",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "jQuery UI is a collection of GUI widgets, animated visual effects, and themes implemented with jQuery, Cascading Style Sheets, and HTML.",
+      "implies": "jQuery",
+      "js": {
+        "jQuery.ui.version": "^(.+)$\\;version:\\1"
+      },
+      "scriptSrc": [
+        "jquery-ui[.-]([\\d.]*\\d)[^/]*\\.js\\;version:\\1",
+        "([\\d.]+)/jquery-ui(?:\\.min)?\\.js\\;version:\\1",
+        "jquery-ui.*\\.js"
+      ]
+    },
+    "icon": "jQuery UI.png",
+    "website": "https://jqueryui.com"
+  },
+  {
+    "name": "jQuery-pjax",
+    "category": "Mobile frameworks",
+    "categoryPriority": 8,
+    "definition": {
+      "description": "jQuery PJAX is a plugin that uses AJAX and pushState.",
+      "implies": "jQuery",
+      "js": {
+        "jQuery.pjax": ""
+      },
+      "meta": {
+        "pjax-push": "",
+        "pjax-replace": "",
+        "pjax-timeout": ""
+      },
+      "scriptSrc": "jquery[.-]pjax(?:-([\\d.]))?(?:\\.min)?\\.js(?:\\?ver=([\\d.]+))?\\;version:\\1?\\1:\\2"
+    },
+    "icon": "",
+    "website": "https://github.com/defunkt/jquery-pjax"
+  },
+  {
+    "name": "jrni",
+    "category": "Appointment scheduling",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "jrni is a platform that supports customer revenue generation by centralizing booking, scheduling, and customer engagement processes within a single system.",
+      "saas": true,
+      "scriptSrc": "\\.bookingbug\\.com/",
+      "scripts": "\\.jrni\\.com"
+    },
+    "icon": "jrni.png",
+    "website": "https://www.jrni.com"
+  },
+  {
+    "name": "JS Charts",
+    "category": "JavaScript graphics",
+    "categoryPriority": 6,
+    "definition": {
+      "description": "JS Charts is a JavaScript-based tool for creating customizable charts, such as bar, pie, and line charts, with minimal coding required for integration into web projects.",
+      "js": {
+        "JSChart": ""
+      },
+      "scriptSrc": "jscharts.{0,32}\\.js"
+    },
+    "icon": "JS Charts.png",
+    "website": "https://www.jscharts.com"
+  },
+  {
+    "name": "JS.org",
+    "category": "Domain parking",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "JS.org is a provider of free subdomains for JavaScript-based projects.",
+      "dom": "link[href*='.js.org/'][rel='canonical']",
+      "oss": true
+    },
+    "icon": "JSOrg.png",
+    "website": "https://js.org"
+  },
+  {
+    "name": "Jscrambler",
+    "category": "Security",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Jscrambler is a client-side security solution for JavaScript that protects application code through obfuscation, runtime protection, and tamper detection to reduce the risk of reverse engineering and code manipulation.",
+      "saas": true,
+      "scriptSrc": "\\.jscrambler\\.com",
+      "scripts": "\\.jscrambler\\.com"
+    },
+    "icon": "Jscrambler.png",
+    "website": "https://jscrambler.com"
+  },
+  {
+    "name": "jsDelivr",
+    "category": "CDN",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "JSDelivr is a free public CDN for open-source projects.",
+      "dom": "link[href*='cdn.jsdelivr.net']",
+      "scriptSrc": "cdn\\.jsdelivr\\.net",
+      "xhr": "cdn\\.jsdelivr\\.net"
+    },
+    "icon": "jsdelivr-icon.png",
+    "website": "https://www.jsdelivr.com/"
+  },
+  {
+    "name": "JSEcoin",
+    "category": "Cryptominers",
+    "categoryPriority": 5,
+    "definition": {
+      "description": "JSEcoin is a way to mine, receive payments for your goods or services and transfer cryptocurrency.",
+      "js": {
+        "jseMine": ""
+      },
+      "scriptSrc": "^(?:https):?//load\\.jsecoin\\.com/load/"
+    },
+    "icon": "JSEcoin.png",
+    "website": "https://jsecoin.com/"
+  },
+  {
+    "name": "JShop",
+    "category": "Ecommerce",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "JShop is the ecommerce database solution marketed by Whorl Ltd. worldwide.",
+      "js": {
+        "jss_1stepDeliveryType": "",
+        "jss_1stepFillShipping": ""
+      }
+    },
+    "icon": "JShop.png",
+    "website": "https://www.whorl.co.uk"
+  },
+  {
+    "name": "JsObservable",
+    "category": "JavaScript libraries",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "JsObservable is integrated with JsViews and facilitates observable data manipulations that are immediately reflected in the data-bound templates.",
+      "oss": true
+    },
+    "icon": "JsObservable.png",
+    "website": "https://www.jsviews.com/#jsobservable"
+  },
+  {
+    "name": "jsPDF",
+    "category": "JavaScript libraries",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "jsPDF is an HTML5 client-side solution for generating PDF documents directly within web browsers.",
+      "js": {
+        "jsPDF.API": ""
+      },
+      "oss": true,
+      "pricing": [
+        "freemium"
+      ],
+      "scriptSrc": "/jspdf\\.min\\.js"
+    },
+    "icon": "jsPDF.png",
+    "website": "https://parall.ax/products/jspdf"
+  },
+  {
+    "name": "JsRender",
+    "category": "JavaScript libraries",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "JsRender is the template library. The library is developed and maintained by Microsoft employee Boris Moore and is used in projects such as Outlook.com and Windows Azure.",
+      "implies": "JsViews",
+      "oss": true,
+      "scriptSrc": "([\\d\\.]+)?/jsrender(?:\\.min)?\\.js\\;version:\\1"
+    },
+    "icon": "JsRender.png",
+    "website": "https://www.jsviews.com/#jsrender"
+  },
+  {
+    "name": "JSS",
+    "category": "Development",
+    "categoryPriority": 2,
+    "definition": {
+      "description": "JSS is an authoring tool for CSS which allows you to use JavaScript to describe styles in a declarative, conflict-free and reusable way.",
+      "dom": "style[data-jss]",
+      "oss": true
+    },
+    "icon": "JSS.png",
+    "website": "https://cssinjs.org/"
+  },
+  {
+    "name": "JsViews",
+    "category": "JavaScript libraries",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "JsViews is the MVVM library which provides two-way data binding for the template.",
+      "implies": [
+        "JsObservable",
+        "JsRender"
+      ],
+      "oss": true,
+      "scriptSrc": "([\\d\\.]+)?/jsviews(?:\\.min)?\\.js\\;version:\\1"
+    },
+    "icon": "JsViews.png",
+    "website": "https://www.jsviews.com/#jsviews"
+  },
+  {
+    "name": "JSZip",
+    "category": "JavaScript libraries",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "JSZip is a JavaScript library that enables the creation, reading, and manipulation of zip files in a browser environment.",
+      "js": {
+        "JSZip.version": "([\\d\\.]+)\\;version:\\1"
+      },
+      "oss": true,
+      "scriptSrc": "/jszip\\.min\\.js"
+    },
+    "icon": "",
+    "website": "https://stuk.github.io/jszip/"
+  },
+  {
+    "name": "JTL Shop",
+    "category": "Ecommerce",
+    "categoryPriority": 1,
+    "definition": {
+      "cookies": {
+        "JTLSHOP": ""
+      },
+      "description": "JTL Shop is an ecommerce product created by JTL Software company.",
+      "dom": "input[name*='JTLSHOP']",
+      "js": {
+        "JtlHelpers": ""
+      }
+    },
+    "icon": "JTL Shop.png",
+    "website": "https://www.jtl-software.de/online-shopsystem"
+  },
+  {
+    "name": "Jubna",
+    "category": "Personalization",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Jubna is a content recommendation engine that delivers personalized suggestions by analyzing user behavior and preferences.",
+      "pricing": [
+        "low",
+        "recurring"
+      ],
+      "saas": true,
+      "scriptSrc": "cdn\\.jubna\\.com"
+    },
+    "icon": "Jubna.png",
+    "website": "https://www.jubna.com"
+  },
+  {
+    "name": "Judge.me",
+    "category": "Reviews",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Judge.me is a reviews app that helps you collect and display product reviews and site reviews with photos, videos and Q&A.",
+      "js": {
+        "judgeme": ""
+      },
+      "pricing": [
+        "freemium",
+        "low",
+        "recurring"
+      ],
+      "saas": true,
+      "scriptSrc": "cdn\\.judge\\.me"
+    },
+    "icon": "Judge.png",
+    "website": "https://judge.me"
+  },
+  {
+    "name": "Jugem",
+    "category": "Blogs",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "Jugem is a blogging software from Japan that allows users to create, manage, and publish online content.",
+      "saas": true,
+      "scriptSrc": "imaging\\.jugem\\.jp"
+    },
+    "icon": "Jugem.png",
+    "website": "https://jugem.jp"
+  },
+  {
+    "name": "Juicer",
+    "category": "Content curation",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Juicer is a tool that aggregates brand hashtags and social media posts into a unified feed for websites, enabling moderation and content curation.",
+      "js": {
+        "Juicer.Active": "",
+        "JuicerBackbone.$": ""
+      },
+      "pricing": [
+        "freemium",
+        "low",
+        "recurring",
+        "payg"
+      ],
+      "saas": true,
+      "scriptSrc": "\\.juicer\\.io/"
+    },
+    "icon": "Juicer.png",
+    "website": "https://www.juicer.io"
+  },
+  {
+    "name": "JuicyAds",
+    "category": "Advertising",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "JuicyAds is a legitimate advertising network that specializes in adult content.",
+      "js": {
+        "adsbyjuicy": ""
+      },
+      "meta": {
+        "juicyads-site-verification": ""
+      },
+      "pricing": [
+        "payg"
+      ],
+      "saas": true
+    },
+    "icon": "JuicyAds.png",
+    "website": "https://www.juicyads.com"
+  },
+  {
+    "name": "Jumbo",
+    "category": "Performance",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Jumbo is a page speed optimizer app for Shopify based sites.",
+      "implies": "Shopify",
+      "scriptSrc": "mt\\.tryjumbo\\.com"
+    },
+    "icon": "Jumbo.png",
+    "website": "https://www.tryjumbo.com/"
+  },
+  {
+    "name": "JumpCloud",
+    "category": "Authentication",
+    "categoryPriority": 6,
+    "definition": {
+      "cookies": {
+        "_jumpcloud_user_console_": ""
+      },
+      "description": "JumpCloud is a cloud-based directory services platform offering single sign-on (SSO) and Active Directory-as-a-Service (ADaaS) functionalities.",
+      "pricing": [
+        "low",
+        "recurring",
+        "poa"
+      ],
+      "saas": true,
+      "scriptSrc": "\\.jumpcloud\\.com/"
+    },
+    "icon": "JumpCloud.png",
+    "website": "https://jumpcloud.com"
+  },
+  {
+    "name": "Jumpseller",
+    "category": "Ecommerce",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "Jumpseller is a cloud ecommerce solution for small businesses.",
+      "js": {
+        "Jumpseller": ""
+      },
+      "pricing": [
+        "low",
+        "recurring"
+      ],
+      "saas": true,
+      "scriptSrc": [
+        "assets\\.jumpseller\\.\\w+/",
+        "jumpseller-apps\\.herokuapp\\.\\w+/"
+      ]
+    },
+    "icon": "Jumpseller.png",
+    "website": "https://jumpseller.com"
+  },
+  {
+    "name": "Junip",
+    "category": "Reviews",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Junip provider of an ecommerce brand review platform designed to share customers' story, send review requests and display review content.",
+      "js": {
+        "junipLoaded": "\\;confidence:50",
+        "webpackChunkjunip_scripts": "\\;confidence:50"
+      },
+      "pricing": [
+        "freemium",
+        "recurring",
+        "payg"
+      ],
+      "requiresCategory": 6,
+      "saas": true,
+      "scriptSrc": "\\.juniphq\\.com/"
+    },
+    "icon": "Junip.png",
+    "website": "https://junip.co"
+  },
+  {
+    "name": "Juo",
+    "category": "A/B Testing",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Juo is a centralised experimentation platform for marketing and product teams.",
+      "pricing": [
+        "poa"
+      ],
+      "saas": true,
+      "scriptSrc": "cdn\\.juo\\.io/"
+    },
+    "icon": "Juo.png",
+    "website": "https://get.juo.io"
+  },
+  {
+    "name": "Juphy",
+    "category": "Shopify apps",
+    "categoryPriority": 8,
+    "definition": {
+      "description": "Juphy is an AI sales assistant designed for Shopify stores, enabling businesses to increase sales through automated customer engagement and support.",
+      "pricing": [
+        "mid",
+        "recurring"
+      ],
+      "requires": "Shopify",
+      "saas": true,
+      "scriptSrc": "static\\.juphy\\.com/"
+    },
+    "icon": "Juphy.png",
+    "website": "https://juphy.com"
+  },
+  {
+    "name": "Juspay",
+    "category": "Payment processors",
+    "categoryPriority": 8,
+    "definition": {
+      "description": "Juspay is a developer of an online platform designed to be used for mobile-based payments.",
+      "js": {
+        "Juspay": ""
+      }
+    },
+    "icon": "juspay.png",
+    "website": "https://juspay.in"
+  },
+  {
+    "name": "JUST",
+    "category": "Payment processors",
+    "categoryPriority": 8,
+    "definition": {
+      "description": "JUST is an one-click payment solution for online business and online shoppers.",
+      "pricing": [
+        "payg"
+      ],
+      "saas": true,
+      "scriptSrc": "checkout-button-.+/just-pay-button\\.js"
+    },
+    "icon": "JUST.png",
+    "website": "https://www.getjusto.com"
+  },
+  {
+    "name": "Justia",
+    "category": "CMS",
+    "categoryPriority": 1,
+    "definition": {
+      "cookies": {
+        "SESSJUSTIA": ""
+      },
+      "description": "Justia is a lawyer-based content management system (CMS).",
+      "js": {
+        "jmetadata": ""
+      },
+      "saas": true
+    },
+    "icon": "Justia.png",
+    "website": "https://www.justia.com"
+  },
+  {
+    "name": "Justuno",
+    "category": "Personalization",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Justuno is a visitor conversion optimization platform.",
+      "js": {
+        "JustunoApp": ""
+      },
+      "pricing": [
+        "recurring",
+        "low"
+      ],
+      "saas": true,
+      "scriptSrc": [
+        "my\\.jst\\.ai",
+        "cdn\\.justuno\\.com"
+      ]
+    },
+    "icon": "Justuno.png",
+    "website": "https://www.justuno.com"
+  },
+  {
+    "name": "Justuno App",
+    "category": "Shopify apps",
+    "categoryPriority": 8,
+    "definition": {
+      "description": "Justuno is a conversion marketing and analytics platform that provides retailers with tools to increase conversions.",
+      "implies": "Justuno",
+      "pricing": [
+        "freemium",
+        "recurring",
+        "low"
+      ],
+      "requires": "Shopify",
+      "saas": true,
+      "scriptSrc": "//scripttags\\.justuno\\.com/shopify_justuno"
+    },
+    "icon": "Justuno.png",
+    "website": "https://apps.shopify.com/justuno-pop-ups-email-conversion"
+  },
+  {
+    "name": "Juvo Leads",
+    "category": "Analytics",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Juvo Leads is a platform that integrates hosted chat, call tracking, and form tracking into a unified reporting system.",
+      "pricing": [
+        "low",
+        "recurring",
+        "payg"
+      ],
+      "saas": true,
+      "scripts": "cdn\\.juvoleads\\.com"
+    },
+    "icon": "JuvoLeads.png",
+    "website": "https://juvoleads.com"
+  },
+  {
+    "name": "JW Player",
+    "category": "Video players",
+    "categoryPriority": 7,
+    "definition": {
+      "description": "JW Player is an online video player with video engagement analytics, custom video player skins, and live video streaming capability.",
+      "dom": "div[data-video-provider*=jwplayer], div[class^='jwplayer']",
+      "js": {
+        "jwDefaults": "",
+        "jwplayer": "",
+        "jwplayerApiUrl": "",
+        "webpackJsonpjwplayer": ""
+      },
+      "oss": true,
+      "pricing": [
+        "low",
+        "recurring",
+        "freemium"
+      ],
+      "saas": true,
+      "scriptSrc": "\\.(?:jwplayer|jwpcdn)\\.com",
+      "xhr": "\\.jwpsrv\\.com"
+    },
+    "icon": "JW Player.png",
+    "website": "https://www.jwplayer.com"
+  }
+]

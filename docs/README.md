@@ -1,0 +1,67 @@
+# Fast Actions documentation
+
+Fast Actions is a Chrome Manifest V3 extension for quick web design and development actions. The existing application uses HTML, CSS and JavaScript without a package manager or application build step.
+
+- [Manual verification](testing.md)
+- [Installation, packaging and distribution](../deploy/README.md)
+- [Project overview](../README.md)
+- [Agent instructions](../AGENTS.md)
+- [Apache 2.0 license](../LICENSE) and [project attribution](../NOTICE)
+- [Organization contribution standards](https://github.com/Open-Layer/.github/blob/main/CONTRIBUTING.md)
+
+## Current architecture
+
+| File or directory | Responsibility |
+| --- | --- |
+| `manifest.json` | Extension identity, version, minimum Chrome version, permissions, popup and service worker registration. |
+| `popup.html`, `popup.css`, `popup.js` | Action list, result views, dynamic action imports, theme preferences and translation UI. |
+| `background.js` | Selection context menu, translator setting changes and handoff of selected text to the popup. |
+| `actions/*.js` | Individual actions, invoked with shared popup helpers. |
+| `actions/detect-technologies/*.json` | Bundled technology detection definitions and categories. |
+| `icons/` | Extension and technology images. |
+| `scripts/check.mjs` | Local static checks; run with `node scripts/check.mjs` from the repository root. |
+| `scripts/package.mjs` | Archives the committed extension and license notices as `dist/FastActions-<version>.zip`. |
+
+The popup imports an action when its button is clicked. Actions either use browser APIs directly or inject a function into the active page with `chrome.scripting.executeScript`. Results appear in the footer or a dedicated technology, IP or SEO view. There is no application server, database or container deployment in the current implementation.
+
+## Available flows
+
+The popup exposes seven actions:
+
+| Action | Implemented behavior |
+| --- | --- |
+| Pick Color | Opens the browser EyeDropper and copies the selected HEX color. |
+| Screenshot | Captures the visible tab and starts a PNG download. |
+| Viewport Size | Reads the active page's inner width, inner height and device pixel ratio; copies the dimensions. |
+| Format JSON | Parses the page body as JSON and replaces its presentation with formatted, highlighted JSON. The input limit is 5 MiB. Reload the page to restore its original presentation. |
+| Detect Tech | Matches page signals against bundled definitions and groups detected technologies. Detection is partial and cannot establish every server-side technology. |
+| IP to Location | Sends the active page's hostname to `https://ip.guide/<hostname>`, displays the returned network/location data and copies the returned IP or hostname fallback. |
+| SEO Checker | Inspects page metadata and other page signals, calculates a heuristic score and displays social previews, meta tags and a copyable fix prompt. |
+
+`copy-url` and `copy-title` modules are present, but their buttons have the `hidden` attribute in the current popup. They are not exposed as normal user actions. The numbered badges do not currently have keyboard shortcut handlers.
+
+Translation is a separate selection context menu flow. When enabled, selecting text and choosing **Fast Actions: Translate** stores the text, page title, URL and timestamp in `chrome.storage.session`, then opens the popup. The popup consumes and removes that handoff entry. It detects the source language and translates through the browser's `LanguageDetector` and `Translator` APIs. Availability depends on the browser, supported language pair and model availability; model downloads can require a click. There is no custom translation server in the application.
+
+## Permissions and data
+
+The current manifest requests:
+
+| Permission | Current use |
+| --- | --- |
+| `contextMenus` | Selection translation menu. |
+| `storage` | Persistent theme/translator preferences and temporary translation handoff. |
+| `activeTab` | Access to the tab after the user invokes the extension. |
+| `scripting` | Collect page signals, read selection or viewport, and format a JSON page. |
+| `clipboardWrite` | Copy action results and generated text. |
+
+The manifest does not declare broad `host_permissions`. Restricted browser pages can reject script injection or other tab operations. Browser APIs and external network requests still need manual verification in the target browser.
+
+IP lookup discloses the current hostname to the external `ip.guide` service. SEO previews may load image and favicon URLs obtained from the page. Screenshots are downloaded locally, and several actions replace clipboard contents. Use non-sensitive pages when testing.
+
+## Status and decisions
+
+The documentation describes source behavior, not completed browser acceptance testing. See [manual verification](testing.md) for pending checks and known limitations.
+
+Fast Actions uses the [Apache License, Version 2.0](../LICENSE), with project attribution in [NOTICE](../NOTICE). The [licensing decision](adr/0001-apache-2.0-license.md) records the maintainer's approval. Include both files in distributed packages and preserve applicable notices under the license. The [release decision](adr/0002-tagged-extension-releases.md) defines automated ZIP publication through version tags. Chrome Web Store distribution remains pending.
+
+Keep affected documentation and the changelog aligned with implementation changes. Record significant approved architecture decisions through the project's ADR process; do not replace the existing extension stack merely to match another project's infrastructure.

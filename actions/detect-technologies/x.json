@@ -1,0 +1,538 @@
+[
+  {
+    "name": "X-Cart",
+    "category": "Ecommerce",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "X-Cart is an open source PHP shopping cart ecommerce software platform.",
+      "implies": "PHP",
+      "js": {
+        "xcart_web_dir": "",
+        "xliteConfig": ""
+      },
+      "meta": {
+        "generator": "X-Cart(?: (\\d+))?\\;version:\\1"
+      },
+      "oss": true
+    },
+    "icon": "X-Cart.png",
+    "website": "https://kb.x-cart.com"
+  },
+  {
+    "name": "X-Clacks-Overhead",
+    "category": "Miscellaneous",
+    "categoryPriority": 10,
+    "definition": {
+      "description": "X-Clacks-Overhead is a non-standard HTTP header used to transmit tribute messages within server responses.",
+      "headers": {
+        "X-Clacks-Overhead": "^GNU Terry Pratchett$"
+      },
+      "saas": true
+    },
+    "icon": "XClacksOverhead.png",
+    "website": "https://xclacksoverhead.org/home/about"
+  },
+  {
+    "name": "X.ai",
+    "category": "Appointment scheduling",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "X.ai is a scheduling tool that organizes meeting times and improves lead conversion by adding embedded booking buttons to websites or within live chat applications.",
+      "js": {
+        "xdotaiAction": "",
+        "xdotaiButton": ""
+      },
+      "pricing": [
+        "low",
+        "recurring"
+      ],
+      "saas": true,
+      "scriptSrc": "(?:cdn)?x\\.ai/.*/xdotai-embed\\.js"
+    },
+    "icon": "X.ai.png",
+    "website": "https://x.ai"
+  },
+  {
+    "name": "Xajax",
+    "category": "JavaScript libraries",
+    "categoryPriority": 9,
+    "definition": {
+      "scriptSrc": "xajax_core.*\\.js"
+    },
+    "icon": "Xajax.png",
+    "website": "https://xajax-project.org"
+  },
+  {
+    "name": "Xanario",
+    "category": "Ecommerce",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "Xanario is an ecommerce platform that offers a system for online shop solutions, including CMS, CRM, shop management, blog integration, POS system, and warehouse management.",
+      "meta": {
+        "generator": "xanario shopsoftware"
+      }
+    },
+    "icon": "Xanario.png",
+    "website": "https://xanario.de"
+  },
+  {
+    "name": "Xano",
+    "category": "Database managers",
+    "categoryPriority": 2,
+    "definition": {
+      "description": "Xano is a no-code backend development platform that allows users to build and manage databases, APIs, and server-side logic without writing code.",
+      "js": {
+        "XanoBaseStorage": "",
+        "XanoClient": "",
+        "XanoCookieStorage": ""
+      },
+      "pricing": [
+        "freemium",
+        "mid",
+        "recurring"
+      ],
+      "saas": true
+    },
+    "icon": "Xano.png",
+    "website": "https://www.xano.com"
+  },
+  {
+    "name": "xCharts",
+    "category": "JavaScript graphics",
+    "categoryPriority": 6,
+    "definition": {
+      "dom": "link[href*='xcharts.css'], link[href*='xcharts.min.css']",
+      "implies": "D3",
+      "js": {
+        "xChart": ""
+      },
+      "scriptSrc": "xcharts\\.js"
+    },
+    "icon": "",
+    "website": "https://tenxer.github.io/xcharts/"
+  },
+  {
+    "name": "XCompliant",
+    "category": "Accessibility",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "XCompliant is an automated accessibility solution designed to support ADA and WCAG compliance by identifying and addressing accessibility issues across digital platforms.",
+      "pricing": [
+        "mid",
+        "recurring",
+        "poa"
+      ],
+      "saas": true,
+      "scriptSrc": "app\\.xcompliant\\.com"
+    },
+    "icon": "XCompliant.png",
+    "website": "https://xcompliant.com"
+  },
+  {
+    "name": "Xendit",
+    "category": "Payment processors",
+    "categoryPriority": 8,
+    "definition": {
+      "description": "Xendit is a payment gateway in Indonesia and Southeast Asia.",
+      "js": {
+        "Xendit.card": ""
+      },
+      "pricing": [
+        "payg"
+      ],
+      "saas": true,
+      "scriptSrc": "js\\.xendit\\.co/"
+    },
+    "icon": "Xendit.png",
+    "website": "https://www.xendit.co"
+  },
+  {
+    "name": "XenForo",
+    "category": "Message boards",
+    "categoryPriority": 1,
+    "definition": {
+      "cookies": {
+        "xf_csrf": "",
+        "xf_session": ""
+      },
+      "description": "XenForo is a PHP-based forum hosting program for communities that is designed to be deployed on a remote web server.",
+      "dom": "html[id*='XenForo'], html[id*='XF']",
+      "implies": [
+        "PHP",
+        "MySQL"
+      ],
+      "js": {
+        "XF.GuestUsername": ""
+      }
+    },
+    "icon": "XenForo.png",
+    "website": "https://xenforo.com"
+  },
+  {
+    "name": "Xenioo",
+    "category": "Live chat",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Xenioo is an omnichannel chatbot platform designed to create, manage, and deploy conversational agents across multiple messaging channels.",
+      "js": {
+        "Xenioo": ""
+      },
+      "pricing": [
+        "poa"
+      ],
+      "saas": true,
+      "scriptSrc": "static\\.xenioo\\.com"
+    },
+    "icon": "Xenioo.png",
+    "website": "https://www.xenioo.com"
+  },
+  {
+    "name": "Xeno Chat",
+    "category": "Live chat",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Xeno Chat is a messaging app that enables live responses to support customer attraction, conversion, and retention.",
+      "js": {
+        "_xeno._Utils": "",
+        "_xenoLoader": ""
+      },
+      "pricing": [
+        "mid",
+        "recurring",
+        "poa"
+      ],
+      "saas": true,
+      "scriptSrc": "cdn\\.xeno\\.app"
+    },
+    "icon": "Xeno.png",
+    "website": "https://xenoapp.com"
+  },
+  {
+    "name": "XGen Ai",
+    "category": "Personalization",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "XGen Ai is a cloud-based customer journey mapping tool that helps businesses manage product recommendations via artificial intelligence (AI).",
+      "pricing": [
+        "poa"
+      ],
+      "saas": true,
+      "scriptSrc": "//assets\\.xgen\\.dev/"
+    },
+    "icon": "XGen Ai.png",
+    "website": "https://xgen.ai"
+  },
+  {
+    "name": "Xitami",
+    "category": "Web servers",
+    "categoryPriority": 8,
+    "definition": {
+      "headers": {
+        "Server": "Xitami(?:/([\\d.]+))?\\;version:\\1"
+      }
+    },
+    "icon": "Xitami.png",
+    "website": "https://xitami.com"
+  },
+  {
+    "name": "Xiuno BBS",
+    "category": "CMS",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "Xiunobbs is an open-source, lightweight forum software designed for easy community management and customization.",
+      "implies": "PHP",
+      "meta": {
+        "author": "XiunoBBS\\s([\\d\\.]+)\\;version:\\1"
+      },
+      "oss": true
+    },
+    "icon": "Xiuno BBS.png",
+    "website": "https://xiunobbs.cn"
+  },
+  {
+    "name": "XMB",
+    "category": "Message boards",
+    "categoryPriority": 1,
+    "definition": {
+      "cookies": {
+        "xmblva": "",
+        "xmblvb": ""
+      }
+    },
+    "icon": "XMB.png",
+    "website": "https://www.xmbforum.com"
+  },
+  {
+    "name": "Xonic",
+    "category": "Ecommerce",
+    "categoryPriority": 1,
+    "definition": {
+      "meta": {
+        "keywords": "xonic-solutions"
+      },
+      "scriptSrc": "core/jslib/jquery\\.xonic\\.js\\.php"
+    },
+    "icon": "xonic.png",
+    "website": "https://www.xonic-solutions.de"
+  },
+  {
+    "name": "XOOPS",
+    "category": "CMS",
+    "categoryPriority": 1,
+    "definition": {
+      "implies": "PHP",
+      "js": {
+        "xoops": ""
+      },
+      "meta": {
+        "generator": "XOOPS"
+      }
+    },
+    "icon": "XOOPS.png",
+    "website": "https://xoops.org"
+  },
+  {
+    "name": "XpressEngine",
+    "category": "CMS",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "XpressEngine (XE) is an open-source content management system (CMS) designed for building and managing websites, blogs, and online communities.",
+      "meta": {
+        "generator": "XpressEngine"
+      },
+      "oss": true
+    },
+    "icon": "XpressEngine.png",
+    "website": "https://www.xpressengine.com/"
+  },
+  {
+    "name": "Xpresslane",
+    "category": "Payment processors",
+    "categoryPriority": 8,
+    "definition": {
+      "description": "Xpresslane is a checkout platform for ecommerce that focuses on increasing conversion during the checkout process.",
+      "dom": {
+        "link[href*='/assets/xpresslane.css']": {
+          "attributes": {
+            "href": "cdn\\.shopify\\.com/.+/assets/xpresslane\\.css"
+          }
+        }
+      },
+      "pricing": [
+        "payg"
+      ],
+      "saas": true,
+      "scriptSrc": "apps\\.xpresslane\\.in/"
+    },
+    "icon": "Xpresslane.png",
+    "website": "https://www.xpresslane.in"
+  },
+  {
+    "name": "XRegExp",
+    "category": "JavaScript libraries",
+    "categoryPriority": 9,
+    "definition": {
+      "js": {
+        "XRegExp.version": "^(.+)$\\;version:\\1"
+      },
+      "scriptSrc": [
+        "xregexp[.-]([\\d.]*\\d)[^/]*\\.js\\;version:\\1",
+        "/([\\d.]+)/xregexp(?:\\.min)?\\.js\\;version:\\1",
+        "xregexp.*\\.js"
+      ]
+    },
+    "icon": "XRegExp.png",
+    "website": "https://xregexp.com"
+  },
+  {
+    "name": "Xretail",
+    "category": "Ecommerce",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "Xretail is a subscription based product that enables the omni-channel ecommerce approach to its customers.",
+      "meta": {
+        "author": "^Xretail team$"
+      },
+      "pricing": [
+        "poa"
+      ],
+      "saas": true
+    },
+    "icon": "Xretail.png",
+    "website": "https://xretail.com"
+  },
+  {
+    "name": "Xserver",
+    "category": "Hosting",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Xserver engages in web hosting, web application and internet-related services.",
+      "dns": {
+        "SOA": "\\.xserver\\.jp"
+      },
+      "pricing": [
+        "low",
+        "recurring"
+      ]
+    },
+    "icon": "Xserver.png",
+    "website": "https://www.xserver.ne.jp"
+  },
+  {
+    "name": "XSLT",
+    "category": "Programming languages",
+    "categoryPriority": 5,
+    "definition": {
+      "description": "XSLT is designed for use as part of XSL, which is a stylesheet language for XML."
+    },
+    "icon": "W3C.png",
+    "website": "https://www.w3.org/TR/xslt-10"
+  },
+  {
+    "name": "Xsolla",
+    "category": "Payment processors",
+    "categoryPriority": 8,
+    "definition": {
+      "description": "Xsolla is a video game business system offering payment solutions and store management.",
+      "saas": true,
+      "scriptSrc": "\\.xsolla\\.(com|net)"
+    },
+    "icon": "Xsolla.png",
+    "website": "https://xsolla.com"
+  },
+  {
+    "name": "xtCommerce",
+    "category": "Ecommerce",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "xtCommerce is an ecommerce platform offering a complete solution for online shop management, including SEO, mobile optimization, and integrated payment systems.",
+      "js": {
+        "XT.version.version": "([\\d.]+)\\;version:\\1"
+      },
+      "meta": {
+        "generator": "xt:Commerce"
+      }
+    },
+    "icon": "xtCommerce.png",
+    "website": "https://www.xt-commerce.com"
+  },
+  {
+    "name": "Xtime",
+    "category": "Appointment scheduling",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Xtime is a company that provides automotive service scheduling and management solutions primarily for car dealerships and automotive service centers.",
+      "dom": "a[data-modified-by='xtime'],iframe[src*='xtime.net.au'],iframe[src*='x-time']",
+      "headers": {
+        "Access-Control-Allow-Origin": "\\.xtime\\.net"
+      },
+      "js": {
+        "xtime": ""
+      },
+      "pricing": [
+        "poa"
+      ],
+      "scriptSrc": "\\.xtime\\.com/scheduling",
+      "xhr": "xtime\\.net\\.au"
+    },
+    "icon": "Xtime.png",
+    "website": "https://xtime.com"
+  },
+  {
+    "name": "Xtra",
+    "category": "WordPress themes",
+    "categoryPriority": 7,
+    "definition": {
+      "description": "Xtra is a creative, responsive, live drag and drop and WordPress theme for any kind of websites.",
+      "dom": {
+        "link[href*='/wp-content/themes/xtra/']": {
+          "attributes": {
+            "href": "/wp-content/themes/xtra/.+core(?:-laptop|-mobile)?\\.css(?:\\?ver=(\\d+(?:\\.\\d+)+))?\\;version:\\1"
+          }
+        }
+      },
+      "pricing": [
+        "low",
+        "onetime"
+      ],
+      "requires": "WordPress",
+      "scriptSrc": "/wp-content/themes/xtra/.+custom\\.js(?:\\?ver=(\\d+(?:\\.\\d+)+))?\\;version:\\1"
+    },
+    "icon": "Xtra.png",
+    "website": "https://xtratheme.com"
+  },
+  {
+    "name": "Xtremepush",
+    "category": "Marketing automation",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Xtremepush is a customer engagement, personalization and data platform.",
+      "js": {
+        "xtremepush": ""
+      }
+    },
+    "icon": "Xtremepush.png",
+    "website": "https://xtremepush.com"
+  },
+  {
+    "name": "XtrixUI",
+    "category": "UI frameworks",
+    "categoryPriority": 7,
+    "definition": {
+      "description": "XtrixUI is a CrossFramework UI library designed for building WebApps, regardless of design experience.",
+      "oss": true,
+      "scripts": "XtrixUI"
+    },
+    "icon": "XtrixUI.png",
+    "website": "https://xtrixui.vercel.app"
+  },
+  {
+    "name": "Xverify",
+    "category": "Email",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Xverify is an intelligent email verification system that helps marketers eliminate hard bounces, reduce spam complaints, and minimize fraud to improve inbox deliverability.",
+      "js": {
+        "user_xverify_my_domain": ""
+      },
+      "pricing": [
+        "payg"
+      ],
+      "saas": true,
+      "scriptSrc": "www\\.xverify\\.com"
+    },
+    "icon": "Xverify.png",
+    "website": "https://www.xverify.com"
+  },
+  {
+    "name": "XWiki",
+    "category": "Wikis",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "XWiki is a free wiki software platform written in Java.",
+      "dom": "html[data-xwiki-]",
+      "excludes": "MediaWiki",
+      "implies": "Java\\;confidence:99",
+      "js": {
+        "XWiki.mainWiki": ""
+      },
+      "meta": {
+        "wiki": "xwiki"
+      }
+    },
+    "icon": "xwiki.png",
+    "website": "https://www.xwiki.org"
+  },
+  {
+    "name": "XYZScripts",
+    "category": "WordPress plugins",
+    "categoryPriority": 8,
+    "definition": {
+      "description": "XYZScripts is a provider of PHP clone scripts and WordPress plugins.",
+      "dom": "a[href*='xyzscripts.com/'] + a[href*='www.xyzscripts.com']",
+      "saas": true
+    },
+    "icon": "XYZScripts.png",
+    "website": "https://xyzscripts.com"
+  }
+]

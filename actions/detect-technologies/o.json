@@ -1,0 +1,3559 @@
+[
+  {
+    "name": "Oat UI",
+    "category": "UI frameworks",
+    "categoryPriority": 7,
+    "definition": {
+      "description": "Oat UI is a lightweight, semantic HTML, CSS, and JavaScript UI component library.",
+      "dom": "ot-accordion, ot-dropdown, ot-tabs, ot-toast",
+      "oss": true,
+      "scriptSrc": "(?:^|/)oat(?:\\.min)?\\.js(?:\\?|$)\\;confidence:50"
+    },
+    "icon": "Oat UI.png",
+    "website": "https://oat.ink"
+  },
+  {
+    "name": "Oat++",
+    "category": "Web frameworks",
+    "categoryPriority": 7,
+    "definition": {
+      "description": "Oat++ is an open source C++ Web Framework.",
+      "headers": {
+        "Server": "^oatpp/?([\\d.]+)?\\;version:\\1"
+      }
+    },
+    "icon": "Oat.png",
+    "website": "https://oatpp.io"
+  },
+  {
+    "name": "Obsidian Publish",
+    "category": "Documentation",
+    "categoryPriority": 2,
+    "definition": {
+      "description": "Obsidian Publish is an official, paid plugin for Obsidian that allows users to post selected notes to a directory on the publish.obsidian.md domain.",
+      "implies": [
+        "Prism",
+        "PIXIjs"
+      ],
+      "js": {
+        "siteInfo.host": "\\.obsidian\\.md"
+      },
+      "pricing": [
+        "low",
+        "recurring"
+      ],
+      "saas": true
+    },
+    "icon": "Obsidian Publish.png",
+    "website": "https://obsidian.md/publish"
+  },
+  {
+    "name": "Obviyo",
+    "category": "Shopify apps",
+    "categoryPriority": 8,
+    "definition": {
+      "description": "Obviyo is an ecommerce intelligence platform helping merchants personalize and optimize shopping experience.",
+      "js": {
+        "__hic.version": "([\\d.]+)\\;version:\\1"
+      },
+      "pricing": [
+        "freemium",
+        "mid",
+        "recurring"
+      ],
+      "requires": "Shopify",
+      "saas": true,
+      "scriptSrc": "deploy\\.hiconversion\\.com"
+    },
+    "icon": "Obviyo.png",
+    "website": "https://www.obviyo.com"
+  },
+  {
+    "name": "Occasion",
+    "category": "Appointment scheduling",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Occasion is an online booking system.",
+      "dom": [
+        "iframe[src*='app.getoccasion.com']",
+        "a[href*='app.getoccasion.com']"
+      ],
+      "js": {
+        "OCCSN.stack": "",
+        "occsnMerchantToken": ""
+      },
+      "pricing": [
+        "low",
+        "payg",
+        "recurring"
+      ],
+      "saas": true,
+      "scriptSrc": "app\\.getoccasion\\.com"
+    },
+    "icon": "Occasion.png",
+    "website": "https://www.getoccasion.com"
+  },
+  {
+    "name": "OceanWP",
+    "category": "WordPress themes",
+    "categoryPriority": 7,
+    "definition": {
+      "description": "OceanWP is a fast-loading WordPress theme that has great support for third-party plugins and drag-and-drop page builders.",
+      "dom": {
+        "body[class*='oceanwp-theme']": {
+          "text": ""
+        },
+        "link[id*='oceanwp']": {
+          "attributes": {
+            "href": "oceanwp\\S*\\.css(?:\\?ver=([0-9.]+))?\\;version:\\1"
+          }
+        }
+      },
+      "pricing": [
+        "low",
+        "recurring"
+      ],
+      "requires": "WordPress",
+      "scriptSrc": "themes/oceanwp\\S*\\.js(?:\\?ver=([0-9.]+))?\\;version:\\1"
+    },
+    "icon": "OceanWP.png",
+    "website": "https://oceanwp.org"
+  },
+  {
+    "name": "Ochanoko",
+    "category": "Ecommerce",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "Ochanoko is an ecommerce online shopping cart solutions, ecommerce web site hosting.",
+      "js": {
+        "ocnkProducts": ""
+      },
+      "pricing": [
+        "low",
+        "recurring"
+      ],
+      "saas": true,
+      "scriptSrc": "ocnk-min\\.js"
+    },
+    "icon": "Ochanoko.png",
+    "website": "https://www.ocnk.com"
+  },
+  {
+    "name": "ocStore",
+    "category": "Ecommerce",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "ocStore is an online store based on Opencart and open-source.",
+      "implies": "OpenCart",
+      "oss": true
+    },
+    "icon": "ocStore.png",
+    "website": "https://ocstore.com"
+  },
+  {
+    "name": "Oct8ne",
+    "category": "Live chat",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Oct8ne is a visual customer service software.",
+      "js": {
+        "oct8ne.agentsAvailable": "",
+        "oct8neApi": "",
+        "oct8neVars.pluginVersion": "([\\d\\.]+)\\;version:\\1"
+      },
+      "pricing": [
+        "poa"
+      ],
+      "saas": true,
+      "scriptSrc": "\\.oct8ne\\.com/"
+    },
+    "icon": "Oct8ne.png",
+    "website": "https://oct8ne.com"
+  },
+  {
+    "name": "Octane",
+    "category": "Buy now pay later",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Octane is a financing solution for motorcycles, ATVs, mowers, and other power sports and outdoor equipment.",
+      "saas": true,
+      "scriptSrc": "widget\\.octane\\.co"
+    },
+    "icon": "Octane.png",
+    "website": "https://octane.co"
+  },
+  {
+    "name": "Octane AI",
+    "category": "Widgets",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Octane AI provides a platform for engaging quizzes, data collection, and personalized Facebook Messenger and SMS automation.",
+      "js": {
+        "OctaneConfig": ""
+      },
+      "pricing": [
+        "low",
+        "recurring"
+      ],
+      "saas": true,
+      "scriptSrc": "\\.octaneai\\.com/"
+    },
+    "icon": "Octane AI.png",
+    "website": "https://www.octaneai.com"
+  },
+  {
+    "name": "Octipulse",
+    "category": "Content curation",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Octipulse is a platform that helps businesses manage and publish tailored content across digital platforms, enabling them to create a personalized cross-channel experience.",
+      "meta": {
+        "generator": "^OCTIPULSE$"
+      },
+      "saas": true
+    },
+    "icon": "Octipulse.png",
+    "website": "https://www.octipulse.com"
+  },
+  {
+    "name": "October CMS",
+    "category": "CMS",
+    "categoryPriority": 1,
+    "definition": {
+      "cookies": {
+        "october_session": ""
+      },
+      "description": "October is a free, open-source, self-hosted CMS platform based on the Laravel PHP Framework.",
+      "implies": "Laravel",
+      "js": {
+        "ocJSON": ""
+      },
+      "meta": {
+        "generator": "OctoberCMS"
+      },
+      "oss": true
+    },
+    "icon": "October CMS.png",
+    "website": "https://octobercms.com"
+  },
+  {
+    "name": "Octopress",
+    "category": "Static site generator",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "Octopress is a static blogging framework.",
+      "implies": "Jekyll",
+      "meta": {
+        "generator": "Octopress"
+      },
+      "scriptSrc": "/octopress\\.js"
+    },
+    "icon": "octopress.png",
+    "website": "https://octopress.org"
+  },
+  {
+    "name": "Octorate",
+    "category": "Reservations & delivery",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Octorate is a hotel booking system and channel manager, facilitating management of reservations across various platforms.",
+      "js": {
+        "octorate": ""
+      },
+      "pricing": [
+        "poa"
+      ],
+      "saas": true,
+      "scriptSrc": "\\.octorate\\.com/"
+    },
+    "icon": "Octorate.png",
+    "website": "https://octorate.com"
+  },
+  {
+    "name": "Ocuco FitMix",
+    "category": "Augmented reality",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Ocuco is now offering its customers FittingBox's FitMix, a virtual frame try-on tool.",
+      "js": {
+        "FitMix.WIDGET_BASE_URL": "static\\.fittingbox\\.com"
+      },
+      "pricing": [
+        "poa"
+      ],
+      "saas": true
+    },
+    "icon": "Ocuco.png",
+    "website": "https://www.ocuco.com/fitmix"
+  },
+  {
+    "name": "Ocular",
+    "category": "Livestreaming",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Ocular is a video ecommerce and live commerce platform facilitating transactions and shopping experiences through live broadcasts and interactive features.",
+      "pricing": [
+        "poa"
+      ],
+      "saas": true,
+      "scriptSrc": "widget\\.ocularsolution\\.com/"
+    },
+    "icon": "Ocular.png",
+    "website": "https://ocularsolution.com/"
+  },
+  {
+    "name": "Oculizm",
+    "category": "Reviews",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Oculizm is a conversion optimization tool that utilizes user-generated content and customer reviews to enhance consumer trust for retailers, resulting in increased sales and engagement.",
+      "saas": true,
+      "scriptSrc": "app\\.oculizm\\.com/"
+    },
+    "icon": "Oculizm.png",
+    "website": "https://oculizm.com"
+  },
+  {
+    "name": "Oddcast",
+    "category": "Marketing automation",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Oddcast is a platform that develops customized video and avatar-based marketing products tailored for small and medium-sized businesses and consumers.",
+      "js": {
+        "ODDCAST_HTTP_SERVER": "",
+        "OddcastDomain": ""
+      },
+      "saas": true,
+      "scriptSrc": "\\.oddcast\\.com/"
+    },
+    "icon": "Oddcast.png",
+    "website": "https://oddcast.com"
+  },
+  {
+    "name": "Oddle",
+    "category": "Reservations & delivery",
+    "categoryPriority": 9,
+    "definition": {
+      "cookies": {
+        "enableOddlePass": ""
+      },
+      "description": "Oddle is an online ordering system designed to streamline restaurant operations.",
+      "saas": true,
+      "scriptSrc": "oddle-pass-wrapper\\.s3\\.ap-southeast-1"
+    },
+    "icon": "Oddle.png",
+    "website": "https://oddle.me"
+  },
+  {
+    "name": "Odeum",
+    "category": "Media servers",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "Odeum is a SaaS platform for creating a video-based subscription service including a completely branded website & set of apps.",
+      "js": {
+        "OdeumAccount": ""
+      },
+      "pricing": [
+        "freemium",
+        "mid",
+        "recurring"
+      ],
+      "saas": true
+    },
+    "icon": "Odeum.png",
+    "website": "https://odeum.io"
+  },
+  {
+    "name": "Odometer.js",
+    "category": "JavaScript libraries",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Odometer.js is a JavaScript library that smoothly animates transitions between numeric values for counters and metrics.",
+      "js": {
+        "Odometer.init": ""
+      },
+      "oss": true,
+      "scriptSrc": "/js/odometer\\.min\\.js"
+    },
+    "icon": "HubSpot.png",
+    "website": "https://github.hubspot.com/odometer/docs/welcome"
+  },
+  {
+    "name": "Odoo",
+    "category": "CMS",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "Odoo is business management software which includes CRM, ecommerce, billing, accounting, manufacturing, warehouse, project management, and inventory management.",
+      "dom": "link[href*='/web/css/web.assets_common/'], link[href*='/web/css/website.assets_frontend/']",
+      "implies": [
+        "Python",
+        "PostgreSQL",
+        "Less"
+      ],
+      "js": {
+        "odoo.csrf_token": "",
+        "odoo.session_info": ""
+      },
+      "meta": {
+        "generator": "Odoo"
+      },
+      "oss": true,
+      "scriptSrc": "/web/js/(?:web\\.assets_common/|website\\.assets_frontend/)\\;confidence:25"
+    },
+    "icon": "Odoo.png",
+    "website": "https://odoo.com"
+  },
+  {
+    "name": "Offline.js",
+    "category": "JavaScript libraries",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Offline.js is a library that automatically alerts users when they have lost internet connectivity.",
+      "js": {
+        "Offline.confirmDown": "",
+        "Offline.state": ""
+      },
+      "oss": true,
+      "scriptSrc": "/(?:bundles/[^/]+|assets/javascripts|js)/offline\\.min\\.js"
+    },
+    "icon": "HubSpot.png",
+    "website": "https://github.hubspot.com/offline/docs/welcome"
+  },
+  {
+    "name": "Offset ",
+    "category": "Ecommerce",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "Offset is a platform designed to provide specialized solutions for wine ecommerce.",
+      "meta": {
+        "author": "www\\.offsetpartners\\.com"
+      },
+      "pricing": [
+        "poa"
+      ],
+      "saas": true
+    },
+    "icon": "Offset.png",
+    "website": "https://offsetpartners.com/wine-ecommerce-platform/"
+  },
+  {
+    "name": "Ohava",
+    "category": "CMS",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "Ohava is a platform for managing business websites and marketing.",
+      "saas": true,
+      "scriptSrc": "analytics\\.ohava\\.tools"
+    },
+    "icon": "Ohava.png",
+    "website": "https://ohava.com"
+  },
+  {
+    "name": "Okendo",
+    "category": "Shopify apps",
+    "categoryPriority": 8,
+    "definition": {
+      "description": "Okendo is a customer marketing platform with product ratings and reviews, customer photos and videos to help personalize experiences.",
+      "dom": {
+        "div.okeReviews": {
+          "attributes": {
+            "data-oke-reviews-version": "^([\\d.]+)$\\;version:\\1"
+          }
+        }
+      },
+      "implies": "Shopify",
+      "js": {
+        "okeReviewsWidgetOnInit": "",
+        "okeWidgetControlInit": "",
+        "okendoReviews": ""
+      },
+      "pricing": [
+        "low",
+        "recurring"
+      ],
+      "saas": true
+    },
+    "icon": "Okendo.png",
+    "website": "https://www.okendo.io"
+  },
+  {
+    "name": "OkMenu",
+    "category": "Widgets",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "OkMenu is a provider of a restaurant QR menu.",
+      "dom": "div#__okmenu__",
+      "pricing": [
+        "freemium",
+        "low",
+        "recurring",
+        "onetime"
+      ],
+      "saas": true
+    },
+    "icon": "OkMenu.png",
+    "website": "https://oktabletmenu.com"
+  },
+  {
+    "name": "Okta",
+    "category": "Authentication",
+    "categoryPriority": 6,
+    "definition": {
+      "description": "Okta is a platform in the Identity-as-a-Service (IDaaS) category.",
+      "js": {
+        "OktaAuth": "",
+        "isOktaEnabled": "",
+        "okta.cdnUrlHostname": "",
+        "okta.locale": "",
+        "oktaCurrentSessionUrl": ""
+      },
+      "pricing": [
+        "poa",
+        "freemium",
+        "recurring"
+      ],
+      "scriptSrc": "oktacdn\\.com/.+/([\\d.]+)/\\;version:\\1"
+    },
+    "icon": "Okta.png",
+    "website": "https://developer.okta.com"
+  },
+  {
+    "name": "Olapic",
+    "category": "Content curation",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Olapic is a content marketing tool specifically focused on visual marketing content.",
+      "js": {
+        "olapic": "",
+        "olapic.version": "^v([\\d\\.]+)$\\;version:\\1"
+      },
+      "pricing": [
+        "poa",
+        "high"
+      ],
+      "saas": true
+    },
+    "icon": "Olapic.png",
+    "website": "https://www.olapic.com"
+  },
+  {
+    "name": "Olark",
+    "category": "Live chat",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Olark is a cloud-based live chat solution.",
+      "js": {
+        "olark": "",
+        "olarkUserData": ""
+      },
+      "pricing": [
+        "payg"
+      ],
+      "saas": true,
+      "scriptSrc": "\\.olark\\.com/"
+    },
+    "icon": "Olark.png",
+    "website": "https://www.olark.com"
+  },
+  {
+    "name": "Oleoshop",
+    "category": "Ecommerce",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "Oleoshop is a platform that enables businesses to create and manage their own online stores.",
+      "meta": {
+        "generator": "Oleoshop\\.com"
+      },
+      "pricing": [
+        "low",
+        "recurring"
+      ],
+      "saas": true
+    },
+    "icon": "Oleoshop.png",
+    "website": "https://www.oleoshop.com"
+  },
+  {
+    "name": "Olvy",
+    "category": "Feature management",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Olvy is a feedback management platform that enables user-centric teams to analyze insights, streamline product development, and keep stakeholders informed.",
+      "js": {
+        "OlvyConfig": "",
+        "OlvyInstances": ""
+      },
+      "pricing": [
+        "freemium",
+        "mid",
+        "recurring",
+        "poa"
+      ],
+      "saas": true,
+      "scriptSrc": "app\\.olvy\\.co"
+    },
+    "icon": "Olvy.png",
+    "website": "https://olvy.co"
+  },
+  {
+    "name": "Omacro",
+    "category": "Marketing automation",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Omacro is a platform focused on enhancing digital engagement by facilitating connections and increasing conversion rates.",
+      "js": {
+        "omacro.buynow": ""
+      },
+      "pricing": [
+        "mid",
+        "recurring",
+        "poa"
+      ],
+      "saas": true,
+      "scriptSrc": "buynow\\.omacro\\.com"
+    },
+    "icon": "Omacro.png",
+    "website": "https://omacro.com"
+  },
+  {
+    "name": "Omeda",
+    "category": "Segmentation",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Omeda is a platform that enables the creation of new products by starting with accurate audience segmentation and targeting.",
+      "saas": true,
+      "scriptSrc": "olytics\\.omeda\\.com/"
+    },
+    "icon": "Omeda.png",
+    "website": "https://www.omeda.com"
+  },
+  {
+    "name": "Omega Commerce",
+    "category": "Ecommerce",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "Omega Commerce is a suite of ecommerce tools, including Omega Instant Search, Shopping Feeds, and Mipler Advanced Reports, designed to support product discovery, data synchronization, and performance reporting for online businesses.",
+      "js": {
+        "OMEGA_AUID": "",
+        "OMEGA_SHOP": ""
+      },
+      "pricing": [],
+      "requires": "Shopify",
+      "saas": true,
+      "scriptSrc": "\\.omegacommerce\\.com"
+    },
+    "icon": "OmegaCommerce.png",
+    "website": "https://omegacommerce.com"
+  },
+  {
+    "name": "Omeka",
+    "category": "CMS",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "Omeka is a free Content Management System (CMS) used by archives, historical societies, libraries, museums, and individual researchers for publishing digital collections.",
+      "dom": "link[rel*='stylesheet'][href*='css/myomeka.css'], link[rel*='stylesheet'][href*='/omeka/plugins/'], footer > p > a[href*='//omeka.org']",
+      "js": {
+        "Omeka": ""
+      },
+      "oss": true
+    },
+    "icon": "Omeka.png",
+    "website": "https://omeka.org"
+  },
+  {
+    "name": "Ometria",
+    "category": "Marketing automation",
+    "categoryPriority": 9,
+    "definition": {
+      "cookies": {
+        "ometria": ""
+      },
+      "description": "Ometria is a customer insight and marketing automation platform.",
+      "dom": "form[action*='api.ometria.com']",
+      "js": {
+        "AddOmetriaBasket": "",
+        "AddOmetriaIdentify": "",
+        "ometria": ""
+      },
+      "pricing": [
+        "poa"
+      ],
+      "saas": true,
+      "scriptSrc": "cdn\\.ometria\\.com"
+    },
+    "icon": "Ometria.png",
+    "website": "https://ometria.com"
+  },
+  {
+    "name": "Ometrics",
+    "category": "Live chat",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Ometrics is an AI chatbot solution that engages website visitors by understanding queries and delivering helpful responses.",
+      "js": {
+        "Ometrics.Animation": "",
+        "OmetricsBody": ""
+      },
+      "pricing": [
+        "freemium",
+        "mid",
+        "recurring"
+      ],
+      "saas": true,
+      "scriptSrc": "www\\.ometrics\\.com"
+    },
+    "icon": "Ometrics.png",
+    "website": "https://www.ometrics.com"
+  },
+  {
+    "name": "Omie",
+    "category": "Ecommerce",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "Omie is a combined content management and ecommerce system based in Brazil.",
+      "js": {
+        "omieInit": ""
+      },
+      "meta": {
+        "author": "^Omie$"
+      },
+      "pricing": [
+        "freemium",
+        "low",
+        "recurring"
+      ],
+      "saas": true
+    },
+    "icon": "Omie.png",
+    "website": "https://omie.com.br"
+  },
+  {
+    "name": "Omise",
+    "category": "Payment processors",
+    "categoryPriority": 8,
+    "definition": {
+      "description": "Omise is a payment gateway for Thailand, Japan and Singapore.",
+      "js": {
+        "Omise": "",
+        "OmiseCard": ""
+      },
+      "pricing": [
+        "payg"
+      ],
+      "scriptSrc": "cdn\\.omise\\.co"
+    },
+    "icon": "Omise.png",
+    "website": "https://www.omise.co"
+  },
+  {
+    "name": "Omni CMS",
+    "category": "CMS",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "Omni CMS (formerly OU Campus) is a web content management system developed by Modern Campus.",
+      "dom": "a[href*='a.cms.omniupdate.com/11/']",
+      "pricing": [
+        "poa"
+      ],
+      "saas": true
+    },
+    "icon": "Modern Campus.png",
+    "website": "https://moderncampus.com/products/web-content-management.html"
+  },
+  {
+    "name": "Omniconvert",
+    "category": "A/B Testing",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Omniconvert is an award-winning conversion rate optimization (CRO) software that can be used for A/B testing, online surveys, traffic segmentation.",
+      "dom": "link[href*='app.omniconvert.com']",
+      "js": {
+        "_omni": ""
+      },
+      "pricing": [
+        "mid",
+        "recurring"
+      ],
+      "scriptSrc": "cdn\\.omniconvert\\.com"
+    },
+    "icon": "Omniconvert.png",
+    "website": "https://www.omniconvert.com"
+  },
+  {
+    "name": "Omnikick",
+    "category": "Marketing automation",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Omnikick is a platform designed to help businesses engage, convert, and grow their customer base through targeted digital marketing strategies.",
+      "js": {
+        "omniKick.ready": ""
+      },
+      "pricing": [
+        "low",
+        "recurring"
+      ],
+      "saas": true
+    },
+    "icon": "Omnikick.png",
+    "website": "https://www.omnikick.com"
+  },
+  {
+    "name": "Omnisend",
+    "category": "Marketing automation",
+    "categoryPriority": 9,
+    "definition": {
+      "cookies": {
+        "omnisendSessionID": ""
+      },
+      "description": "Omnisend is an ecommerce marketing automation platform that provides an omnichannel marketing strategy for businesses.",
+      "js": {
+        "_omnisend": ""
+      },
+      "meta": {
+        "omnisend-site-verification": ""
+      },
+      "pricing": [
+        "low",
+        "freemium",
+        "recurring"
+      ],
+      "saas": true,
+      "scriptSrc": "omnisrc\\.com"
+    },
+    "icon": "Omnisend.png",
+    "website": "https://www.omnisend.com"
+  },
+  {
+    "name": "Omnisend Email Marketing & SMS",
+    "category": "Shopify apps",
+    "categoryPriority": 8,
+    "definition": {
+      "description": "Omnisend Email Marketing & SMS is an omnichannel marketing automation channel that allows Shopify store owners to manage their SMS, web push notifications, WhatsApp, Facebook messenger, pop-ups, segmentation.",
+      "implies": "Omnisend",
+      "pricing": [
+        "low",
+        "freemium",
+        "recurring"
+      ],
+      "requires": "Shopify",
+      "saas": true,
+      "scriptSrc": "omnis(?:nippet1|rc)\\.com/inShop/Embed/shopify\\.js"
+    },
+    "icon": "Omnisend.png",
+    "website": "https://apps.shopify.com/omnisend"
+  },
+  {
+    "name": "OmniWallet",
+    "category": "Loyalty & rewards",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "OmniWallet is an omnichannel loyalty SaaS platform that centralizes customer identification, incentive management, and behavioral tracking across online and offline channels.",
+      "js": {
+        "Omniwallet.ADMIN_API": "",
+        "OmniwalletPlugin": ""
+      },
+      "pricing": [
+        "mid",
+        "recurring"
+      ],
+      "saas": true
+    },
+    "icon": "OmniWallet.png",
+    "website": "https://omniwallet.net"
+  },
+  {
+    "name": "Omny Studio",
+    "category": "Widgets",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Omny Studio is a podcast hosting solution, which enables radio stations and enterprises to manage, monetize, publish, share, edit and analyze audio episodes.",
+      "dom": "iframe[src*='//omny.fm/shows/']",
+      "pricing": [
+        "poa"
+      ],
+      "saas": true
+    },
+    "icon": "Omny Studio.png",
+    "website": "https://omnystudio.com"
+  },
+  {
+    "name": "Omurga Sistemi",
+    "category": "CMS",
+    "categoryPriority": 1,
+    "definition": {
+      "implies": [
+        "MySQL",
+        "PHP"
+      ],
+      "meta": {
+        "generator": "^OS-Omurga Sistemi"
+      },
+      "pricing": [
+        "poa",
+        "recurring"
+      ],
+      "saas": true
+    },
+    "icon": "Omurga Sistemi.png",
+    "website": "https://www.os.com.tr"
+  },
+  {
+    "name": "On The Map",
+    "category": "SEO",
+    "categoryPriority": 8,
+    "definition": {
+      "description": "On The Map is a local business marketing system designed to help companies enhance visibility, manage online presence, and attract nearby customers through targeted digital strategies and data-driven tools.",
+      "saas": true,
+      "scripts": "\\.onthemapmarketing\\.com"
+    },
+    "icon": "OnTheMap.png",
+    "website": "https://www.onthemap.com"
+  },
+  {
+    "name": "OnChat",
+    "category": "Live chat",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "OnChat is a platform that uses an AI chatbot to handle customer support interactions while assisting with sales-related inquiries and customer communication.",
+      "js": {
+        "extractOnchatClickFromHref": "",
+        "getOnchatClickFromURL": ""
+      },
+      "pricing": [],
+      "saas": true,
+      "scriptSrc": "onchat\\.ai/onchat\\.js"
+    },
+    "icon": "OnChat.png",
+    "website": "https://onchat.ai"
+  },
+  {
+    "name": "Ondestek",
+    "category": "Live chat",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Ondestek is a live chat software that enables real-time customer communication through websites.",
+      "js": {
+        "$ondestek": ""
+      },
+      "pricing": [
+        "low",
+        "recurring"
+      ],
+      "saas": true,
+      "scriptSrc": "panel\\.ondestek\\.com/"
+    },
+    "icon": "Ondestek.png",
+    "website": "https://ondestek.com"
+  },
+  {
+    "name": "One Church Software",
+    "category": "CMS",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "One Church Software is a church management platform.",
+      "dom": "onechurch[url*='app\\.onechurchsoftware\\.com/']",
+      "pricing": [
+        "low",
+        "recurring"
+      ],
+      "saas": true,
+      "scripts": "app\\.onechurchsoftware\\.com"
+    },
+    "icon": "OneChurchSoftware.png",
+    "website": "https://onechurchsoftware.com"
+  },
+  {
+    "name": "One.com",
+    "category": "Hosting",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "One.com is a Denmark-based company offering bargain-priced WordPress and shared web hosting plans.",
+      "dns": {
+        "SOA": "ns\\d+\\.one\\.com"
+      },
+      "pricing": [
+        "low",
+        "recurring"
+      ]
+    },
+    "icon": "One.com.png",
+    "website": "https://www.one.com"
+  },
+  {
+    "name": "OneAll",
+    "category": "Authentication",
+    "categoryPriority": 6,
+    "definition": {
+      "description": "OneAll is a social login solution enables your users to sign into their accounts on a website or mobile app using their login details from networking sites.",
+      "js": {
+        "oa_social_login": ""
+      },
+      "pricing": [
+        "low",
+        "recurring"
+      ],
+      "saas": true,
+      "scriptSrc": "api\\.oneall\\.com/socialize"
+    },
+    "icon": "OneAll.png",
+    "website": "https://www.oneall.com"
+  },
+  {
+    "name": "OneAPM",
+    "category": "Performance",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "OneAPM is a platform providing end-to-end application performance management solutions, including real-time monitoring, anomaly detection, and data analysis for optimizing IT operations.",
+      "js": {
+        "BWEUM": ""
+      },
+      "pricing": [
+        "poa"
+      ],
+      "saas": true
+    },
+    "icon": "OneAPM.png",
+    "website": "https://www.oneapm.com"
+  },
+  {
+    "name": "OneCause",
+    "category": "Fundraising & donations",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "OneCause is a fundraising platform designed for nonprofits to manage all types of fundraising campaigns.",
+      "dom": "a[href*='.onecause.com/'][target='_blank']",
+      "pricing": [
+        "poa"
+      ],
+      "saas": true,
+      "scriptSrc": "\\.onecause\\.com/"
+    },
+    "icon": "OneCause.png",
+    "website": "https://www.onecause.com"
+  },
+  {
+    "name": "OneCommerce",
+    "category": "Ecommerce",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "OneCommerce is an ecommerce solution platform that improves conversion rates, supports marketing automation, and utilizes social proof.",
+      "saas": true,
+      "scripts": "onecommerce\\.io"
+    },
+    "icon": "OneCommerce.png",
+    "website": "https://onecommerce.io"
+  },
+  {
+    "name": "Onehub",
+    "category": "DMS",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "Onehub is a cloud-based platform that enables secure file sharing and access control for businesses and teams.",
+      "js": {
+        "Onehub": "",
+        "OnehubBarView": ""
+      },
+      "pricing": [
+        "mid",
+        "recurring"
+      ],
+      "saas": true,
+      "scripts": "\\.onehub\\.com"
+    },
+    "icon": "Onehub.png",
+    "website": "https://www.onehub.com"
+  },
+  {
+    "name": "Onepage",
+    "category": "Page builders",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "Onepage is a page-building software that enhances productivity by streamlining the creation and management of web pages.",
+      "pricing": [
+        "freemium",
+        "low",
+        "recurring"
+      ],
+      "saas": true,
+      "scripts": "\\.onepage\\.io"
+    },
+    "icon": "Onepage.png",
+    "website": "https://onepage.io"
+  },
+  {
+    "name": "OnePage Express",
+    "category": "WordPress themes",
+    "categoryPriority": 7,
+    "definition": {
+      "description": "OnePage Express is a beautiful WordPress theme that can be used to create an one page website in minutes by drag and drop.",
+      "dom": "link#one-page-express-style-css",
+      "js": {
+        "one_page_express_settings": ""
+      },
+      "pricing": [
+        "freemium",
+        "low",
+        "recurring",
+        "onetime"
+      ],
+      "requires": "WordPress",
+      "scriptSrc": "/wp-content/themes/one-page-express(?:-pro)?/"
+    },
+    "icon": "ExtendThemes.png",
+    "website": "https://onepageexpress.com"
+  },
+  {
+    "name": "OnePress Social Locker",
+    "category": "WordPress plugins",
+    "categoryPriority": 8,
+    "definition": {
+      "description": "Social Locker locks your most valuable site content behind a set of social buttons until the visitor likes, shares, +1s or tweets your page.",
+      "js": {
+        "__pandalockers": "",
+        "bizpanda": ""
+      },
+      "pricing": [
+        "freemium",
+        "low"
+      ],
+      "requires": "WordPress",
+      "scriptSrc": "/wp-content/plugins/social-?locker(?:-next-premium)?/bizpanda/assets/"
+    },
+    "icon": "OnePress Social Locker.png",
+    "website": "https://wordpress.org/plugins/social-locker"
+  },
+  {
+    "name": "OneSignal",
+    "category": "Marketing automation",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "OneSignal is a customer engagement messaging solution.",
+      "js": {
+        "OneSignal": "",
+        "__oneSignalSdkLoadCount": ""
+      },
+      "pricing": [
+        "low",
+        "freemium",
+        "recurring"
+      ],
+      "saas": true,
+      "scriptSrc": "cdn\\.onesignal\\.com"
+    },
+    "icon": "OneSignal.png",
+    "website": "https://onesignal.com"
+  },
+  {
+    "name": "OneStat",
+    "category": "Analytics",
+    "categoryPriority": 9,
+    "definition": {
+      "js": {
+        "OneStat_Pageview": ""
+      }
+    },
+    "icon": "OneStat.png",
+    "website": "https://www.onestat.com"
+  },
+  {
+    "name": "OneTag",
+    "category": "Advertising",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "OneTag is an advertising platform that automates the buying and selling of online ad space.",
+      "dom": "link[href*='.s-onetag.com']",
+      "pricing": [
+        "poa"
+      ],
+      "saas": true,
+      "scriptSrc": "signal-beacon\\.s-onetag\\.com/"
+    },
+    "icon": "OneTag.png",
+    "website": "https://onetag.com"
+  },
+  {
+    "name": "OneTrust",
+    "category": "Cookie compliance",
+    "categoryPriority": 9,
+    "definition": {
+      "cookies": {
+        "OptanonConsent": ""
+      },
+      "description": "OneTrust is a cloud-based data privacy management compliance platform.",
+      "dns": {
+        "TXT": "onetrust-domain-verification="
+      },
+      "scriptSrc": [
+        "cdn\\.cookielaw\\.org",
+        "optanon\\.blob\\.core\\.windows\\.net",
+        "otSDKStub\\.js",
+        "cdn\\.cookielaw\\.org",
+        "optanon\\.blob\\.core\\.windows\\.net"
+      ]
+    },
+    "icon": "OneTrust.png",
+    "website": "https://www.onetrust.com"
+  },
+  {
+    "name": "Oney",
+    "category": "Buy now pay later",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Oney is an app that gives consumers back the power over their spending and makes split payments universal.",
+      "js": {
+        "OneyMarketplace": "",
+        "isOneyActive": "",
+        "openOneyLayer": ""
+      },
+      "pricing": [
+        "payg"
+      ],
+      "requiresCategory": 6,
+      "scriptSrc": "/modules/oney(?:/)?/views/js/front\\.js"
+    },
+    "icon": "Oney.png",
+    "website": "https://www.oney.com"
+  },
+  {
+    "name": "Onfido",
+    "category": "Authentication",
+    "categoryPriority": 6,
+    "definition": {
+      "description": "Onfido is a technology company that helps businesses verify people's identities using a photo-based identity document, a selfie and artificial intelligence algorithms.",
+      "dom": "link[href*='.onfido.com'], iframe[src*='onfido.com']",
+      "headers": {
+        "content-security-policy": "(?:api|sync)\\.onfido\\.com"
+      },
+      "pricing": [
+        "payg",
+        "recurring",
+        "mid"
+      ],
+      "saas": true
+    },
+    "icon": "Onfido.png",
+    "website": "https://onfido.com"
+  },
+  {
+    "name": "ONiAD",
+    "category": "Advertising",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "ONiAd is a software platform that connects brands with their audience through omnichannel advertising.",
+      "pricing": [
+        "poa"
+      ],
+      "saas": true,
+      "scriptSrc": "track\\.oniad\\.com"
+    },
+    "icon": "ONiAD.png",
+    "website": "https://oniad.com"
+  },
+  {
+    "name": "Onicon",
+    "category": "Live chat",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Onicon is a Russian-based live chat software developed by Megagroup.",
+      "pricing": [
+        "low",
+        "recurring"
+      ],
+      "saas": true,
+      "scriptSrc": "\\.onicon\\.ru"
+    },
+    "icon": "Onicon.png",
+    "website": "https://onicon.ru"
+  },
+  {
+    "name": "Onjax",
+    "category": "CRM",
+    "categoryPriority": 5,
+    "definition": {
+      "description": "Onjax is a suite of sales and marketing tools designed to connect agents with more customers and support customer engagement and lead management.",
+      "pricing": [
+        "mid",
+        "recurring",
+        "poa"
+      ],
+      "saas": true,
+      "scripts": "\\.onjax\\.com"
+    },
+    "icon": "Onjax.png",
+    "website": "https://onjax.com"
+  },
+  {
+    "name": "Onlim",
+    "category": "CRM",
+    "categoryPriority": 5,
+    "definition": {
+      "description": "Onlim is a software platform designed for chatbots, social media management, and intelligent personal assistants.",
+      "js": {
+        "Onlim": "",
+        "OnlimChatbot": ""
+      },
+      "saas": true,
+      "scriptSrc": "app\\.onlim\\.com/"
+    },
+    "icon": "Onlim.png",
+    "website": "https://onlim.com"
+  },
+  {
+    "name": "Online Chat Centers",
+    "category": "Live chat",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Online Chat Centers is a live chat software platform designed to integrate with websites, enabling real-time customer communication and support across different online environments.",
+      "js": {
+        "occEmbedClick": ""
+      },
+      "pricing": [
+        "freemium",
+        "low",
+        "recurring"
+      ],
+      "saas": true,
+      "scripts": "www\\.onlinechatcenters\\.com"
+    },
+    "icon": "OCC.png",
+    "website": "https://www.onlinechatcenters.com"
+  },
+  {
+    "name": "Online Succes",
+    "category": "Marketing automation",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Online Succes is a Netherlands-based platform offering marketing automation and website visitor tracking.",
+      "pricing": [
+        "low",
+        "recurring"
+      ],
+      "saas": true,
+      "scripts": "connect\\.onlinesucces\\.nl"
+    },
+    "icon": "OnlineSucces.png",
+    "website": "https://www.onlinesucces.nl"
+  },
+  {
+    "name": "onlyfy Application Manager",
+    "category": "Recruitment & staffing",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "onlyfy Application Manager is applicant tracking and recruitment software formerly known as Prescreen, designed to manage hiring processes and candidate applications.",
+      "pricing": [
+        "mid",
+        "recurring"
+      ],
+      "saas": true,
+      "scriptSrc": "prescreen\\.io/.*iframeWidget\\.js"
+    },
+    "icon": "Onlyfy.png",
+    "website": "https://recruiting.xing.com/en/products/application-manager"
+  },
+  {
+    "name": "onpublix",
+    "category": "CMS",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "onpublix is a web content management system (CMS) platform for eBusinesses.",
+      "meta": {
+        "generator": "^onpublix\\s([\\d\\.]+)$\\;version:\\1"
+      },
+      "pricing": [
+        "onetime",
+        "mid",
+        "payg",
+        "recurring"
+      ],
+      "saas": true
+    },
+    "icon": "onpublix.png",
+    "website": "https://www.onpublix.de"
+  },
+  {
+    "name": "Onsen UI",
+    "category": "Mobile frameworks",
+    "categoryPriority": 8,
+    "definition": {
+      "description": "Onsen UI is an open-source HTML5 hybrid app framework offering mobile UI components for PhoneGap and Cordova development.",
+      "oss": true,
+      "saas": true,
+      "scriptSrc": "(/.*onsen.*min\\.js|.*angular-onsenui\\.min\\.js)"
+    },
+    "icon": "OnsenUI.png",
+    "website": "https://onsen.io"
+  },
+  {
+    "name": "OnShop",
+    "category": "Ecommerce",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "OnShop is an ecommerce platform for online merchants.",
+      "dom": "link[href*='cdn.onshop.asia/']",
+      "excludes": "OpenCart",
+      "implies": "PHP",
+      "meta": {
+        "generator": "Onshop Ecommerce"
+      },
+      "pricing": [
+        "poa"
+      ],
+      "saas": true
+    },
+    "icon": "Onshop.png",
+    "website": "https://onshop.asia"
+  },
+  {
+    "name": "OnSip",
+    "category": "Live chat",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "OnSip is a hosted VoIP solution that includes website chat functionality for business communication.",
+      "js": {
+        "Onsip": ""
+      },
+      "pricing": [
+        "low",
+        "recurring"
+      ],
+      "saas": true,
+      "scriptSrc": "js\\.onsip\\.com"
+    },
+    "icon": "OnSip.png",
+    "website": "https://www.onsip.com"
+  },
+  {
+    "name": "Onsite Support",
+    "category": "Live chat",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Onsite Support is a platform that uses AI-enhanced helpdesk tools to reduce operational costs, minimize product returns, and accelerate customer service response times.",
+      "pricing": [
+        "mid",
+        "recurring"
+      ],
+      "saas": true,
+      "scriptSrc": "static\\.onsitesupport\\.io"
+    },
+    "icon": "OnSiteSupport.png",
+    "website": "https://onsitesupport.io"
+  },
+  {
+    "name": "OnUniverse",
+    "category": "Page builders",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "OnUniverse is the first website builder and commerce platform built for mobile devices.",
+      "dom": "link[href*='onuniverse-assets.imgix.net'], img[src*='onuniverse-assets.imgix.net']",
+      "pricing": [
+        "freemium",
+        "low",
+        "recurring"
+      ],
+      "saas": true
+    },
+    "icon": "OnUniverse.png",
+    "website": "https://onuniverse.com"
+  },
+  {
+    "name": "Ookla Speedtest Custom",
+    "category": "Widgets",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Speedtest Custom is an and accurate testing solution that is HTML5-based, Flash-free and supports both mobile and desktop browsers built by Ookla.",
+      "dom": "iframe[src*='.speedtestcustom.com'], a[href*='.speedtestcustom.com']",
+      "headers": {
+        "content-security-policy": "\\.speedtestcustom\\.com"
+      },
+      "pricing": [
+        "freemium",
+        "mid",
+        "recurring"
+      ],
+      "saas": true,
+      "scriptSrc": "\\.speedtestcustom\\.com/"
+    },
+    "icon": "Ookla.png",
+    "website": "https://www.ookla.com/speedtest-custom"
+  },
+  {
+    "name": "Oopy",
+    "category": "Page builders",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "Oopy provides you with a simple and easy way to turn your Notion page into a performant website.",
+      "implies": [
+        "Notion",
+        "Next.js"
+      ],
+      "js": {
+        "__OOPY__": ""
+      },
+      "oss": false,
+      "pricing": [
+        "low",
+        "recurring"
+      ],
+      "saas": true
+    },
+    "icon": "Oopy.png",
+    "website": "https://oopy.us/"
+  },
+  {
+    "name": "Opal",
+    "category": "Development",
+    "categoryPriority": 2,
+    "definition": {
+      "description": "Opal is a Ruby-to-JavaScript compiler that allows Ruby code to run in web browsers by converting it into JavaScript.",
+      "dom": "script#opal-elementor-frontend-js, link[href*='opal-boostrap.css']",
+      "oss": true
+    },
+    "icon": "",
+    "website": "https://opalrb.org"
+  },
+  {
+    "name": "Open AdStream",
+    "category": "Advertising",
+    "categoryPriority": 9,
+    "definition": {
+      "js": {
+        "OAS_AD": ""
+      }
+    },
+    "icon": "Open AdStream.png",
+    "website": "https://www.xaxis.com"
+  },
+  {
+    "name": "Open eShop",
+    "category": "Ecommerce",
+    "categoryPriority": 1,
+    "definition": {
+      "implies": "PHP",
+      "meta": {
+        "author": "open-eshop\\.com",
+        "copyright": "Open eShop ?([0-9.]+)?\\;version:\\1"
+      }
+    },
+    "icon": "Open eShop.png",
+    "website": "https://open-eshop.com/"
+  },
+  {
+    "name": "Open Game Panel",
+    "category": "Hosting panels",
+    "categoryPriority": 2,
+    "definition": {
+      "cookies": {
+        "opengamepanel_web": ""
+      },
+      "description": "Open Game Panel is an open-source hosting control panel for deploying and managing multiplayer game servers.",
+      "dom": "span.controlpanellogin, .OGPVersionArea",
+      "implies": "PHP",
+      "oss": true
+    },
+    "icon": "Open Game Panel.png",
+    "website": "https://opengamepanel.org"
+  },
+  {
+    "name": "Open Graph",
+    "category": "Miscellaneous",
+    "categoryPriority": 10,
+    "definition": {
+      "description": "Open Graph is a protocol that is used to integrate any web page into the social graph.",
+      "dom": "meta[property*='og:']",
+      "oss": true
+    },
+    "icon": "Open Graph.png",
+    "website": "https://ogp.me"
+  },
+  {
+    "name": "Open Journal Systems",
+    "category": "DMS",
+    "categoryPriority": 1,
+    "definition": {
+      "cookies": {
+        "OJSSID": ""
+      },
+      "description": "Open Journal Systems (OJS) is an open-source software application for managing and publishing scholarly journals.",
+      "implies": "PHP",
+      "meta": {
+        "generator": "Open Journal Systems(?: ([\\d.]+))?\\;version:\\1"
+      }
+    },
+    "icon": "Open Journal Systems.png",
+    "website": "https://pkp.sfu.ca/ojs"
+  },
+  {
+    "name": "Open Web Analytics",
+    "category": "Analytics",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Open Web Analytics is an open-source web analytics tool that provides self-hosted, customizable tracking and reporting of website traffic and user behavior.",
+      "js": {
+        "OWA.config.baseUrl": "",
+        "owa_baseUrl": "",
+        "owa_cmds": ""
+      },
+      "oss": true
+    },
+    "icon": "Open Web Analytics.png",
+    "website": "https://www.openwebanalytics.com"
+  },
+  {
+    "name": "Open-Props",
+    "category": "UI frameworks",
+    "categoryPriority": 7,
+    "definition": {
+      "description": "Open-Props is a collection of CSS custom properties to help accelerate adaptive and consistent design.",
+      "dom": "link[href*='unpkg.com/open-props'][rel='stylesheet']",
+      "oss": true
+    },
+    "icon": "Open-Props.png",
+    "website": "https://open-props.style"
+  },
+  {
+    "name": "Open-Xchange App Suite",
+    "category": "Webmail",
+    "categoryPriority": 2,
+    "definition": {
+      "description": "Open-Xchange is a web-based communication, collaboration and office productivity software suite.",
+      "dom": "#io-ox-core, form > input[value='open-xchange-appsuite']",
+      "implies": "Java",
+      "js": {
+        "ox.version": ""
+      },
+      "pricing": [
+        "poa"
+      ],
+      "saas": true
+    },
+    "icon": "openxchange.png",
+    "website": "https://www.open-xchange.com/"
+  },
+  {
+    "name": "OpenBSD httpd",
+    "category": "Web servers",
+    "categoryPriority": 8,
+    "definition": {
+      "excludes": "Apache HTTP Server",
+      "headers": {
+        "Server": "^OpenBSD httpd"
+      },
+      "oss": true
+    },
+    "icon": "OpenBSD httpd.png",
+    "website": "https://man.openbsd.org/httpd.8"
+  },
+  {
+    "name": "OpenCart",
+    "category": "Ecommerce",
+    "categoryPriority": 1,
+    "definition": {
+      "cookies": {
+        "OCSESSID": ""
+      },
+      "description": "OpenCart is a free and open-source ecommerce platform used for creating and managing online stores.",
+      "dom": "link[href*='catalog/view/theme/rgen-opencart/'], footer#footer > a[href*='shop.opencart-russia.ru']",
+      "implies": [
+        "PHP",
+        "MySQL"
+      ],
+      "oss": true
+    },
+    "icon": "OpenCart.png",
+    "website": "https://www.opencart.com"
+  },
+  {
+    "name": "OpenCities",
+    "category": "CMS",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "OpenCities is a content management system built for government organizations.",
+      "js": {
+        "OpenCities": ""
+      },
+      "meta": {
+        "generator": "^Seamless\\.?CMS"
+      }
+    },
+    "icon": "granicus.png",
+    "website": "https://granicus.com/solution/govaccess/opencities/"
+  },
+  {
+    "name": "OpenCms",
+    "category": "CMS",
+    "categoryPriority": 1,
+    "definition": {
+      "dom": "link[href^='/opencms/']",
+      "headers": {
+        "Server": "OpenCms"
+      },
+      "implies": "Java",
+      "oss": true,
+      "scriptSrc": "opencms"
+    },
+    "icon": "OpenCms.png",
+    "website": "https://www.opencms.org"
+  },
+  {
+    "name": "OpenCV",
+    "category": "JavaScript libraries",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "OpenCV (Open Source Computer Vision Library) is an open source computer vision and machine learning software library.",
+      "implies": "WebAssembly",
+      "js": {
+        "opencvIsReady": ""
+      },
+      "oss": true
+    },
+    "icon": "OpenCV.png",
+    "website": "https://opencv.org"
+  },
+  {
+    "name": "OpenElement",
+    "category": "CMS",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "OpenElement is a free website building application with a WYSIWYG interface.",
+      "implies": "PHP",
+      "js": {
+        "OE.GETools": "",
+        "OEConfWEMenu": ""
+      },
+      "meta": {
+        "generator": "openElement\\s\\(([\\d\\.]+)\\)\\;version:\\1"
+      },
+      "oss": true
+    },
+    "icon": "OpenElement.png",
+    "website": "https://openelement.uk"
+  },
+  {
+    "name": "OpenGrok",
+    "category": "Miscellaneous",
+    "categoryPriority": 10,
+    "definition": {
+      "cookies": {
+        "OpenGrok": ""
+      },
+      "implies": "Java",
+      "meta": {
+        "generator": "OpenGrok(?: v?([\\d.]+))?\\;version:\\1"
+      }
+    },
+    "icon": "OpenGrok.png",
+    "website": "https://hub.opensolaris.org/bin/view/Project+opengrok/WebHome"
+  },
+  {
+    "name": "OpenGSE",
+    "category": "Web servers",
+    "categoryPriority": 8,
+    "definition": {
+      "description": "OpenGSE is a test suite used for testing servlet compliance.",
+      "headers": {
+        "Server": "GSE"
+      },
+      "implies": "Java"
+    },
+    "icon": "Google.png",
+    "website": "https://code.google.com/p/opengse"
+  },
+  {
+    "name": "OpenLayers",
+    "category": "Maps",
+    "categoryPriority": 6,
+    "definition": {
+      "description": "OpenLayers is an open-source JavaScript library for displaying map data in web browser.",
+      "js": {
+        "OpenLayers.VERSION_NUMBER": "([\\d.]+)\\;version:\\1",
+        "ol.AssertionError": "",
+        "ol.CanvasMap": ""
+      },
+      "oss": true,
+      "scriptSrc": "openlayers"
+    },
+    "icon": "OpenLayers.png",
+    "website": "https://openlayers.org"
+  },
+  {
+    "name": "OpenNemas",
+    "category": "CMS",
+    "categoryPriority": 1,
+    "definition": {
+      "headers": {
+        "X-Powered-By": "OpenNemas"
+      },
+      "meta": {
+        "generator": "OpenNemas"
+      }
+    },
+    "icon": "OpenNemas.png",
+    "website": "https://www.opennemas.com"
+  },
+  {
+    "name": "OpenPanel",
+    "category": "Analytics",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "OpenPanel is an open-source analytics library that enables developers to track and analyze user behavior, providing real-time insights and data visualization for improved decision-making across various platforms.",
+      "js": {
+        "openpanel.api": ""
+      },
+      "pricing": [
+        "freemium",
+        "low",
+        "recurring"
+      ],
+      "saas": true,
+      "scriptSrc": "//openpanel\\.dev/"
+    },
+    "icon": "OpenPanel.png",
+    "website": "https://openpanel.dev"
+  },
+  {
+    "name": "OpenPay",
+    "category": "Payment processors",
+    "categoryPriority": 8,
+    "definition": {
+      "description": "Openpay is an online and in-store payment solution enabling you to purchase now and pay later, with no interest.",
+      "scriptSrc": "openpay\\.com.\\au"
+    },
+    "icon": "openpay.png",
+    "website": "https://www.openpay.com.au/"
+  },
+  {
+    "name": "OpenResty",
+    "category": "Web servers",
+    "categoryPriority": 8,
+    "definition": {
+      "description": "OpenResty is a web platform based on nginx which can run Lua scripts using its LuaJIT engine.",
+      "headers": {
+        "Server": "openresty(?:/([\\d.]+))?\\;version:\\1"
+      },
+      "implies": [
+        "Nginx"
+      ]
+    },
+    "icon": "OpenResty.png",
+    "website": "https://openresty.org"
+  },
+  {
+    "name": "OpenSSL",
+    "category": "Web server extensions",
+    "categoryPriority": 7,
+    "definition": {
+      "description": "OpenSSL is a software library for applications that secure communications over computer networks against eavesdropping or need to identify the party at the other end.",
+      "headers": {
+        "Server": "OpenSSL(?:/([\\d.]+[a-z]?))?\\;version:\\1"
+      }
+    },
+    "icon": "OpenSSL.png",
+    "website": "https://openssl.org"
+  },
+  {
+    "name": "OpenStreetMap",
+    "category": "Maps",
+    "categoryPriority": 6,
+    "definition": {
+      "description": "OpenStreetMap is a free, editable map of the whole world that is being built by volunteers largely from scratch and released with an open-content license.",
+      "dom": "iframe[src*='openstreetmap.org'],iframe[data-lazy-src*='openstreetmap.org']",
+      "oss": true
+    },
+    "icon": "OpenStreetMap.png",
+    "website": "https://www.openstreetmap.org"
+  },
+  {
+    "name": "OpenSwoole",
+    "category": "Web frameworks",
+    "categoryPriority": 7,
+    "definition": {
+      "description": "OpenSwoole is a high-performance, asynchronous, event-driven, coroutine-based PHP framework.",
+      "headers": {
+        "Server": "OpenSwoole(?:/([\\d.]+))?\\;version:\\1"
+      },
+      "implies": "PHP",
+      "oss": true
+    },
+    "icon": "OpenSwoole.png",
+    "website": "https://openswoole.com"
+  },
+  {
+    "name": "OpenTable",
+    "category": "Reservations & delivery",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "OpenTable is an online restaurant-reservation service company founded by Sid Gorham, Eric Moe and Chuck Templeton on 2 July 1998 and is based in San Francisco, California.",
+      "dom": "iframe[src*='.opentable.com/'], form[action*='.opentable.com/'][target='_blank']",
+      "pricing": [
+        "mid",
+        "payg",
+        "recurring"
+      ],
+      "saas": true
+    },
+    "icon": "OpenTable.png",
+    "website": "https://restaurant.opentable.com"
+  },
+  {
+    "name": "OpenTiendas",
+    "category": "Ecommerce",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "OpenTiendas is a hosted no-code All in One ecommerce technology that allows anyone to create online stores with advanced features without plugins.",
+      "dom": "link[href*='/opentiendasfont/font/opentiendasfont.woff2']",
+      "meta": {
+        "generator": "^OpenTiendas$"
+      },
+      "pricing": [
+        "mid",
+        "recurring",
+        "payg"
+      ],
+      "saas": true
+    },
+    "icon": "OpenTiendas.png",
+    "website": "https://www.opentiendas.com"
+  },
+  {
+    "name": "Opentracker",
+    "category": "Analytics",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Opentracker is a real-time analytics tool that tracks website traffic, user behavior, and engagement.",
+      "saas": true,
+      "scriptSrc": "script\\.opentracker\\.net"
+    },
+    "icon": "Opentracker.png",
+    "website": "https://www.opentracker.net"
+  },
+  {
+    "name": "OpenUI5",
+    "category": "UI frameworks",
+    "categoryPriority": 7,
+    "definition": {
+      "cookies": {
+        "sap-usercontext": "sap-client"
+      },
+      "description": "OpenUI5 is a JavaScript UI Framework released by SAP under the Apache 2.0 license.",
+      "js": {
+        "sap.ui.version": "^(.+)$\\;version:\\1"
+      },
+      "meta": {
+        "sap-ui-fesr": ""
+      },
+      "oss": true,
+      "scriptSrc": "sap-ui-core\\.js"
+    },
+    "icon": "OpenUI5.png",
+    "website": "https://openui5.org"
+  },
+  {
+    "name": "OpenWeatherMap",
+    "category": "Maps",
+    "categoryPriority": 6,
+    "definition": {
+      "description": "OpenWeatherMap is a web-based platform that provides interactive maps displaying current weather conditions, precipitation, and related meteorological data across various geographic locations.",
+      "pricing": [
+        "mid",
+        "recurring",
+        "payg"
+      ],
+      "saas": true,
+      "scripts": "api\\.openweathermap\\.org"
+    },
+    "icon": "OpenWeatherMap.png",
+    "website": "https://openweathermap.org"
+  },
+  {
+    "name": "OpenWeb",
+    "category": "Advertising",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "OpenWeb is a social engagement platform that builds online communities around digital content.",
+      "js": {
+        "SPOTIM.initConversation": ""
+      },
+      "meta": {
+        "spotim-ads": ""
+      },
+      "pricing": [
+        "poa"
+      ],
+      "saas": true
+    },
+    "icon": "OpenWeb.png",
+    "website": "https://www.openweb.com"
+  },
+  {
+    "name": "OpenX",
+    "category": "Advertising",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "OpenX is a programmatic advertising technology company.",
+      "dom": "iframe[src*='.openx.net'], img[src*='.openx.net'], link[href*='.openx.net']",
+      "js": {
+        "openx.name": "openx"
+      },
+      "saas": true,
+      "scriptSrc": [
+        "https?://[^/]*\\.openx\\.net",
+        "https?://[^/]*\\.servedbyopenx\\.com"
+      ]
+    },
+    "icon": "OpenX.png",
+    "website": "https://openx.com"
+  },
+  {
+    "name": "OperateBeyond",
+    "category": "CRM",
+    "categoryPriority": 5,
+    "definition": {
+      "description": "OperateBeyond is a software development company that offers website design, automated inventory management, CRM, dealer websites, and DMS.",
+      "pricing": [
+        "poa"
+      ],
+      "scriptSrc": "//dealer-cdn\\.com/"
+    },
+    "icon": "OperateBeyond.png",
+    "website": "https://operatebeyond.com/dealer-websites-marketing"
+  },
+  {
+    "name": "Operoo",
+    "category": "LMS",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "Operoo is a school workflow platform that supports administrative processes and communication management within educational institutions.",
+      "saas": true,
+      "scriptSrc": "app\\.operoo\\.com"
+    },
+    "icon": "Operoo.png",
+    "website": "https://operoo.com"
+  },
+  {
+    "name": "Opigno LMS",
+    "category": "LMS",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "Opigno LMS is an open-source Learning Management System (LMS) based on Drupal, designed for creating and delivering online courses and educational content.",
+      "oss": true,
+      "requires": "Drupal",
+      "scripts": "opigno_(?:commerce|wtp_app|scorm|learning_path)"
+    },
+    "icon": "Opigno LMS.png",
+    "website": "https://www.opigno.org"
+  },
+  {
+    "name": "OpinionBar",
+    "category": "Surveys",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "OpinionBar is a platform offering feedback forms and surveys that provide cash payments.",
+      "headers": {
+        "Content-Security-Policy": "\\.opinionbar\\.com"
+      },
+      "saas": true,
+      "scripts": "\\.opinionbar\\.com"
+    },
+    "icon": "OpinionBar.png",
+    "website": "https://www.opinionbar.com"
+  },
+  {
+    "name": "OpinionLab",
+    "category": "Surveys",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "OpinionLab is an omnichannel customer feedback solution provider.",
+      "js": {
+        "OOo.Browser": "",
+        "OOo.version": "([\\d.]+)\\;version:\\1"
+      },
+      "pricing": [
+        "poa"
+      ],
+      "saas": true,
+      "scriptSrc": "\\.foresee\\.com/code/([\\d.]+)-oo/oo_engine\\.min\\.js\\;version:\\1"
+    },
+    "icon": "OpinionLab.png",
+    "website": "https://www.opinionlab.com"
+  },
+  {
+    "name": "OpnForm",
+    "category": "Form builders",
+    "categoryPriority": 8,
+    "definition": {
+      "cookies": {
+        "OpnForm_session": ""
+      },
+      "description": "OpnForm is a web-based tool for creating and sharing forms without requiring coding knowledge, enabling users to design and distribute forms.",
+      "pricing": [
+        "low",
+        "recurring"
+      ],
+      "saas": true,
+      "scripts": "api\\.opnform\\.com"
+    },
+    "icon": "OpnForm.png",
+    "website": "https://opnform.com"
+  },
+  {
+    "name": "Ops Calendar",
+    "category": "Marketing automation",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Ops Calendar is a marketing calendar to manage content marketing, social media, and more.",
+      "saas": true,
+      "scriptSrc": "app\\.opscalendar\\.com/"
+    },
+    "icon": "OpsCalendar.png",
+    "website": "https://opscalendar.com"
+  },
+  {
+    "name": "Optibase",
+    "category": "A/B Testing",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Optibase is an A/B testing app for Webflow, enabling data-driven decisions by testing various elements such as copy, design, or entire pages, aimed at improving site conversions.",
+      "js": {
+        "optibaseScriptLoaded": ""
+      },
+      "pricing": [
+        "freemium",
+        "low",
+        "recurring"
+      ],
+      "requires": "Webflow",
+      "saas": true,
+      "scriptSrc": "app\\.optibase\\.io/"
+    },
+    "icon": "Optibase.png",
+    "website": "https://www.optibase.io"
+  },
+  {
+    "name": "Optimise",
+    "category": "Affiliate programs",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Optimize Media Group is an UK-based performance advertising network.",
+      "js": {
+        "OMID": "^[0-9]+$"
+      },
+      "scriptSrc": "track\\.omguk\\.com"
+    },
+    "icon": "Optimise.png",
+    "website": "https://www.optimisemedia.com"
+  },
+  {
+    "name": "Optimizely",
+    "category": "A/B Testing",
+    "categoryPriority": 9,
+    "definition": {
+      "cookies": {
+        "optimizelyEndUserId": ""
+      },
+      "description": "Optimizely is an experimentation platform that helps developers build and run A/B tests on websites.",
+      "js": {
+        "optimizely": "",
+        "optimizelyClient.clientVersion": "([\\d\\.]+)\\;version:\\1",
+        "optimizelySdk": ""
+      },
+      "pricing": [
+        "poa",
+        "high"
+      ],
+      "saas": true,
+      "scriptSrc": "optimizely\\.com.*\\.js"
+    },
+    "icon": "Optimizely.png",
+    "website": "https://www.optimizely.com"
+  },
+  {
+    "name": "Optimizely Commerce",
+    "category": "Ecommerce",
+    "categoryPriority": 1,
+    "definition": {
+      "cookies": {
+        "EPi:StateMarker": ""
+      },
+      "description": "Optimizely Commerce is a complete suite for digital ecommerce and content management that uses artificial intelligence to deliver personalized experiences, individualised search rankings and product recommendations.",
+      "meta": {
+        "generator": "EPiServer"
+      },
+      "pricing": [
+        "poa"
+      ],
+      "requiresCategory": 6
+    },
+    "icon": "Optimizely.png",
+    "website": "https://www.optimizely.com/products/commerce/b2c/"
+  },
+  {
+    "name": "Optimizely Content Management",
+    "category": "CMS",
+    "categoryPriority": 1,
+    "definition": {
+      "cookies": {
+        "EPi:StateMarker": "",
+        "EPiServer": "",
+        "EPiSessionId": "",
+        "EPiTrace": ""
+      },
+      "description": "Optimizely Content Management (formerly EPiServer) is digital content, ecommerce, and marketing management solution designed for editors and marketers.",
+      "dom": "link[href*='/EPiServer.Forms/']",
+      "headers": {
+        "content-security-policy": "\\.episerver\\.net"
+      },
+      "implies": "Microsoft ASP.NET",
+      "js": {
+        "epi.EPiServer": ""
+      },
+      "meta": {
+        "generator": "EPiServer"
+      },
+      "pricing": [
+        "poa"
+      ],
+      "scriptSrc": "\\.episerver.net/"
+    },
+    "icon": "Optimizely.png",
+    "website": "https://www.optimizely.com/products/content/"
+  },
+  {
+    "name": "Optimole",
+    "category": "Digital asset management",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Optimole is a cloud-based platform that provides media optimization, real-time image transformations, and digital asset management for improved website performance and delivery.",
+      "js": {
+        "optimoleData": ""
+      },
+      "pricing": [
+        "low",
+        "recurring"
+      ],
+      "saas": true,
+      "scripts": "\\.i\\.optimole\\.com"
+    },
+    "icon": "Optimole.png",
+    "website": "https://optimole.com"
+  },
+  {
+    "name": "OptiMonk",
+    "category": "Cart abandonment",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "OptiMonk is an on-site message toolkit used to improve conversions using action-based popups ad bars.",
+      "dom": "link[href*='.optimonk.com']",
+      "pricing": [
+        "low",
+        "recurring",
+        "freemium"
+      ],
+      "saas": true,
+      "scriptSrc": "\\.optimonk\\.com/"
+    },
+    "icon": "OptiMonk.png",
+    "website": "https://www.optimonk.com"
+  },
+  {
+    "name": "Optimove",
+    "category": "Customer data platform",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Optimove is a relationship marketing hub powered by a combination of advanced customer modeling, predictive micro-segmentation and campaign automation technologies.",
+      "js": {
+        "optimoveSDK": "",
+        "optimoveSDKVersion": "([\\d\\.]+)\\;version:\\1"
+      },
+      "pricing": [
+        "high",
+        "recurring"
+      ],
+      "saas": true,
+      "scriptSrc": "\\.optimove\\.net/.+v([\\d\\.]+)\\.js\\;version:\\1"
+    },
+    "icon": "Optimove.png",
+    "website": "https://www.optimove.com"
+  },
+  {
+    "name": "Optimx Sports",
+    "category": "Page builders",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "OptimX Sports is a platform that provides professional website designs for hockey, rugby, and lacrosse teams using a state-of-the-art creation system.",
+      "js": {
+        "webpackJsonpoptimx_sports_client_website": ""
+      },
+      "pricing": [
+        "low",
+        "recurring"
+      ],
+      "saas": true,
+      "scripts": "/optimx-sports\\.appspot"
+    },
+    "icon": "OptimxSports.png",
+    "website": "https://optimxsports.com"
+  },
+  {
+    "name": "Optimy",
+    "category": "Fundraising & donations",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Optimy is a CSR platform that enhances social and business impact by streamlining social programs.",
+      "headers": {
+        "Content-Security-Policy": "optimyapp-css\\.s3"
+      },
+      "pricing": [
+        "poa"
+      ],
+      "saas": true,
+      "scriptSrc": "/js/optimy\\.js"
+    },
+    "icon": "Optimy.png",
+    "website": "https://www.optimy.com"
+  },
+  {
+    "name": "OptinMonster",
+    "category": "Marketing automation",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "OptinMonster is a conversion optimization tool that allows you to grow your email list.",
+      "js": {
+        "OptinMonsterApp": ""
+      },
+      "pricing": [
+        "low",
+        "recurring"
+      ]
+    },
+    "icon": "OptinMonster.png",
+    "website": "https://optinmonster.com"
+  },
+  {
+    "name": "OptinMonster plugin",
+    "category": "WordPress plugins",
+    "categoryPriority": 8,
+    "definition": {
+      "description": "OptinMonster is a lead-generation plugin for WordPress.",
+      "implies": "OptinMonster",
+      "pricing": [
+        "low",
+        "recurring"
+      ],
+      "requires": "WordPress",
+      "scriptSrc": "/wp-content/plugins/optinmonster/.+\\.js(?:\\?ver=(\\d+(?:\\.\\d+)+))?\\;version:\\1"
+    },
+    "icon": "OptinMonster.png",
+    "website": "https://optinmonster.com"
+  },
+  {
+    "name": "Optinopoli",
+    "category": "Marketing automation",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Optinopoli is a lead capture and sales conversion technology designed to collect, manage, and convert prospective customer information across digital touchpoints.",
+      "js": {
+        "optinopoli": ""
+      },
+      "saas": true,
+      "scriptSrc": "www\\.optinopoli\\.com"
+    },
+    "icon": "Optinopoli.png",
+    "website": "https://www.optinopoli.com"
+  },
+  {
+    "name": "OptKit",
+    "category": "Marketing automation",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "OptKit is a platform that delivers real-time, behavior-triggered calls to action based on user interactions and events across digital properties.",
+      "oss": true,
+      "scriptSrc": "cdn\\.optkit\\.com"
+    },
+    "icon": "OptKit.png",
+    "website": "https://optkit.com"
+  },
+  {
+    "name": "OpTuNE",
+    "category": "Ticket booking",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "OpTuNE is an online platform for booking and managing events, designed for artists, venues, and promoters.",
+      "pricing": [
+        "freemium",
+        "low",
+        "recurring"
+      ],
+      "saas": true,
+      "scripts": "\\.optune\\.me"
+    },
+    "icon": "OpTuNE.png",
+    "website": "https://www.optune.me"
+  },
+  {
+    "name": "Oracle Application Express",
+    "category": "Page builders",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "Oracle Application Express (APEX) is an enterprise low-code development platform from Oracle Corporation.",
+      "js": {
+        "apex.libVersions": "",
+        "apex_img_dir": ""
+      },
+      "pricing": [
+        "freemium"
+      ],
+      "saas": true
+    },
+    "icon": "Oracle.png",
+    "website": "https://apex.oracle.com"
+  },
+  {
+    "name": "Oracle Application Server",
+    "category": "Web servers",
+    "categoryPriority": 8,
+    "definition": {
+      "headers": {
+        "Server": "Oracle[- ]Application[- ]Server(?: Containers for J2EE)?(?:[- ](\\d[\\da-z./]+))?\\;version:\\1"
+      }
+    },
+    "icon": "Oracle.png",
+    "website": "https://www.oracle.com/technetwork/middleware/ias/overview/index.html"
+  },
+  {
+    "name": "Oracle BlueKai",
+    "category": "Segmentation",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Oracle BlueKai is a cloud-based big data platform that enables companies to personalize online, offline, and mobile marketing campaigns.",
+      "dom": "link[href*='tags.bluekai.com'],link[href*='tags.bkrtx.com']",
+      "js": {
+        "bluekaiLoaded": ""
+      },
+      "pricing": [
+        "poa"
+      ],
+      "saas": true,
+      "scriptSrc": "tags\\.(?:bluekai|bkrtx)\\.com/"
+    },
+    "icon": "Oracle.png",
+    "website": "https://www.oracle.com/cx/marketing/data-management-platform"
+  },
+  {
+    "name": "Oracle Commerce",
+    "category": "Ecommerce",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "Oracle Commerce is a unified B2B and B2C ecommerce platform.",
+      "dom": "input[name*='/atg/commerce/'], .atgShoppingBagContent",
+      "headers": {
+        "X-ATG-Version": "(?:ATGPlatform/([\\d.]+))?\\;version:\\1"
+      },
+      "saas": true
+    },
+    "icon": "Oracle.png",
+    "website": "https://www.oracle.com/applications/customer-experience/commerce/products/commerce-platform/index.html"
+  },
+  {
+    "name": "Oracle Commerce Cloud",
+    "category": "Ecommerce",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "Oracle Commerce Cloud is a cloud-native, fully featured, extensible SaaS ecommerce solution, delivered in the Oracle Cloud, supporting B2C and B2B models in a single platform.",
+      "dom": "#oracle-cc",
+      "headers": {
+        "OracleCommerceCloud-Version": "^(.+)$\\;version:\\1"
+      }
+    },
+    "icon": "Oracle.png",
+    "website": "https://cloud.oracle.com/commerce-cloud"
+  },
+  {
+    "name": "Oracle Content Management",
+    "category": "CMS",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "Oracle Content Management is a cloud-based platform designed for organizations to create, store, manage, and deliver digital content while supporting structured content organization, collaboration, and integration with other applications.",
+      "pricing": [
+        "poa"
+      ],
+      "saas": true,
+      "scriptSrc": "/_sitesclouddelivery/renderer/renderer\\.js"
+    },
+    "icon": "Oracle.png",
+    "website": "https://www.oracle.com/content-management"
+  },
+  {
+    "name": "Oracle Dynamic Monitoring Service",
+    "category": "Miscellaneous",
+    "categoryPriority": 10,
+    "definition": {
+      "description": "Oracle Dynamic Monitoring Service is a feature of Oracle WebLogic Server that provides real-time monitoring and diagnostic capabilities for Java applications running on the WebLogic Server.",
+      "headers": {
+        "x-oracle-dms-ecid": ""
+      },
+      "implies": "Oracle WebLogic Server"
+    },
+    "icon": "Oracle.png",
+    "website": "https://oracle.com"
+  },
+  {
+    "name": "Oracle HTTP Server",
+    "category": "Web servers",
+    "categoryPriority": 8,
+    "definition": {
+      "headers": {
+        "Server": "Oracle-HTTP-Server(?:/([\\d.]+))?\\;version:\\1"
+      }
+    },
+    "icon": "Oracle.png",
+    "website": "https://oracle.com"
+  },
+  {
+    "name": "Oracle Infinity",
+    "category": "Analytics",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Oracle Infinity is a digital analytics platform for tracking, measuring, and optimizing the performance and visitor behavior of enterprise websites and mobile apps.",
+      "pricing": [
+        "poa"
+      ],
+      "saas": true,
+      "scriptSrc": "c\\.oracleinfinity\\.io"
+    },
+    "icon": "Oracle.png",
+    "website": "https://www.oracle.com/cx/marketing/digital-intelligence/"
+  },
+  {
+    "name": "Oracle Linux",
+    "category": "Operating systems",
+    "categoryPriority": 6,
+    "definition": {
+      "description": "Oracle Linux is an enterprise Linux distribution by Oracle, designed for cloud and on-premises workloads.",
+      "headers": {
+        "server": "\\(Oracle Linux(?: Server)?\\)"
+      },
+      "oss": true
+    },
+    "icon": "Oracle.png",
+    "website": "https://www.oracle.com/linux/"
+  },
+  {
+    "name": "Oracle Maxymiser",
+    "category": "A/B Testing",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Oracle Maxymiser is a real-time behavioral targeting, in-session personalization, and product recommendations platform.",
+      "js": {
+        "maxy": "\\;confidence:20",
+        "mmsystem.getConfig": "\\;confidence:80"
+      },
+      "pricing": [
+        "poa"
+      ],
+      "saas": true,
+      "scriptSrc": "service\\.maxymiser\\.net"
+    },
+    "icon": "Oracle.png",
+    "website": "https://www.oracle.com/uk/cx/marketing/personalization-testing"
+  },
+  {
+    "name": "Oracle Moat Measurement",
+    "category": "Analytics",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Oracle Moat delivers solutions that are critical to measuring advertising effectiveness, including verification and attention, reach, and frequency as well as sales lift measurement.",
+      "scriptSrc": [
+        "moatads\\.com"
+      ]
+    },
+    "icon": "Oracle.png",
+    "website": "https://www.oracle.com/cx/advertising/measurement/"
+  },
+  {
+    "name": "Oracle Recommendations On Demand",
+    "category": "Analytics",
+    "categoryPriority": 9,
+    "definition": {
+      "scriptSrc": "atgsvcs.+atgsvcs\\.js"
+    },
+    "icon": "Oracle.png",
+    "website": "https://www.oracle.com/us/products/applications/commerce/recommendations-on-demand/index.html"
+  },
+  {
+    "name": "Oracle Web Cache",
+    "category": "Caching",
+    "categoryPriority": 7,
+    "definition": {
+      "description": "Oracle Web Cache is a browser and content management server, which improves the performance of web sites.",
+      "headers": {
+        "Server": "Oracle(?:AS)?[- ]Web[- ]Cache(?:[- /]([\\da-z./]+))?\\;version:\\1"
+      }
+    },
+    "icon": "Oracle.png",
+    "website": "https://oracle.com"
+  },
+  {
+    "name": "Oracle WebLogic Server",
+    "category": "Web servers",
+    "categoryPriority": 8,
+    "definition": {
+      "description": "Oracle WebLogic Server is a Java-based application server that provides a platform for developing, deploying, and running enterprise-level Java applications.",
+      "implies": "Java",
+      "pricing": [
+        "poa"
+      ]
+    },
+    "icon": "Oracle.png",
+    "website": "https://www.oracle.com/java/weblogic/"
+  },
+  {
+    "name": "Orama",
+    "category": "Search engines",
+    "categoryPriority": 4,
+    "definition": {
+      "description": "Orama is a platform offering full-text and vector search capabilities across 300 global locations.",
+      "dom": "li > a[href*='/@orama/orama'], link[href*='orama-search']",
+      "oss": true,
+      "pricing": [
+        "freemium",
+        "low",
+        "recurring",
+        "poa"
+      ],
+      "saas": true
+    },
+    "icon": "OramaSearch.png",
+    "website": "https://oramasearch.com"
+  },
+  {
+    "name": "Orange CDB",
+    "category": "CDN",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Orange CDB is a content delivery network (CDN) and edge computing solution that accelerates content distribution, improves traffic handling, and enhances performance by delivering web resources through geographically distributed servers.",
+      "headers": {
+        "X-Orange-Rule": "",
+        "X-Orange-Rule-Name": ""
+      },
+      "saas": true
+    },
+    "icon": "OrangeCDB.png",
+    "website": "https://wholesale.orange.com/international/en/our-solutions/cdn-content-delivery-boost.html"
+  },
+  {
+    "name": "Orankl",
+    "category": "Reviews",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Orankl is a provider email marketing and review services.",
+      "js": {
+        "Orankl": "",
+        "oranklInit": ""
+      },
+      "pricing": [
+        "freemium",
+        "low",
+        "recurring"
+      ],
+      "saas": true,
+      "scriptSrc": "www\\.orankl\\.com/"
+    },
+    "icon": "Orankl.png",
+    "website": "https://www.orankl.com"
+  },
+  {
+    "name": "OrbitFox",
+    "category": "WordPress plugins",
+    "categoryPriority": 8,
+    "definition": {
+      "description": "OrbitFox is a multi-featured WordPress plugin that works with the Elementor, Beaver Builder and Gutenberg site-building utilities by Themeisle.",
+      "dom": "link[href*='/wp-content/plugins/themeisle-companion/']",
+      "requires": "WordPress"
+    },
+    "icon": "OrbitFox.png",
+    "website": "https://themeisle.com/plugins/orbit-fox-companion"
+  },
+  {
+    "name": "Orchard Core",
+    "category": "CMS",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "Orchard Core is an open-source modular and multi-tenant application framework built with ASP.",
+      "headers": {
+        "x-generator": "^Orchard$",
+        "x-powered-by": "OrchardCore"
+      },
+      "implies": "Microsoft ASP.NET",
+      "meta": {
+        "generator": "Orchard"
+      },
+      "oss": true,
+      "scriptSrc": "/OrchardCore\\."
+    },
+    "icon": "Orchard Core.png",
+    "website": "https://orchardcore.net"
+  },
+  {
+    "name": "Orckestra",
+    "category": "Ecommerce",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "Orckestra is a provider of cloud-based digital unified and omnichannel commerce solutions for retail and manufacturing industries.",
+      "headers": {
+        "x-orckestra-commerce": ".NET Client",
+        "x-powered-by": "Orckestra"
+      },
+      "implies": "Microsoft ASP.NET",
+      "meta": {
+        "generator": "^C1 CMS Foundation - Free Open Source from Orckestra and https://github.com/Orckestra/C1-CMS-Foundation$"
+      },
+      "oss": true,
+      "pricing": [
+        "freemium",
+        "mid",
+        "recurring"
+      ],
+      "saas": true
+    },
+    "icon": "Orckestra.png",
+    "website": "https://www.orckestra.com"
+  },
+  {
+    "name": "Order Deadline",
+    "category": "Shopify apps",
+    "categoryPriority": 8,
+    "definition": {
+      "description": "Order Deadline is an estimated delivery, countdown timer, shipping date Shopify app.",
+      "implies": "Shopify",
+      "js": {
+        "orderDeadlineAppByEESL": ""
+      },
+      "pricing": [
+        "low",
+        "recurring"
+      ],
+      "saas": true
+    },
+    "icon": "Order Deadline.png",
+    "website": "https://apps.shopify.com/order-deadline"
+  },
+  {
+    "name": "Ordergroove",
+    "category": "Payment processors",
+    "categoryPriority": 8,
+    "definition": {
+      "description": "Ordergroove provides a SaaS (Software as a Service) based subscription and membership commerce platform.",
+      "headers": {
+        "content-security-policy": "\\.ordergroove\\.com"
+      },
+      "pricing": [
+        "recurring",
+        "mid"
+      ],
+      "scriptSrc": "\\.ordergroove\\.com/"
+    },
+    "icon": "ordergroove.png",
+    "website": "https://www.ordergroove.com/"
+  },
+  {
+    "name": "Ordering",
+    "category": "Reservations & delivery",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Ordering is a multi-store online ordering and delivery platform providing marketing and loyalty tools, along with native apps for businesses.",
+      "dom": "link[href*='apiv4.ordering.co']",
+      "pricing": [
+        "onetime",
+        "low",
+        "recurring",
+        "poa"
+      ],
+      "saas": true
+    },
+    "icon": "Ordering.png",
+    "website": "https://www.ordering.co"
+  },
+  {
+    "name": "OrderLogic app",
+    "category": "Shopify apps",
+    "categoryPriority": 8,
+    "definition": {
+      "description": "OrderLogic app allows you to define minimum and maximum product quantities for all products in your Shopify store.",
+      "implies": "Shopify",
+      "js": {
+        "OrderLogic.ALERTS_KEY": "",
+        "OrderLogic.DEFAULT_MONEY_FORMAT": "",
+        "OrderLogic.cartData": ""
+      },
+      "pricing": [
+        "low",
+        "recurring"
+      ],
+      "saas": true
+    },
+    "icon": "OrderLogic app.png",
+    "website": "https://apps.shopify.com/orderlogic"
+  },
+  {
+    "name": "OrderMyGear",
+    "category": "Ecommerce",
+    "categoryPriority": 1,
+    "definition": {
+      "cookies": {
+        "omg_redesigned_cart": ""
+      },
+      "description": "OrderMyGear is an online store platform helping dealers, decorators and distributors create custom web stores.",
+      "js": {
+        "BrightSites": ""
+      },
+      "pricing": [
+        "onetime",
+        "mid",
+        "recurring"
+      ],
+      "saas": true,
+      "scriptSrc": "\\.mybrightsites\\.com/"
+    },
+    "icon": "OrderMyGear.png",
+    "website": "https://www.ordermygear.com"
+  },
+  {
+    "name": "OrderPort",
+    "category": "Ecommerce",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "OrderPort is an eсommerce platform tailored for wineries, offering online sales, wine clubs, and point-of-sale integration.",
+      "dom": "span#updViewCart a[href*='orderport.net']",
+      "pricing": [
+        "freemium",
+        "mid",
+        "recurring"
+      ],
+      "requires": [
+        "Cart Functionality",
+        "Microsoft ASP.NET"
+      ],
+      "saas": true
+    },
+    "icon": "OrderPort.png",
+    "website": "https://orderport.net"
+  },
+  {
+    "name": "Ordersify Product Alerts",
+    "category": "Shopify apps",
+    "categoryPriority": 8,
+    "definition": {
+      "description": "Ordersify Product Alerts is a Shopify app which detects automatically product stock and send email alerts to contact immediately after your products are restocked.",
+      "implies": "Shopify",
+      "js": {
+        "ORDERSIFY_BIS.stockRemainingSetting": ""
+      },
+      "pricing": [
+        "freemium",
+        "low",
+        "recurring"
+      ],
+      "saas": true,
+      "scriptSrc": "cdn\\.ordersify\\.com/sdk/productalerts-shopify\\.js"
+    },
+    "icon": "Ordersify.png",
+    "website": "https://ordersify.com/products/product-alerts"
+  },
+  {
+    "name": "OrderYOYO",
+    "category": "Ecommerce",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "OrderYOYO is an online ordering, payment, and marketing software solution provider.",
+      "dom": "a[href*='.orderyoyo.com/'][target='_blank']",
+      "js": {
+        "SmartBannerOY": ""
+      },
+      "pricing": [
+        "low",
+        "recurring"
+      ],
+      "saas": true
+    },
+    "icon": "OrderYOYO.png",
+    "website": "https://orderyoyo.com"
+  },
+  {
+    "name": "Oreed",
+    "category": "LMS",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "Oreed is a learning experience platform, centralizing all organizational learning, training, and development activities.",
+      "dom": "body[class*='oreed-lms'], link[href*='.oreed.app/']",
+      "pricing": [
+        "recurring",
+        "poa"
+      ],
+      "saas": true
+    },
+    "icon": "Oreed.png",
+    "website": "https://oreed.org/en"
+  },
+  {
+    "name": "Orimon.ai",
+    "category": "Marketing automation",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Orimon.ai is a platform that helps generate leads, automate customer support, and drive sales through AI-based solutions.",
+      "dom": "iframe[src*='bot.orimon.ai/']",
+      "pricing": [
+        "freemium",
+        "low",
+        "recurring"
+      ],
+      "saas": true,
+      "scripts": "bot\\.orimon\\.ai"
+    },
+    "icon": "Orimon.png",
+    "website": "https://orimon.ai"
+  },
+  {
+    "name": "Orioly",
+    "category": "Appointment scheduling",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Orioly is a booking and management platform for tours and activities that automates scheduling, reservations, and related business processes.",
+      "js": {
+        "isOriolyLoaded": ""
+      },
+      "pricing": [
+        "mid",
+        "recurring"
+      ],
+      "saas": true,
+      "scriptSrc": "book-now\\.orioly\\.com"
+    },
+    "icon": "Orioly.png",
+    "website": "https://orioly.com"
+  },
+  {
+    "name": "OroCommerce",
+    "category": "Ecommerce",
+    "categoryPriority": 1,
+    "definition": {
+      "cookies": {
+        "orosfid": ""
+      },
+      "description": "OroCommerce is an open-source B2B ecommerce platform designed to meet the needs of B2B companies, offering features like advanced product management, customer segmentation, and complex pricing structures.",
+      "dom": "script[data-requiremodule^='oro/'], script[data-requiremodule^='oroui/'], script[src*='/oroui.js'], body[data-bound-view^='oroui/js/']",
+      "implies": [
+        "PHP",
+        "Symfony"
+      ],
+      "oss": true,
+      "pricing": [
+        "poa"
+      ],
+      "saas": true,
+      "scriptSrc": "oro\\.min\\.js\\?version=([\\d.]+)\\;version:\\1"
+    },
+    "icon": "orocommerce.png",
+    "website": "https://oroinc.com"
+  },
+  {
+    "name": "Ortto",
+    "category": "Marketing automation",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Ortto is a marketing automation and customer data platform that integrates your data, messaging, and analytics into one unified system.",
+      "js": {
+        "AP3_WIDGETS_PREFIX": ""
+      },
+      "pricing": [
+        "freemium",
+        "mid",
+        "recurring"
+      ],
+      "saas": true
+    },
+    "icon": "Ortto.png",
+    "website": "https://ortto.com"
+  },
+  {
+    "name": "Osano",
+    "category": "Cookie compliance",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Osano is a data privacy platform that helps a website become compliant with laws such as GDPR and CCPA.",
+      "js": {
+        "Osano": ""
+      },
+      "pricing": [
+        "freemium",
+        "mid",
+        "recurring"
+      ],
+      "saas": true,
+      "scriptSrc": "cmp\\.osano\\.com/"
+    },
+    "icon": "Osano.png",
+    "website": "https://www.osano.com"
+  },
+  {
+    "name": "osCommerce",
+    "category": "Ecommerce",
+    "categoryPriority": 1,
+    "definition": {
+      "cookies": {
+        "osCsid": ""
+      },
+      "description": "OsCommerce is an open-source ecommerce and online store-management software program​.",
+      "dom": "input[name='osCsid'], a[name='osCsid'], tr.infoBoxHeading, td.infoBoxHeading, table.infoBoxHeading",
+      "implies": [
+        "PHP",
+        "MySQL"
+      ],
+      "oss": true
+    },
+    "icon": "osCommerce.png",
+    "website": "https://www.oscommerce.com"
+  },
+  {
+    "name": "OSI Tracker",
+    "category": "Affiliate programs",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "OSI Tracker is an affiliate marketing and tracking software.",
+      "pricing": [
+        "mid",
+        "recurring"
+      ],
+      "saas": true,
+      "scriptSrc": "\\.ositracker\\.com/"
+    },
+    "icon": "OSITracker.png",
+    "website": "https://ositracker.com"
+  },
+  {
+    "name": "Osterreichische Post",
+    "category": "Shipping carriers",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Österreichische Post is an Austrian logistics and postal services provider.",
+      "requiresCategory": 6,
+      "text": [
+        "\\bpost\\.at\\b",
+        "\\bPost AG\\b",
+        "\\b[ÖO]sterreichische Post\\b"
+      ]
+    },
+    "icon": "Post AG.png",
+    "website": "https://www.post.at"
+  },
+  {
+    "name": "osTicket",
+    "category": "Issue trackers",
+    "categoryPriority": 2,
+    "definition": {
+      "cookies": {
+        "OSTSESSID": ""
+      },
+      "description": "osTicket is an open-source support ticket system that allows businesses to manage and streamline customer support requests through a centralized platform, including features for ticket tracking, automation, and reporting.",
+      "implies": [
+        "PHP",
+        "MySQL"
+      ],
+      "oss": true
+    },
+    "icon": "osTicket.png",
+    "website": "https://osticket.com"
+  },
+  {
+    "name": "ostr.io",
+    "category": "Analytics",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "ostr.io is a platform that provides site monitoring and analytics services, enabling the collection and analysis of performance and usage data.",
+      "oss": true,
+      "pricing": [
+        "freemium",
+        "low",
+        "recurring"
+      ],
+      "scriptSrc": "analytics\\.ostr\\.io"
+    },
+    "icon": "ostr.png",
+    "website": "https://ostr.io"
+  },
+  {
+    "name": "otrs",
+    "category": "Issue trackers",
+    "categoryPriority": 2,
+    "definition": {
+      "headers": {
+        "X-Powered-By": "OTRS ([\\d.]+)\\;version:\\1"
+      },
+      "implies": "Perl",
+      "scriptSrc": "^/otrs-web/js/"
+    },
+    "icon": "otrs.png",
+    "website": "https://www.otrs.com"
+  },
+  {
+    "name": "OtterText",
+    "category": "Marketing automation",
+    "categoryPriority": 9,
+    "definition": {
+      "cookies": {
+        "otter_text_session": ""
+      },
+      "description": "OtterText is a platform offering SMS marketing and automation solutions designed to enhance communication and streamline marketing campaigns.",
+      "pricing": [
+        "mid",
+        "recurring"
+      ],
+      "saas": true,
+      "scriptSrc": "app\\.ottertext\\.com"
+    },
+    "icon": "OtterText.png",
+    "website": "https://ottertext.com"
+  },
+  {
+    "name": "Otto",
+    "category": "Appointment scheduling",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Otto is a veterinary workflow platform that streamlines scheduling, communication, and payment processes in a single system.",
+      "js": {
+        "otto.id": "",
+        "ottoCareMicrosite": ""
+      },
+      "saas": true
+    },
+    "icon": "Otto.png",
+    "website": "https://otto.vet/otto-flow"
+  },
+  {
+    "name": "OTYS",
+    "category": "Recruitment & staffing",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "OTYS is a Dutch company that specializes in providing recruitment and staffing agencies with software solutions to manage their workflows, including applicant tracking systems, job board integrations, and candidate sourcing tools.",
+      "js": {
+        "OTYS.siteId": "",
+        "otysSelect": ""
+      },
+      "pricing": [
+        "poa"
+      ]
+    },
+    "icon": "OTYS.png",
+    "website": "https://www.otys.nl"
+  },
+  {
+    "name": "Outbrain",
+    "category": "Widgets",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Outbrain is a web advertising platform that displays boxes of links, known as chumboxes, to pages within websites.",
+      "js": {
+        "OB_ADV_ID": "",
+        "OB_releaseVer": "^(.+)$\\;version:\\1",
+        "OutbrainPermaLink": "",
+        "obApi.version": "^[\\d.]+$"
+      },
+      "pricing": [
+        "payg"
+      ],
+      "saas": true,
+      "scriptSrc": "\\.outbrain\\.com/"
+    },
+    "icon": "Outbrain.png",
+    "website": "https://www.outbrain.com"
+  },
+  {
+    "name": "Outfindo",
+    "category": "Personalization",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Outfindo is a platform that provides product selection guides for websites to improve customer shopping experiences and boost conversions.",
+      "js": {
+        "outfindoCatalogGuideData": "",
+        "outfindoCatalogGuideMapFailed": ""
+      },
+      "pricing": [
+        "mid",
+        "recurring",
+        "poa"
+      ],
+      "saas": true,
+      "scriptSrc": "embed\\.outfindo\\.com"
+    },
+    "icon": "Outfindo.png",
+    "website": "https://www.outfindo.com"
+  },
+  {
+    "name": "Outfunnel",
+    "category": "Marketing automation",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Outfunnel is a platform that connects sales and marketing data to streamline workflows and improve data alignment across tools.",
+      "pricing": [
+        "low",
+        "recurring",
+        "poa"
+      ],
+      "saas": true,
+      "scriptSrc": "cdn\\.outfunnel\\.com",
+      "scripts": "cdn\\.outfunnel\\.com"
+    },
+    "icon": "Outfunnel.png",
+    "website": "https://outfunnel.com"
+  },
+  {
+    "name": "Outlook Web App",
+    "category": "Webmail",
+    "categoryPriority": 2,
+    "definition": {
+      "description": "Outlook on the web is an information manager web app.",
+      "dom": "link[href*='/owa/auth/']",
+      "headers": {
+        "X-OWA-Version": "([\\d\\.]+)?\\;version:\\1"
+      },
+      "implies": "Microsoft ASP.NET",
+      "js": {
+        "IsOwaPremiumBrowser": ""
+      },
+      "url": "/owa/auth/log(?:on|off)\\.aspx"
+    },
+    "icon": "Outlook.png",
+    "website": "https://help.outlook.com"
+  },
+  {
+    "name": "Outplay",
+    "category": "Marketing automation",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Outplay is a sales engagement platform that uses AI to optimize interactions and support fast-scaling small and medium-sized businesses.",
+      "js": {
+        "outplayhq": ""
+      },
+      "pricing": [
+        "low",
+        "recurring",
+        "poa"
+      ],
+      "saas": true,
+      "scriptSrc": "\\.outplayhq\\.co"
+    },
+    "icon": "Outplay.png",
+    "website": "https://outplay.ai"
+  },
+  {
+    "name": "OutSystems",
+    "category": "Development",
+    "categoryPriority": 2,
+    "definition": {
+      "description": "OutSystems is a low-code platform which provides tools for companies to develop, deploy and manage omnichannel enterprise applications.",
+      "implies": [
+        "Windows Server",
+        "IIS"
+      ],
+      "js": {
+        "OutSystemsDebugger": "",
+        "outsystems": ""
+      },
+      "pricing": [
+        "high",
+        "recurring"
+      ],
+      "saas": true,
+      "scriptSrc": "scripts/OutSystems(?:[\\w]+)?\\.js"
+    },
+    "icon": "OutSystems.png",
+    "website": "https://www.outsystems.com"
+  },
+  {
+    "name": "OutTheBoxThemes Panoramic",
+    "category": "WordPress themes",
+    "categoryPriority": 7,
+    "definition": {
+      "description": "Panoramic is a fully responsive WordPress theme with a homepage slider by OutTheBoxThemes.",
+      "dom": "link#panoramic_customizer_theme_fonts-css",
+      "pricing": [
+        "freemium",
+        "onetime"
+      ],
+      "requires": "WordPress",
+      "scriptSrc": "/wp-content/themes/panoramic/.+custom\\.js(?:\\?ver=(\\d+(?:\\.\\d+)+))?\\;version:\\1"
+    },
+    "icon": "OutTheBoxThemes.png",
+    "website": "https://www.outtheboxthemes.com/wordpress-themes/panoramic"
+  },
+  {
+    "name": "Ova",
+    "category": "Page builders",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "Ova is a website builder platform from Australia.",
+      "js": {
+        "cffOptions.placeholder": "\\.ova\\.net\\.au/",
+        "cffOptions.resized_url": ""
+      },
+      "pricing": [
+        "low",
+        "recurring",
+        "poa"
+      ],
+      "saas": true
+    },
+    "icon": "Ova.png",
+    "website": "https://ova.net.au"
+  },
+  {
+    "name": "Overblog",
+    "category": "Blogs",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "Overblog is a French blog platform that enables users to create and share content.",
+      "saas": true,
+      "scriptSrc": "\\.over-blog-kiwi\\.com/"
+    },
+    "icon": "OverBlog.png",
+    "website": "https://www.over-blog.com"
+  },
+  {
+    "name": "Overfull",
+    "category": "Reservations & delivery",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Overfull is a reservation management system designed for restaurants to handle bookings, manage tables, and streamline guest scheduling.",
+      "dom": "iframe[src*='app.overfull.fr']",
+      "saas": true,
+      "scripts": "app\\.overfull\\.fr"
+    },
+    "icon": "Overfull.png",
+    "website": "https://www.overfull.fr"
+  },
+  {
+    "name": "Overheat",
+    "category": "A/B Testing",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Overheat is a conversion optimization package designed to improve website performance by enhancing user experience and increasing conversion rates through data-driven strategies and tailored solutions.",
+      "pricing": [
+        "low",
+        "recurring"
+      ],
+      "saas": true,
+      "scriptSrc": "cdn\\.overheat\\.it"
+    },
+    "icon": "",
+    "website": "https://overheat.it"
+  },
+  {
+    "name": "Overloop",
+    "category": "Marketing automation",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Overloop is an AI-based sales prospecting platform that automates lead generation, outreach, and engagement to optimize customer acquisition and conversion.",
+      "pricing": [
+        "poa"
+      ],
+      "saas": true,
+      "scripts": "app\\.overloop\\.com"
+    },
+    "icon": "Overloop.png",
+    "website": "https://overloop.com"
+  },
+  {
+    "name": "Overwolf",
+    "category": "Development",
+    "categoryPriority": 2,
+    "definition": {
+      "description": "Overwolf is a platform that enables the creation, sharing, and monetization of in-game apps and mods.",
+      "saas": true,
+      "scripts": "download\\.overwolf\\.com"
+    },
+    "icon": "Overwolf.png",
+    "website": "https://www.overwolf.com"
+  },
+  {
+    "name": "OVHcloud",
+    "category": "PaaS",
+    "categoryPriority": 8,
+    "definition": {
+      "description": "OVHcloud is a global, cloud provider delivering hosted private cloud, public cloud, and dedicated server solutions.",
+      "dns": {
+        "NS": "\\d+\\.ovh\\.net",
+        "SOA": "\\d+\\.ovh\\.net"
+      },
+      "headers": {
+        "x-iplb-request-id": ""
+      },
+      "pricing": [
+        "payg"
+      ]
+    },
+    "icon": "OVHcloud.png",
+    "website": "https://www.ovhcloud.com"
+  },
+  {
+    "name": "Owids",
+    "category": "Widgets",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Owids is a set of widgets designed to improve website conversion rates and visitor engagement across platforms without requiring coding skills.",
+      "headers": {
+        "Access-Control-Allow-Origin": "^X-Owids-Key$"
+      },
+      "js": {
+        "owidsSDKJSP": ""
+      },
+      "pricing": [
+        "freemium",
+        "payg",
+        "poa"
+      ],
+      "saas": true,
+      "scripts": "sdk\\.owids\\.com"
+    },
+    "icon": "Owids.png",
+    "website": "https://owids.com"
+  },
+  {
+    "name": "OWL Carousel",
+    "category": "JavaScript libraries",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "OWL Carousel is an enabled jQuery plugin that lets you create responsive carousel sliders.",
+      "dom": "link[href*='owl.carousel.css'], link[href*='owl.carousel.min.css']",
+      "implies": "jQuery",
+      "scriptSrc": "owl\\.carousel.*\\.js"
+    },
+    "icon": "OWL Carousel.png",
+    "website": "https://owlcarousel2.github.io/OwlCarousel2/"
+  },
+  {
+    "name": "ownCloud",
+    "category": "Miscellaneous",
+    "categoryPriority": 10,
+    "definition": {
+      "implies": "PHP",
+      "js": {
+        "oc_defaults": ""
+      },
+      "meta": {
+        "apple-itunes-app": "app-id=543672169"
+      }
+    },
+    "icon": "ownCloud.png",
+    "website": "https://owncloud.org"
+  },
+  {
+    "name": "OwnerRez",
+    "category": "Reservations & delivery",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "OwnerRez is a vacation rental software platform that provides property managers with tools to manage bookings, guest communications, and property operations from a centralized system.",
+      "pricing": [
+        "mid",
+        "recurring",
+        "payg"
+      ],
+      "saas": true,
+      "scriptSrc": "\\.ownerrez\\.com"
+    },
+    "icon": "OwnerRez.png",
+    "website": "https://www.ownerrez.com"
+  },
+  {
+    "name": "Ownpage",
+    "category": "Personalization",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Ownpage is a technology services provider that enables publishers to personalize their newsletters, websites, and applications, enhancing content delivery for media platforms.",
+      "saas": true,
+      "scriptSrc": "script\\.ownpage\\.fr/",
+      "scripts": "loadOwnpageScript"
+    },
+    "icon": "Ownpage.png",
+    "website": "https://www.ownpage.fr"
+  },
+  {
+    "name": "Oxatis",
+    "category": "Ecommerce",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "Oxatis is a cloud-based ecommerce solution which enables users to create and manage their own online store websites.",
+      "meta": {
+        "generator": "^Oxatis\\s\\(www\\.oxatis\\.com\\)$"
+      },
+      "pricing": [
+        "low",
+        "recurring"
+      ],
+      "saas": true
+    },
+    "icon": "Oxatis.png",
+    "website": "https://www.oxatis.com/"
+  },
+  {
+    "name": "Oxi Social Login",
+    "category": "Authentication",
+    "categoryPriority": 6,
+    "definition": {
+      "description": "Oxi Social Login provides one click login with services like Facebook, Google and many more.",
+      "saas": true,
+      "scriptSrc": "social-login\\.oxiapps\\.com"
+    },
+    "icon": "OxiSocialLogin.png",
+    "website": "https://www.oxiapps.com/"
+  },
+  {
+    "name": "OXID eShop",
+    "category": "Ecommerce",
+    "categoryPriority": 1,
+    "definition": {
+      "cookies": {
+        "sid_key": "oxid"
+      },
+      "description": "OXID eShop is a free, open source ecommerce solution built using object oriented programming and PHP.",
+      "implies": "PHP",
+      "js": {
+        "oxCookieNote": "",
+        "oxInputValidator": "",
+        "oxLoginBox": "",
+        "oxMiniBasket": "",
+        "oxModalPopup": "",
+        "oxTopMenu": ""
+      }
+    },
+    "icon": "OXID eShop.png",
+    "website": "https://www.oxid-esales.com"
+  },
+  {
+    "name": "Oxygen",
+    "category": "Page builders",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "Oxygen Builder is a tool to build a WordPress website.",
+      "dom": "body[class*='oxygen-body'], link[href*='wp-content/plugins/oxygen/']",
+      "requires": "WordPress",
+      "scriptSrc": [
+        "wp-content/plugins/oxygen"
+      ]
+    },
+    "icon": "Oxygen.png",
+    "website": "https://oxygenbuilder.com"
+  },
+  {
+    "name": "oXyShop",
+    "category": "Ecommerce",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "oXyShop is a platform for creating and managing online stores.",
+      "meta": {
+        "web_author": "^oXyShop$"
+      },
+      "saas": true
+    },
+    "icon": "OxyShop.png",
+    "website": "https://www.oxyshop.cz"
+  }
+]

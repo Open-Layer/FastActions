@@ -1,0 +1,5539 @@
+[
+  {
+    "name": "F5 BigIP",
+    "category": "Reverse proxies",
+    "categoryPriority": 7,
+    "definition": {
+      "cookies": {
+        "F5_HT_shrinked": "",
+        "F5_ST": "",
+        "F5_fullWT": "",
+        "LastMRH_Session": "",
+        "MRHSHint": "",
+        "MRHSequence": "",
+        "MRHSession": "",
+        "TIN": ""
+      },
+      "description": "F5's BIG-IP is a family of products covering software and hardware designed around application availability, access control, and security solutions.",
+      "headers": {
+        "server": "^big-?ip$"
+      }
+    },
+    "icon": "F5.png",
+    "website": "https://www.f5.com/products/big-ip-services"
+  },
+  {
+    "name": "F5 Distributed Cloud Services",
+    "category": "PaaS",
+    "categoryPriority": 8,
+    "definition": {
+      "description": "F5 Distributed Cloud Services is a SaaS platform providing security, networking, and application management to deploy, secure, and operate applications in cloud-native environments.",
+      "headers": {
+        "X-Volterra-Location": ""
+      },
+      "saas": true
+    },
+    "icon": "F5DistributedCloudServices.png",
+    "website": "https://www.f5.com/products/distributed-cloud-services"
+  },
+  {
+    "name": "Fabric",
+    "category": "Ecommerce",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "Fabric is a headless commerce platform helping direct-to-consumer and B2B brands utilize an ecommerce platform designed for their needs.",
+      "dom": "img[data-src*='fabric.imgix.net/']",
+      "meta": {
+        "powered-by": "FabricInc"
+      },
+      "pricing": [
+        "poa"
+      ],
+      "saas": true
+    },
+    "icon": "Fabric.png",
+    "website": "https://fabric.inc"
+  },
+  {
+    "name": "Facebook Ads",
+    "category": "Advertising",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Facebook Ads is an online advertising platform developed by Facebook.",
+      "pricing": [
+        "payg"
+      ],
+      "saas": true
+    },
+    "icon": "Facebook.png",
+    "website": "https://www.facebook.com/business/ads"
+  },
+  {
+    "name": "Facebook Chat Plugin",
+    "category": "Live chat",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Facebook Chat Plugin is a website plugin that businesses with a Facebook Page can install on their website.",
+      "dom": {
+        "iframe[src*='.facebook.com/']": {
+          "attributes": {
+            "src": "\\.facebook\\.com/v([\\d\\.]+)/plugins/customerchat\\;version:\\1"
+          }
+        }
+      },
+      "js": {
+        "facebookChatSettings": ""
+      },
+      "scriptSrc": "connect\\.facebook\\.net/.+\\.customerchat\\.js"
+    },
+    "icon": "Facebook.png",
+    "website": "https://developers.facebook.com/docs/messenger-platform/discovery/facebook-chat-plugin/"
+  },
+  {
+    "name": "Facebook Login",
+    "category": "Authentication",
+    "categoryPriority": 6,
+    "definition": {
+      "description": "Facebook Login is a way for people to create accounts and log into your app across multiple platforms.",
+      "js": {
+        "FB.getLoginStatus": ""
+      }
+    },
+    "icon": "Facebook.png",
+    "website": "https://developers.facebook.com/docs/facebook-login/"
+  },
+  {
+    "name": "Facebook Pay",
+    "category": "Payment processors",
+    "categoryPriority": 8,
+    "definition": {
+      "description": "Facebook pay is a payment solution which can be used on any site or app outside Facebook ecosystem.",
+      "dom": [
+        "[aria-labelledby='pi-facebook_pay']"
+      ]
+    },
+    "icon": "Facebook.png",
+    "website": "https://pay.facebook.com/"
+  },
+  {
+    "name": "Facebook Pixel",
+    "category": "Analytics",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Facebook pixel is an analytics tool that allows you to measure the effectiveness of your advertising.",
+      "dom": "img[src*='facebook.com/tr']",
+      "js": {
+        "_fbp": "",
+        "_fbq": ""
+      },
+      "scriptSrc": [
+        "connect\\.facebook.\\w+/signals/config/\\d+\\?v=([\\d\\.]+)\\;version:\\1",
+        "connect\\.facebook\\.\\w+/.+/fbevents\\.js"
+      ],
+      "scripts": "(?:^|//)(?:www\\.)?connect\\.facebook\\.net\\/(?:[A-Za-z_-]+\\/)?(?:fbevents|events)\\.js(?:\\?[^\"']*)?"
+    },
+    "icon": "Facebook.png",
+    "website": "https://facebook.com"
+  },
+  {
+    "name": "Facil-iti",
+    "category": "Accessibility",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Facil-iti is a web accessibility overlay which provides support for some people with disabilities and seniors.",
+      "scriptSrc": "ws\\.facil-iti\\.com/tag/faciliti-tag\\.min\\.js"
+    },
+    "icon": "Facil-iti.png",
+    "website": "https://www.facil-iti.com/"
+  },
+  {
+    "name": "Facilita",
+    "category": "CRM",
+    "categoryPriority": 5,
+    "definition": {
+      "description": "Facilita is a CRM designed for the real estate market, providing tools to manage client interactions, listings, and transactions.",
+      "js": {
+        "facilitaFormTrackerFnc": ""
+      },
+      "saas": true,
+      "scriptSrc": "cdn\\.appfacilita\\.com/"
+    },
+    "icon": "Facilita.png",
+    "website": "https://www.appfacilita.com"
+  },
+  {
+    "name": "Fact Finder",
+    "category": "Search engines",
+    "categoryPriority": 4,
+    "definition": {
+      "description": "Fact Finder is a platform which, combines search, navigation, and merchandising solutions to streamline online search and power sales.",
+      "js": {
+        "FactFinderInit": "",
+        "factfinder": "",
+        "factfinder.version": "^([\\d\\.])$\\;version:\\1"
+      },
+      "scriptSrc": "Suggest\\.ff",
+      "url": "(?:/ViewParametricSearch|ffsuggest\\.[a-z]htm)"
+    },
+    "icon": "FactFinder.png",
+    "website": "https://fact-finder.com"
+  },
+  {
+    "name": "Faire",
+    "category": "Ecommerce",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "Faire is an online wholesale marketplace embed that enables retailers to browse and purchase products directly from independent brands within their existing platform.",
+      "dom": "iframe[src*='www.faire.com/']",
+      "js": {
+        "faire.api": ""
+      },
+      "saas": true
+    },
+    "icon": "Faire.png",
+    "website": "https://www.faire.com"
+  },
+  {
+    "name": "Falakcart",
+    "category": "Ecommerce",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "Falakcart is an ecommerce platform for creating and managing online stores with integrated storefront and checkout tooling.",
+      "headers": {
+        "set-cookie": "falakcart-session="
+      },
+      "saas": true
+    },
+    "icon": "",
+    "website": "https://falakcart.com"
+  },
+  {
+    "name": "FalguniThemes Nisarg",
+    "category": "WordPress themes",
+    "categoryPriority": 7,
+    "definition": {
+      "description": "FalguniThemes Nisarg is a new fully responsive and translation ready WordPress theme.",
+      "js": {
+        "nisargpro_script_vars": ""
+      },
+      "pricing": [
+        "freemium",
+        "onetime"
+      ],
+      "requires": "WordPress",
+      "scriptSrc": "/wp-content/themes/nisarg(?:pro)?/"
+    },
+    "icon": "FalguniThemes.png",
+    "website": "https://www.falgunithemes.com/downloads/nisarg"
+  },
+  {
+    "name": "FameThemes OnePress",
+    "category": "WordPress themes",
+    "categoryPriority": 7,
+    "definition": {
+      "description": "FameThemes OnePress is a free portfolio one page WordPress theme suited for an individual or digital agency.",
+      "js": {
+        "OnePress_Plus": "",
+        "onepressIsMobile": "",
+        "onepress_js_settings": ""
+      },
+      "pricing": [
+        "freemium"
+      ],
+      "requires": "WordPress"
+    },
+    "icon": "FameThemes.png",
+    "website": "https://www.famethemes.com/themes/onepress"
+  },
+  {
+    "name": "FameThemes Screenr",
+    "category": "WordPress themes",
+    "categoryPriority": 7,
+    "definition": {
+      "description": "FameThemes Screenr is a fullscreen parallax WordPress theme suited for business, portfolio, digital agency, freelancers.",
+      "js": {
+        "Screenr.autoplay": "",
+        "Screenr_Plus": ""
+      },
+      "requires": "WordPress"
+    },
+    "icon": "FameThemes.png",
+    "website": "https://www.famethemes.com/themes/screenr"
+  },
+  {
+    "name": "Famewall",
+    "category": "Reviews",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Famewall is a tool that converts social media mentions into visually appealing testimonials and automates the process of collecting them from customers using a custom collection feature.",
+      "pricing": [
+        "freemium",
+        "low",
+        "recurring",
+        "poa"
+      ],
+      "saas": true,
+      "scriptSrc": "embed\\.famewall\\.io/"
+    },
+    "icon": "Famewall.png",
+    "website": "https://famewall.io"
+  },
+  {
+    "name": "Famly",
+    "category": "LMS",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "Famly is a digital platform enabling early educators and families to collaborate, share responsibilities, and support child development.",
+      "pricing": [
+        "mid",
+        "recurring",
+        "poa"
+      ],
+      "saas": true,
+      "scripts": "app\\.famly\\.co"
+    },
+    "icon": "Famly.png",
+    "website": "https://www.famly.co"
+  },
+  {
+    "name": "Famous.ai",
+    "category": "Development",
+    "categoryPriority": 2,
+    "definition": {
+      "description": "Famous.ai is a platform that transforms written concepts into functional mobile or web applications using artificial intelligence.",
+      "saas": true,
+      "scriptSrc": "static\\.famous\\.ai"
+    },
+    "icon": "FamousAI.png",
+    "website": "https://famous.ai"
+  },
+  {
+    "name": "FancyBox",
+    "category": "JavaScript libraries",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "FancyBox is a tool for displaying images, html content and multi-media in a Mac-style 'lightbox' that floats overtop of web page.",
+      "implies": "jQuery",
+      "js": {
+        "$.fancybox.version": "^(.+)$\\;version:\\1",
+        "Fancybox.version": "^(.+)$\\;version:\\1",
+        "jQuery.fancybox.version": "^(.+)$\\;version:\\1"
+      },
+      "scriptSrc": "jquery\\.fancybox(?:\\.pack|\\.min)?\\.js(?:\\?v=([\\d.]+))?$\\;version:\\1"
+    },
+    "icon": "FancyBox.png",
+    "website": "https://fancyapps.com/fancybox"
+  },
+  {
+    "name": "Fanplayr",
+    "category": "Personalization",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Fanplayr is a real-time insights platform that provides website optimization and personalization solutions for businesses.",
+      "dom": "link[href*='cdn.fanplayr.com']",
+      "js": {
+        "fanplayr.platform.version": "^([\\d\\.]+)$\\;version:\\1"
+      },
+      "pricing": [
+        "mid",
+        "recurring"
+      ],
+      "saas": true,
+      "scriptSrc": "cdn\\.fanplayr\\.com/.+/([\\d\\.]+)\\;version:\\1"
+    },
+    "icon": "Fanplayr.png",
+    "website": "https://fanplayr.com"
+  },
+  {
+    "name": "FarCry",
+    "category": "Web frameworks",
+    "categoryPriority": 7,
+    "definition": {
+      "cookies": {
+        "FARCRYDEVICETYPE": ""
+      },
+      "description": "FarCry is a web application framework that helps CFML developers build tailor-made content solutions.",
+      "js": {
+        "farcryForgotPassword": "",
+        "farcryLogin": ""
+      },
+      "oss": true
+    },
+    "icon": "FarCry.png",
+    "website": "https://www.farcrycore.org"
+  },
+  {
+    "name": "FareHarbor",
+    "category": "Widgets",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "FareHarbor is a booking and schedule management solution intended for tour and activity companies.",
+      "dom": "iframe[src*='fareharbor']",
+      "pricing": [
+        "poa"
+      ],
+      "saas": true,
+      "scriptSrc": "fareharbor\\.com/embeds/api/"
+    },
+    "icon": "FareHarbor.png",
+    "website": "https://fareharbor.com"
+  },
+  {
+    "name": "Farmakom",
+    "category": "Ecommerce",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "Farmakom is a platform in Italy supporting pharmacy digital transformation by providing channel management, consistent customer support, and tools to drive business growth.",
+      "saas": true,
+      "scripts": "\\.farmakom\\.io"
+    },
+    "icon": "Farmakom.png",
+    "website": "https://www.farmakom.it"
+  },
+  {
+    "name": "Faslet",
+    "category": "Ecommerce",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "Faslet is a sizing solution platform for online clothing stores that helps reduce returns caused by size discrepancies and improves conversion rates.",
+      "pricing": [
+        "low",
+        "recurring"
+      ],
+      "saas": true,
+      "scripts": "\\.faslet\\.net"
+    },
+    "icon": "Faslet.png",
+    "website": "https://site.faslet.me"
+  },
+  {
+    "name": "FASO",
+    "category": "Page builders",
+    "categoryPriority": 1,
+    "definition": {
+      "cookies": {
+        "fasocloudflarecache": ""
+      },
+      "description": "FASO is a web platform developed by BoldBrush that enables artists to create and manage professional fine art portfolio websites online.",
+      "headers": {
+        "X-Faso-Server-Execution-Time": ""
+      },
+      "pricing": [
+        "low",
+        "recurring"
+      ],
+      "saas": true
+    },
+    "icon": "FASO.png",
+    "website": "https://www.faso.com"
+  },
+  {
+    "name": "Fast Bundle",
+    "category": "Shopify apps",
+    "categoryPriority": 8,
+    "definition": {
+      "description": "Fast Bundle gives you the ability to create product bundle offers with discounts.",
+      "implies": "Shopify",
+      "js": {
+        "FastBundleConf.bundleBox": "",
+        "FastBundleConf.cartInfo.app_version": "v([\\d\\.]+)\\;version:\\1"
+      },
+      "pricing": [
+        "freemium",
+        "recurring",
+        "low"
+      ],
+      "saas": true,
+      "scriptSrc": "api\\.fastbundle\\.co/"
+    },
+    "icon": "Fast Bundle.png",
+    "website": "https://fastbundle.co"
+  },
+  {
+    "name": "Fast Checkout",
+    "category": "Ecommerce",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "Fast Checkout is an one-click purchases for buyers without requiring a password to log in.",
+      "js": {
+        "FAST_VERSION": "([\\d\\.]+)\\;version:\\1",
+        "Fast.Events": ""
+      },
+      "pricing": [
+        "payg"
+      ],
+      "saas": true,
+      "scriptSrc": "js\\.fast\\.co/"
+    },
+    "icon": "Fast Checkout.png",
+    "website": "https://www.fast.co"
+  },
+  {
+    "name": "FAST ESP",
+    "category": "Search engines",
+    "categoryPriority": 4,
+    "definition": {
+      "description": "FAST ESP is a service-oriented architecture development platform which is geared towards production searchable indexes.",
+      "dom": "form[id^='fastsearch']"
+    },
+    "icon": "FAST ESP.png",
+    "website": "https://microsoft.com/enterprisesearch"
+  },
+  {
+    "name": "FAST Search for SharePoint",
+    "category": "Search engines",
+    "categoryPriority": 4,
+    "definition": {
+      "description": "FAST Search for SharePoint is the search engine for Microsoft's SharePoint collaboration platform.",
+      "dom": "input[name*='ParametricSearch']",
+      "implies": [
+        "Microsoft SharePoint",
+        "Microsoft ASP.NET"
+      ],
+      "url": "Pages/SearchResults\\.aspx\\?k="
+    },
+    "icon": "FAST Search for SharePoint.png",
+    "website": "https://sharepoint.microsoft.com/en-us/product/capabilities/search/Pages/Fast-Search.aspx"
+  },
+  {
+    "name": "Fast Simon",
+    "category": "Ecommerce",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "Fast Simon is a solution for shopping optimization in ecommerce, enhancing search, navigation, and merchandising to improve online retail performance.",
+      "js": {
+        "FastSimonAppType": "",
+        "FastSimonReporting": ""
+      },
+      "saas": true,
+      "scriptSrc": "\\.fastsimon\\.com/"
+    },
+    "icon": "FastSimon.png",
+    "website": "https://www.fastsimon.com"
+  },
+  {
+    "name": "FastAPI",
+    "category": "Web frameworks",
+    "categoryPriority": 7,
+    "definition": {
+      "description": "FastAPI is a web framework for building APIs with Python, utilizing standard Python type hints.",
+      "dom": "link[href*='fastapi.tiangolo.com'][rel='shortcut icon']",
+      "implies": "Python"
+    },
+    "icon": "FastAPI.png",
+    "website": "https://fastapi.tiangolo.com"
+  },
+  {
+    "name": "Fastbase",
+    "category": "Analytics",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Fastbase is a web analytics tool that identifies visitors' real company names and the individuals associated with them, aiding in targeted marketing and lead generation.",
+      "pricing": [
+        "freemium",
+        "mid",
+        "recurring"
+      ],
+      "saas": true,
+      "scriptSrc": "fastbase\\.com/"
+    },
+    "icon": "Fastbase.png",
+    "website": "https://www.fastbase.com"
+  },
+  {
+    "name": "FastComet",
+    "category": "Hosting",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "FastComet is a hosting service company from San Francisco, California.",
+      "dns": {
+        "SOA": "\\.fcomet\\.com"
+      },
+      "pricing": [
+        "recurring",
+        "payg"
+      ]
+    },
+    "icon": "FastComet.png",
+    "website": "https://www.fastcomet.com"
+  },
+  {
+    "name": "Fastcommerce",
+    "category": "Ecommerce",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "Fastcommerce is an ecommerce platform that offers tools and solutions for businesses to create and manage online stores in Brazil.",
+      "meta": {
+        "generator": "^Fastcommerce"
+      },
+      "pricing": [
+        "freemium",
+        "low",
+        "recurring"
+      ],
+      "saas": true
+    },
+    "icon": "Fastcommerce.png",
+    "website": "https://www.fastcommerce.com.br"
+  },
+  {
+    "name": "Fasterize",
+    "category": "Performance",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Fasterize is a website accelerator service.",
+      "js": {
+        "fstrz": ""
+      }
+    },
+    "icon": "Fasterize.png",
+    "website": "https://www.fasterize.com/"
+  },
+  {
+    "name": "Fastly",
+    "category": "CDN",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Fastly is an edge cloud platform that provides CDN, security, and compute services.",
+      "headers": {
+        "Fastly-Debug-Digest": "",
+        "Vary": "Fastly-SSL",
+        "X-Fastly-Request-ID": "",
+        "server": "Fastly",
+        "x-fastly-origin": "",
+        "x-fastly-request-id": "",
+        "x-via-fastly:": ""
+      },
+      "pricing": [
+        "payg"
+      ],
+      "xhr": "\\.fastly\\.net"
+    },
+    "icon": "Fastly.png",
+    "website": "https://www.fastly.com"
+  },
+  {
+    "name": "FastPixel",
+    "category": "Caching",
+    "categoryPriority": 7,
+    "definition": {
+      "description": "FastPixel is a WordPress caching plugin that speeds up a website.",
+      "pricing": [
+        "freemium",
+        "low",
+        "recurring"
+      ],
+      "requires": "WordPress",
+      "saas": true,
+      "scriptSrc": "api\\.fastpixel\\.io/"
+    },
+    "icon": "FastPixel.png",
+    "website": "https://fastpixel.io"
+  },
+  {
+    "name": "FastSpring",
+    "category": "Ecommerce",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "FastSpring is a digital ecommerce platform that helps software and SaaS companies manage payments, subscriptions, tax compliance, and fraud prevention globally.",
+      "dom": "form[action*='sites.fastspring.com']",
+      "js": {
+        "fastspring": "",
+        "fastspringAfterMarkupCallback": ""
+      },
+      "pricing": [
+        "payg"
+      ],
+      "saas": true
+    },
+    "icon": "FastSpring.png",
+    "website": "https://fastspring.com"
+  },
+  {
+    "name": "FastTony",
+    "category": "Advertising",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "FastTony is an application that facilitates promotion and sales through Facebook and Instagram.",
+      "pricing": [
+        "low",
+        "recurring",
+        "poa"
+      ],
+      "saas": true,
+      "scriptSrc": "\\.fasttony\\.(?:es|com)/"
+    },
+    "icon": "FastTony.png",
+    "website": "https://fasttony.com"
+  },
+  {
+    "name": "Fat Zebra",
+    "category": "Payment processors",
+    "categoryPriority": 8,
+    "definition": {
+      "description": "Fat Zebra provides a process of accepting credit card payments online.",
+      "dom": "iframe[src*='paynow.pmnts.io'], form[action*='paynow.pmnts.io'], iframe[src*='FatZebraFrame']",
+      "scriptSrc": "paynow\\.pmnts\\.io"
+    },
+    "icon": "fatzebra.png",
+    "website": "https://www.fatzebra.com/"
+  },
+  {
+    "name": "Fat-Free Framework",
+    "category": "Web frameworks",
+    "categoryPriority": 7,
+    "definition": {
+      "description": "Fat-Free Framework (F3) is a lightweight PHP micro-framework that enables rapid development of dynamic web applications with built-in features like URL routing, caching, multilingual support, and database integration for high performance.",
+      "headers": {
+        "X-Powered-By": "^Fat-Free Framework$"
+      },
+      "implies": "PHP",
+      "oss": true
+    },
+    "icon": "Fat-Free Framework.png",
+    "website": "https://fatfreeframework.com"
+  },
+  {
+    "name": "FatherShops",
+    "category": "Ecommerce",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "FatherShops is an ecommerce platform.",
+      "excludes": "OpenCart",
+      "pricing": [
+        "poa"
+      ],
+      "saas": true,
+      "scriptSrc": "fathershop/view/theme/fs/"
+    },
+    "icon": "FatherShops.png",
+    "website": "https://fathershops.com"
+  },
+  {
+    "name": "Fathom",
+    "category": "Analytics",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Fathom is easy-yet- website analytics that protects digital privacy.",
+      "js": {
+        "fathom.blockTrackingForMe": ""
+      },
+      "pricing": [
+        "low",
+        "recurring"
+      ],
+      "saas": true,
+      "scriptSrc": "cdn\\.usefathom\\.com/"
+    },
+    "icon": "Fathom.png",
+    "website": "https://usefathom.com"
+  },
+  {
+    "name": "Fatsoma",
+    "category": "Ticket booking",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Fatsoma is a platform for creating event and concert websites, enabling organizers to manage listings and ticket sales.",
+      "dom": "link[href*='.fatsomasites.com']",
+      "saas": true,
+      "scripts": "\\.fatsoma\\.com"
+    },
+    "icon": "Fatsoma.png",
+    "website": "https://www.fatsoma.com"
+  },
+  {
+    "name": "Faveo",
+    "category": "Issue trackers",
+    "categoryPriority": 2,
+    "definition": {
+      "description": "Faveo is an open source help desk system and ticket management tool that enables tracking, assignment, and resolution of support tickets.",
+      "pricing": [
+        "freemium",
+        "onetime",
+        "mid",
+        "recurring",
+        "poa"
+      ],
+      "requires": "jQuery",
+      "saas": true,
+      "scriptSrc": "/lb-faveo/js/"
+    },
+    "icon": "Faveo.png",
+    "website": "https://www.faveohelpdesk.com"
+  },
+  {
+    "name": "FC2 Analyzer",
+    "category": "Analytics",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "FC2 Analyzer is a platform designed to track and analyze affiliate system performance, providing insights into traffic, conversions, and revenue metrics.",
+      "saas": true,
+      "scriptSrc": "\\.fc2\\.com/"
+    },
+    "icon": "FC2Analyzer.png",
+    "website": "https://fc2.com"
+  },
+  {
+    "name": "FeatherPanel",
+    "category": "Hosting panels",
+    "categoryPriority": 2,
+    "definition": {
+      "description": "FeatherPanel is an open-source game server management panel built with PHP, Vue, and Go.",
+      "js": {
+        "FeatherPanel.api": ""
+      },
+      "meta": {
+        "author": "^FeatherPanel$"
+      },
+      "pricing": [
+        "freemium",
+        "low",
+        "recurring"
+      ],
+      "saas": true
+    },
+    "icon": "FeatherPanel.png",
+    "website": "https://featherpanel.com"
+  },
+  {
+    "name": "Feathr",
+    "category": "Marketing automation",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Feathr is a suite of digital marketing tools designed specifically for event organizers, facilitating targeted outreach and audience engagement.",
+      "js": {
+        "FeathrBoomerang.version": "([\\d.]+)\\;version:\\1"
+      },
+      "pricing": [
+        "poa"
+      ],
+      "saas": true,
+      "scriptSrc": "cdn\\.feathr\\.co/"
+    },
+    "icon": "Feathr.png",
+    "website": "https://www.feathr.co"
+  },
+  {
+    "name": "Featurebase",
+    "category": "Feature management",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Featurebase is feature management software designed to collect, organize, and analyze product feedback, empowering teams to make data-driven decisions for building products that align with customer preferences.",
+      "dom": "meta[http-equiv*='Content-Security-Policy'][content*='//featurebase.app']",
+      "pricing": [
+        "freemium",
+        "low",
+        "recurring"
+      ],
+      "saas": true
+    },
+    "icon": "Featurebase.png",
+    "website": "https://www.featurebase.app"
+  },
+  {
+    "name": "FedEx",
+    "category": "Shipping carriers",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "FedEx is an American multinational company which focuses on transportation, ecommerce and business services.",
+      "requiresCategory": 6,
+      "text": [
+        "\\bFedEx\\b"
+      ]
+    },
+    "icon": "FedEx.png",
+    "website": "https://www.fedex.com"
+  },
+  {
+    "name": "Fedora",
+    "category": "Operating systems",
+    "categoryPriority": 6,
+    "definition": {
+      "description": "Fedora is a free open-source Linux-based operating system.",
+      "headers": {
+        "Server": "Fedora"
+      }
+    },
+    "icon": "Fedora.png",
+    "website": "https://fedoraproject.org"
+  },
+  {
+    "name": "Feedback Fish",
+    "category": "Issue trackers",
+    "categoryPriority": 2,
+    "definition": {
+      "description": "Feedback Fish is a widget for collecting website feedback from users.",
+      "scriptSrc": "^https://feedback\\.fish/ff\\.js"
+    },
+    "icon": "feedback-fish.png",
+    "website": "https://feedback.fish"
+  },
+  {
+    "name": "FeedbackAutomatic",
+    "category": "Surveys",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "FeedbackAutomatic is a platform that enables businesses to collect customer feedback through surveys, generating more online reviews to enhance their online reputation.",
+      "dom": "iframe[src*='app.feedbackautomatic.com/']",
+      "pricing": [
+        "low",
+        "recurring"
+      ],
+      "saas": true
+    },
+    "icon": "FeedbackAutomatic.png",
+    "website": "https://feedbackautomatic.com"
+  },
+  {
+    "name": "FeederNinja",
+    "category": "Widgets",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "FeederNinja is a tool that allows users to create customizable RSS and social media feed widgets for embedding on websites.",
+      "saas": true,
+      "scriptSrc": "\\.feederninja\\.com/"
+    },
+    "icon": "",
+    "website": "https://www.feederninja.com"
+  },
+  {
+    "name": "Feedify",
+    "category": "Marketing automation",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Feedify is a platform that offers a lean dashboard for managing customer engagement tools with automation.",
+      "js": {
+        "feedify": "",
+        "feedify_options": ""
+      },
+      "pricing": [
+        "freemium",
+        "low",
+        "recurring"
+      ],
+      "saas": true,
+      "scriptSrc": "\\.feedify\\.net/"
+    },
+    "icon": "Feedify.png",
+    "website": "https://feedify.net"
+  },
+  {
+    "name": "FeedMagnet",
+    "category": "Content curation",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "FeedMagnet is a platform that merges original content with curated third-party articles and social posts to deliver varied brand experiences.",
+      "saas": true,
+      "scriptSrc": "\\.feedmagnet\\.com"
+    },
+    "icon": "FeedMagnet.png",
+    "website": "https://www.feedmagnet.com"
+  },
+  {
+    "name": "Feednami",
+    "category": "Development",
+    "categoryPriority": 2,
+    "definition": {
+      "description": "Feednami is a web service developed as a replacement for the discontinued Google Feed API, enabling applications to access and parse RSS and Atom feeds.",
+      "js": {
+        "feednami.load": "",
+        "feednami.promiseLoaded": ""
+      },
+      "saas": true
+    },
+    "icon": "",
+    "website": "https://toolkit.sekando.com/docs/en/feednami"
+  },
+  {
+    "name": "Feedonomics",
+    "category": "Ecommerce",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "Feedonomics is a product feed management platform that helps brands and retailers optimize and list product catalogs across global ecommerce shopping channels.",
+      "pricing": [
+        "poa"
+      ],
+      "saas": true,
+      "scripts": "tracking\\.feedonomics\\.com"
+    },
+    "icon": "Feedonomics.png",
+    "website": "https://feedonomics.com"
+  },
+  {
+    "name": "FeedSpring",
+    "category": "Widgets",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "FeedSpring is a platform that creates visually appealing social media feeds for websites.",
+      "pricing": [
+        "freemium",
+        "low",
+        "recurring"
+      ],
+      "saas": true,
+      "scriptSrc": "scripts\\.feedspring\\.co/"
+    },
+    "icon": "FeedSpring.png",
+    "website": "https://www.feedspring.com"
+  },
+  {
+    "name": "Feefo",
+    "category": "Reviews",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Feefo is a cloud-based consumer review and rating management software.",
+      "dom": "a[href*='.feefo.com/'][target='_blank'], link[href*='.feefo.com/'], img[src*='.feefo.com/']",
+      "js": {
+        "feefoTracker": "",
+        "feefoWidget": ""
+      },
+      "pricing": [
+        "mid",
+        "recurring"
+      ],
+      "saas": true,
+      "scriptSrc": "\\.feefo\\.com/"
+    },
+    "icon": "Feefo.png",
+    "website": "https://www.feefo.com"
+  },
+  {
+    "name": "Fello",
+    "category": "Marketing automation",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Fello is a seller lead generation platform created by agents for agents.",
+      "pricing": [
+        "poa"
+      ],
+      "saas": true,
+      "scriptSrc": "\\.hifello\\.com/"
+    },
+    "icon": "Fello.png",
+    "website": "https://hifello.com"
+  },
+  {
+    "name": "Felmat",
+    "category": "Advertising",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Felmat is an advertising network that connects advertisers with publishers to facilitate performance-based marketing across digital platforms.",
+      "js": {
+        "felmat_report_conversion": ""
+      },
+      "pricing": [
+        "low",
+        "recurring"
+      ],
+      "saas": true,
+      "scriptSrc": "js\\.felmat\\.net/"
+    },
+    "icon": "Felmat.png",
+    "website": "https://www.felmat.net/"
+  },
+  {
+    "name": "Fenicio",
+    "category": "Ecommerce",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "Fenicio is a cloud platform that handles all aspects of ecommerce sales channel operation and management.",
+      "js": {
+        "_FN.validadorTelefono": "",
+        "fnWishlist.cargarInfoArticulos": "",
+        "fneCommerce.miCompraVisto": ""
+      },
+      "pricing": [
+        "mid",
+        "recurring",
+        "payg"
+      ],
+      "saas": true
+    },
+    "icon": "Fenicio.png",
+    "website": "https://fenicio.io"
+  },
+  {
+    "name": "Fera",
+    "category": "Reviews",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Fera is a product review and social proof application for ecommerce websites.",
+      "js": {
+        "fera": ""
+      },
+      "pricing": [
+        "low",
+        "recurring"
+      ],
+      "saas": true,
+      "scriptSrc": "cdn\\.fera\\.ai"
+    },
+    "icon": "Fera.png",
+    "website": "https://fera.ai/"
+  },
+  {
+    "name": "Fera Product Reviews App",
+    "category": "Shopify apps",
+    "categoryPriority": 8,
+    "definition": {
+      "description": "Fera Product Reviews App is a product review and social proof app for Shopify.",
+      "implies": [
+        "Shopify",
+        "Fera"
+      ],
+      "js": {
+        "feraJsUrl": "cdn\\.fera\\.ai/js/fera\\.js.+\\.myshopify\\.com"
+      },
+      "pricing": [
+        "low",
+        "freemium",
+        "recurring"
+      ],
+      "saas": true
+    },
+    "icon": "Fera.png",
+    "website": "https://apps.shopify.com/fera"
+  },
+  {
+    "name": "Feroot",
+    "category": "Payment processors",
+    "categoryPriority": 8,
+    "definition": {
+      "description": "Feroot is a platform for creating PCI DSS 4.0.1–compliant payment pages that ensure safe handling of transaction and customer data.",
+      "saas": true,
+      "scriptSrc": "pg\\.feroot\\.com"
+    },
+    "icon": "Feroot.png",
+    "website": "https://www.feroot.com"
+  },
+  {
+    "name": "Ferret One",
+    "category": "Page builders",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "Ferret One is a personal website builder tool developed in Asia.",
+      "pricing": [
+        "poa"
+      ],
+      "saas": true,
+      "scripts": "ferret-one"
+    },
+    "icon": "FerretOne.png",
+    "website": "https://ferret-one.com"
+  },
+  {
+    "name": "Ferron",
+    "category": "Web servers",
+    "categoryPriority": 8,
+    "definition": {
+      "description": "Ferron is a web server offering automatic TLS certificate management, configuration, and security for online operations.",
+      "headers": {
+        "Server": "^Ferron$",
+        "X-Ferron-Cache": ""
+      },
+      "saas": true
+    },
+    "icon": "Ferron.png",
+    "website": "https://ferron.sh"
+  },
+  {
+    "name": "Fever",
+    "category": "Ticket booking",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Fever is a digital platform facilitating the discovery and booking of top events and experiences worldwide.",
+      "saas": true,
+      "scripts": "feverup\\.com"
+    },
+    "icon": "Fever.png",
+    "website": "https://feverup.com"
+  },
+  {
+    "name": "FiboSearch",
+    "category": "Search engines",
+    "categoryPriority": 4,
+    "definition": {
+      "description": "FiboSearch is a WooCommerce product search plugin, formerly known as AJAX Search.",
+      "js": {
+        "dgwt_wcas.ajax_search_endpoint": ""
+      },
+      "pricing": [
+        "onetime",
+        "low",
+        "recurring"
+      ],
+      "requires": "WooCommerce",
+      "saas": true
+    },
+    "icon": "FiboSearch.png",
+    "website": "https://fibosearch.com"
+  },
+  {
+    "name": "Fider",
+    "category": "Reviews",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Fider is an open-source platform for collecting, organizing, and prioritizing customer feedback to support product development decisions.",
+      "js": {
+        "webpackChunkfider": ""
+      },
+      "oss": true
+    },
+    "icon": "Fider.png",
+    "website": "https://fider.io"
+  },
+  {
+    "name": "Fieldd",
+    "category": "Appointment scheduling",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Fieldd is a scheduling software used to plan, assign, and manage field service operations.",
+      "js": {
+        "FielddBooking.init": "",
+        "FielddLeadForm": ""
+      },
+      "pricing": [
+        "mid",
+        "recurring"
+      ],
+      "saas": true
+    },
+    "icon": "Fieldd.png",
+    "website": "https://fieldd.co"
+  },
+  {
+    "name": "FieldStack Omni",
+    "category": "Ecommerce",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "Fieldstack Omni is a unified commerce platform that supports web store, third-party channel, and click-to-brick sales in a single system.",
+      "meta": {
+        "generator": "^Fieldstack Omni$"
+      },
+      "saas": true
+    },
+    "icon": "FieldStack.png",
+    "website": "https://www.fieldstack.com/platform/omnichannel-ecommerce-software"
+  },
+  {
+    "name": "Filamentphp",
+    "category": "Development",
+    "categoryPriority": 2,
+    "definition": {
+      "description": "Filamentphp is a set of full-stack components designed to serve as a foundational starting point for developing applications.",
+      "js": {
+        "FilamentNotification": "",
+        "filamentData": "",
+        "webpackChunkfilament": ""
+      },
+      "saas": true
+    },
+    "icon": "Filament.png",
+    "website": "https://filamentphp.com"
+  },
+  {
+    "name": "Fileflare",
+    "category": "Ecommerce",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "Fileflare is a Shopify app that enables merchants to sell digital products by automatically delivering downloadable files to customers after purchase.",
+      "pricing": [
+        "freemium",
+        "low",
+        "recurring"
+      ],
+      "requires": "Shopify",
+      "saas": true,
+      "scripts": "app\\.digital-downloads\\.com"
+    },
+    "icon": "Fireflare.png",
+    "website": "https://digital-downloads.com"
+  },
+  {
+    "name": "FileHippo",
+    "category": "Widgets",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "FileHippo is a widget that provides the latest software updates, allowing users to stay informed about new versions and releases.",
+      "pricing": [
+        "freemium"
+      ],
+      "saas": true,
+      "scriptSrc": "www\\.filehippo\\.com"
+    },
+    "icon": "FileHippo.png",
+    "website": "https://filehippo.com"
+  },
+  {
+    "name": "FilePond",
+    "category": "JavaScript libraries",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "FilePond is a JavaScript file upload library with previews, validation, and image processing support.",
+      "js": {
+        "FilePond": "",
+        "FilePond.create": "",
+        "FilePond.setOptions": ""
+      },
+      "scriptSrc": "filepond.js"
+    },
+    "icon": "filepond.png",
+    "website": "https://pqina.nl/filepond/"
+  },
+  {
+    "name": "Filestack",
+    "category": "CDN",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Filestack is a file upload API and content delivery network (CDN) that enables applications to handle, store, and distribute files.",
+      "pricing": [
+        "mid",
+        "recurring",
+        "poa"
+      ],
+      "saas": true,
+      "scriptSrc": "\\.filestackapi\\.com",
+      "scripts": "\\.filestackapi\\.com"
+    },
+    "icon": "Filestack.png",
+    "website": "https://www.filestack.com"
+  },
+  {
+    "name": "Fillout",
+    "category": "Form builders",
+    "categoryPriority": 8,
+    "definition": {
+      "description": "Fillout is a form builder for creating forms, surveys, quizzes, and workflows.",
+      "dom": "[data-fillout-id]",
+      "js": {
+        "__filloutStandardInitialized": ""
+      },
+      "pricing": [
+        "freemium",
+        "low",
+        "recurring"
+      ],
+      "saas": true,
+      "scriptSrc": "server\\.fillout\\.com/embed/v1/"
+    },
+    "icon": "Fillout.png",
+    "website": "https://www.fillout.com"
+  },
+  {
+    "name": "Finalsite",
+    "category": "CMS",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "Finalsite is a web design and software for schools.",
+      "dom": "div[id*='fsPoweredByFinalsite']",
+      "saas": true
+    },
+    "icon": "Finalsite.png",
+    "website": "https://www.finalsite.com/school-websites"
+  },
+  {
+    "name": "Finalytics",
+    "category": "Analytics",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Finalytics is a platform that uses data and analytics to transform customer experience.",
+      "js": {
+        "finalytics.accountSummaryParser": ""
+      },
+      "saas": true
+    },
+    "icon": "Finalytics.png",
+    "website": "https://finalytics.ai"
+  },
+  {
+    "name": "FinanceAds",
+    "category": "Affiliate programs",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "FinanceAds is a performance marketing agency that has grown affiliate network for the financial sector.",
+      "dom": "link[href*='js.financeads.net'], link[href*='js.financeads.com'], a[href*='www.financeads.net/tc.php']",
+      "pricing": [
+        "payg"
+      ],
+      "saas": true
+    },
+    "icon": "Financeads.png",
+    "website": "https://www.financeads.com"
+  },
+  {
+    "name": "FinConnect",
+    "category": "Payment processors",
+    "categoryPriority": 8,
+    "definition": {
+      "description": "FinConnect is a platform that enables financial transactions and connections between individuals and businesses, supporting money management and access to related services.",
+      "js": {
+        "FinConnect.documentReady": ""
+      },
+      "saas": true,
+      "scriptSrc": "app\\.finconnect\\.nl"
+    },
+    "icon": "FinConnect.png",
+    "website": "https://finconnect.nl"
+  },
+  {
+    "name": "Findbar",
+    "category": "Search engines",
+    "categoryPriority": 4,
+    "definition": {
+      "description": "Findbar specializes in advanced on-site search technology, enhancing user engagement and improving the overall user experience on websites and applications.",
+      "js": {
+        "Findbar": "",
+        "findbarScriptLoaded": ""
+      },
+      "pricing": [
+        "mid",
+        "recurring"
+      ],
+      "saas": true
+    },
+    "icon": "Findbar.png",
+    "website": "https://findbar.io"
+  },
+  {
+    "name": "Findberry",
+    "category": "Search engines",
+    "categoryPriority": 4,
+    "definition": {
+      "description": "Findberry is an internal site search service designed for web developers and site owners looking to integrate a professional, ad-free search engine into their websites.",
+      "js": {
+        "jQuery_Findberry": ""
+      },
+      "pricing": [
+        "freemium",
+        "low",
+        "recurring"
+      ],
+      "requires": "jQuery",
+      "saas": true,
+      "scriptSrc": "\\.findberry\\.com/"
+    },
+    "icon": "Findberry.png",
+    "website": "https://www.findberry.com"
+  },
+  {
+    "name": "FindGore",
+    "category": "Analytics",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "FindGore is a conversion rate improvement analytics tool designed to help businesses optimize their websites by analyzing user behavior and identifying areas for enhancement to increase conversion rates.",
+      "pricing": [
+        "poa"
+      ],
+      "saas": true,
+      "scriptSrc": "api\\.findgore\\.com/"
+    },
+    "icon": "FindGore.png",
+    "website": "https://www.findgore.com"
+  },
+  {
+    "name": "Findify",
+    "category": "Search engines",
+    "categoryPriority": 4,
+    "definition": {
+      "description": "Findify is an intelligent ecommerce search, navigation and personalization solution.",
+      "js": {
+        "FindifyAnalytics": "",
+        "findify": ""
+      },
+      "pricing": [
+        "mid",
+        "recurring"
+      ],
+      "saas": true,
+      "scriptSrc": "@findify/bundle@([\\d.]+)/dist/.+\\.js\\;version:\\1"
+    },
+    "icon": "Findify.png",
+    "website": "https://www.findify.io"
+  },
+  {
+    "name": "Findigs",
+    "category": "Reservations & delivery",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Findigs is a renting platform that streamlines the entire process from application to approval.",
+      "saas": true,
+      "scripts": "app\\.findigs\\.com"
+    },
+    "icon": "Findigs.png",
+    "website": "https://www.findigs.com"
+  },
+  {
+    "name": "Findmeashoe",
+    "category": "Personalization",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Findmeashoe is a footwear recommendation portal that aims to improve shopping efficiency and experience of footwear shoppers.",
+      "js": {
+        "FmasJavaScript": "",
+        "fmasGenderSizeTextVariantIdCollection": "",
+        "fmasUniversalWidgetJsFileName": ""
+      },
+      "pricing": [
+        "poa"
+      ]
+    },
+    "icon": "Findmeashoe.png",
+    "website": "https://findmeashoe.com"
+  },
+  {
+    "name": "Fing",
+    "category": "PaaS",
+    "categoryPriority": 8,
+    "definition": {
+      "description": "Fing is a cloud service to deploy and manage your applications without being worried about your infrastructure and environment.",
+      "headers": {
+        "server": "^Fing"
+      },
+      "pricing": [
+        "payg"
+      ]
+    },
+    "icon": "Fing.png",
+    "website": "https://fing.ir"
+  },
+  {
+    "name": "FingerprintJS",
+    "category": "JavaScript libraries",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "FingerprintJS is a browser fingerprinting library that queries browser attributes and computes a hashed visitor identifier from them.",
+      "js": {
+        "Fingerprint": "(\\d)?$\\;version:\\1",
+        "Fingerprint2": "",
+        "Fingerprint2.VERSION": "^(.+)$\\;version:\\1",
+        "FingerprintJS": ""
+      },
+      "oss": true,
+      "pricing": [
+        "payg"
+      ],
+      "saas": true,
+      "scriptSrc": [
+        "fingerprint(?:/fp)?(\\d)?(?:\\.min)?\\.js\\;version:\\1",
+        "fingerprintjs(?:\\-pro|2)?(?:@|/)(\\d.*?)?/\\;version:\\1"
+      ]
+    },
+    "icon": "FingerprintJS.png",
+    "website": "https://fingerprintjs.com"
+  },
+  {
+    "name": "Finsweet",
+    "category": "Page builders",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "Finsweet is a platform that designs and develops websites exclusively using Webflow.",
+      "js": {
+        "FinsweetAttributes.load": "",
+        "FinsweetConsentPro": ""
+      },
+      "pricing": [
+        "low",
+        "recurring"
+      ],
+      "requires": "Webflow",
+      "saas": true,
+      "scriptSrc": "cdn\\.finsweet\\.com"
+    },
+    "icon": "Finsweet.png",
+    "website": "https://finsweet.com"
+  },
+  {
+    "name": "FintechOS",
+    "category": "User onboarding",
+    "categoryPriority": 8,
+    "definition": {
+      "description": "FintechOS is a low-code platform for banking and insurance.",
+      "js": {
+        "FtosChat": "",
+        "ftos.core.getB2CCulture": ""
+      },
+      "meta": {
+        "ftos-app-version": "\\sv([\\d\\.]+)\\s\\;version:\\1"
+      },
+      "pricing": [
+        "poa"
+      ]
+    },
+    "icon": "FintechOS.png",
+    "website": "https://fintechos.com"
+  },
+  {
+    "name": "FireApps Ali Reviews",
+    "category": "Shopify apps",
+    "categoryPriority": 8,
+    "definition": {
+      "description": "FireApps Ali Reviews is a solution that helps to collect, showcase, and manage impactful reviews.",
+      "pricing": [
+        "freemium",
+        "low",
+        "recurring"
+      ],
+      "requires": "Shopify",
+      "saas": true,
+      "scriptSrc": "//alireviews\\.fireapps\\.io/"
+    },
+    "icon": "FireApps.png",
+    "website": "https://apps.shopify.com/ali-reviews"
+  },
+  {
+    "name": "Firebase",
+    "category": "Development",
+    "categoryPriority": 2,
+    "definition": {
+      "description": "Firebase is a Google-backed application development software that enables developers to develop iOS, Android and Web apps.",
+      "dom": "iframe[src*='.firebaseapp.com/']",
+      "js": {
+        "firebase.SDK_VERSION": "([\\d.]+)$\\;version:\\1"
+      },
+      "pricing": [
+        "freemium",
+        "payg"
+      ],
+      "scriptSrc": [
+        "/(?:([\\d.]+)/)?firebase(?:\\.min)?\\.js\\;version:\\1",
+        "/firebasejs/([\\d.]+)/firebase\\;version:\\1"
+      ],
+      "scripts": [
+        "\\.gstatic\\.com/firebasejs/([\\d\\.]+)/\\;version:\\1",
+        "firebase(?:Config|io\\.com)",
+        "__FIREBASE_DEFAULTS__|FirebaseError"
+      ],
+      "xhr": "fire(?:base|store)\\.googleapis\\.com|\\.firebaseio\\.com"
+    },
+    "icon": "Firebase.png",
+    "website": "https://firebase.google.com"
+  },
+  {
+    "name": "Fireblade",
+    "category": "CDN",
+    "categoryPriority": 9,
+    "definition": {
+      "headers": {
+        "Server": "fbs"
+      }
+    },
+    "icon": "Fireblade.png",
+    "website": "https://fireblade.com"
+  },
+  {
+    "name": "Firefish Software",
+    "category": "Recruitment & staffing",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Firefish Software is a recruitment CRM for professional recruiters and recruitment agencies.",
+      "js": {
+        "ffControlSystem": "",
+        "firefish": ""
+      },
+      "pricing": [],
+      "saas": true
+    },
+    "icon": "FireFish.png",
+    "website": "https://www.firefishsoftware.com"
+  },
+  {
+    "name": "Firefly Reservations",
+    "category": "Reservations & delivery",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Firefly Reservations is a management platform that provides tools for handling campground reservations.",
+      "pricing": [
+        "low",
+        "recurring"
+      ],
+      "saas": true,
+      "scripts": "app\\.fireflyreservations\\.com"
+    },
+    "icon": "FireflyReservations.png",
+    "website": "https://fireflyreservations.com"
+  },
+  {
+    "name": "Firepush",
+    "category": "Shopify apps",
+    "categoryPriority": 8,
+    "definition": {
+      "description": "Firepush is an omnichannel marketing app that helps Shopify stores to drive sales with automated web push, email and SMS campaigns.",
+      "dom": "link[href*='cdn.firepush.net']",
+      "implies": "Shopify",
+      "pricing": [
+        "low",
+        "freemium",
+        "recurring"
+      ],
+      "saas": true,
+      "scriptSrc": [
+        "cdn\\.firepush\\.\\w+",
+        "fpcdn\\.me/.+shopify"
+      ]
+    },
+    "icon": "Firepush.png",
+    "website": "https://getfirepush.com"
+  },
+  {
+    "name": "Fireside",
+    "category": "Media servers",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "Fireside is a platform that provides podcast hosting and analytics services.",
+      "meta": {
+        "author": "^Fireside\\.$",
+        "generator": "Fireside ([\\d\\.]+)\\;version:\\1"
+      },
+      "pricing": [
+        "low",
+        "recurring"
+      ],
+      "saas": true,
+      "scriptSrc": "a\\.fireside\\.fm/"
+    },
+    "icon": "Fireside.png",
+    "website": "https://fireside.fm"
+  },
+  {
+    "name": "Firework",
+    "category": "Livestreaming",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Firework is a video commerce solution for brands, retailers, and publishers, enhancing digital storefronts with interactive livestream and shoppable video features.",
+      "js": {
+        "_fwn": "",
+        "_fwnPerformance": "",
+        "fwnPolyfillPromise": ""
+      },
+      "pricing": [
+        "freemium",
+        "mid",
+        "recurring",
+        "poa"
+      ],
+      "saas": true
+    },
+    "icon": "Firework.png",
+    "website": "https://firework.com"
+  },
+  {
+    "name": "FirstHive",
+    "category": "Customer data platform",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "FirstHive is a full-stack customer data platform that enables consumer marketers and brands to take control of their first-party data from all sources.",
+      "pricing": [
+        "mid",
+        "recurring"
+      ],
+      "saas": true,
+      "scriptSrc": "firsthive\\.com/engage/"
+    },
+    "icon": "FirstHive.png",
+    "website": "https://firsthive.com"
+  },
+  {
+    "name": "FirstImpression.io",
+    "category": "Advertising",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "FirstImpression.io is a customized ad placements for publisher websites on their platform, with zero technical work.",
+      "js": {
+        "FI.options": "",
+        "fiPrebidAnalyticsHandler": ""
+      },
+      "scriptSrc": "\\.firstimpression\\.io",
+      "xhr": "\\.firstimpression\\.io"
+    },
+    "icon": "FirstImpression.io.png",
+    "website": "https://www.firstimpression.io"
+  },
+  {
+    "name": "FirstPromoter",
+    "category": "Affiliate programs",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "FirstPromoter is a software platform that helps businesses to create, manage and track their affiliate marketing programs.",
+      "dom": "link[href*='//firstpromoter.com/']",
+      "js": {
+        "FirstPromoterAPI": "",
+        "fprom_obj_": ""
+      },
+      "pricing": [
+        "low",
+        "recurring"
+      ],
+      "saas": true,
+      "scriptSrc": "cdn\\.firstpromoter\\.com/"
+    },
+    "icon": "FirstPromoter.png",
+    "website": "https://firstpromoter.com"
+  },
+  {
+    "name": "Fit Analytics",
+    "category": "Personalization",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Fit Analytics is a platform that provides clothing size recommendations for online customers by measuring individual dimensions via webcams.",
+      "js": {
+        "FitAnalyticsWidget": "",
+        "_fitAnalytics": ""
+      },
+      "pricing": [
+        "poa"
+      ],
+      "saas": true,
+      "scriptSrc": "\\.fitanalytics\\.com"
+    },
+    "icon": "Fit Analytics.png",
+    "website": "https://www.fitanalytics.com"
+  },
+  {
+    "name": "Fitizzy",
+    "category": "Personalization",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Fitizzy is an omnichannel recommendation solution that assists in determining appropriate clothing sizes across various retail platforms.",
+      "headers": {
+        "Content-Security-Policy-Report-Only": "\\.fitizzy\\.com"
+      },
+      "saas": true,
+      "scriptSrc": "s\\.ftz\\.io"
+    },
+    "icon": "Fitizzy.png",
+    "website": "https://www.fitizzy.com"
+  },
+  {
+    "name": "Fitle",
+    "category": "Personalization",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Fitle is an AI suite built to increase apparel ecommerce performance.",
+      "saas": true,
+      "scriptSrc": "\\.fitle\\.com/"
+    },
+    "icon": "Fitle.png",
+    "website": "https://fitle.com"
+  },
+  {
+    "name": "Fitssey",
+    "category": "Appointment scheduling",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Fitssey is a booking software designed to manage studio appointments and scheduling.",
+      "js": {
+        "FitsseyWidget": ""
+      },
+      "pricing": [
+        "low",
+        "recurring"
+      ],
+      "saas": true,
+      "scriptSrc": "app\\.fitssey\\.com"
+    },
+    "icon": "Fitssey.png",
+    "website": "https://fitssey.com"
+  },
+  {
+    "name": "Fittingbox",
+    "category": "Augmented reality",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Fittingbox is a software provider of augmented reality and 3D solutions designed for the eyewear industry.",
+      "js": {
+        "FitMix": ""
+      },
+      "saas": true,
+      "scriptSrc": "\\.fittingbox\\.com"
+    },
+    "icon": "Fittingbox.png",
+    "website": "https://www.fittingbox.com"
+  },
+  {
+    "name": "Five9",
+    "category": "Live chat",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Five9 is a cloud-based contact center platform that enables businesses to manage customer interactions across multiple communication channels, including voice, email, chat, and social media.",
+      "js": {
+        "Five9.Api": "",
+        "Five9Modules": ""
+      },
+      "pricing": [
+        "mid",
+        "recurring",
+        "poa"
+      ],
+      "saas": true,
+      "scriptSrc": "app\\.five9\\.com",
+      "scripts": "app\\.five9\\.com"
+    },
+    "icon": "Five9.png",
+    "website": "https://www.five9.com"
+  },
+  {
+    "name": "Fixel",
+    "category": "Retargeting",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Fixel is a remarketing and segmentation campaign builder using AI technology.",
+      "pricing": [
+        "low",
+        "recurring",
+        "poa"
+      ],
+      "saas": true,
+      "scriptSrc": "script\\.fixel\\.ai/"
+    },
+    "icon": "Fixel.png",
+    "website": "https://fixel.ai"
+  },
+  {
+    "name": "Fixer",
+    "category": "Development",
+    "categoryPriority": 2,
+    "definition": {
+      "description": "Fixer is a lightweight JSON API that provides current and historical foreign exchange rates and supports currency conversion.",
+      "pricing": [],
+      "saas": true,
+      "scripts": "api\\.fixer\\.io/"
+    },
+    "icon": "Fixer.png",
+    "website": "https://fixer.io"
+  },
+  {
+    "name": "Flable",
+    "category": "Marketing automation",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Flable is an AI-based digital marketing platform that unifies marketing data and reduces customer acquisition costs.",
+      "js": {
+        "flable": ""
+      },
+      "saas": true,
+      "scripts": "\\.flable\\.ai"
+    },
+    "icon": "Flable.png",
+    "website": "https://flable.ai"
+  },
+  {
+    "name": "FlagSmith",
+    "category": "Feature management",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "FlagSmith is an open-source, fully supported feature flag & remote configuration solution, which provides hosted API to help deployment to a private cloud or on-premises environment.",
+      "js": {
+        "flagsmith": ""
+      },
+      "oss": true,
+      "pricing": [
+        "freemium",
+        "low",
+        "recurring"
+      ],
+      "saas": true,
+      "scriptSrc": "cdn\\.flagsmith\\.com/"
+    },
+    "icon": "FlagSmith.png",
+    "website": "https://flagsmith.com"
+  },
+  {
+    "name": "Flamp",
+    "category": "Reviews",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Flamp is a city review widget that displays user-generated ratings and reviews of local businesses, helping visitors assess service quality and reputation.",
+      "saas": true,
+      "scriptSrc": "widget\\.flamp\\.ru"
+    },
+    "icon": "Flamp.png",
+    "website": "https://flamp.ru"
+  },
+  {
+    "name": "FlareLane",
+    "category": "CRM",
+    "categoryPriority": 5,
+    "definition": {
+      "description": "FlareLane is a customer engagement platform that enables businesses to send personalized notifications through multiple channels such as mobile push, web push, SMS, email, and in-app messaging.",
+      "js": {
+        "FlareLane": "",
+        "flarelane_state": ""
+      },
+      "pricing": [
+        "recurring",
+        "payg"
+      ],
+      "saas": true
+    },
+    "icon": "FlareLane.png",
+    "website": "https://www.flarelane.com"
+  },
+  {
+    "name": "Flarum",
+    "category": "Message boards",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "Flarum is a discussion platform.",
+      "dom": "div[id*='flarum-loading']",
+      "implies": [
+        "PHP",
+        "MySQL"
+      ],
+      "js": {
+        "app.cache.discussionList": "",
+        "app.forum.freshness": ""
+      }
+    },
+    "icon": "flarum.png",
+    "website": "https://flarum.org/"
+  },
+  {
+    "name": "Flashchat",
+    "category": "Live chat",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Flashchat is an automated messenger conversation tool.",
+      "saas": true,
+      "scriptSrc": "widget\\.flashchat\\.ai"
+    },
+    "icon": "Flashchat.png",
+    "website": "https://flashchat.ai"
+  },
+  {
+    "name": "Flask",
+    "category": "Web frameworks",
+    "categoryPriority": 7,
+    "definition": {
+      "description": "Flask is a Python micro web framework for rapidly constructing web applications, offering minimalism, flexibility, and modularity.",
+      "headers": {
+        "Server": "Werkzeug/?([\\d\\.]+)?\\;version:\\1"
+      },
+      "implies": "Python",
+      "oss": true
+    },
+    "icon": "Flask.png",
+    "website": "https://github.com/pallets/flask/"
+  },
+  {
+    "name": "Flat UI",
+    "category": "UI frameworks",
+    "categoryPriority": 7,
+    "definition": {
+      "dom": "link[href*='flat-ui.css'], link[href*='flat-ui.min.css']",
+      "implies": "Bootstrap"
+    },
+    "icon": "Flat UI.png",
+    "website": "https://designmodo.github.io/Flat-UI/"
+  },
+  {
+    "name": "Flazio",
+    "category": "CMS",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "Flazio is an Italian website builder.",
+      "js": {
+        "_exaudiflazio": "",
+        "flazio_global_conversion": ""
+      },
+      "pricing": [
+        "freemium",
+        "mid",
+        "recurring"
+      ],
+      "saas": true,
+      "scriptSrc": "//flazio\\.org/"
+    },
+    "icon": "Flazio.png",
+    "website": "https://flazio.com"
+  },
+  {
+    "name": "Fleeq",
+    "category": "Video players",
+    "categoryPriority": 7,
+    "definition": {
+      "cookies": {
+        "__FLEEQ": ""
+      },
+      "description": "Fleeq is a platform facilitating the creation of training videos, followed by tracking, embedding, optimization, localization, and sharing capabilities.",
+      "js": {
+        "FleeqSDK": "",
+        "FleeqSDKLight": "",
+        "_fleeqBarSettings": "",
+        "_fleeqData": "",
+        "_fleeqWiki": "",
+        "fleeqBarConfig": ""
+      },
+      "pricing": [
+        "freemium",
+        "poa"
+      ],
+      "saas": true
+    },
+    "icon": "Fleeq.png",
+    "website": "https://www.fleeq.io"
+  },
+  {
+    "name": "Fleetee",
+    "category": "CRM",
+    "categoryPriority": 5,
+    "definition": {
+      "description": "Fleetee is a platform that enables users to develop and manage rental operations.",
+      "pricing": [
+        "low",
+        "recurring"
+      ],
+      "saas": true,
+      "scripts": "app\\.fleetee\\.io"
+    },
+    "icon": "Fleetee.png",
+    "website": "https://en.fleetee.io"
+  },
+  {
+    "name": "Fleksa",
+    "category": "Reservations & delivery",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Fleksa is an online ordering system for restaurants and delivery.",
+      "dom": "a[href*='play.google.com/store/apps/details?id=com.fleksa.'][target='_blank']",
+      "implies": [
+        "Node.js",
+        "Next.js"
+      ],
+      "pricing": [
+        "payg",
+        "mid",
+        "recurring"
+      ],
+      "saas": true
+    },
+    "icon": "Fleksa.png",
+    "website": "https://fleksa.com"
+  },
+  {
+    "name": "Flexbe",
+    "category": "Page builders",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "Flexbe is a website and landing page builder that allows users to create and design web pages without coding.",
+      "js": {
+        "flexbe_cli.adaptive": ""
+      },
+      "pricing": [
+        "low",
+        "recurring"
+      ],
+      "saas": true
+    },
+    "icon": "Flexbe.png",
+    "website": "https://flexbe.com"
+  },
+  {
+    "name": "FlexCMP",
+    "category": "CMS",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "FlexCMP is a content management system (CMS) designed to facilitate the creation, management, and publishing of digital content.",
+      "headers": {
+        "X-Flex-Lang": "",
+        "X-Powered-By": "FlexCMP.+\\[v\\. ([\\d.]+)\\;version:\\1"
+      },
+      "meta": {
+        "generator": "^FlexCMP"
+      }
+    },
+    "icon": "FlexCMP.png",
+    "website": "https://www.flexcmp.com/cms/home"
+  },
+  {
+    "name": "FlexiFunnels",
+    "category": "Page builders",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "FlexiFunnels is a platform for building high-converting sales funnels, generating leads, and selling products without requiring coding knowledge.",
+      "pricing": [
+        "low",
+        "recurring"
+      ],
+      "saas": true,
+      "scriptSrc": "\\.flexifunnels\\.com"
+    },
+    "icon": "FlexiFunnels.png",
+    "website": "https://flexifunnels.com"
+  },
+  {
+    "name": "Flexmls",
+    "category": "CMS",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "Ecomtrack is a multi-listing CMS system designed for the real estate market, enabling property management and listings.",
+      "js": {
+        "flexmls_connect": ""
+      },
+      "saas": true,
+      "scriptSrc": "/plugins/flexmls-idx/"
+    },
+    "icon": "Flexmls.png",
+    "website": "https://flexmls.com"
+  },
+  {
+    "name": "FlexSlider",
+    "category": "Widgets",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "FlexSlider is a free jQuery slider plugin.",
+      "implies": "jQuery",
+      "scriptSrc": [
+        "jquery\\.flexslider(?:\\.min)?\\.js$"
+      ]
+    },
+    "icon": "FlexSlider.png",
+    "website": "https://woocommerce.com/flexslider/"
+  },
+  {
+    "name": "FlexyPe",
+    "category": "Ecommerce",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "FlexyPe is a platform for ecommerce brands that addresses high return-to-origin rates, low prepaid adoption, and drop-offs while increasing average order value through targeted discounts and optimized upselling.",
+      "js": {
+        "flexypeCartActive": "",
+        "flexypeCartConfig": ""
+      },
+      "saas": true,
+      "scriptSrc": "static\\.flexype\\.in"
+    },
+    "icon": "FlexyPe.png",
+    "website": "https://flexype.io"
+  },
+  {
+    "name": "Flickity",
+    "category": "JavaScript libraries",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Flickity is a JavaScript slider library, built by David DeSandro of Metafizzy fame.",
+      "dom": "style[data-context='foundation-flickity-css'], div.flickity-enabled",
+      "js": {
+        "Flickity": ""
+      },
+      "oss": true,
+      "scriptSrc": "flickity(?:/|@)([\\d\\.]+).+flickity(?:\\.pkgd)?(?:\\.min)?\\.js\\;version:\\1"
+    },
+    "icon": "",
+    "website": "https://flickity.metafizzy.co"
+  },
+  {
+    "name": "Flip",
+    "category": "Recruitment & staffing",
+    "categoryPriority": 9,
+    "definition": {
+      "cookies": {
+        "flip_sentry_dsn": ""
+      },
+      "description": "Flip is an employee app combining top features from popular social media platforms.",
+      "meta": {
+        "apple-mobile-web-app-title": "^Flip$"
+      },
+      "saas": true
+    },
+    "icon": "Flip.png",
+    "website": "https://www.getflip.com"
+  },
+  {
+    "name": "Flip-Pay",
+    "category": "Payment processors",
+    "categoryPriority": 8,
+    "definition": {
+      "description": "Flip-Pay is a platform that provides advanced content monetization solutions, offering end-to-end paywall services for publishers and digital businesses.",
+      "js": {
+        "flipPay.getCustomerAcessStatus": "",
+        "flipPayConfig": ""
+      },
+      "saas": true,
+      "scriptSrc": "cdn\\.flip-pay\\.com"
+    },
+    "icon": "FlipPay.png",
+    "website": "https://www.flip-pay.com"
+  },
+  {
+    "name": "FlipBuilder",
+    "category": "CMS",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "FlipBuilder is a tool that enables the batch conversion of standard PDF files into interactive booklets, featuring page flip animations and sound effects.",
+      "meta": {
+        "Generator": "Flip PDF Professional ([\\d\\.]+) at https?://www\\.flipbuilder\\.com\\;version:\\1"
+      },
+      "pricing": [
+        "freemium",
+        "onetime"
+      ],
+      "saas": true,
+      "scriptSrc": "\\.flipbuilder\\.com/"
+    },
+    "icon": "FlipBuilder.png",
+    "website": "https://www.flipbuilder.com"
+  },
+  {
+    "name": "Flipdish",
+    "category": "Reservations & delivery",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Flipdish is a technology solution designed to streamline restaurant operations.",
+      "pricing": [
+        "low",
+        "recurring"
+      ],
+      "saas": true,
+      "scriptSrc": "\\.web\\.flipdish\\.com/"
+    },
+    "icon": "Flipdish.png",
+    "website": "https://www.flipdish.com"
+  },
+  {
+    "name": "Flipping Pro CRM",
+    "category": "CRM",
+    "categoryPriority": 5,
+    "definition": {
+      "description": "Flipping Pro is a real estate marketing CRM offering essential tools to help real estate business owners grow their operations.",
+      "pricing": [
+        "mid",
+        "recurring"
+      ],
+      "saas": true,
+      "scripts": "app\\.flippingpro\\.com"
+    },
+    "icon": "FlippingPro.png",
+    "website": "https://flippingpro.com"
+  },
+  {
+    "name": "FlippingBook",
+    "category": "Widgets",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "FlippingBook is a web-based software platform that enables users to create, publish, and share digital publications such as magazines, brochures, catalogs, and presentations.",
+      "dom": "a[href*='flippingbook.com/'][target='_blank']",
+      "js": {
+        "__flippingbook_csrf__": ""
+      },
+      "pricing": [
+        "low",
+        "recurring",
+        "poa"
+      ],
+      "saas": true,
+      "scriptSrc": "online\\.flippingbook\\.com/"
+    },
+    "icon": "FlippingBook.png",
+    "website": "https://flippingbook.com"
+  },
+  {
+    "name": "Flipsnack",
+    "category": "Page builders",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "Flipsnack is a web-based platform that allows users to create and publish interactive digital flipbooks.",
+      "headers": {
+        "Server": "^flipsnack$"
+      },
+      "pricing": [
+        "low",
+        "recurring",
+        "poa"
+      ],
+      "saas": true,
+      "scriptSrc": "cdn\\.flipsnack\\.com"
+    },
+    "icon": "Flipsnack.png",
+    "website": "https://www.flipsnack.com"
+  },
+  {
+    "name": "Flits",
+    "category": "Shopify apps",
+    "categoryPriority": 8,
+    "definition": {
+      "description": "Flits is a customer account pages that get all your shopper data in one place.",
+      "implies": "Shopify",
+      "js": {
+        "flitsObjects.accountPage": ""
+      },
+      "pricing": [
+        "low",
+        "recurring"
+      ],
+      "saas": true
+    },
+    "icon": "Flits.png",
+    "website": "https://getflits.com"
+  },
+  {
+    "name": "Floatbot",
+    "category": "Live chat",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Floatbot is a conversational AI Platform, facilitating the construction and deployment of voicebot, chatbot, and agent assist functionalities.",
+      "dom": "#flb-widget-handle",
+      "js": {
+        "flb.base_url": "\\.floatbot\\.ai/",
+        "flb.botId ": ""
+      },
+      "pricing": [
+        "freemium",
+        "high"
+      ],
+      "saas": true,
+      "scriptSrc": "\\.floatbot\\.ai/"
+    },
+    "icon": "Floatbot.png",
+    "website": "https://floatbot.ai"
+  },
+  {
+    "name": "Flockler",
+    "category": "Widgets",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Flockler is a social hub content integration system that aggregates and displays social media content from multiple platforms onto websites or digital screens.",
+      "js": {
+        "FLOCKLER_EMBEDS": "",
+        "_flocklerOverride": ""
+      },
+      "pricing": [
+        "mid",
+        "recurring",
+        "poa"
+      ],
+      "saas": true,
+      "scriptSrc": "\\.flockler\\.com/"
+    },
+    "icon": "Flockler.png",
+    "website": "https://flockler.com"
+  },
+  {
+    "name": "FlockRocket",
+    "category": "Reviews",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "FlockRocket is a reviews system designed to collect, manage, and display verified customer feedback.",
+      "pricing": [
+        "low",
+        "recurring"
+      ],
+      "saas": true,
+      "scriptSrc": "app\\.flockrocket\\.io"
+    },
+    "icon": "FlockRocket.png",
+    "website": "https://flockrocket.io"
+  },
+  {
+    "name": "Flocktory",
+    "category": "Referral marketing",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Flocktory is a social referral marketing platform that enables users to share personalized offers via social networks.",
+      "dom": "iframe[src*='.flocktory.com/']",
+      "js": {
+        "flocktory": "",
+        "flocktoryPurchase": ""
+      },
+      "pricing": [
+        "poa"
+      ],
+      "saas": true,
+      "scriptSrc": "\\.flocktory\\.com/"
+    },
+    "icon": "Flocktory.png",
+    "website": "https://www.flocktory.com"
+  },
+  {
+    "name": "Flodesk",
+    "category": "Marketing automation",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Flodesk is an email marketing platform that supports campaign creation, scheduling, and performance analysis using automation.",
+      "js": {
+        "FlodeskObject": ""
+      },
+      "pricing": [
+        "freemium",
+        "low",
+        "recurring"
+      ],
+      "saas": true
+    },
+    "icon": "Flodesk.png",
+    "website": "https://flodesk.com"
+  },
+  {
+    "name": "Floori",
+    "category": "Augmented reality",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Floori is an online tool designed to help users visualize different types of flooring in their home.",
+      "js": {
+        "webpackChunkfloori": ""
+      },
+      "pricing": [
+        "poa"
+      ],
+      "saas": true
+    },
+    "icon": "Floori.png",
+    "website": "https://floori.io"
+  },
+  {
+    "name": "Floranext",
+    "category": "Ecommerce",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "Floristnext is a platform offering a florist website, point-of-sale system, and software tailored for managing floral business operations.",
+      "pricing": [
+        "poa"
+      ],
+      "saas": true,
+      "scriptSrc": "assets\\.floranext\\.com"
+    },
+    "icon": "Floranext.png",
+    "website": "https://floranext.com"
+  },
+  {
+    "name": "Florist Touch",
+    "category": "Ecommerce",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "Florist Touch is a solution for home, studio, and shop florists, providing tools and resources for floral arrangements and business management.",
+      "pricing": [
+        "low",
+        "recurring"
+      ],
+      "saas": true,
+      "scriptSrc": "\\.floristtouch\\.co\\.uk/"
+    },
+    "icon": "FloristTouch.png",
+    "website": "https://floristtouch.co.uk/"
+  },
+  {
+    "name": "Florist Window",
+    "category": "Ecommerce",
+    "categoryPriority": 1,
+    "definition": {
+      "cookies": {
+        "florist": ""
+      },
+      "description": "Florist Window is an ecommerce platform designed for florists in the UK to manage online sales and customer orders.",
+      "meta": {
+        "document-classification": "^Florists$"
+      },
+      "pricing": [
+        "low",
+        "recurring"
+      ],
+      "saas": true
+    },
+    "icon": "FloristWindow.png",
+    "website": "https://www.floristwindow.com"
+  },
+  {
+    "name": "Flot",
+    "category": "JavaScript graphics",
+    "categoryPriority": 6,
+    "definition": {
+      "description": "Flot is a JavaScript plotting library for jQuery that provides interactive charts and graphs using HTML canvas.",
+      "oss": true,
+      "requires": "jQuery",
+      "scriptSrc": "/flot/jquery\\.flot\\.min\\.js"
+    },
+    "icon": "Flot.png",
+    "website": "https://www.flotcharts.org"
+  },
+  {
+    "name": "Flotiq",
+    "category": "CMS",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "Flotiq is a content management platform that enables teams to create, collaborate on, and publish content without unnecessary complexity.",
+      "pricing": [
+        "freemium",
+        "low",
+        "recurring",
+        "poa"
+      ],
+      "saas": true,
+      "scripts": "api\\.flotiq\\.com"
+    },
+    "icon": "Flotiq.png",
+    "website": "https://flotiq.com"
+  },
+  {
+    "name": "Flourish",
+    "category": "JavaScript graphics",
+    "categoryPriority": 6,
+    "definition": {
+      "description": "Flourish is a data visualization and storytelling platform that enables users to create interactive data visualizations, charts, and presentations.",
+      "js": {
+        "Flourish.environment": "",
+        "FlourishConfig": "",
+        "FlourishLoaded": "",
+        "_Flourish_template_id": ""
+      },
+      "pricing": [
+        "freemium",
+        "poa"
+      ]
+    },
+    "icon": "Flourish.png",
+    "website": "https://flourish.studio"
+  },
+  {
+    "name": "Flow",
+    "category": "Cross border ecommerce",
+    "categoryPriority": 6,
+    "definition": {
+      "description": "Flow is an ecommerce platform that enables brands and retailers to sell their merchandise to customers internationally by creating localized shopping experiences.",
+      "js": {
+        "flow.cart": "",
+        "flow.countryPicker": "",
+        "flow_cart_localize": ""
+      },
+      "pricing": [
+        "poa"
+      ],
+      "saas": true,
+      "scriptSrc": "(?:shopify-)?cdn\\.flow\\.io/"
+    },
+    "icon": "Flow.png",
+    "website": "https://www.flow.io/"
+  },
+  {
+    "name": "Flowbite",
+    "category": "UI frameworks",
+    "categoryPriority": 7,
+    "definition": {
+      "description": "Flowbite is an open-source library of UI components based on the utility-first Tailwind CSS framework featuring dark mode support, a Figma design system, and more.",
+      "implies": "Tailwind CSS",
+      "oss": true,
+      "scriptSrc": "/flowbite(?:@([\\d\\.]+)/|\\.bundle\\.js)\\;version:\\1"
+    },
+    "icon": "Flowbite.png",
+    "website": "https://github.com/themesberg/flowbite"
+  },
+  {
+    "name": "Flowbox",
+    "category": "Marketing automation",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Flowbox is a platform designed to enable brands to use social content to grow engagement, drive revenue and sell more across their marketing and commerce channels.",
+      "js": {
+        "flowbox": "",
+        "flowboxWebpack": ""
+      },
+      "pricing": [
+        "low",
+        "recurring"
+      ],
+      "saas": true,
+      "scriptSrc": "\\.getflowbox\\.com/"
+    },
+    "icon": "Flowbox.png",
+    "website": "https://getflowbox.com"
+  },
+  {
+    "name": "Flowplayer",
+    "category": "Video players",
+    "categoryPriority": 7,
+    "definition": {
+      "description": "Flowplayer is a scalable, performance-first HTML 5 video player and platform hosting solution for publishers, broadcasters and digital media.",
+      "js": {
+        "flowplayer": "",
+        "flowplayer.version": "([\\d\\.]+)\\;version:\\1"
+      },
+      "pricing": [
+        "freemium",
+        "low",
+        "recurring"
+      ],
+      "saas": true
+    },
+    "icon": "Flowplayer.png",
+    "website": "https://flowplayer.com"
+  },
+  {
+    "name": "FlowTrack",
+    "category": "Marketing automation",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "FlowTrack is an app that consolidates multiple services into one platform, enabling websites to attract more visitors and convert them into leads.",
+      "pricing": [
+        "onetime",
+        "mid",
+        "recurring"
+      ],
+      "saas": true,
+      "scriptSrc": "app\\.flowtrack\\.co/"
+    },
+    "icon": "FlowTrack.png",
+    "website": "https://www.flowtrack.co"
+  },
+  {
+    "name": "Fluid Framework",
+    "category": "JavaScript frameworks",
+    "categoryPriority": 8,
+    "definition": {
+      "description": "Fluid Framework is a high-performance technology stack that supports real-time, collaborative innovation across applications.",
+      "js": {
+        "webpackChunk_fluidx_loop_app": ""
+      },
+      "saas": true
+    },
+    "icon": "FluidFramework.png",
+    "website": "https://fluidframework.com"
+  },
+  {
+    "name": "Fluid Player",
+    "category": "Video players",
+    "categoryPriority": 7,
+    "definition": {
+      "description": "Fluid Player is an open-source HTML5 video player.",
+      "js": {
+        "fluidPlayer": "",
+        "webpackChunkfluid_player": ""
+      },
+      "oss": true,
+      "pricing": [
+        "freemium"
+      ],
+      "scriptSrc": "cdn\\.fluidplayer\\.com"
+    },
+    "icon": "FluidPlayer.png",
+    "website": "https://www.fluidplayer.com"
+  },
+  {
+    "name": "Fluro",
+    "category": "CRM",
+    "categoryPriority": 5,
+    "definition": {
+      "description": "Fluro is an automation platform designed to support operational growth and management for expanding churches.",
+      "js": {
+        "$flurosite": "",
+        "__FLUROSITE__": ""
+      },
+      "saas": true
+    },
+    "icon": "Fluro.png",
+    "website": "https://www.fluro.io"
+  },
+  {
+    "name": "Flurry Analytics",
+    "category": "Analytics",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Flurry Analytics is a tool that provides basic insights into user behavior and app performance, with the option to set up advanced analytics for a deeper understanding of complex user interactions and events.",
+      "saas": true,
+      "scriptSrc": "cdn\\.flurry\\.com/"
+    },
+    "icon": "Flurry.png",
+    "website": "https://www.flurry.com"
+  },
+  {
+    "name": "Flutter",
+    "category": "UI frameworks",
+    "categoryPriority": 7,
+    "definition": {
+      "description": "Flutter is an open source framework by Google for building beautiful, natively compiled, multi-platform applications from a single codebase.",
+      "implies": "Dart",
+      "js": {
+        "_flutter.loader": "",
+        "_flutter_web_set_location_strategy": "",
+        "flutterCanvasKit": ""
+      },
+      "meta": {
+        "id": "^flutterweb-theme$"
+      },
+      "oss": true
+    },
+    "icon": "Flutter.png",
+    "website": "https://flutter.dev"
+  },
+  {
+    "name": "FluxBB",
+    "category": "Message boards",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "FluxBB is a lightweight open-source forum application written in PHP.",
+      "dom": "p#poweredby > a[href*='//fluxbb.org/']",
+      "implies": "PHP"
+    },
+    "icon": "FluxBB.png",
+    "website": "https://fluxbb.org"
+  },
+  {
+    "name": "Fly.io",
+    "category": "PaaS",
+    "categoryPriority": 8,
+    "definition": {
+      "cookies": {
+        "_fly": ""
+      },
+      "description": "Fly is a platform for running full stack apps and databases.",
+      "headers": {
+        "fly-request-id": "",
+        "server": "^Fly/[\\w]+\\s\\(.*\\)$",
+        "via": "^.*\\sfly\\.io$"
+      },
+      "pricing": [
+        "freemium",
+        "payg"
+      ]
+    },
+    "icon": "Fly.io.png",
+    "website": "https://fly.io"
+  },
+  {
+    "name": "Flybook",
+    "category": "Reservations & delivery",
+    "categoryPriority": 9,
+    "definition": {
+      "cookies": {
+        "flybook-generated-session-guid": ""
+      },
+      "description": "Flybook is specialized reservation software designed to manage bookings, availability, and operations for businesses in the adventure, tours, and rentals industry.",
+      "pricing": [
+        "payg",
+        "poa"
+      ],
+      "saas": true
+    },
+    "icon": "Flybook.png",
+    "website": "https://www.theflybook.com"
+  },
+  {
+    "name": "Flying Analytics",
+    "category": "WordPress plugins",
+    "categoryPriority": 8,
+    "definition": {
+      "description": "Flying Analytics is a performance optimization plugin for WordPress websites designed to reduce page load times and improve the user experience.",
+      "dom": "link[href*='/wp-content/plugins/flying-analytics/']",
+      "requires": "WordPress",
+      "scriptSrc": "/wp-content/plugins/flying-analytics/"
+    },
+    "icon": "default.png",
+    "website": "https://wordpress.org/plugins/flying-analytics/"
+  },
+  {
+    "name": "Flying Images",
+    "category": "WordPress plugins",
+    "categoryPriority": 8,
+    "definition": {
+      "description": "Flying Images is a performance optimization plugin for WordPress websites designed to reduce page load times and improve the user experience.",
+      "js": {
+        "flyingImages": ""
+      },
+      "requires": "WordPress"
+    },
+    "icon": "default.png",
+    "website": "https://wordpress.org/plugins/nazy-load/"
+  },
+  {
+    "name": "Flying Pages",
+    "category": "WordPress plugins",
+    "categoryPriority": 8,
+    "definition": {
+      "description": "Flying Pages is a performance optimization plugin for WordPress websites designed to reduce page load times and improve the user experience.",
+      "dom": "link[href*='/wp-content/plugins/flying-pages/']",
+      "js": {
+        "flyingPages": ""
+      },
+      "requires": "WordPress",
+      "scriptSrc": "/wp-content/plugins/flying-pages/.+\\.js(?:\\?ver=([\\d\\.]+))?\\;version:\\1"
+    },
+    "icon": "Flying Pages.png",
+    "website": "https://wordpress.org/plugins/flying-pages/"
+  },
+  {
+    "name": "FlyingPress",
+    "category": "WordPress plugins",
+    "categoryPriority": 8,
+    "definition": {
+      "description": "FlyingPress is a WordPress plugin that helps to improve website performance by optimizing various aspects of a WordPress site.",
+      "dom": "link[href*='/wp-content/plugins/flying-press/']",
+      "pricing": [
+        "low",
+        "recurring"
+      ],
+      "requires": "WordPress",
+      "scriptSrc": "/wp-content/plugins/flying-press/"
+    },
+    "icon": "FlyingPress.png",
+    "website": "https://flying-press.com"
+  },
+  {
+    "name": "Flyspray",
+    "category": "Issue trackers",
+    "categoryPriority": 2,
+    "definition": {
+      "cookies": {
+        "flyspray_project": ""
+      },
+      "description": "Flyspray is a web-based bug tracking system.",
+      "dom": "map#projectsearchform",
+      "implies": "PHP"
+    },
+    "icon": "Flyspray.png",
+    "website": "https://flyspray.org"
+  },
+  {
+    "name": "Flyvi",
+    "category": "UI frameworks",
+    "categoryPriority": 7,
+    "definition": {
+      "description": "Flyvi is a platform that generates visually engaging graphics optimized for social media.",
+      "pricing": [
+        "freemium",
+        "low",
+        "recurring"
+      ],
+      "saas": true,
+      "scriptSrc": "widget\\.flyvi\\.io/"
+    },
+    "icon": "Flyvi.png",
+    "website": "https://flyvi.io"
+  },
+  {
+    "name": "Flywheel",
+    "category": "PaaS",
+    "categoryPriority": 8,
+    "definition": {
+      "description": "Flywheel is a managed WordPress hosting platform.",
+      "headers": {
+        "x-fw-hash": "",
+        "x-fw-serve": "",
+        "x-fw-server": "^Flywheel(?:/([\\d.]+))?\\;version:\\1",
+        "x-fw-static": "",
+        "x-fw-type": ""
+      },
+      "implies": "WordPress"
+    },
+    "icon": "flywheel.png",
+    "website": "https://getflywheel.com"
+  },
+  {
+    "name": "Flyzoo",
+    "category": "Live chat",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Flyzoo is a platform that provides real-time chat functionality designed to support online communities.",
+      "js": {
+        "Flyzoo.AT": ""
+      },
+      "pricing": [
+        "low",
+        "recurring"
+      ],
+      "saas": true,
+      "scriptSrc": "\\.flyzoo\\.co/"
+    },
+    "icon": "Flyzoo.png",
+    "website": "https://flyzoo.co"
+  },
+  {
+    "name": "FMG Suite",
+    "category": "Marketing automation",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "FMG Suite is an automated content marketing system for financial advisors.",
+      "js": {
+        "FMG.EbookBGType": "",
+        "fmgjQuery.Animation": ""
+      },
+      "meta": {
+        "generator": "^FMG Suite$"
+      },
+      "pricing": [
+        "mid",
+        "recurring"
+      ],
+      "requires": "jQuery",
+      "saas": true
+    },
+    "icon": "FMGSuite.png",
+    "website": "https://fmgsuite.com"
+  },
+  {
+    "name": "Fohr",
+    "category": "Marketing automation",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Fohr is a platform that improves collaboration between brands and influencers, focusing on building brands through influencer marketing.",
+      "headers": {
+        "Content-Security-Policy": "\\.fohr\\.co"
+      },
+      "meta": {
+        "name": "^Fohr$",
+        "title": "^Fohr$"
+      },
+      "saas": true
+    },
+    "icon": "Fohr.png",
+    "website": "https://www.fohr.co"
+  },
+  {
+    "name": "Foleon",
+    "category": "Content curation",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Foleon is a content creation platform designed for business teams to produce engaging and intelligent content experiences at scale.",
+      "js": {
+        "foleon": ""
+      },
+      "pricing": [
+        "poa"
+      ],
+      "saas": true
+    },
+    "icon": "Foleon.png",
+    "website": "https://www.foleon.com"
+  },
+  {
+    "name": "Follow Up Boss",
+    "category": "CRM",
+    "categoryPriority": 5,
+    "definition": {
+      "description": "Follow Up Boss is a real estate CRM system that manages leads, tracks client interactions, and organizes sales processes for real estate professionals.",
+      "pricing": [
+        "mid",
+        "recurring"
+      ],
+      "saas": true,
+      "scriptSrc": "\\.followupboss\\.com"
+    },
+    "icon": "FollowUpBoss.png",
+    "website": "https://www.followupboss.com/customer-results/debra-beagle"
+  },
+  {
+    "name": "Fomo",
+    "category": "Marketing automation",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Fomo is a social proof marketing platform.",
+      "js": {
+        "fomo.version": "(.+)\\;version:\\1"
+      },
+      "pricing": [
+        "low",
+        "recurring"
+      ],
+      "saas": true,
+      "scriptSrc": "fomo\\.com/api/v"
+    },
+    "icon": "Fomo.png",
+    "website": "https://fomo.com"
+  },
+  {
+    "name": "Fondue",
+    "category": "Loyalty & rewards",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Fondue is a platform that helps businesses drive profitable growth by ditching discount codes and giving cash back instead.",
+      "js": {
+        "Fondue": ""
+      },
+      "pricing": [
+        "mid",
+        "recurring"
+      ],
+      "saas": true,
+      "scriptSrc": "public\\.getfondue\\.com/"
+    },
+    "icon": "Fondue.png",
+    "website": "https://www.getfondue.com"
+  },
+  {
+    "name": "Font Awesome",
+    "category": "Font scripts",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Font Awesome is a font and icon toolkit based on CSS and Less.",
+      "dom": {
+        "[class*='fa']": {
+          "attributes": {
+            "class": "(?:^|\\s)fa(?:-[a-z0-9-]+)?(?:\\s|$)"
+          }
+        },
+        "link[href*='awesome']": {
+          "attributes": {
+            "href": "(?:([\\d\\.]+)/)?(?:css/)?font-awesome(?:\\.min)?\\.css\\;version:\\1"
+          }
+        },
+        "link[href*='font-awesome']": {
+          "attributes": {
+            "href": "/font-awesome/([\\d\\.]+)/css/\\;version:\\1"
+          }
+        },
+        "link[href*='fontawesome-free']": {
+          "attributes": {
+            "href": "/fontawesome-free(?:/|-)([\\d\\.]+)?\\;version:\\1"
+          }
+        },
+        "link[href*='kit-pro.fontawesome.com']": {
+          "attributes": {
+            "href": "/kit-pro\\.fontawesome\\.com/releases/v([\\d\\.]+)/\\;version:\\1"
+          }
+        }
+      },
+      "js": {
+        "FontAwesomeCdnConfig": "",
+        "FontAwesomeKitConfig.asyncLoading": "",
+        "___FONT_AWESOME___": ""
+      },
+      "pricing": [
+        "low",
+        "freemium",
+        "recurring"
+      ],
+      "scriptSrc": [
+        "(?:F|f)o(?:n|r)t-?(?:A|a)wesome(?:.*?([0-9a-fA-F]{7,40}|[\\d]+(?:.[\\d]+(?:.[\\d]+)?)?)|)",
+        "\\.fontawesome\\.com/([0-9a-z]+).js"
+      ]
+    },
+    "icon": "Font Awesome.png",
+    "website": "https://fontawesome.com/"
+  },
+  {
+    "name": "Fontify",
+    "category": "Shopify apps",
+    "categoryPriority": 8,
+    "definition": {
+      "description": "Fontify allows you to use any font without having to alter code.",
+      "pricing": [
+        "freemium",
+        "payg"
+      ],
+      "requires": "Shopify",
+      "saas": true,
+      "scriptSrc": "fontify\\.nitroapps\\.co/"
+    },
+    "icon": "Fontify.png",
+    "website": "https://apps.shopify.com/fontify-change-customize-font-for-your-store"
+  },
+  {
+    "name": "FontServer",
+    "category": "Font scripts",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "FontServer is an online font delivery network service-provider for websites.",
+      "dom": {
+        "link[href*='.font']": {
+          "attributes": {
+            "href": "\\.font(?:api|cdn)\\.ir"
+          }
+        }
+      }
+    },
+    "icon": "FontServer.png",
+    "website": "https://fontserver.ir"
+  },
+  {
+    "name": "FoodBooking",
+    "category": "Reservations & delivery",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "FoodBooking is a virtual food court based on a curated list of restaurants that use the GloriaFood ordering system.",
+      "dom": "a[href*='.foodbooking.com/ordering/restaurant/'][target='_blank']",
+      "implies": "GloriaFood",
+      "pricing": [
+        "low",
+        "recurring",
+        "onetime"
+      ],
+      "saas": true,
+      "scriptSrc": "\\.(?:fbgcdn|foodbooking)\\.com/"
+    },
+    "icon": "FoodBooking.png",
+    "website": "https://www.foodbooking.com"
+  },
+  {
+    "name": "Foodomaa",
+    "category": "Reservations & delivery",
+    "categoryPriority": 9,
+    "definition": {
+      "cookies": {
+        "cloudify_session": "",
+        "foodomaa_session": ""
+      },
+      "description": "Foodomaa is a multi-restaurant food ordering and restaurant membership system.",
+      "pricing": [
+        "freemium",
+        "recurring",
+        "low"
+      ],
+      "saas": true
+    },
+    "icon": "Foodomaa.png",
+    "website": "https://foodomaa.com"
+  },
+  {
+    "name": "FooPlugins FooGallery",
+    "category": "Photo galleries",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "FooPlugins FooGallery is a great image gallery plugin for WordPress.",
+      "dom": {
+        "link[href*='/wp-content/plugins/foogallery/']": {
+          "attributes": {
+            "href": "/wp-content/plugins/foogallery/.+\\.css(?:\\?ver=(\\d+(?:\\.\\d+)+))?\\;version:\\1"
+          }
+        }
+      },
+      "js": {
+        "FooGallery": ""
+      },
+      "pricing": [
+        "freemium",
+        "recurring",
+        "low"
+      ],
+      "requires": "WordPress"
+    },
+    "icon": "FooPlugins.png",
+    "website": "https://fooplugins.com/foogallery-wordpress-gallery-plugin"
+  },
+  {
+    "name": "FooTable",
+    "category": "JavaScript libraries",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "FooTable is a jQuery plugin that converts HTML tables into expandable responsive tables.",
+      "js": {
+        "$FOOTABLE.init": "",
+        "footable.plugins": ""
+      },
+      "oss": true,
+      "requires": "jQuery"
+    },
+    "icon": "FooPlugins.png",
+    "website": "https://fooplugins.github.io/FooTable/index.html"
+  },
+  {
+    "name": "Foratable",
+    "category": "Reservations & delivery",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Foratable is a reservation system for restaurants that manages table bookings, customer scheduling, and availability tracking.",
+      "pricing": [
+        "mid",
+        "recurring"
+      ],
+      "saas": true,
+      "scriptSrc": "static\\.foratable\\.com"
+    },
+    "icon": "Foratable.png",
+    "website": "https://go.foratable.com"
+  },
+  {
+    "name": "Forento",
+    "category": "LMS",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "Forento is a platform that allows selling courses and digital downloads while managing creation, marketing, and scaling of online businesses under custom branding.",
+      "meta": {
+        "generator": "^forento$"
+      },
+      "pricing": [
+        "freemium",
+        "low",
+        "recurring"
+      ],
+      "saas": true,
+      "scriptSrc": "static\\.forento\\.site"
+    },
+    "icon": "Forento.png",
+    "website": "https://forento.io"
+  },
+  {
+    "name": "Forethought AI",
+    "category": "CRM",
+    "categoryPriority": 5,
+    "definition": {
+      "description": "Forethought is a customer support AI platform designed to lower support costs and enhance customer experience.",
+      "dom": "iframe#forethought-chat",
+      "js": {
+        "Forethought": ""
+      },
+      "pricing": [
+        "poa"
+      ],
+      "saas": true
+    },
+    "icon": "ForethoughtAI.png",
+    "website": "https://forethought.ai"
+  },
+  {
+    "name": "Forethought Solve",
+    "category": "Widgets",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Forethought Solve is a live-chat widget that uses generative AI to automate responses for common questions across all channels.",
+      "pricing": [
+        "poa"
+      ],
+      "saas": true,
+      "scriptSrc": "solve-widget\\.forethought\\.ai/"
+    },
+    "icon": "Forethought Solve.png",
+    "website": "https://forethought.ai/platform/solve/"
+  },
+  {
+    "name": "ForeUP",
+    "category": "Appointment scheduling",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "ForeUP is a golf course management platform that provides integrated tools for operations in a single system.",
+      "requires": "WordPress",
+      "saas": true,
+      "scripts": "foreupsoftware\\.com"
+    },
+    "icon": "ForeUP.png",
+    "website": "https://www.foreupgolf.com"
+  },
+  {
+    "name": "Forgejo",
+    "category": "Development",
+    "categoryPriority": 2,
+    "definition": {
+      "description": "Forgejo is a community-driven fork of Gitea that provides a self-hosted Git service with enhancements in governance, transparency, and long-term sustainability.",
+      "dom": "link[href*='/theme-forgejo-auto.css']",
+      "implies": [
+        "Go",
+        "jQuery",
+        "PWA",
+        "RSS"
+      ],
+      "js": {
+        "window.config.assetVersionEncoded": "([\\d.]+).+gitea-[\\d.]+\\;version:\\1"
+      },
+      "meta": {
+        "author": "Forgejo – Beyond coding\\. We forge\\."
+      },
+      "oss": true,
+      "saas": true
+    },
+    "icon": "Forgejo.png",
+    "website": "https://forgejo.org"
+  },
+  {
+    "name": "Forie",
+    "category": "Ecommerce",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "Forie is a B2B marketplace software designed to facilitate business-to-business transactions by connecting suppliers and buyers.",
+      "pricing": [
+        "poa"
+      ],
+      "saas": true,
+      "scriptSrc": "\\.forie\\.com/"
+    },
+    "icon": "Forie.png",
+    "website": "https://www.forie.com/"
+  },
+  {
+    "name": "Fork Awesome",
+    "category": "Font scripts",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Fork Awesome is now a community effort based on Font Awesome by Dave Gandy.",
+      "dom": {
+        "link[href*='fork-awesome.min.css']": {
+          "attributes": {
+            "href": ".+fork-awesome\\.min\\.css(?:\\?ver=([\\d.]+))?\\;version:\\1"
+          }
+        },
+        "link[href*='npm/fork-awesome']": {
+          "attributes": {
+            "href": "/npm/fork-awesome@([\\d.]+)/css/fork-awesome\\.min\\.css\\;version:\\1"
+          }
+        }
+      },
+      "oss": true
+    },
+    "icon": "Fork Awesome.png",
+    "website": "https://forkaweso.me"
+  },
+  {
+    "name": "Fork CMS",
+    "category": "CMS",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "Fork CMS is an open-source content management system.",
+      "implies": "Symfony",
+      "meta": {
+        "generator": "^Fork CMS$"
+      },
+      "oss": true
+    },
+    "icon": "ForkCMS.png",
+    "website": "https://www.fork-cms.com"
+  },
+  {
+    "name": "Form.io",
+    "category": "Form builders",
+    "categoryPriority": 8,
+    "definition": {
+      "description": "Form.io is a platform for designing, managing, and converting forms and data within applications.",
+      "js": {
+        "Formio.Form": "",
+        "FormioUtils": ""
+      },
+      "pricing": [
+        "mid",
+        "recurring"
+      ],
+      "saas": true,
+      "scriptSrc": "cdn\\.form\\.io"
+    },
+    "icon": "FormIO.png",
+    "website": "https://form.io"
+  },
+  {
+    "name": "Form.taxi",
+    "category": "Form builders",
+    "categoryPriority": 8,
+    "definition": {
+      "description": "Form.taxi is a backend service that enables reliable HTML form submissions without requiring any programming.",
+      "dom": "form[action*='form.taxi/']",
+      "saas": true
+    },
+    "icon": "FormTaxi.png",
+    "website": "https://form.taxi/en/backend"
+  },
+  {
+    "name": "Formalize CSS",
+    "category": "UI frameworks",
+    "categoryPriority": 7,
+    "definition": {
+      "description": "Formalize CSS is a stylesheet that standardizes the appearance and behavior of HTML form elements across browsers to ensure consistent rendering.",
+      "js": {
+        "FORMALIZE.init": ""
+      },
+      "pricing": [],
+      "saas": true,
+      "scriptSrc": "/js/jquery\\.formalize\\.js"
+    },
+    "icon": "Formalize.png",
+    "website": "https://formalize.me"
+  },
+  {
+    "name": "Formaloo",
+    "category": "Form builders",
+    "categoryPriority": 8,
+    "definition": {
+      "description": "Formaloo is a no-code collaboration platform that helps businesses create custom data-driven business applications and internal tools, automate their processes and engage their audience.",
+      "dom": "iframe[src*='//formaloo.net/']",
+      "pricing": [
+        "freemium",
+        "low",
+        "recurring"
+      ],
+      "saas": true,
+      "scriptSrc": "//formaloo\\.net/"
+    },
+    "icon": "Formaloo.png",
+    "website": "https://www.formaloo.com"
+  },
+  {
+    "name": "FormAssembly",
+    "category": "Form builders",
+    "categoryPriority": 8,
+    "definition": {
+      "description": "FormAssembly is a platform that enables to collection of data and processing via workflow.",
+      "dom": "form[action*='tfaforms.net'], iframe[src*='tfaforms.net']",
+      "js": {
+        "wFORMS.VERSION": "^(.+)$\\;version:\\1"
+      },
+      "pricing": [
+        "recurring",
+        "low"
+      ]
+    },
+    "icon": "FormAssembly.png",
+    "website": "https://www.formassembly.com"
+  },
+  {
+    "name": "Format",
+    "category": "CMS",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "Format is a portfolio CMS system designed for creating, managing, and showcasing digital portfolios.",
+      "headers": {
+        "X-Format-Path": ""
+      },
+      "pricing": [
+        "low",
+        "recurring"
+      ],
+      "saas": true,
+      "scripts": "format\\.com"
+    },
+    "icon": "Format.png",
+    "website": "https://www.format.com"
+  },
+  {
+    "name": "FormBold",
+    "category": "Form builders",
+    "categoryPriority": 8,
+    "definition": {
+      "description": "FormBold is a complete web forms solution for static websites that allows you to create forms, collect data, and send notifications.",
+      "dom": "form[action*='//formbold.com/']",
+      "pricing": [
+        "freemium",
+        "low",
+        "recurring"
+      ],
+      "saas": true
+    },
+    "icon": "FormBold.png",
+    "website": "https://formbold.com"
+  },
+  {
+    "name": "FormBucket",
+    "category": "Form builders",
+    "categoryPriority": 8,
+    "definition": {
+      "description": "FormBucket is a platform for building custom forms and capturing submitted data for structured collection and analysis.",
+      "dom": "form[action*='api.formbucket.com/']",
+      "oss": true
+    },
+    "icon": "FormBucket.png",
+    "website": "https://formbucket.com"
+  },
+  {
+    "name": "Formcake",
+    "category": "Form builders",
+    "categoryPriority": 8,
+    "definition": {
+      "description": "Formcake is a backend service that enables developers to integrate forms and manage form data within their applications.",
+      "dom": "form[action*='api.formcake.com/']",
+      "pricing": [
+        "low",
+        "recurring"
+      ],
+      "saas": true
+    },
+    "icon": "Formcake.png",
+    "website": "https://formcake.com"
+  },
+  {
+    "name": "Formcan",
+    "category": "Form builders",
+    "categoryPriority": 8,
+    "definition": {
+      "cookies": {
+        "formcan-color-mode": ""
+      },
+      "description": "Formcan is a form builder that enables creation, customization, and deployment of online forms for data collection and management.",
+      "pricing": [
+        "freemium",
+        "low",
+        "recurring",
+        "payg"
+      ],
+      "saas": true,
+      "scriptSrc": "static\\.formcan\\.com/"
+    },
+    "icon": "Formcan.png",
+    "website": "https://www.formcan.com"
+  },
+  {
+    "name": "FormCraft",
+    "category": "Form builders",
+    "categoryPriority": 8,
+    "definition": {
+      "description": "FormCraft is a WordPress form builder plugin designed to create customizable, responsive forms for websites without requiring manual coding.",
+      "dom": "link[href*='/wp-content/plugins/formcraft3/dist/formcraft-common.css']",
+      "pricing": [
+        "onetime"
+      ],
+      "requires": "WordPress",
+      "saas": true
+    },
+    "icon": "FormCraft.png",
+    "website": "https://formcraft-wp.com"
+  },
+  {
+    "name": "FormDr",
+    "category": "Form builders",
+    "categoryPriority": 8,
+    "definition": {
+      "description": "FormDr is a HIPAA-compliant platform providing secure online forms for collecting and managing sensitive healthcare information.",
+      "dom": "iframe[src*='app.formdr.com']",
+      "pricing": [
+        "low",
+        "recurring"
+      ],
+      "saas": true,
+      "scripts": "app\\.formdr\\.com"
+    },
+    "icon": "FormDr.png",
+    "website": "https://formdr.com"
+  },
+  {
+    "name": "Formester",
+    "category": "Form builders",
+    "categoryPriority": 8,
+    "definition": {
+      "description": "Formester is a platform for creating interactive forms with AI, supporting logic jumps and automation without requiring coding.",
+      "dom": "form[action*='app.formester.com'], iframe[src*='app.formester.com']",
+      "pricing": [
+        "freemium",
+        "low",
+        "recurring",
+        "poa"
+      ],
+      "saas": true,
+      "scripts": "app\\.formester\\.com"
+    },
+    "icon": "Formester.png",
+    "website": "https://formester.com"
+  },
+  {
+    "name": "Formidable Form",
+    "category": "WordPress plugins",
+    "categoryPriority": 8,
+    "definition": {
+      "description": "Formidable Forms is a WordPress plugin that enables you to create quizzes, surveys, calculators, timesheets, multi-page application forms.",
+      "dom": "link[href*='/wp-content/plugins/formidable/']",
+      "pricing": [
+        "freemium",
+        "low",
+        "recurring"
+      ],
+      "requires": "WordPress"
+    },
+    "icon": "Formidable Form.png",
+    "website": "https://formidableforms.com"
+  },
+  {
+    "name": "Formitable",
+    "category": "Reservations & delivery",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Formitable is a reservation management system for restaurants.",
+      "pricing": [
+        "mid",
+        "recurring"
+      ],
+      "saas": true,
+      "scriptSrc": [
+        "formitable\\.js(?:\\?ver=([\\d.]+))?\\;version:\\1",
+        "cdn\\.formitable\\.com"
+      ]
+    },
+    "icon": "Formitable.png",
+    "website": "https://formitable.com"
+  },
+  {
+    "name": "Formless",
+    "category": "Form builders",
+    "categoryPriority": 8,
+    "definition": {
+      "description": "Formless is an AI-based solution that creates interactive forms, enabling natural conversation, asking and answering questions, and engaging users at any touchpoint.",
+      "js": {
+        "__formless_cleanup_signals": "",
+        "__formless_init": ""
+      },
+      "pricing": [
+        "mid",
+        "recurring",
+        "poa"
+      ],
+      "saas": true
+    },
+    "icon": "Formless.png",
+    "website": "https://formless.ai"
+  },
+  {
+    "name": "Formli",
+    "category": "Form builders",
+    "categoryPriority": 8,
+    "definition": {
+      "description": "Formli is a web-based form builder service that permits users to produce and personalize online forms for different purposes, including surveys, feedback forms, event registrations, and others.",
+      "pricing": [
+        "freemium",
+        "low",
+        "recurring"
+      ],
+      "saas": true,
+      "scriptSrc": "(?:app|cdn)\\.(?:formli|humanagency)\\.(?:com|org)/"
+    },
+    "icon": "Formli.png",
+    "website": "https://formli.com"
+  },
+  {
+    "name": "Formrun",
+    "category": "Form builders",
+    "categoryPriority": 8,
+    "definition": {
+      "description": "Formrun is a form creation tool.",
+      "js": {
+        "Formrun.init": ""
+      },
+      "pricing": [
+        "freemium",
+        "low",
+        "recurring"
+      ],
+      "saas": true,
+      "scriptSrc": "sdk\\.form\\.run"
+    },
+    "icon": "Formrun.png",
+    "website": "https://form.run"
+  },
+  {
+    "name": "Formsite",
+    "category": "Form builders",
+    "categoryPriority": 8,
+    "definition": {
+      "description": "Formsite is a platform for creating professional online forms, surveys, and workflows for data collection and process automation.",
+      "dom": "form[action*='.formsite.com/']",
+      "pricing": [
+        "low",
+        "recurring"
+      ],
+      "saas": true,
+      "scriptSrc": "\\.formsite\\.com/"
+    },
+    "icon": "Formsite.png",
+    "website": "https://www.formsite.com"
+  },
+  {
+    "name": "Formsort",
+    "category": "Form builders",
+    "categoryPriority": 8,
+    "definition": {
+      "description": "Formsort is a system that enables form design and data conversion within applications.",
+      "js": {
+        "webpackChunk_formsort_flow": ""
+      },
+      "meta": {
+        "powered-by": "^formsort$"
+      },
+      "pricing": [
+        "freemium",
+        "low",
+        "recurring",
+        "poa"
+      ],
+      "saas": true
+    },
+    "icon": "Formsort.png",
+    "website": "https://formsort.com"
+  },
+  {
+    "name": "Formstack",
+    "category": "Form builders",
+    "categoryPriority": 8,
+    "definition": {
+      "description": "Formstack is a platform offering no-code solutions for digital workflows, including forms, documents, and signatures.",
+      "dom": "form[action*='.formstack.com/forms']",
+      "js": {
+        "Formstack": "",
+        "loadFormstack": ""
+      },
+      "pricing": [
+        "freemium",
+        "low",
+        "recurring",
+        "poa"
+      ],
+      "saas": true
+    },
+    "icon": "Formstack.png",
+    "website": "https://www.formstack.com"
+  },
+  {
+    "name": "Formstone",
+    "category": "JavaScript libraries",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Formstone is a front-end library that simplifies web development by providing customizable jQuery plugins that abstract modern web patterns.",
+      "oss": true,
+      "pricing": [
+        "onetime"
+      ],
+      "requires": "jQuery",
+      "scriptSrc": "jquery\\.formstone\\.min\\.js"
+    },
+    "icon": "Formstone.png",
+    "website": "https://formstone.it"
+  },
+  {
+    "name": "Formtoro",
+    "category": "Marketing automation",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Formtoro is a platform that converts popup signups into marketing insights by collecting zero-party data through popups, quizzes, and post-purchase surveys.",
+      "pricing": [
+        "mid",
+        "recurring",
+        "poa"
+      ],
+      "saas": true,
+      "scriptSrc": "sdk\\.formtoro\\.com",
+      "scripts": "sdk\\.formtoro\\.com"
+    },
+    "icon": "Formtoro.png",
+    "website": "https://www.formtoro.com"
+  },
+  {
+    "name": "FormWise",
+    "category": "Development",
+    "categoryPriority": 2,
+    "definition": {
+      "description": "FormWise is a platform that enables the creation of white-label AI tools using ChatGPT prompts for customizable applications across industries.",
+      "pricing": [
+        "mid",
+        "recurring",
+        "poa"
+      ],
+      "saas": true,
+      "scripts": "app\\.formwise\\.ai"
+    },
+    "icon": "FormWise.png",
+    "website": "https://www.formwise.ai"
+  },
+  {
+    "name": "ForoshGostar",
+    "category": "Ecommerce",
+    "categoryPriority": 1,
+    "definition": {
+      "cookies": {
+        "Aws.customer": ""
+      },
+      "implies": "Microsoft ASP.NET",
+      "meta": {
+        "generator": "^Forosh\\s?Gostar.*|Arsina Webshop.*$"
+      }
+    },
+    "icon": "ForoshGostar.png",
+    "website": "https://www.foroshgostar.com"
+  },
+  {
+    "name": "Forsant",
+    "category": "Marketing automation",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Forsant is a tool that automates Google Ads setup, audience targeting, and campaign optimization, eliminating the need for manual configuration.",
+      "pricing": [
+        "low",
+        "recurring"
+      ],
+      "saas": true,
+      "scriptSrc": "pixel\\.forsant\\.io"
+    },
+    "icon": "Forsant.png",
+    "website": "https://forsant.io"
+  },
+  {
+    "name": "Forsid",
+    "category": "Ecommerce",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "Forsid is an ecommerce platform for creating and managing online stores.",
+      "headers": {
+        "X-Powered-By": "(?:^|,\\s*)Forsid(?:\\s*,|$)"
+      },
+      "js": {
+        "ForsidMiniCart": "",
+        "__forsid": "",
+        "forsidAnalytics": "",
+        "forsidDL": ""
+      },
+      "meta": {
+        "generator": "^Forsid$"
+      },
+      "saas": true
+    },
+    "icon": "",
+    "website": "https://forsid.com"
+  },
+  {
+    "name": "Forte",
+    "category": "Payment processors",
+    "categoryPriority": 8,
+    "definition": {
+      "description": "Forte, a CSG Company offers merchants and partners a broad range of payment solutions.",
+      "pricing": [
+        "payg"
+      ],
+      "saas": true,
+      "scriptSrc": "checkout\\.forte\\.net"
+    },
+    "icon": "Forte.png",
+    "website": "https://www.forte.net"
+  },
+  {
+    "name": "Forter",
+    "category": "Security",
+    "categoryPriority": 9,
+    "definition": {
+      "cookies": {
+        "forterToken": ""
+      },
+      "description": "Forter is a SaaS company that provides fraud prevention technology for online retailers and marketplaces.",
+      "js": {
+        "ftr__startScriptLoad": ""
+      },
+      "pricing": [
+        "poa"
+      ],
+      "saas": true,
+      "scriptSrc": "forter\\.com"
+    },
+    "icon": "Forter.png",
+    "website": "https://www.forter.com"
+  },
+  {
+    "name": "Fortinet FortiGate",
+    "category": "Security",
+    "categoryPriority": 9,
+    "definition": {
+      "cookies": {
+        "FGTServer": ""
+      },
+      "description": "Fortinet FortiGate is a family of network security appliances that provide firewall, VPN, intrusion prevention, antivirus, web filtering, and other security features to protect and secure networks and data.",
+      "pricing": [
+        "poa"
+      ]
+    },
+    "icon": "Fortinet.png",
+    "website": "https://www.fortinet.com/products/next-generation-firewall"
+  },
+  {
+    "name": "Fortune3",
+    "category": "Ecommerce",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "Fortune3 is a platform that offers ecommerce software and services.",
+      "dom": "link[href*='//www.fortune3.com/'],link[href*='siterate/rate.css']",
+      "saas": true,
+      "scriptSrc": "cartjs\\.php\\?(?:.*&)?s=[^&]*myfortune3cart\\.com"
+    },
+    "icon": "Fortune3.png",
+    "website": "https://fortune3.com"
+  },
+  {
+    "name": "Forumbee",
+    "category": "Message boards",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "Forumbee is a platform for hosting community Q&A spaces and discussion forums, providing organized threads for information exchange and user-driven support.",
+      "pricing": [
+        "mid",
+        "recurring",
+        "poa"
+      ],
+      "saas": true,
+      "scripts": "\\.forumbee\\.com"
+    },
+    "icon": "Forumbee.png",
+    "website": "https://forumbee.com"
+  },
+  {
+    "name": "Foswiki",
+    "category": "Wikis",
+    "categoryPriority": 1,
+    "definition": {
+      "cookies": {
+        "FOSWIKISTRIKEONE": "",
+        "SFOSWIKISID": ""
+      },
+      "description": "Foswiki is a free open-source collaboration platform.",
+      "dom": "div.foswikiCopyright, div.foswikiPage, div.foswikiMain",
+      "headers": {
+        "X-Foswikiaction": "",
+        "X-Foswikiuri": ""
+      },
+      "implies": "Perl",
+      "js": {
+        "foswiki": ""
+      },
+      "meta": {
+        "foswiki.SERVERTIME": "",
+        "foswiki.WIKINAME": ""
+      }
+    },
+    "icon": "foswiki.png",
+    "website": "https://foswiki.org"
+  },
+  {
+    "name": "Four",
+    "category": "Payment processors",
+    "categoryPriority": 8,
+    "definition": {
+      "description": "Pay with four is a Buy now pay later solution.",
+      "js": {
+        "Four": ""
+      },
+      "saas": true,
+      "scriptSrc": "scripts\\.paywithfour\\.com"
+    },
+    "icon": "Four.png",
+    "website": "https://paywithfour.com/"
+  },
+  {
+    "name": "Foursixty",
+    "category": "Content curation",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Foursixty is a widget which turns Instagram content and user-generated content into shoppable galleries.",
+      "js": {
+        "FoursixtyEmbed": ""
+      },
+      "pricing": [
+        "mid",
+        "recurring"
+      ],
+      "saas": true,
+      "scriptSrc": "foursixty\\.com"
+    },
+    "icon": "Foursixty.png",
+    "website": "https://foursixty.com/"
+  },
+  {
+    "name": "Fourthwall",
+    "category": "Ecommerce",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "Fourthwall helps to create and launch a branded website.",
+      "js": {
+        "FourthwallAnalytics": "",
+        "fourthwallTheme": ""
+      },
+      "meta": {
+        "version": "^(.+)$\\;version:\\1\\;confidence:0"
+      },
+      "pricing": [
+        "payg"
+      ],
+      "saas": true,
+      "scriptSrc": "\\.fourthwall\\.com"
+    },
+    "icon": "Fourthwall.png",
+    "website": "https://fourthwall.com/"
+  },
+  {
+    "name": "FoxAppy",
+    "category": "Mobile frameworks",
+    "categoryPriority": 8,
+    "definition": {
+      "description": "FoxAppy is a service that converts ecommerce platforms into native mobile applications for mobile devices.",
+      "pricing": [
+        "low",
+        "recurring"
+      ],
+      "saas": true,
+      "scripts": "com\\.foxappy\\."
+    },
+    "icon": "FoxAppy.png",
+    "website": "https://foxappy.com"
+  },
+  {
+    "name": "FoxPush",
+    "category": "Widgets",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "FoxPush is a platform that supports pushing of notifications through the browser.",
+      "js": {
+        "_foxpush": ""
+      },
+      "pricing": [
+        "poa"
+      ],
+      "saas": true,
+      "scriptSrc": "\\.foxpush\\.net/"
+    },
+    "icon": "FoxPush.png",
+    "website": "https://www.foxpush.com"
+  },
+  {
+    "name": "Foxy.io",
+    "category": "Ecommerce",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "Foxy’s hosted cart & payment page allow you to sell anything, using your existing website or platform.",
+      "pricing": [
+        "payg",
+        "recurring"
+      ],
+      "saas": true,
+      "scriptSrc": "cdn\\.foxycart\\.com"
+    },
+    "icon": "foxyio.png",
+    "website": "https://www.foxy.io"
+  },
+  {
+    "name": "Framer Motion",
+    "category": "JavaScript libraries",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Framer Motion is a modern animation library for JavaScript, React, and Vue.",
+      "js": {
+        "MotionIsMounted": ""
+      },
+      "oss": true,
+      "pricing": [
+        "freemium"
+      ]
+    },
+    "icon": "FramerMotion.png",
+    "website": "https://motion.dev"
+  },
+  {
+    "name": "Framer Sites",
+    "category": "Page builders",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "Framer is primarily a design and prototyping tool.",
+      "implies": "React",
+      "js": {
+        "Framer": "",
+        "Framer.Animatable": "",
+        "Framer.version": "([\\d\\.]+)\\;version:\\1\\;confidence:0",
+        "__framer_importFromPackage": ""
+      },
+      "oss": false,
+      "pricing": [
+        "low",
+        "freemium",
+        "recurring"
+      ],
+      "saas": true,
+      "scriptSrc": "framerusercontent\\.com"
+    },
+    "icon": "Framer Sites.png",
+    "website": "https://framer.com/sites"
+  },
+  {
+    "name": "Frames",
+    "category": "WordPress plugins",
+    "categoryPriority": 8,
+    "definition": {
+      "description": "Frames is a tool that allows you to create wireframes in real time, design and develop systems, and access a library of components to help you build custom websites quickly and easily, without any restrictions on your creative input.",
+      "dom": "link[href*='/wp-content/plugins/frames-plugin/']",
+      "pricing": [
+        "low",
+        "recurring",
+        "onetime"
+      ],
+      "requires": "WordPress",
+      "saas": true
+    },
+    "icon": "Frames.png",
+    "website": "https://getframes.io"
+  },
+  {
+    "name": "Framework7",
+    "category": "Mobile frameworks",
+    "categoryPriority": 8,
+    "definition": {
+      "description": "Framework7 is a mobile HTML framework designed for creating iOS and Android applications with a native-like user experience.",
+      "js": {
+        "Framework7.Component": ""
+      },
+      "oss": true,
+      "pricing": [
+        "low",
+        "recurring"
+      ]
+    },
+    "icon": "Framework7.png",
+    "website": "https://framework7.io"
+  },
+  {
+    "name": "France Express",
+    "category": "Shipping carriers",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "France Express is a delivery service based in France.",
+      "requiresCategory": 6,
+      "text": [
+        "\\bFrance Express\\b"
+      ]
+    },
+    "icon": "France Express.png",
+    "website": "https://www.france-express.com"
+  },
+  {
+    "name": "Frappe",
+    "category": "Web frameworks",
+    "categoryPriority": 7,
+    "definition": {
+      "description": "Frappe is a full stack, batteries-included, web framework written in Python and JavaScript.",
+      "implies": [
+        "Python",
+        "MariaDB"
+      ],
+      "js": {
+        "frappe.avatar": ""
+      },
+      "meta": {
+        "generator": "^frappe$"
+      },
+      "oss": true
+    },
+    "icon": "Frappe.png",
+    "website": "https://frappeframework.com"
+  },
+  {
+    "name": "Frase",
+    "category": "Content curation",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Frase is a content system powered by AI, designed to streamline content creation processes.",
+      "js": {
+        "frase": ""
+      },
+      "pricing": [
+        "freemium",
+        "low",
+        "recurring"
+      ],
+      "saas": true
+    },
+    "icon": "Frase.png",
+    "website": "https://www.frase.io"
+  },
+  {
+    "name": "Fraud Blocker",
+    "category": "Security",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Fraud Blocker is a solution designed to reduce costs by preventing bots, competitor clicks, fake leads, and other forms of digital ad fraud.",
+      "saas": true,
+      "scriptSrc": "monitor\\.fraudblocker\\.com",
+      "scripts": "\\.fraudblocker\\.com"
+    },
+    "icon": "FraudBlocker.png",
+    "website": "https://fraudblocker.com"
+  },
+  {
+    "name": "FraudLabs Pro",
+    "category": "Security",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "FraudLabs Pro is a fraud prevention service offered by the company FraudLabs Pro, which specializes in online fraud detection and risk management for businesses.",
+      "js": {
+        "FraudLabsProAgent": ""
+      },
+      "pricing": [
+        "freemium",
+        "mid",
+        "recurring"
+      ],
+      "saas": true,
+      "scriptSrc": "\\.fraudlabspro\\.com/"
+    },
+    "icon": "FraudLabs Pro.png",
+    "website": "https://www.fraudlabspro.com"
+  },
+  {
+    "name": "FreakOut",
+    "category": "Advertising",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "FreakOut is a marketing technology company with programmatic solutions (DSP,SSP) that delivers in-feed display and video formats across global publishers.",
+      "dom": "img[src*='.fout.jp/'], link[href*='.fout.jp']",
+      "js": {
+        "FOut": "",
+        "_fout_jsurl": "",
+        "_fout_queue": ""
+      },
+      "pricing": [
+        "poa"
+      ],
+      "saas": true,
+      "scriptSrc": "\\.fout\\.jp/"
+    },
+    "icon": "FreakOut.png",
+    "website": "https://www.fout.co.jp"
+  },
+  {
+    "name": "Frederick",
+    "category": "Marketing automation",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Frederick is an automated marketing software solution developed by MindBody to streamline and optimize marketing tasks for businesses.",
+      "saas": true,
+      "scripts": "hirefrederick\\.com"
+    },
+    "icon": "Frederick.png",
+    "website": "https://hirefrederick.com"
+  },
+  {
+    "name": "FreeBSD",
+    "category": "Operating systems",
+    "categoryPriority": 6,
+    "definition": {
+      "description": "FreeBSD is a free and open-source Unix-like operating system.",
+      "headers": {
+        "Server": "FreeBSD(?: ([\\d.]+))?\\;version:\\1"
+      }
+    },
+    "icon": "FreeBSD.png",
+    "website": "https://freebsd.org"
+  },
+  {
+    "name": "Freedom Farmers",
+    "category": "Miscellaneous",
+    "categoryPriority": 10,
+    "definition": {
+      "description": "Freedom Farmers is a micro farm platform designed for individuals interested in growing food, starting an agricultural business, or gaining access to land.",
+      "pricing": [
+        "low",
+        "recurring"
+      ],
+      "saas": true,
+      "scripts": "//freedomfarmers\\.com"
+    },
+    "icon": "FreedomFarmers.png",
+    "website": "https://freedomfarmers.com"
+  },
+  {
+    "name": "FreedomKit",
+    "category": "Marketing automation",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "FreedomKit is an online business software powered by AI that supports automation to streamline operations.",
+      "pricing": [
+        "mid",
+        "recurring"
+      ],
+      "saas": true,
+      "scripts": "\\.freedomkit\\.ai"
+    },
+    "icon": "FreedomKit.png",
+    "website": "https://freedomkit.ai"
+  },
+  {
+    "name": "Freemius",
+    "category": "Ecommerce",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "Freemius is a managed ecommerce engine designed for selling WordPress plugins.",
+      "pricing": [
+        "payg"
+      ],
+      "requires": "WordPress",
+      "saas": true,
+      "scriptSrc": "checkout\\.freemius\\.com/"
+    },
+    "icon": "Freemius.png",
+    "website": "https://freemius.com"
+  },
+  {
+    "name": "FreeTextBox",
+    "category": "Rich text editors",
+    "categoryPriority": 5,
+    "definition": {
+      "description": "FreeTextBox is a free open-source HTML Editor.",
+      "implies": "Microsoft ASP.NET",
+      "js": {
+        "FTB_API": "",
+        "FTB_AddEvent": ""
+      }
+    },
+    "icon": "FreeTextBox.png",
+    "website": "https://freetextbox.com"
+  },
+  {
+    "name": "freewebstore",
+    "category": "Ecommerce",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "freewebstore is a platform that allows users to create and manage a free ecommerce store, including product listings, a shopping cart, and basic payment and order management.",
+      "headers": {
+        "Content-Security-Policy": "\\.freewebstore\\.com",
+        "X-Fws-Platform": "^freewebstore$"
+      },
+      "pricing": [],
+      "saas": true
+    },
+    "icon": "freewebstore.png",
+    "website": "https://freewebstore.com"
+  },
+  {
+    "name": "Frequenceo",
+    "category": "Shipping carriers",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Frequenceo is a fixed-rate postage service in France.",
+      "requiresCategory": 6,
+      "text": [
+        "\\bFrequenceo\\b"
+      ]
+    },
+    "icon": "La Poste.png",
+    "website": "https://www.laposte.fr/entreprise/produit-entreprise/frequenceo"
+  },
+  {
+    "name": "Frequently Bought Together",
+    "category": "Shopify apps",
+    "categoryPriority": 8,
+    "definition": {
+      "description": "Frequently Bought Together is a Shopify app which add Amazon-like 'Customers Who Bought This Item Also Bought' product recommendations to a store.",
+      "pricing": [
+        "freemium",
+        "low",
+        "recurring"
+      ],
+      "requires": "Shopify",
+      "saas": true,
+      "scriptSrc": "\\.codeblackbelt\\.com/js/modules/frequently-bought-together/"
+    },
+    "icon": "Frequently Bought Together.png",
+    "website": "https://www.codeblackbelt.com"
+  },
+  {
+    "name": "Fresco",
+    "category": "JavaScript libraries",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Fresco is a responsive lightbox. Fresco comes with thumbnail support, fullscreen zoom, Youtube and Vimeo integration for HTML5 video and a JavaScript API.",
+      "js": {
+        "Fresco.version": "^([\\d\\.]+)$\\;version:\\1"
+      },
+      "oss": true,
+      "pricing": [
+        "freemium"
+      ]
+    },
+    "icon": "default.png",
+    "website": "https://github.com/staaky/fresco"
+  },
+  {
+    "name": "Fresh",
+    "category": "Web frameworks",
+    "categoryPriority": 7,
+    "definition": {
+      "description": "Fresh is a full stack modern web framework for JavaScript and TypeScript developers, designed to make it trivial to create, performant, and personalized web applications.",
+      "dom": [
+        "style[id='__FRSH_TWIND']",
+        "style[id='__FRSH_STYLE']",
+        "script[id='__FRSH_STATE']",
+        "link[href*='?__frsh_c=']"
+      ],
+      "implies": [
+        "Deno",
+        "Preact"
+      ],
+      "oss": true
+    },
+    "icon": "Fresh.png",
+    "website": "https://fresh.deno.dev"
+  },
+  {
+    "name": "Fresh Relevance",
+    "category": "Personalization",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Fresh Relevance is a personalization platform designed to create cross-channel experiences, enabling businesses to deliver customized customer interactions.",
+      "dom": "link[href*='am.freshrelevance.com']",
+      "pricing": [
+        "recurring",
+        "poa"
+      ],
+      "saas": true
+    },
+    "icon": "FreshRelevance.png",
+    "website": "https://www.freshrelevance.com"
+  },
+  {
+    "name": "Fresha",
+    "category": "Appointment scheduling",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Fresha is a marketplace enabling consumers to discover, book, and pay for local beauty and wellness services.",
+      "dom": "a[data-href*='.fresha.com/']",
+      "js": {
+        "FRESHA_VARS": ""
+      },
+      "pricing": [
+        "freemium"
+      ],
+      "saas": true,
+      "scriptSrc": "\\.fresha\\.com/"
+    },
+    "icon": "Fresha.png",
+    "website": "https://www.fresha.com"
+  },
+  {
+    "name": "Freshchat",
+    "category": "Live chat",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Freshchat is a cloud-hosted live messaging and engagement application.",
+      "js": {
+        "Freshbots": ""
+      },
+      "pricing": [
+        "low",
+        "recurring"
+      ],
+      "saas": true,
+      "scriptSrc": "wchat\\.freshchat\\.com/js/widget\\.js"
+    },
+    "icon": "Freshchat.png",
+    "website": "https://www.freshworks.com/live-chat-software/"
+  },
+  {
+    "name": "Fresho",
+    "category": "Ecommerce",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "Fresho is an Order Management System that streamlines the processing, tracking, and fulfillment of customer orders across various sales channels.",
+      "pricing": [
+        "low",
+        "recurring"
+      ],
+      "saas": true,
+      "scripts": "app\\.fresho\\.com"
+    },
+    "icon": "Fresho.png",
+    "website": "https://www.fresho.com"
+  },
+  {
+    "name": "Freshop",
+    "category": "Ecommerce",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "Freshop is an online platform for grocers.",
+      "js": {
+        "freshop": "",
+        "freshopInitialized": ""
+      },
+      "meta": {
+        "author": "^Freshop, Inc\\.$"
+      },
+      "pricing": [
+        "payg"
+      ],
+      "saas": true,
+      "scriptSrc": "asset(?:cdn)?\\.freshop\\.com/"
+    },
+    "icon": "Freshop.png",
+    "website": "https://www.freshop.com"
+  },
+  {
+    "name": "Freshteam",
+    "category": "Recruitment & staffing",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Freshteam is a cloud-based HR and applicant tracking solution offered by Freshworks.",
+      "dom": "a[href*='.freshteam.com/jobs']",
+      "pricing": [
+        "freemium",
+        "payg",
+        "recurring"
+      ],
+      "saas": true,
+      "scriptSrc": "assets\\.freshteam\\.com/"
+    },
+    "icon": "Freshteam.png",
+    "website": "https://www.freshworks.com/hrms/"
+  },
+  {
+    "name": "Freshworks CRM",
+    "category": "CRM",
+    "categoryPriority": 5,
+    "definition": {
+      "description": "Freshworks CRM is a cloud-based customer relationship management (CRM) solution.",
+      "dom": "div[class*='Footer-PoweredBy'] > span > a[href*='www.freshworks.com/']",
+      "js": {
+        "ZargetForm": "",
+        "zarget": "",
+        "zargetAPI": ""
+      },
+      "pricing": [
+        "mid",
+        "recurring"
+      ],
+      "saas": true,
+      "scriptSrc": [
+        "cdn\\.freshmarketer\\.com",
+        "cdn\\.zarget\\.com"
+      ]
+    },
+    "icon": "Freshworks CRM.png",
+    "website": "https://www.freshworks.com/crm"
+  },
+  {
+    "name": "Friendbuy",
+    "category": "Referral marketing",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Friendbuy is a cloud-based referral marketing solution designed to help ecommerce businesses of all sizes.",
+      "js": {
+        "friendbuy": "",
+        "friendbuyAPI.merchantId": ""
+      },
+      "pricing": [
+        "mid",
+        "recurring"
+      ],
+      "saas": true,
+      "scriptSrc": [
+        "\\.cloudfront\\.net/js/friendbuy\\.min\\.js",
+        "static\\.fbot\\.me/friendbuy\\.js"
+      ]
+    },
+    "icon": "Friendbuy.png",
+    "website": "https://www.friendbuy.com"
+  },
+  {
+    "name": "Friendly Analytics",
+    "category": "Analytics",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Friendly Analytics is the top Swiss alternative to Google Analytics, offering website analysis and optimization while prioritizing user privacy.",
+      "pricing": [
+        "low",
+        "recurring"
+      ],
+      "saas": true,
+      "scriptSrc": "app\\.friendlyanalytics\\.ch"
+    },
+    "icon": "Friendly.png",
+    "website": "https://friendly.ch/en/analytics"
+  },
+  {
+    "name": "Friendly Captcha",
+    "category": "Security",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Friendly Captcha is a proof-of-work based solution in which the user’s device does all the work.",
+      "dom": "div.frc-captcha",
+      "pricing": [
+        "low",
+        "freemium",
+        "recurring",
+        "poa"
+      ],
+      "saas": true,
+      "scripts": "x-frc-client\",\"js-(\\d+(\\.\\d+)+)\\;version:\\1",
+      "xhr": "api.friendlycaptcha.com"
+    },
+    "icon": "FriendlyCaptcha.png",
+    "website": "https://friendlycaptcha.com"
+  },
+  {
+    "name": "Frill",
+    "category": "Reviews",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Frill is a platform that connects customers and businesses by enabling customers to provide feedback.",
+      "js": {
+        "FRILL_ENV": "",
+        "Frill.containers": ""
+      },
+      "pricing": [
+        "low",
+        "recurring",
+        "poa"
+      ],
+      "saas": true,
+      "scriptSrc": "\\.frill\\.co/"
+    },
+    "icon": "Frill.png",
+    "website": "https://frill.co"
+  },
+  {
+    "name": "Frisbie",
+    "category": "Live chat",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Frisbie is a Russian chat widget designed for online communication.",
+      "js": {
+        "Frisbie.app": ""
+      },
+      "pricing": [
+        "freemium",
+        "low",
+        "recurring"
+      ],
+      "saas": true
+    },
+    "icon": "Frisbie.png",
+    "website": "https://frisbie.me"
+  },
+  {
+    "name": "Frizbit",
+    "category": "Marketing automation",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Frizbit is a marketing tool that helps digital marketeers increase web traffic and revenue by combining web push notification.",
+      "dom": "link[href*='cdn.frizbit.com']",
+      "js": {
+        "frizbit.configurationManager": "",
+        "frizbit.remoteConfigs": ""
+      },
+      "pricing": [
+        "low",
+        "recurring",
+        "poa"
+      ],
+      "saas": true,
+      "scriptSrc": "cdn\\.frizbit\\.com/"
+    },
+    "icon": "Frizbit.png",
+    "website": "https://frizbit.com"
+  },
+  {
+    "name": "Froala Editor",
+    "category": "Rich text editors",
+    "categoryPriority": 5,
+    "definition": {
+      "description": "Froala Editor is a WYSIWYG HTML Editor written in JavaScript that enables rich text editing capabilities for applications.",
+      "dom": {
+        ".fr-view, .fr-box, .fr-popup": {
+          "exists": "\\;version:2+"
+        },
+        ".froala-box": {
+          "exists": "\\;version:1"
+        }
+      },
+      "implies": [
+        "jQuery",
+        "Font Awesome"
+      ],
+      "js": {
+        "FroalaEditor.VERSION": "([\\d\\.]+)\\;version:\\1"
+      }
+    },
+    "icon": "Froala.png",
+    "website": "https://froala.com/wysiwyg-editor"
+  },
+  {
+    "name": "Froged",
+    "category": "Live chat",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Froged is an omnichannel communication platform designed to streamline messaging across multiple channels.",
+      "js": {
+        "Froged": "",
+        "frogedAutoClick": ""
+      },
+      "pricing": [
+        "mid",
+        "recurring"
+      ],
+      "saas": true,
+      "scriptSrc": "sdk\\.froged\\.com"
+    },
+    "icon": "Froged.png",
+    "website": "https://froged.com"
+  },
+  {
+    "name": "Front AI",
+    "category": "Live chat",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Front AI is a platform that offers services for Conversational AI, Virtual Agents, and Service Bots to support automated customer interactions.",
+      "js": {
+        "FrontCFcreateCookie": ""
+      },
+      "pricing": [
+        "poa"
+      ],
+      "saas": true,
+      "scriptSrc": "\\.front\\.ai/"
+    },
+    "icon": "FrontAI.png",
+    "website": "https://front.ai"
+  },
+  {
+    "name": "Front Chat",
+    "category": "Live chat",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Front Chat is the live website chat solution that you can manage straight from your inbox.",
+      "js": {
+        "FrontChat": ""
+      },
+      "pricing": [
+        "low",
+        "recurring"
+      ],
+      "saas": true,
+      "scriptSrc": "//chat-assets\\.frontapp\\.com/"
+    },
+    "icon": "Front Chat.png",
+    "website": "https://front.com"
+  },
+  {
+    "name": "Front-Commerce",
+    "category": "Ecommerce frontends",
+    "categoryPriority": 6,
+    "definition": {
+      "description": "Front-Commerce is a React-based ecommerce framework that provides a development environment and tools for building online stores.",
+      "dom": "link[data-chunk*='front-commerce-src-web-theme-routes'], script[data-chunk*='front-commerce-src-web-theme-routes']",
+      "implies": [
+        "React",
+        "GraphQL",
+        "Webpack",
+        "Node.js",
+        "PWA",
+        "Remix",
+        "Vite"
+      ],
+      "meta": {
+        "application-name": "^Front-Commerce$"
+      }
+    },
+    "icon": "front-commerce.png",
+    "website": "https://front-commerce.com"
+  },
+  {
+    "name": "Frontastic",
+    "category": "Page builders",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "Frontastic is a Commerce Frontend Platform that unites business and development teams to build commerce sites on headless.",
+      "headers": {
+        "frontastic-request-id": ""
+      },
+      "saas": true
+    },
+    "icon": "Frontastic.png",
+    "website": "https://www.frontastic.cloud/"
+  },
+  {
+    "name": "Frontify",
+    "category": "Digital asset management",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Frontify is a cloud-based brand management platform for creators and collaborators of brands.",
+      "dom": "a[href*='.frontify.com/'], img[src*='.frontify.com/'], link[href*='.frontify.com/']",
+      "headers": {
+        "server": "^frontify$"
+      },
+      "pricing": [
+        "poa"
+      ],
+      "saas": true
+    },
+    "icon": "Frontify.png",
+    "website": "https://www.frontify.com"
+  },
+  {
+    "name": "Frontity",
+    "category": "Web frameworks",
+    "categoryPriority": 7,
+    "definition": {
+      "description": "Frontity is a React open-source framework focused on WordPress.",
+      "implies": [
+        "React",
+        "Webpack",
+        "WordPress"
+      ],
+      "meta": {
+        "generator": "^Frontity"
+      }
+    },
+    "icon": "frontity.png",
+    "website": "https://frontity.org"
+  },
+  {
+    "name": "Frontlead",
+    "category": "Form builders",
+    "categoryPriority": 8,
+    "definition": {
+      "description": "Frontlead is a platform that enables the creation of forms, funnels, and surveys to streamline workflows and collect actionable insights.",
+      "pricing": [
+        "freemium",
+        "low",
+        "recurring",
+        "poa"
+      ],
+      "saas": true,
+      "scriptSrc": "app\\.frontlead\\.io"
+    },
+    "icon": "Frontlead.png",
+    "website": "https://frontlead.io"
+  },
+  {
+    "name": "FrontPage",
+    "category": "Editors",
+    "categoryPriority": 4,
+    "definition": {
+      "description": "FrontPage is a program for developing and maintaining websites.",
+      "meta": {
+        "ProgId": "^FrontPage\\.",
+        "generator": "Microsoft FrontPage(?:\\s((?:Express )?[\\d.]+))?\\;version:\\1"
+      }
+    },
+    "icon": "FrontPage.png",
+    "website": "https://office.microsoft.com/frontpage"
+  },
+  {
+    "name": "Frontstream",
+    "category": "Fundraising & donations",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "FrontStream is a fundraising platform, formerly FirstGiving, that supports walks, runs, rides, DIY, and virtual activity challenge campaigns.",
+      "saas": true,
+      "scripts": "\\.firstgiving\\.com"
+    },
+    "icon": "FrontStream.png",
+    "website": "https://www.frontstream.com"
+  },
+  {
+    "name": "Froomle",
+    "category": "Personalization",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Froomle is an AI personalization platform for product and content recommendations across websites and digital channels.",
+      "dom": "[data-froomle-config], [data-froomle-reco], [data-froomle-request-id], [data-component='froomle/recommendations']",
+      "js": {
+        "FroomleFrontendSdk": "",
+        "FroomleFrontendSdkRuntime": ""
+      },
+      "pricing": [
+        "poa",
+        "recurring"
+      ],
+      "saas": true,
+      "scriptSrc": [
+        "@froomle/frontend-sdk",
+        "(?:^|/)froomle(?:\\.global|\\.min)?(?:-[\\d.]+)?\\.js"
+      ],
+      "xhr": "\\.froomle\\.com/api/[^/]+/(?:events|recommendations/requests)"
+    },
+    "icon": "Froomle.png",
+    "website": "https://www.froomle.ai"
+  },
+  {
+    "name": "Froonze",
+    "category": "Shopify apps",
+    "categoryPriority": 8,
+    "definition": {
+      "description": "Froonze is a modular Shopify app that enhances the customer account page with features like wishlists, loyalty programs, and social logins.",
+      "js": {
+        "frcp.httpsUrl": "app\\.froonze\\.com"
+      },
+      "pricing": [
+        "freemium",
+        "low",
+        "recurring"
+      ],
+      "requires": "Shopify",
+      "saas": true,
+      "scriptSrc": "cdn\\.shopify\\.com/extensions/[^/]+/froonze-loyalty-wishlist[^/]*"
+    },
+    "icon": "Froonze.png",
+    "website": "https://www.froonze.com"
+  },
+  {
+    "name": "Frosmo",
+    "category": "Marketing automation",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Frosmo is a SaaS company which provides AI-driven personalization products.",
+      "js": {
+        "_frosmo": "",
+        "frosmo": ""
+      },
+      "pricing": [
+        "poa"
+      ],
+      "saas": true,
+      "scriptSrc": "frosmo\\.easy\\.js"
+    },
+    "icon": "Frosmo.png",
+    "website": "https://frosmo.com"
+  },
+  {
+    "name": "FUDforum",
+    "category": "Message boards",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "FUDforum is a discussion forum software with support for posts, topics, polls and attachments.",
+      "implies": [
+        "Perl",
+        "PHP"
+      ],
+      "js": {
+        "fud_msg_focus": "",
+        "fud_tree_msg_focus": ""
+      },
+      "oss": true
+    },
+    "icon": "default.png",
+    "website": "https://github.com/fudforum/FUDforum"
+  },
+  {
+    "name": "Fueled",
+    "category": "Customer data platform",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Fueled is a platform that manages and analyzes first-party data for ecommerce businesses to support insights and decision making.",
+      "pricing": [
+        "mid",
+        "recurring"
+      ],
+      "saas": true,
+      "scriptSrc": "mb-cdn\\.fueled\\.io",
+      "scripts": "mb-cdn\\.fueled\\.io"
+    },
+    "icon": "Fueled.png",
+    "website": "https://fueled.io"
+  },
+  {
+    "name": "FUGU",
+    "category": "Security",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "FUGU is a payment fraud prevention solution that analyzes transactions both before and after checkout.",
+      "pricing": [
+        "poa"
+      ],
+      "saas": true,
+      "scripts": "app\\.fugu-it\\.com"
+    },
+    "icon": "FUGU.png",
+    "website": "https://www.fugu-it.com"
+  },
+  {
+    "name": "Full Slate",
+    "category": "Appointment scheduling",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Full Slate is an appointment scheduling software designed to help businesses manage bookings, client information, and availability.",
+      "pricing": [
+        "low",
+        "recurring"
+      ],
+      "saas": true,
+      "scripts": "\\.fullslate\\.com"
+    },
+    "icon": "FullSlate.png",
+    "website": "https://www.fullslate.com"
+  },
+  {
+    "name": "Fullbay",
+    "category": "CRM",
+    "categoryPriority": 5,
+    "definition": {
+      "description": "Fullbay is heavy-duty repair shop software that provides a clear view of ongoing activities in your repair shop while enhancing staff productivity.",
+      "pricing": [
+        "poa"
+      ],
+      "saas": true,
+      "scriptSrc": "app\\.fullbay\\.com/"
+    },
+    "icon": "Fullbay.png",
+    "website": "https://www.fullbay.com"
+  },
+  {
+    "name": "FullCalendar",
+    "category": "Widgets",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "FullCalendar is a full-sized drag and drop JavaScript event calendar.",
+      "implies": "TypeScript",
+      "js": {
+        "FullCalendar.version": "^([\\d\\.\\-\\w]+)$\\;version:\\1"
+      },
+      "oss": true,
+      "pricing": [
+        "freemium",
+        "mid",
+        "poa"
+      ],
+      "scriptSrc": "/fullcalendar\\.min\\.js"
+    },
+    "icon": "FullCalendar.png",
+    "website": "https://fullcalendar.io"
+  },
+  {
+    "name": "FullContact",
+    "category": "Analytics",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "FullContact is a privacy-safe Identity Resolution company building trust between people and brands.",
+      "js": {
+        "Fullcontact": ""
+      },
+      "pricing": [
+        "mid",
+        "recurring"
+      ],
+      "saas": true,
+      "scriptSrc": "tags\\.fullcontact\\.com/"
+    },
+    "icon": "FullContact.png",
+    "website": "https://www.fullcontact.com"
+  },
+  {
+    "name": "fullPage.js",
+    "category": "JavaScript libraries",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "fullPage.js a jQuery and vanilla JavaScript plugin for fullscreen scrolling websites.",
+      "implies": "jQuery",
+      "js": {
+        "fullpage_api.version": "([\\d\\.]+)\\;version:\\1"
+      },
+      "oss": true,
+      "scriptSrc": "/fullPage\\.js(?:/([\\d\\.]+)/)?\\;version:\\1"
+    },
+    "icon": "fullPage.js.png",
+    "website": "https://github.com/alvarotrigo/fullpage.js"
+  },
+  {
+    "name": "Fullpath",
+    "category": "Customer data platform",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Fullpath is a Customer Data and Experience Platform (CDXP) for the automotive retail industry, formerly known as AutoLeadStar.",
+      "saas": true,
+      "scripts": "\\.autoleadstar\\.com"
+    },
+    "icon": "Fullpath.png",
+    "website": "https://www.fullpath.com"
+  },
+  {
+    "name": "FullSeats",
+    "category": "Appointment scheduling",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "FullSeats is a booking system designed to streamline scheduling and support business growth through reservation management.",
+      "pricing": [
+        "freemium",
+        "low",
+        "recurring"
+      ],
+      "saas": true,
+      "scripts": "apps\\.fullseats\\.com"
+    },
+    "icon": "FullSeats.png",
+    "website": "https://www.fullseats.com"
+  },
+  {
+    "name": "FullStory",
+    "category": "Analytics",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "FullStory is a web-based digital intelligence system that helps optimize the client experience.",
+      "js": {
+        "FS.clearUserCookie": ""
+      },
+      "pricing": [
+        "freemium",
+        "mid",
+        "recurring"
+      ],
+      "saas": true,
+      "scriptSrc": "\\.fullstory\\.com/"
+    },
+    "icon": "FullStory.png",
+    "website": "https://www.fullstory.com"
+  },
+  {
+    "name": "Funbutler Booking",
+    "category": "Reservations & delivery",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Funbutler Booking is a booking and operations system designed for activity centers and entertainment venues to manage reservations and streamline daily operations.",
+      "js": {
+        "funbutlerAPI": ""
+      },
+      "pricing": [
+        "low",
+        "recurring",
+        "poa"
+      ],
+      "saas": true,
+      "scriptSrc": "booking\\.funbutler\\.com"
+    },
+    "icon": "FunbutlerBooking.png",
+    "website": "https://business.funbutler.com"
+  },
+  {
+    "name": "Fundiin",
+    "category": "Buy now pay later",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Fundiin is the BNPL leader in Vietnam in providing zero-cost buy-now-pay-later facilities.",
+      "js": {
+        "websiteEnableSuggestFundiin": "true",
+        "websiteMaximumSuggestFundiinWithPrediction": ""
+      },
+      "saas": true
+    },
+    "icon": "Fundiin.png",
+    "website": "https://fundiin.vn"
+  },
+  {
+    "name": "Funding Choices",
+    "category": "Cookie compliance",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Funding Choices is a messaging tool that can help you comply with the EU General Data Protection Regulation (GDPR), and recover lost revenue from ad blocking users.",
+      "dns": {
+        "SOA": "fundingchoicesmessages"
+      },
+      "dom": ".fc-consent-root, iframe[name='googlefcLoaded'], iframe[name='googlefcPresent'], .fc-dialog, .fc-choice-dialog",
+      "js": {
+        "__googlefc": ""
+      },
+      "scriptSrc": "fundingchoicesmessages\\.google\\.com"
+    },
+    "icon": "Google.png",
+    "website": "https://developers.google.com/funding-choices"
+  },
+  {
+    "name": "Fundraise Up",
+    "category": "Fundraising & donations",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Fundraise Up is a platform for online donations.",
+      "js": {
+        "FundraiseUp": ""
+      },
+      "pricing": [
+        "payg",
+        "recurring"
+      ],
+      "scriptSrc": "\\.fundraiseup\\.com/"
+    },
+    "icon": "Fundraise Up.png",
+    "website": "https://fundraiseup.com"
+  },
+  {
+    "name": "FundRazr",
+    "category": "Fundraising & donations",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "FundRazr is an online fundraising and crowdfunding platform.",
+      "dom": "link[href*='//static.fundrazr.com/']",
+      "js": {
+        "FundRazr": ""
+      },
+      "pricing": [
+        "freemium"
+      ],
+      "saas": true
+    },
+    "icon": "FundRazr.png",
+    "website": "https://fundrazr.com"
+  },
+  {
+    "name": "Funil de Vendas",
+    "category": "CRM",
+    "categoryPriority": 5,
+    "definition": {
+      "description": "Funil de Vendas is a gamified CRM platform that helps organizations track sales activity and motivate sales teams to reach daily performance targets through goal-based incentives and engagement features.",
+      "js": {
+        "Bt_WhatsFunil": "",
+        "KeyWhatsFunil": ""
+      },
+      "pricing": [
+        "low",
+        "recurring"
+      ],
+      "saas": true,
+      "scriptSrc": "leads\\.funildevendas\\.com\\.br"
+    },
+    "icon": "FunilDeVendas.png",
+    "website": "https://www.funildevendas.com.br"
+  },
+  {
+    "name": "Funnel Science",
+    "category": "Marketing automation",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Funnel Science is a sales and marketing software that leverages data to provide a competitive advantage.",
+      "saas": true,
+      "scriptSrc": "app\\.funnelscience\\.com"
+    },
+    "icon": "FunnelScience.png",
+    "website": "https://www.funnelscience.com"
+  },
+  {
+    "name": "FunnelCockpit",
+    "category": "Marketing automation",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "FunnelCockpit is a funnel builder.",
+      "dom": "a[href*='.funnelcockpit.com/'][target='_blank'], iframe[src*='.funnelcockpit.com/']",
+      "pricing": [
+        "mid",
+        "recurring"
+      ],
+      "saas": true,
+      "scriptSrc": "\\.funnelcockpit\\.com/"
+    },
+    "icon": "FunnelCockpit.png",
+    "website": "https://funnelcockpit.com"
+  },
+  {
+    "name": "Funnelforms",
+    "category": "WordPress plugins",
+    "categoryPriority": 8,
+    "definition": {
+      "description": "Funnelforms is a WordPress plugin for creating intelligent multi-step forms, integrating AI to streamline business processes, enhance customer acquisition, and optimize staff recruitment.",
+      "dom": {
+        "link[href*='/wp-content/plugins/Funnelforms']": {
+          "attributes": {
+            "href": "/wp-content/plugins/Funnelforms(?:-pro)?/.+\\.css(?:\\?ver=(\\d+(?:\\.\\d+)+))?\\;version:\\1"
+          }
+        }
+      },
+      "pricing": [
+        "low",
+        "recurring"
+      ],
+      "requires": "WordPress",
+      "saas": true
+    },
+    "icon": "Funnelforms.png",
+    "website": "https://en.funnelforms.io"
+  },
+  {
+    "name": "Funnelish",
+    "category": "Page builders",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "Funnelish is a software tool that helps businesses create and optimize sales funnels for their websites to increase their conversion rates and revenue.",
+      "js": {
+        "funnelish": ""
+      },
+      "pricing": [
+        "low",
+        "recurring"
+      ],
+      "saas": true
+    },
+    "icon": "Funnelish.png",
+    "website": "https://funnelish.com"
+  },
+  {
+    "name": "Funnels of Course",
+    "category": "Marketing automation",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Funnels of Course is a marketing platform designed to support coaches and course creators in achieving online success.",
+      "pricing": [
+        "low",
+        "recurring"
+      ],
+      "saas": true,
+      "scripts": "app\\.funnelsofcourse\\.com"
+    },
+    "icon": "FunnelsOfCourse.png",
+    "website": "https://funnelsofcourse.com"
+  },
+  {
+    "name": "Funnelytics",
+    "category": "Marketing automation",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Funnelytics is a tool designed to increase lead and customer conversions by optimizing marketing funnels for better performance and results.",
+      "pricing": [
+        "mid",
+        "recurring"
+      ],
+      "saas": true,
+      "scriptSrc": "cdn\\.funnelytics\\.io/"
+    },
+    "icon": "Funnelytics.png",
+    "website": "https://funnelytics.io"
+  },
+  {
+    "name": "Funraise",
+    "category": "Fundraising & donations",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Funraise is a nonprofit fundraising platform that enables organizations to build fundraising websites as well as manage donations and campaigns.",
+      "dom": "a[href*='.funraise.org/']",
+      "js": {
+        "FR.IMAGE_BASE_URL": "\\.funraise\\.io"
+      },
+      "pricing": [
+        "freemium",
+        "mid",
+        "recurring"
+      ],
+      "saas": true
+    },
+    "icon": "Funraise.png",
+    "website": "https://funraise.org"
+  },
+  {
+    "name": "FurnitureDealer",
+    "category": "Ecommerce",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "FurnitureDealer is the internet partner of more than 100 local full service brick and mortar furniture retailers.",
+      "pricing": [
+        "poa"
+      ],
+      "scriptSrc": "\\.furnituredealer\\.net/"
+    },
+    "icon": "FurnitureDealer.png",
+    "website": "https://www.furnituredealer.net"
+  },
+  {
+    "name": "Furo",
+    "category": "Documentation",
+    "categoryPriority": 2,
+    "definition": {
+      "description": "Furo is a customizable Sphinx documentation theme designed to provide a clean, responsive, and layout for technical and project documentation.",
+      "oss": true,
+      "pricing": [
+        "mid",
+        "recurring"
+      ],
+      "scriptSrc": "static/scripts/furo\\.js"
+    },
+    "icon": "Furo.png",
+    "website": "https://pradyunsg.me/furo"
+  },
+  {
+    "name": "Fusion Ads",
+    "category": "Advertising",
+    "categoryPriority": 9,
+    "definition": {
+      "js": {
+        "_fusion": ""
+      },
+      "scriptSrc": "^[^\\/]*//[ac]dn\\.fusionads\\.net/(?:api/([\\d.]+)/)?\\;version:\\1"
+    },
+    "icon": "Fusion Ads.png",
+    "website": "https://fusionads.net"
+  },
+  {
+    "name": "FusionCharts",
+    "category": "JavaScript graphics",
+    "categoryPriority": 6,
+    "definition": {
+      "description": "FusionCharts is a charting solution for websites.",
+      "js": {
+        "FusionCharts": "",
+        "FusionChartsDataFormats": "",
+        "FusionMaps": ""
+      },
+      "pricing": [
+        "mid",
+        "recurring",
+        "poa"
+      ]
+    },
+    "icon": "fusion_charts.png",
+    "website": "https://www.fusioncharts.com/charts"
+  },
+  {
+    "name": "Future Shop",
+    "category": "Ecommerce",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "Future Shop is a SaaS-based ecommerce platform.",
+      "pricing": [
+        "mid",
+        "recurring"
+      ],
+      "saas": true,
+      "scriptSrc": "future-shop.*\\.js"
+    },
+    "icon": "futureshop.png",
+    "website": "https://www.future-shop.jp"
+  },
+  {
+    "name": "Futurio",
+    "category": "WordPress themes",
+    "categoryPriority": 7,
+    "definition": {
+      "description": "Futurio is a lightweight and customizable multi-purpose and WooCommerce WordPress theme.",
+      "dom": "link[href*='/wp-content/themes/futurio/']",
+      "pricing": [
+        "freemium",
+        "low",
+        "recurring",
+        "onetime"
+      ],
+      "requires": "WordPress",
+      "scriptSrc": "/wp-content/themes/futurio/.+customscript\\.js(?:\\?ver=([\\d\\.]+))?\\;version:\\1"
+    },
+    "icon": "Futurio.png",
+    "website": "https://futuriowp.com"
+  },
+  {
+    "name": "Futy",
+    "category": "Marketing automation",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Futy is a tool that helps convert website visitors into leads through a customer-friendly approach.",
+      "js": {
+        "Futy.$axios": ""
+      },
+      "pricing": [
+        "freemium",
+        "low",
+        "recurring"
+      ],
+      "saas": true
+    },
+    "icon": "Futy.png",
+    "website": "https://www.futy.io"
+  },
+  {
+    "name": "Fuzey Channels",
+    "category": "CRM",
+    "categoryPriority": 5,
+    "definition": {
+      "description": "Fuzey Channels is an AI-based communication platform designed specifically for the automotive industry to streamline customer interactions.",
+      "pricing": [
+        "poa"
+      ],
+      "saas": true,
+      "scriptSrc": "widget\\.fuzey\\.io"
+    },
+    "icon": "Fuzey.png",
+    "website": "https://www.getfuzey.com/features/channels"
+  },
+  {
+    "name": "Fygaro",
+    "category": "Ecommerce",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "Fygaro is an online commerce platform enabling businesses to sell online, manage retail operations, and streamline daily business activities.",
+      "pricing": [
+        "low",
+        "recurring"
+      ],
+      "saas": true,
+      "scriptSrc": "api\\.fygaro\\.com/",
+      "scripts": "fygaro-production\\.s3"
+    },
+    "icon": "Fygaro.png",
+    "website": "https://www.fygaro.com"
+  },
+  {
+    "name": "Fynd Platform",
+    "category": "Ecommerce",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "Fynd Platform is a subscription based software as a service where brands can mange their catalog, send marketing sms/emailers and sell their products.",
+      "implies": "Vue.js",
+      "js": {
+        "__fyndAction": ""
+      },
+      "pricing": [
+        "high",
+        "recurring",
+        "payg"
+      ],
+      "saas": true,
+      "scriptSrc": "\\.fynd\\.com/"
+    },
+    "icon": "Fynd Platform.png",
+    "website": "https://platform.fynd.com"
+  }
+]

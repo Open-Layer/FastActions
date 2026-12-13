@@ -1,0 +1,1747 @@
+[
+  {
+    "name": "Zabbix",
+    "category": "Miscellaneous",
+    "categoryPriority": 10,
+    "definition": {
+      "description": "Zabbix is an open-source monitoring tool that provides real-time monitoring, alerting, and reporting for IT infrastructure, including networks, servers, and applications.",
+      "implies": "PHP",
+      "js": {
+        "zbxCallPostScripts": ""
+      },
+      "meta": {
+        "Author": "ZABBIX SIA\\;confidence:70"
+      },
+      "oss": true,
+      "url": "\\/zabbix\\/\\;confidence:30"
+    },
+    "icon": "Zabbix.png",
+    "website": "https://zabbix.com"
+  },
+  {
+    "name": "Zad",
+    "category": "Ecommerce",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "Zad is an ecommerce platform designed to enable setup and management of secure online stores for businesses and entrepreneurs.",
+      "pricing": [
+        "freemium",
+        "low",
+        "recurring"
+      ],
+      "saas": true,
+      "scripts": "zad\\.nyc3\\.digitaloceanspaces"
+    },
+    "icon": "Zad.png",
+    "website": "https://zad.gg"
+  },
+  {
+    "name": "Zadarma",
+    "category": "Webmail",
+    "categoryPriority": 2,
+    "definition": {
+      "description": "Zadarma is a VoIP service that provides cloud-based voice communications for businesses, supporting internet calling, virtual phone numbers, and call management features.",
+      "pricing": [
+        "freemium",
+        "low",
+        "recurring"
+      ],
+      "saas": true,
+      "scriptSrc": "my\\.zadarma\\.com"
+    },
+    "icon": "Zadarma.png",
+    "website": "https://zadarma.com"
+  },
+  {
+    "name": "Zakeke",
+    "category": "Personalization",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Zakeke is a product customization tool compatible with services and apps mostly used to manage ecommerce store.",
+      "js": {
+        "zakekeBoot": "",
+        "zakekeCustomizeLabel": "",
+        "zakekeLoading": "",
+        "zakekeProductPage": ""
+      },
+      "pricing": [
+        "recurring",
+        "low"
+      ],
+      "saas": true
+    },
+    "icon": "Zakeke.png",
+    "website": "https://www.zakeke.com"
+  },
+  {
+    "name": "Zakeke Interactive Product Designer",
+    "category": "WordPress plugins",
+    "categoryPriority": 8,
+    "definition": {
+      "description": "Zakeke Interactive Product Designer allows customers to personalize any product and visualise how they’ll look before checking out.",
+      "implies": "Zakeke",
+      "pricing": [
+        "recurring",
+        "low"
+      ],
+      "requires": "WooCommerce",
+      "saas": true,
+      "scriptSrc": "/wp-content/plugins/zakeke-interactive-product-designer/.+\\.js(?:\\?ver=(\\d+(?:\\.\\d+)+))?\\;version:\\1"
+    },
+    "icon": "Zakeke.png",
+    "website": "https://www.zakeke.com"
+  },
+  {
+    "name": "Zakeke Visual Customizer",
+    "category": "Shopify apps",
+    "categoryPriority": 8,
+    "definition": {
+      "description": "Zakeke Visual Customizer is a cloud-connected visual ecommerce tool that allows brands and retailers to offer live, personalized, 2D, 3D, and augmented reality (AR) functionality for their products.",
+      "implies": "Zakeke",
+      "pricing": [
+        "recurring",
+        "low"
+      ],
+      "requires": "Shopify",
+      "saas": true,
+      "scriptSrc": "\\.zakeke\\.com/Scripts/integration/shopify/"
+    },
+    "icon": "Zakeke.png",
+    "website": "https://www.zakeke.com"
+  },
+  {
+    "name": "Zakra",
+    "category": "WordPress themes",
+    "categoryPriority": 7,
+    "definition": {
+      "description": "Zakra is flexible, fast, lightweight and modern multipurpose WordPress theme that comes with many starter free sites.",
+      "dom": "link#zakra-style-css",
+      "js": {
+        "zakraFrontend": "",
+        "zakraNavHelper.dimension": ""
+      },
+      "pricing": [
+        "freemium",
+        "low",
+        "recurring",
+        "onetime"
+      ],
+      "requires": "WordPress",
+      "scriptSrc": "/wp-content/themes/zakra/"
+    },
+    "icon": "Zakra.png",
+    "website": "https://zakratheme.com"
+  },
+  {
+    "name": "Zalify",
+    "category": "Shopify apps",
+    "categoryPriority": 8,
+    "definition": {
+      "description": "Zalify is a data-driven growth engine for Shopify merchants, designed to provide agility and precision in the ecommerce environment.",
+      "js": {
+        "zalify.render": "",
+        "zalifyCurrentScript": ""
+      },
+      "pricing": [
+        "low",
+        "recurring",
+        "poa"
+      ],
+      "requires": "Shopify",
+      "saas": true,
+      "scriptSrc": "\\.zalify\\.com/"
+    },
+    "icon": "Zalify.png",
+    "website": "https://www.zalify.com"
+  },
+  {
+    "name": "Zammit",
+    "category": "Ecommerce",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "Zammit is an ecommerce platform based in Egypt.",
+      "pricing": [
+        "low",
+        "recurring"
+      ],
+      "saas": true,
+      "scripts": "merchants\\.zammit\\.shop/"
+    },
+    "icon": "",
+    "website": "https://www.zammit.shop"
+  },
+  {
+    "name": "Zapia",
+    "category": "Hosting",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Zapia provides managed website, domain, hosting, email, cloud, and VPN infrastructure services.",
+      "headers": {
+        "Server": "^zapia$"
+      },
+      "pricing": [
+        "low",
+        "onetime",
+        "recurring"
+      ],
+      "saas": true
+    },
+    "icon": "Zapia.png",
+    "website": "https://zapia.fr/"
+  },
+  {
+    "name": "Zapiet",
+    "category": "Ecommerce",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "Zapiet is a store pickup and local delivery solution for ecommerce.",
+      "js": {
+        "Zapiet": ""
+      },
+      "pricing": [
+        "freemium",
+        "low",
+        "recurring"
+      ],
+      "saas": true,
+      "scriptSrc": "app\\.zapiet\\.com"
+    },
+    "icon": "Zapiet.png",
+    "website": "https://www.zapiet.com"
+  },
+  {
+    "name": "Zapnito",
+    "category": "Marketing automation",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Zapnito is a platform that enables B2B organizations to manage and scale digital engagement, education, and community-driven growth through integrated content and experience tools.",
+      "js": {
+        "webpackChunkzapnito_web": "",
+        "zapnito.abilities": ""
+      },
+      "pricing": [
+        "mid",
+        "recurring",
+        "poa"
+      ],
+      "saas": true,
+      "scripts": "\\.zapnito\\.com"
+    },
+    "icon": "Zapnito.png",
+    "website": "https://zapnito.com"
+  },
+  {
+    "name": "Zarla",
+    "category": "Page builders",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "Zarla is a website builder designed for small businesses, offering SEO optimization features to improve online visibility.",
+      "pricing": [
+        "freemium",
+        "low",
+        "recurring"
+      ],
+      "saas": true,
+      "scripts": "cdn\\.zarlasites\\.com"
+    },
+    "icon": "Zarla.png",
+    "website": "https://www.zarla.com"
+  },
+  {
+    "name": "ZClouding",
+    "category": "CMS",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "ZClouding is a cloud-based platform that enables businesses to create, manage, and maintain their online presence through web-based tools and services.",
+      "saas": true,
+      "scripts": "track\\.zclouding\\.com"
+    },
+    "icon": "ZClouding.png",
+    "website": "https://zclouding.com"
+  },
+  {
+    "name": "Zeabur",
+    "category": "PaaS",
+    "categoryPriority": 8,
+    "definition": {
+      "description": "Zeabur is a platform for running full stack apps and databases.",
+      "headers": {
+        "X-Zeabur-Request-Id": ""
+      },
+      "pricing": [
+        "freemium",
+        "payg"
+      ]
+    },
+    "icon": "zeabur.png",
+    "website": "https://zeabur.com"
+  },
+  {
+    "name": "ZeeMaps",
+    "category": "Maps",
+    "categoryPriority": 6,
+    "definition": {
+      "description": "ZeeMaps is a custom map generation service that enables users to create personalized maps with location markers, regions, and annotations.",
+      "dom": "iframe[src*='www.zeemaps.com/']",
+      "js": {
+        "webpackChunkZeeMaps": ""
+      },
+      "pricing": [
+        "low",
+        "recurring"
+      ],
+      "saas": true
+    },
+    "icon": "ZeeMaps.png",
+    "website": "https://www.zeemaps.com"
+  },
+  {
+    "name": "Zeleris",
+    "category": "Shipping carriers",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Zeleris provides door to door shipment delivery to Ireland, UK and the EU.",
+      "requiresCategory": 6,
+      "text": [
+        "\\Zeleris\\b"
+      ]
+    },
+    "icon": "",
+    "website": "https://www.zeleris.com"
+  },
+  {
+    "name": "Zen Cart",
+    "category": "Ecommerce",
+    "categoryPriority": 1,
+    "definition": {
+      "meta": {
+        "generator": "Zen Cart"
+      }
+    },
+    "icon": "Zen Cart.png",
+    "website": "https://www.zen-cart.com"
+  },
+  {
+    "name": "Zen Planner",
+    "category": "Appointment scheduling",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Zen Planner is a software platform designed for fitness and wellness businesses, offering features such as membership management, class scheduling, and billing automation.",
+      "js": {
+        "zenplanner": ""
+      },
+      "pricing": [
+        "mid",
+        "recurring"
+      ],
+      "saas": true,
+      "scriptSrc": "\\.zenplanner\\.com/"
+    },
+    "icon": "Zen Planner.png",
+    "website": "https://zenplanner.com"
+  },
+  {
+    "name": "ZenBasket",
+    "category": "Ecommerce",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "ZenBasket is an online selling platform that provides an one-stop ecommerce solution for creating, managing, and operating online stores.",
+      "meta": {
+        "zenbasket-platform": ""
+      },
+      "pricing": [
+        "freemium",
+        "low",
+        "recurring"
+      ],
+      "saas": true,
+      "scripts": "\\.getzenbasket\\.com/"
+    },
+    "icon": "ZenBasket.png",
+    "website": "https://getzenbasket.com"
+  },
+  {
+    "name": "Zenbooker",
+    "category": "Appointment scheduling",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Zenbooker is a system that enables users to book appointments or reservations online.",
+      "js": {
+        "Zenbooker.BadgeWidget": ""
+      },
+      "pricing": [
+        "low",
+        "recurring"
+      ],
+      "saas": true
+    },
+    "icon": "Zenbooker.png",
+    "website": "https://zenbooker.com"
+  },
+  {
+    "name": "Zenchef",
+    "category": "Reservations & delivery",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Zenchef is a restaurant management software solution that simplifies the customer restaurant experience.",
+      "pricing": [
+        "poa"
+      ],
+      "saas": true,
+      "scriptSrc": "sdk\\.zenchef\\.com/"
+    },
+    "icon": "Zenchef.png",
+    "website": "https://www.zenchef.com"
+  },
+  {
+    "name": "Zend",
+    "category": "Web servers",
+    "categoryPriority": 8,
+    "definition": {
+      "cookies": {
+        "ZENDSERVERSESSID": ""
+      },
+      "description": "Zend is a company that provides PHP development tools and solutions, including frameworks, servers, and development environments, to help developers build, deploy, and manage PHP applications.",
+      "headers": {
+        "X-Powered-By": "Zend(?:Server)?(?:[\\s/]?([0-9.]+))?\\;version:\\1"
+      }
+    },
+    "icon": "Zend.png",
+    "website": "https://zend.com"
+  },
+  {
+    "name": "ZendApps",
+    "category": "Shopify apps",
+    "categoryPriority": 8,
+    "definition": {
+      "description": "ZendApps is a tool designed to grow Shopify stores by streamlining operations and enhancing performance through automated features.",
+      "requires": "Shopify",
+      "saas": true,
+      "scriptSrc": "\\.zend-apps\\.com/"
+    },
+    "icon": "ZendApps.png",
+    "website": "https://zendapps.com"
+  },
+  {
+    "name": "Zendesk",
+    "category": "Documentation",
+    "categoryPriority": 2,
+    "definition": {
+      "cookies": {
+        "_help_center_session": "",
+        "_zendesk_cookie": "",
+        "_zendesk_shared_session": ""
+      },
+      "description": "Zendesk is a cloud-based help desk management solution offering customizable tools to build customer service portal, knowledge base and online communities.",
+      "dns": {
+        "TXT": [
+          "mail\\.zendesk\\.com"
+        ]
+      },
+      "headers": {
+        "x-zendesk-user-id": ""
+      },
+      "js": {
+        "Zendesk": ""
+      },
+      "pricing": [
+        "low"
+      ],
+      "saas": true,
+      "scriptSrc": "static\\.zdassets\\.com"
+    },
+    "icon": "Zendesk.png",
+    "website": "https://zendesk.com"
+  },
+  {
+    "name": "Zendesk Chat",
+    "category": "Live chat",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Zendesk Chat is a live chat and communication widget.",
+      "pricing": [
+        "freemium",
+        "payg"
+      ],
+      "saas": true,
+      "scriptSrc": "v2\\.zopim\\.com"
+    },
+    "icon": "Zendesk.png",
+    "website": "https://www.zendesk.com/service/messaging/live-chat-software/"
+  },
+  {
+    "name": "Zendesk Sunshine Conversations",
+    "category": "Live chat",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Zendesk Sunshine Conversations lets you share a single, continuous conversation with every team in a business.",
+      "implies": "Zendesk",
+      "pricing": [
+        "low",
+        "recurring"
+      ],
+      "saas": true,
+      "scriptSrc": "cdn\\.smooch\\.io/"
+    },
+    "icon": "Zendesk.png",
+    "website": "https://www.zendesk.com/platform/conversations"
+  },
+  {
+    "name": "Zenfolio",
+    "category": "Photo galleries",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "Zenfolio is a photography website builder.",
+      "js": {
+        "Zenfolio": ""
+      }
+    },
+    "icon": "Zenfolio.png",
+    "website": "https://zenfolio.com"
+  },
+  {
+    "name": "Zenler",
+    "category": "LMS",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "Zenler is a course creation platform that combines live classes, webinars, community building, and marketing tools in one system.",
+      "pricing": [
+        "mid",
+        "recurring"
+      ],
+      "saas": true,
+      "scripts": "webtracker\\.newzenler\\.com"
+    },
+    "icon": "Zenler.png",
+    "website": "https://www.newzenler.com"
+  },
+  {
+    "name": "ZenMaid",
+    "category": "Appointment scheduling",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "ZenMaid is a residential cleaning scheduling software that helps manage appointments.",
+      "pricing": [
+        "low",
+        "recurring",
+        "poa"
+      ],
+      "saas": true,
+      "scripts": "app\\.zenmaid\\.com"
+    },
+    "icon": "ZenMaid.png",
+    "website": "https://get.zenmaid.com"
+  },
+  {
+    "name": "Zenoti",
+    "category": "Appointment scheduling",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Zenoti is a cloud-based business software for spas, salons, and medspas, providing tools for managing appointment books, employee scheduling, and enabling online booking.",
+      "meta": {
+        "Author": "^zenoti$"
+      },
+      "pricing": [
+        "mid",
+        "poa"
+      ],
+      "saas": true,
+      "scripts": "\\.zenoti\\.com"
+    },
+    "icon": "Zenoti.png",
+    "website": "https://www.zenoti.com/"
+  },
+  {
+    "name": "Zenrez",
+    "category": "Marketing automation",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Zenrez is a provider of sales and marketing software designed for boutique fitness studios, with a focus on revenue management.",
+      "saas": true,
+      "scriptSrc": "widget\\.zenrez\\.com/"
+    },
+    "icon": "Zenrez.png",
+    "website": "https://zenrez.com"
+  },
+  {
+    "name": "Zensical",
+    "category": "Documentation",
+    "categoryPriority": 2,
+    "definition": {
+      "description": "Zensical is an open-source platform that enables scalable technical-writing systems designed to maintain uninterrupted workflow.",
+      "meta": {
+        "generator": "zensical-([\\d\\.]+)\\;version:\\1"
+      },
+      "oss": true
+    },
+    "icon": "Zensical.png",
+    "website": "https://zensical.org"
+  },
+  {
+    "name": "Zentap",
+    "category": "Analytics",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Zentap is a real estate marketing platform designed to create and manage marketing campaigns, track leads, and measure results.",
+      "meta": {
+        "generator": "Zentap"
+      },
+      "pricing": [
+        "mid",
+        "recurring",
+        "poa"
+      ],
+      "saas": true
+    },
+    "icon": "Zentap.png",
+    "website": "https://zentap.com"
+  },
+  {
+    "name": "Zenu",
+    "category": "CRM",
+    "categoryPriority": 5,
+    "definition": {
+      "description": "Zenu is a CRM solution designed to manage real estate operations, including client interactions, property listings, and sales processes.",
+      "js": {
+        "zenuDebug": "",
+        "zenuHp": ""
+      },
+      "pricing": [],
+      "saas": true,
+      "scriptSrc": "assets\\.zenu\\.com\\.au"
+    },
+    "icon": "Zenu.png",
+    "website": "https://www.zenu.com.au"
+  },
+  {
+    "name": "Zenvia",
+    "category": "Live chat",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Zenvia is a customer engagement platform that enables businesses to communicate with clients through multiple digital channels.",
+      "js": {
+        "ZenviaChat": ""
+      },
+      "pricing": [
+        "freemium",
+        "high",
+        "recurring",
+        "poa"
+      ],
+      "saas": true,
+      "scriptSrc": "static\\.zenvia\\.com"
+    },
+    "icon": "Zenvia.png",
+    "website": "https://www.zenvia.com"
+  },
+  {
+    "name": "Zenzzen",
+    "category": "Ecommerce",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "Zenzzen is an ecommerce platform enabling businesses to build fully customizable online stores under their own brand, providing flexibility in managing products, processing payments, and enhancing the customer experience.",
+      "dom": "span[class*='zenzzen-store']",
+      "pricing": [
+        "poa"
+      ],
+      "saas": true
+    },
+    "icon": "Zenzzen.png",
+    "website": "https://zenzzen.com"
+  },
+  {
+    "name": "Zeotap",
+    "category": "Customer data platform",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Zeotap is a customer intelligence platform that helps brands better understand their customers and predict behaviors.",
+      "dom": "link[href*='.zeotap.com']",
+      "pricing": [
+        "poa"
+      ],
+      "saas": true,
+      "scriptSrc": "\\.zeotap\\.com"
+    },
+    "icon": "Zeotap.png",
+    "website": "https://zeotap.com"
+  },
+  {
+    "name": "Zepio",
+    "category": "Ecommerce",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "Zepio is a platform that enables creating an online store with an integrated website and delivery system, requiring no coding.",
+      "headers": {
+        "X-Powered-By": "^Zepio$"
+      },
+      "pricing": [
+        "low",
+        "recurring"
+      ],
+      "saas": true
+    },
+    "icon": "Zepio.png",
+    "website": "https://zepio.io"
+  },
+  {
+    "name": "Zeppelin",
+    "category": "Marketing automation",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Zeppelin is an internet marketing provider platform designed to support digital advertising and online promotional strategies.",
+      "saas": true,
+      "scriptSrc": "cloud\\.zeppelin-group\\.com"
+    },
+    "icon": "Zeppelin.png",
+    "website": "https://www.zeppelin-group.com"
+  },
+  {
+    "name": "Zepto",
+    "category": "JavaScript libraries",
+    "categoryPriority": 9,
+    "definition": {
+      "js": {
+        "Zepto": ""
+      },
+      "scriptSrc": "zepto.*\\.js"
+    },
+    "icon": "Zepto.png",
+    "website": "https://zeptojs.com"
+  },
+  {
+    "name": "Zestard",
+    "category": "Ecommerce",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "Zestard is a provider of Shopify plugins, offering solutions that support ecommerce functionality and customization.",
+      "js": {
+        "$zestard_easy": ""
+      },
+      "requires": "Shopify",
+      "saas": true,
+      "scriptSrc": "zestardshop\\.com/shopifyapp"
+    },
+    "icon": "Zestard.png",
+    "website": "https://www.zestardshop.com"
+  },
+  {
+    "name": "ZestMoney",
+    "category": "Buy now pay later",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "ZestMoney is a fintech company that uses digital EMI without the need for a credit card or a credit score.",
+      "js": {
+        "ZestMoneyWidget": "",
+        "zestBind": "",
+        "zestMerchant": ""
+      },
+      "pricing": [
+        "freemium"
+      ],
+      "saas": true
+    },
+    "icon": "ZestMoney.png",
+    "website": "https://www.zestmoney.in"
+  },
+  {
+    "name": "Zeta Producer",
+    "category": "Page builders",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "Zeta Producer is a professional homepage builder for Windows that enables users to create websites.",
+      "meta": {
+        "generator": "^Zeta Producer ([\\d\\.]+)\\;version:\\1"
+      },
+      "pricing": [
+        "freemium",
+        "onetime"
+      ],
+      "saas": true
+    },
+    "icon": "ZetaProducer.png",
+    "website": "https://www.zeta-producer.com"
+  },
+  {
+    "name": "Zeus Technology",
+    "category": "Advertising",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Zeus Technology is a media monetization platform that levels the playing field for publishers and advertisers of all sizes.",
+      "js": {
+        "zeus.version": "v([\\d\\.]+)\\;version:\\1",
+        "zeusAdUnitPath": ""
+      },
+      "pricing": [
+        "poa"
+      ],
+      "saas": true
+    },
+    "icon": "Zeus Technology.png",
+    "website": "https://www.zeustechnology.com"
+  },
+  {
+    "name": "Zevi",
+    "category": "Search engines",
+    "categoryPriority": 4,
+    "definition": {
+      "cookies": {
+        "zevi-_zldt": ""
+      },
+      "description": "Zevi is an AI-based site search and discovery platform designed to enhance product discovery.",
+      "pricing": [
+        "mid",
+        "recurring",
+        "poa"
+      ],
+      "saas": true,
+      "scriptSrc": "\\.zevi\\.ai/"
+    },
+    "icon": "Zevi.png",
+    "website": "https://www.zevi.ai"
+  },
+  {
+    "name": "Zevioo",
+    "category": "Marketing automation",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Zevioo is an AI-based platform that helps ecommerce stores improve conversions, customer loyalty, and revenue through automated optimization and data-driven personalization.",
+      "saas": true,
+      "scriptSrc": "zevioo\\.com/"
+    },
+    "icon": "Zevioo.png",
+    "website": "https://zevioo.com"
+  },
+  {
+    "name": "Ziadah",
+    "category": "Ecommerce",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "Ziadah is a specialist in enhancing ecommerce sales by increasing Average Order Value (AOV) through strategic inbound marketing, focusing on cross-selling and upselling techniques.",
+      "pricing": [
+        "mid",
+        "recurring"
+      ],
+      "saas": true,
+      "scriptSrc": "\\.ziadah\\.app/"
+    },
+    "icon": "Ziadah.png",
+    "website": "https://www.ziadah.app"
+  },
+  {
+    "name": "Ziber",
+    "category": "LMS",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "Ziber is an education platform that connects professionals, educators, and organizations involved in childcare and primary education through a centralized digital ecosystem.",
+      "js": {
+        "ZiberTracker.getTracker": ""
+      },
+      "meta": {
+        "generator": "^ZIBER$"
+      },
+      "pricing": [
+        "freemium",
+        "low",
+        "recurring"
+      ],
+      "saas": true
+    },
+    "icon": "Ziber.png",
+    "website": "https://ziber.eu"
+  },
+  {
+    "name": "Zid",
+    "category": "Ecommerce",
+    "categoryPriority": 1,
+    "definition": {
+      "cookies": {
+        "zid_catalog_session": ""
+      },
+      "description": "Zid is an ecommerce SaaS that allows merchants to build and manage their online stores.",
+      "js": {
+        "zid.store": "",
+        "zidTracking.sendGaProductRemoveFromCartEvent": ""
+      },
+      "pricing": [
+        "mid",
+        "recurring"
+      ],
+      "saas": true
+    },
+    "icon": "Zid.png",
+    "website": "https://zid.sa"
+  },
+  {
+    "name": "Zieny",
+    "category": "Augmented reality",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Zieny is a platform that enables businesses to integrate 3D and augmented reality (AR) into websites, providing an interactive product experience without complex implementation.",
+      "saas": true,
+      "scriptSrc": "ar-view-zieny\\.com/"
+    },
+    "icon": "Zieny.png",
+    "website": "https://zieny.com"
+  },
+  {
+    "name": "Zigaform",
+    "category": "Form builders",
+    "categoryPriority": 8,
+    "definition": {
+      "description": "Zigaform is a custom form building service that enables the creation and management of online forms for data collection, user input, and workflow automation across websites and applications.",
+      "requires": "WordPress",
+      "saas": true,
+      "scriptSrc": "/wp-content/plugins/zigaform-wp-estimator/"
+    },
+    "icon": "Zigaform.png",
+    "website": "https://zigaform.com"
+  },
+  {
+    "name": "Ziggy",
+    "category": "JavaScript libraries",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Ziggy is a library that allows using Laravel named routes in JavaScript.",
+      "implies": [
+        "Laravel",
+        "Inertia.js"
+      ],
+      "js": {
+        "Ziggy": ""
+      },
+      "oss": true
+    },
+    "icon": "Ziggy.png",
+    "website": "https://github.com/tighten/ziggy"
+  },
+  {
+    "name": "Zimbra",
+    "category": "Webmail",
+    "categoryPriority": 2,
+    "definition": {
+      "cookies": {
+        "ZM_TEST": "true"
+      },
+      "description": "Zimbra is a provider of open-source email and collaboration software, offering solutions for email, calendar, contacts, and collaboration for both individual and enterprise use.",
+      "implies": "Java",
+      "oss": true
+    },
+    "icon": "Zimbra.png",
+    "website": "https://www.zimbra.com/"
+  },
+  {
+    "name": "ZingChart",
+    "category": "JavaScript graphics",
+    "categoryPriority": 6,
+    "definition": {
+      "description": "ZingChart is an open-source and free JavaScript library for building interactive and intuitive charts.",
+      "js": {
+        "zingchart": ""
+      },
+      "oss": true,
+      "pricing": [
+        "recurring",
+        "mid"
+      ],
+      "saas": true
+    },
+    "icon": "ZingChart.png",
+    "website": "https://www.zingchart.com"
+  },
+  {
+    "name": "Zinnia",
+    "category": "Blogs",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "Zimbra is an is a collaborative software suite that includes an email server and a web client.",
+      "implies": "Django",
+      "meta": {
+        "generator": "Zinnia"
+      }
+    },
+    "icon": "Zinnia.png",
+    "website": "https://django-blog-zinnia.com"
+  },
+  {
+    "name": "Zinrelo",
+    "category": "Loyalty & rewards",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Zinrelo is an enterprise-grade, loyalty rewards platform.",
+      "js": {
+        "zrl_mi": ""
+      },
+      "pricing": [
+        "poa"
+      ]
+    },
+    "icon": "Zinrelo.png",
+    "website": "https://www.zinrelo.com"
+  },
+  {
+    "name": "Zip",
+    "category": "Payment processors",
+    "categoryPriority": 8,
+    "definition": {
+      "description": "Zip is a payment service that lets you receive your purchase now and spread the total cost over an interest-free payment schedule.",
+      "dom": "link[href*='widgets.quadpay.com/'], div[data-quadpay-src*='.quadpay.com/']",
+      "js": {
+        "QuadPayShopify": "",
+        "checkout.enabledpayments.zip": "^true$",
+        "quadpayID": ""
+      },
+      "pricing": [
+        "payg"
+      ],
+      "saas": true,
+      "scriptSrc": [
+        "quadpay\\.com",
+        "static\\.zipmoney\\.com\\.au",
+        "zip\\.co"
+      ]
+    },
+    "icon": "zip_pay.png",
+    "website": "https://www.zip.co/"
+  },
+  {
+    "name": "Zipchat",
+    "category": "Live chat",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Zipchat is an AI chatbot for ecommerce, designed to boost sales by automating customer interactions and assisting with purchasing decisions.",
+      "js": {
+        "zipchatWidgetLoaded": ""
+      },
+      "pricing": [
+        "mid",
+        "recurring"
+      ],
+      "saas": true,
+      "scripts": "app\\.zipchat\\.ai"
+    },
+    "icon": "Zipchat.png",
+    "website": "https://zipchat.ai"
+  },
+  {
+    "name": "Zipify OCU",
+    "category": "Shopify apps",
+    "categoryPriority": 8,
+    "definition": {
+      "description": "Zipify OCU allows you to add upsells and cross-sells to your checkout sequence.",
+      "pricing": [
+        "mid",
+        "recurring"
+      ],
+      "saas": true,
+      "scriptSrc": "/zipify-oneclickupsell-vendor\\.js"
+    },
+    "icon": "Zipify OCU.png",
+    "website": "https://zipify.com/apps/ocu/"
+  },
+  {
+    "name": "Zipify Pages",
+    "category": "Page builders",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "Zipify Pages the first landing page builder uniquely designed for ecommerce.",
+      "implies": "Shopify",
+      "js": {
+        "ZipifyPages": ""
+      },
+      "pricing": [
+        "low",
+        "recurring"
+      ],
+      "saas": true
+    },
+    "icon": "Zipify Pages.png",
+    "website": "https://zipify.com/apps/pages/"
+  },
+  {
+    "name": "Zipkin",
+    "category": "Analytics",
+    "categoryPriority": 9,
+    "definition": {
+      "headers": {
+        "X-B3-Flags": "",
+        "X-B3-ParentSpanId": "",
+        "X-B3-Sampled": "",
+        "X-B3-SpanId": "",
+        "X-B3-TraceId": ""
+      }
+    },
+    "icon": "Zipkin.png",
+    "website": "https://zipkin.io/"
+  },
+  {
+    "name": "Zipleads",
+    "category": "Marketing automation",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Zipleads is a lead conversion platform that helps businesses capture, manage, and convert potential customers through automated lead tracking and engagement tools.",
+      "meta": {
+        "author": "^ZipLeads$"
+      },
+      "pricing": [
+        "recurring",
+        "poa"
+      ],
+      "saas": true,
+      "scripts": "app\\.zipleads\\.com\\.au"
+    },
+    "icon": "Zipleads.png",
+    "website": "https://zipleads.com.au"
+  },
+  {
+    "name": "Zipteams",
+    "category": "Live chat",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Zipteams is a live chat solution.",
+      "js": {
+        "ZipteamsWidget": ""
+      },
+      "pricing": [
+        "low",
+        "recurring"
+      ],
+      "saas": true
+    },
+    "icon": "Zipteams.png",
+    "website": "https://zipteams.com"
+  },
+  {
+    "name": "ZipWP",
+    "category": "Page builders",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "ZipWP is a website builder that enables creation of professional sites with extensive customization options and no coding required.",
+      "pricing": [
+        "onetime",
+        "low",
+        "recurring"
+      ],
+      "requires": "WordPress",
+      "saas": true,
+      "scripts": "app\\.zipwp\\.com"
+    },
+    "icon": "ZipWP.png",
+    "website": "https://zipwp.com"
+  },
+  {
+    "name": "ZK",
+    "category": "Web frameworks",
+    "categoryPriority": 7,
+    "definition": {
+      "description": "ZK is a framework for building rich, interactive web applications using Java, providing a set of tools and components to create dynamic user interfaces.",
+      "implies": "Java",
+      "oss": true,
+      "scriptSrc": "zkau/"
+    },
+    "icon": "ZK.png",
+    "website": "https://zkoss.org"
+  },
+  {
+    "name": "Zmags Creator",
+    "category": "Digital asset management",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Zmags Creator enables marketers to design and publish endless types of interactive digital experiences without coding.",
+      "js": {
+        "__zmags": ""
+      },
+      "pricing": [
+        "mid",
+        "recurring"
+      ],
+      "saas": true,
+      "scriptSrc": "c(?:reator)?\\.zmags\\.com/"
+    },
+    "icon": "Zmags Creator.png",
+    "website": "https://www.creatorbyzmags.com"
+  },
+  {
+    "name": "Znode",
+    "category": "Ecommerce",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "Znode is a provider of enterprise. NET-based shopping cart systems for building and managing online commerce platforms.",
+      "js": {
+        "ZnodeAjaxify": "",
+        "ZnodeBase": ""
+      },
+      "requires": "Microsoft ASP.NET",
+      "saas": true
+    },
+    "icon": "Znode.png",
+    "website": "https://www.znode.com"
+  },
+  {
+    "name": "Zocdoc",
+    "category": "Appointment scheduling",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Zocdoc is a New York City-based company offering an online service that allows people to find and book in-person or telemedicine appointments for medical or dental care.",
+      "dom": "a[href*='www.zocdoc.com'][target='_blank']",
+      "pricing": [
+        "payg"
+      ],
+      "saas": true,
+      "scriptSrc": "offsiteschedule\\.zocdoc\\.com"
+    },
+    "icon": "Zocdoc.png",
+    "website": "https://www.zocdoc.com"
+  },
+  {
+    "name": "Zoey",
+    "category": "Ecommerce",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "Zoey is a cloud-based ecommerce platform for B2B and wholesale businesses.",
+      "excludes": "Magento",
+      "implies": [
+        "PHP",
+        "MySQL"
+      ],
+      "js": {
+        "Zoey.module": "",
+        "zoey.developer": "",
+        "zoeyDev": ""
+      },
+      "scriptSrc": "cdna4\\.zoeysite\\.com"
+    },
+    "icon": "Zoey.png",
+    "website": "https://www.zoey.com/"
+  },
+  {
+    "name": "Zoho",
+    "category": "CRM",
+    "categoryPriority": 5,
+    "definition": {
+      "description": "Zoho is a web-based online office suite.",
+      "dns": {
+        "TXT": [
+          "\\.zoho\\.com"
+        ]
+      },
+      "pricing": [
+        "low",
+        "freemium"
+      ],
+      "saas": true
+    },
+    "icon": "Zoho.png",
+    "website": "https://www.zoho.com/"
+  },
+  {
+    "name": "Zoho Commerce",
+    "category": "Ecommerce",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "Zoho Commerce is a cloud-based ecommerce platform by Zoho Corporation, facilitating online store creation and management.",
+      "meta": {
+        "generator": "^Zoho Commerce"
+      },
+      "pricing": [
+        "low",
+        "recurring"
+      ],
+      "saas": true
+    },
+    "icon": "Zoho Commerce.png",
+    "website": "https://www.zoho.com/commerce/"
+  },
+  {
+    "name": "Zoho Mail",
+    "category": "Email",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Zoho Mail is an email hosting service for businesses.",
+      "dns": {
+        "TXT": [
+          "transmail\\.net"
+        ]
+      },
+      "implies": "Zoho"
+    },
+    "icon": "Zoho.png",
+    "website": "https://www.zoho.com/mail/"
+  },
+  {
+    "name": "Zoho PageSense",
+    "category": "A/B Testing",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Zoho PageSense is a conversion optimization platform which combines the power of web analytics, A/B testing, and personalization.",
+      "implies": "Zoho",
+      "js": {
+        "$pagesense": "",
+        "pagesense": ""
+      },
+      "pricing": [
+        "recurring",
+        "payg"
+      ],
+      "saas": true,
+      "scriptSrc": "\\.pagesense\\.(?:cn|io)?"
+    },
+    "icon": "Zoho.png",
+    "website": "https://www.zoho.com/pagesense/"
+  },
+  {
+    "name": "Zoho Recruit",
+    "category": "Recruitment & staffing",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Zoho Recruit is a recruitment platform that integrates an applicant tracking system (ATS) with customer relationship management (CRM) functionality.",
+      "pricing": [
+        "freemium",
+        "low",
+        "recurring"
+      ],
+      "saas": true,
+      "scriptSrc": "\\.zohocdn\\.com/recruit/"
+    },
+    "icon": "Zoho.png",
+    "website": "https://www.zoho.com/recruit/"
+  },
+  {
+    "name": "Zoho SalesIQ",
+    "category": "Live chat",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Zoho SalesIQ is a digital customer engagement platform that provides marketing, sales, and support teams with tools to interact with site visitors at every stage of the customer lifecycle.",
+      "js": {
+        "$zoho.salesiq": ""
+      },
+      "pricing": [
+        "freemium",
+        "low",
+        "recurring"
+      ],
+      "saas": true,
+      "scriptSrc": "salesiq\\.zohopublic\\.com"
+    },
+    "icon": "Zoho.png",
+    "website": "https://www.zoho.com/salesiq"
+  },
+  {
+    "name": "Zoho Sites",
+    "category": "Page builders",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "Zoho Sites is a platform designed to help businesses create websites.",
+      "meta": {
+        "generator": "^Zoho Sites ([\\d\\.]+)\\;version:\\1"
+      },
+      "pricing": [
+        "low",
+        "recurring"
+      ],
+      "saas": true
+    },
+    "icon": "Zoho.png",
+    "website": "https://www.zoho.com/sites/"
+  },
+  {
+    "name": "Zoko",
+    "category": "Live chat",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Zoko is a system that leverages the WhatsApp API to help you do business, on WhatsApp.",
+      "implies": [
+        "WhatsApp Business Chat"
+      ],
+      "js": {
+        "__zoko_app_version": ""
+      },
+      "pricing": [
+        "recurring",
+        "payg",
+        "mid"
+      ],
+      "saas": true,
+      "scriptSrc": "zoko-shopify-prod\\.web\\.app"
+    },
+    "icon": "Zoko.png",
+    "website": "https://www.zoko.io/"
+  },
+  {
+    "name": "Zola",
+    "category": "Static site generator",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "Zola is a static site engine that consolidates essential features in a single binary.",
+      "meta": {
+        "generator": "^Zola(?:\\s[\\d\\.]+)?$"
+      },
+      "oss": true,
+      "scriptSrc": "\\.getzola\\.org"
+    },
+    "icon": "Zola.png",
+    "website": "https://www.getzola.org/"
+  },
+  {
+    "name": "Zola Planner",
+    "category": "Ecommerce",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "Zola Planner is a wedding registry system that allows couples to manage gift selections, track contributions, and coordinate registry details in one centralized platform.",
+      "js": {
+        "ZolaWidget": "",
+        "zola.env": ""
+      },
+      "saas": true,
+      "scriptSrc": "www\\.zola\\.com"
+    },
+    "icon": "ZolaPlanner.png",
+    "website": "https://www.zola.com/wedding-registry"
+  },
+  {
+    "name": "Zonal Bookings",
+    "category": "Reservations & delivery",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Zonal Bookings is a reservations platform that enables hospitality businesses to centralize and manage all booking activities without charging commissions.",
+      "pricing": [
+        "poa"
+      ],
+      "saas": true,
+      "scripts": "\\.reservationDetails\\.zonalBookingReference"
+    },
+    "icon": "Zonal.png",
+    "website": "https://www.zonal.co.uk/products/bookings"
+  },
+  {
+    "name": "Zone.js",
+    "category": "JavaScript frameworks",
+    "categoryPriority": 8,
+    "definition": {
+      "js": {
+        "Zone.root": ""
+      }
+    },
+    "icon": "Angular.png",
+    "website": "https://github.com/angular/angular/tree/master/packages/zone.js"
+  },
+  {
+    "name": "Zonos",
+    "category": "Cross border ecommerce",
+    "categoryPriority": 6,
+    "definition": {
+      "description": "Zonos is a cross-border ecommerce software and app solution for companies with international business.",
+      "js": {
+        "Zonos": "",
+        "zonos": "",
+        "zonosCheckout": ""
+      },
+      "pricing": [
+        "poa"
+      ],
+      "saas": true,
+      "scriptSrc": "\\.zonos\\.com/"
+    },
+    "icon": "Zonos.png",
+    "website": "https://zonos.com"
+  },
+  {
+    "name": "ZoodPay",
+    "category": "Buy now pay later",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "ZoodPay is a financial technology company that provides payment and financing solutions, including buy-now-pay-later (BNPL) services and point-of-sale financing, to facilitate transactions for consumers and businesses.",
+      "dom": "img[src*='zoodpay']",
+      "pricing": [
+        "payg"
+      ],
+      "saas": true,
+      "scriptSrc": "wp-content/plugins/zoodpay/(?:.+\\?ver=([\\d\\.]+))?\\;version:\\1"
+    },
+    "icon": "ZoodPay.png",
+    "website": "https://www.zoodpay.com"
+  },
+  {
+    "name": "Zoominfo",
+    "category": "Analytics",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "ZoomInfo provides actionable B2B contact and company information for sales and marketing teams.",
+      "saas": true,
+      "scriptSrc": "ws\\.zoominfo\\.com"
+    },
+    "icon": "Zoominfo.png",
+    "website": "https://www.zoominfo.com/"
+  },
+  {
+    "name": "Zoorate",
+    "category": "Reviews",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Zoorate is a user-generated content sharing service tailored for retailers, facilitating the exchange of customer experiences and feedback.",
+      "js": {
+        "zoorate_params": ""
+      },
+      "pricing": [
+        "poa"
+      ],
+      "saas": true,
+      "scriptSrc": "widget\\.zoorate\\.com/"
+    },
+    "icon": "Zoorate.png",
+    "website": "https://zoorate.com"
+  },
+  {
+    "name": "Zoorix",
+    "category": "Ecommerce",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "Zoorix is a tool that helps businesses increase revenue by facilitating upselling and cross-selling.",
+      "js": {
+        "Zoorix": ""
+      },
+      "pricing": [
+        "freemium",
+        "mid",
+        "recurring"
+      ],
+      "requires": "Shopify",
+      "saas": true,
+      "scriptSrc": "\\.zoorix\\.com/"
+    },
+    "icon": "Zoorix.png",
+    "website": "https://www.zoorix.com"
+  },
+  {
+    "name": "Zope",
+    "category": "Web servers",
+    "categoryPriority": 8,
+    "definition": {
+      "description": "Zope is an open-source web application server and content management framework that helps developers build and manage complex web applications with features like object-oriented programming and scalable architecture.",
+      "headers": {
+        "Server": "^Zope/"
+      },
+      "implies": "Python",
+      "oss": true
+    },
+    "icon": "Zope.png",
+    "website": "https://zope.org"
+  },
+  {
+    "name": "Zotabox",
+    "category": "Marketing automation",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Zotabox is marketing tool which includes popups, header bars, page/form builder, testimonial, live chat, etc.",
+      "js": {
+        "Zotabox": "",
+        "Zotabox_Init": ""
+      },
+      "pricing": [
+        "low",
+        "recurring"
+      ]
+    },
+    "icon": "zotabox.png",
+    "website": "https://info.zotabox.com"
+  },
+  {
+    "name": "Zowie",
+    "category": "CRM",
+    "categoryPriority": 5,
+    "definition": {
+      "description": "Zowie is an AI-based customer service suite tailored for ecommerce, aimed at cost-saving and revenue generation through value-driven interactions.",
+      "dom": "div#zowieChatbotWrapper",
+      "js": {
+        "Zowie": "",
+        "zowieJsonp": ""
+      },
+      "pricing": [
+        "poa"
+      ],
+      "saas": true
+    },
+    "icon": "Zowie.png",
+    "website": "https://getzowie.com"
+  },
+  {
+    "name": "ZOYEQ",
+    "category": "Ecommerce",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "ZOYEQ is a cloud ecommerce platform for building and managing online stores, orders, inventory, and point-of-sale operations.",
+      "js": {
+        "ZOYEQ": ""
+      },
+      "meta": {
+        "generator": "^ZOYEQ$"
+      },
+      "pricing": [
+        "low",
+        "recurring"
+      ],
+      "saas": true
+    },
+    "icon": "ZOYEQ.png",
+    "website": "https://www.zoyeq.com"
+  },
+  {
+    "name": "Zozi",
+    "category": "Appointment scheduling",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Zozi is a bookings widget and calendar used to manage reservations, availability, and scheduling.",
+      "saas": true,
+      "scriptSrc": "a\\.zozi\\.com"
+    },
+    "icon": "Zozi.png",
+    "website": "https://zozi.com"
+  },
+  {
+    "name": "Zozo",
+    "category": "Ecommerce",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "Zozo is a multi-channel ecommerce services provider from Vietnam.",
+      "dom": {
+        "a[href*='/zozo.vn/'][href*='footerurl'][target='_blank']": {
+          "text": "^Zozo"
+        }
+      },
+      "excludes": "OpenCart",
+      "implies": [
+        "PHP",
+        "MySQL"
+      ],
+      "meta": {
+        "generator": "Zozo Ecommerce"
+      },
+      "scriptSrc": "zozo-main\\.min\\.js"
+    },
+    "icon": "Zozo.png",
+    "website": "https://zozo.vn"
+  },
+  {
+    "name": "Zuberance",
+    "category": "Referral marketing",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Zuberance is a platform that transforms enthusiastic customers into a marketing force, driving recommendations and sales for B2B and B2C brands.",
+      "dom": "link[href*='static.zuberance.com/']",
+      "saas": true,
+      "scriptSrc": "\\.zuberance\\.com/"
+    },
+    "icon": "Zuberance.png",
+    "website": "https://zuberance.com"
+  },
+  {
+    "name": "Zucks",
+    "category": "Advertising",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Zucks is an advertising platform that connects advertisers with publishers seeking to place and manage digital advertisements across various channels.",
+      "saas": true,
+      "scripts": "\\.zucks\\.net"
+    },
+    "icon": "Zucks.png",
+    "website": "https://zucks.co.jp"
+  },
+  {
+    "name": "Zulip",
+    "category": "Live chat",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Zulip is a team chat platform that organizes conversations into topic-based threads to support asynchronous communication for distributed teams.",
+      "pricing": [
+        "recurring",
+        "freemium"
+      ],
+      "saas": true,
+      "scriptSrc": "zulip\\.futo\\.org"
+    },
+    "icon": "Zulip.png",
+    "website": "https://zulip.com/"
+  },
+  {
+    "name": "Zuora",
+    "category": "Payment processors",
+    "categoryPriority": 8,
+    "definition": {
+      "description": "Zuora is a platform that offers subscription billing management software.",
+      "pricing": [
+        "poa"
+      ],
+      "saas": true,
+      "scriptSrc": "\\.zuora\\.com/"
+    },
+    "icon": "Zuora.png",
+    "website": "https://www.zuora.com"
+  },
+  {
+    "name": "Zuppler",
+    "category": "Reservations & delivery",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Zuppler is a complete and branded online ordering solution for restaurants and caterers with multi-locations.",
+      "dom": "link[href*='.zuppler.com/']",
+      "pricing": [
+        "payg"
+      ],
+      "saas": true
+    },
+    "icon": "Zuppler.png",
+    "website": "https://www.zuppler.com"
+  },
+  {
+    "name": "ZURB Foundation",
+    "category": "UI frameworks",
+    "categoryPriority": 7,
+    "definition": {
+      "description": "Zurb Foundation is used to prototype in the browser.",
+      "dom": "link[href*='foundation'][href*='css']",
+      "js": {
+        "Foundation.version": "([\\d.]+)\\;version:\\1"
+      }
+    },
+    "icon": "ZURBFoundation.png",
+    "website": "https://foundation.zurb.com"
+  },
+  {
+    "name": "Zurple",
+    "category": "Marketing automation",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Zurple is a real estate marketing software that provides a solution for agents to manage leads, automate follow-ups, and optimize client engagement.",
+      "js": {
+        "Zurple.Client": ""
+      },
+      "saas": true
+    },
+    "icon": "Zurple.png",
+    "website": "https://zurple.com"
+  },
+  {
+    "name": "Zwayam",
+    "category": "Recruitment & staffing",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Zwayam is a recruitment software designed to manage the entire hiring process.",
+      "dom": "link[href*='/zwayam.min.css']",
+      "saas": true,
+      "scriptSrc": "/zwayam\\.min\\.js"
+    },
+    "icon": "Zwayam.png",
+    "website": "https://www.zwayam.com"
+  },
+  {
+    "name": "Zyratalk",
+    "category": "Reviews",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Zyratalk is a tool for handling customer conversations and managing reviews to support organized feedback tracking.",
+      "saas": true,
+      "scriptSrc": "\\.zyratalk\\.com"
+    },
+    "icon": "Zyratalk.png",
+    "website": "https://www.zyratalk.com"
+  }
+]

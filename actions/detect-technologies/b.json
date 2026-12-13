@@ -1,0 +1,6399 @@
+[
+  {
+    "name": "B Cart",
+    "category": "Ecommerce",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "BCart is a B2B ecommerce platform that supports digital transformation in ordering, billing, and sales processes.",
+      "meta": {
+        "generator": "^Bcart$"
+      },
+      "pricing": [
+        "low",
+        "recurring"
+      ],
+      "saas": true,
+      "scriptSrc": "assets\\.bcart\\.jp"
+    },
+    "icon": "BCart.png",
+    "website": "https://bcart.jp"
+  },
+  {
+    "name": "B12",
+    "category": "Page builders",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "B12 is an AI-based website builder that automatically generates and customizes websites using machine learning to streamline design, content creation, and deployment.",
+      "js": {
+        "b12.banner": ""
+      },
+      "pricing": [
+        "mid",
+        "recurring"
+      ],
+      "saas": true,
+      "scripts": "cdn\\.b12\\.io"
+    },
+    "icon": "B12.png",
+    "website": "https://www.b12.io"
+  },
+  {
+    "name": "B2C Europe",
+    "category": "Shipping carriers",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "B2C Europe offers logistic solutions for your ecommerce businesses.",
+      "requiresCategory": 6,
+      "text": "\\bB2C Europe\\b"
+    },
+    "icon": "B2C Europe.png",
+    "website": "https://www.b2ceurope.eu/"
+  },
+  {
+    "name": "B2Chat",
+    "category": "Live chat",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "B2Chat is a multi-channel platform that unites WhatsApp, Facebook, Instagram, Telegram, and LiveChat in a single interface.",
+      "js": {
+        "b2chat_livechat_setup": ""
+      },
+      "pricing": [
+        "low",
+        "recurring"
+      ],
+      "saas": true,
+      "scriptSrc": "app\\.b2chat\\.io"
+    },
+    "icon": "B2Chat.png",
+    "website": "https://www.b2chat.io"
+  },
+  {
+    "name": "Babel",
+    "category": "Miscellaneous",
+    "categoryPriority": 10,
+    "definition": {
+      "description": "Babel is a free and open-source transcompiler for writing next generation JavaScript.",
+      "js": {
+        "_babelPolyfill": ""
+      }
+    },
+    "icon": "Babel.png",
+    "website": "https://babeljs.io"
+  },
+  {
+    "name": "Bablic",
+    "category": "Translation",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Bablic is a localization solution to translate a website.",
+      "js": {
+        "bablic": ""
+      },
+      "pricing": [
+        "low",
+        "recurring"
+      ],
+      "saas": true
+    },
+    "icon": "bablic.png",
+    "website": "https://www.bablic.com"
+  },
+  {
+    "name": "Babylist",
+    "category": "Widgets",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Babylist is a universal wish list.",
+      "scriptSrc": "babylist\\.com/"
+    },
+    "icon": "Babylist.png",
+    "website": "https://www.babylist.com"
+  },
+  {
+    "name": "Babylon.js",
+    "category": "JavaScript graphics",
+    "categoryPriority": 6,
+    "definition": {
+      "description": "Babylon.js is a real time 3D engine using a JavaScript library for displaying 3D graphics in a web browser via HTML5.",
+      "dom": "canvas[data-engine*='Babylon.js']",
+      "js": {
+        "BABYLON.AddressMode": ""
+      },
+      "oss": true
+    },
+    "icon": "babylonjs.png",
+    "website": "https://www.babylonjs.com/"
+  },
+  {
+    "name": "Back In Stock",
+    "category": "Shopify apps",
+    "categoryPriority": 8,
+    "definition": {
+      "description": "Back In Stock allows customers to choose restock alerts for specific variant combinations, including size, color or style.",
+      "pricing": [
+        "freemium",
+        "low",
+        "recurring"
+      ],
+      "requires": "Shopify",
+      "saas": true,
+      "scriptSrc": "app\\.backinstock\\.org/"
+    },
+    "icon": "Back In Stock.png",
+    "website": "https://backinstock.org"
+  },
+  {
+    "name": "Backbase",
+    "category": "CRM",
+    "categoryPriority": 5,
+    "definition": {
+      "description": "Backbase is an engagement banking platform, facilitating the modernization of core customer interactions and the restructuring of business operations with a customer-centric approach.",
+      "js": {
+        "backbase_com_2013_aurora": ""
+      },
+      "pricing": [
+        "poa"
+      ],
+      "saas": true
+    },
+    "icon": "Backbase.png",
+    "website": "https://www.backbase.com"
+  },
+  {
+    "name": "Backbone.js",
+    "category": "JavaScript frameworks",
+    "categoryPriority": 8,
+    "definition": {
+      "description": "BackboneJS is a JavaScript library that allows users to develop and structure the client side applications that run in a web browser.",
+      "implies": "Underscore.js",
+      "js": {
+        "Backbone": "",
+        "Backbone.VERSION": "^(.+)$\\;version:\\1"
+      },
+      "oss": true,
+      "scriptSrc": "backbone.*\\.js"
+    },
+    "icon": "Backbone.js.png",
+    "website": "https://backbonejs.org"
+  },
+  {
+    "name": "Backdrop",
+    "category": "CMS",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "Backdrop is an open-source content management system (CMS) derived from Drupal 7, offering an interface, customizable content types, taxonomies, views, theming capabilities, extensibility through modules, and regular security updates.",
+      "excludes": [
+        "Drupal",
+        "Drupal Multisite"
+      ],
+      "headers": {
+        "X-Backdrop-Cache": "",
+        "X-Generator": "^Backdrop CMS(?:\\s([\\d.]+))?\\;version:\\1"
+      },
+      "implies": "PHP",
+      "js": {
+        "Backdrop": ""
+      },
+      "meta": {
+        "generator": "^Backdrop CMS(?:\\s([\\d.]+))?\\;version:\\1"
+      },
+      "oss": true
+    },
+    "icon": "Backdrop.png",
+    "website": "https://backdropcms.org"
+  },
+  {
+    "name": "BackerKit",
+    "category": "Fundraising & donations",
+    "categoryPriority": 9,
+    "definition": {
+      "cookies": {
+        "_backerkit_sessionv2": ""
+      },
+      "description": "BackerKit is a crowdfunding backer management and post-campaign commerce platform.",
+      "js": {
+        "BackerKitPreorders": ""
+      },
+      "saas": true,
+      "scriptSrc": "\\.backerkit\\.com/"
+    },
+    "icon": "BackerKit.png",
+    "website": "https://www.backerkit.com"
+  },
+  {
+    "name": "Bag",
+    "category": "Ecommerce",
+    "categoryPriority": 1,
+    "definition": {
+      "cookies": {
+        "shanta_session": ""
+      },
+      "description": "Bag is a platform that provides an integrated solution for ecommerce growth, offering tools to streamline operations.",
+      "pricing": [
+        "freemium",
+        "low",
+        "recurring"
+      ],
+      "saas": true
+    },
+    "icon": "Bag.png",
+    "website": "https://shantaweb.com"
+  },
+  {
+    "name": "Bagisto",
+    "category": "Ecommerce",
+    "categoryPriority": 1,
+    "definition": {
+      "cookies": {
+        "bagisto_session": ""
+      },
+      "description": "Bagisto is an open-source Laravel ecommerce framework that provides customizable features for building and managing online stores.",
+      "oss": true
+    },
+    "icon": "Bagisto.png",
+    "website": "https://bagisto.com"
+  },
+  {
+    "name": "Bahooosh",
+    "category": "CMS",
+    "categoryPriority": 1,
+    "definition": {
+      "cookies": {
+        "bahooosh_session": ""
+      },
+      "description": "Bahooosh is an online business management platform that integrates AI-based site building and ecommerce CMS features.",
+      "pricing": [
+        "low",
+        "recurring"
+      ],
+      "saas": true
+    },
+    "icon": "Bahooosh.png",
+    "website": "https://bahooosh.com"
+  },
+  {
+    "name": "Baidu Analytics (百度统计)",
+    "category": "Analytics",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Baidu Analytics (百度统计) is a free tool for tracking and reporting traffic data of users visiting a site.",
+      "scriptSrc": "hm\\.baidu\\.com/hm?\\.js"
+    },
+    "icon": "Baidu Tongji.png",
+    "website": "https://tongji.baidu.com/"
+  },
+  {
+    "name": "Baidu Maps",
+    "category": "Maps",
+    "categoryPriority": 6,
+    "definition": {
+      "description": "Baidu Maps is a desktop and mobile web mapping service application and technology provided by Baidu, offering satellite imagery, street maps, street view and indoor view perspectives.",
+      "js": {
+        "BMAP_API_VERSION": "(.+)\\;version:\\1",
+        "bmap.version": "(.+)\\;version:\\1"
+      }
+    },
+    "icon": "Baidu Maps.png",
+    "website": "https://map.baidu.com"
+  },
+  {
+    "name": "Baidu Search Box",
+    "category": "Search engines",
+    "categoryPriority": 4,
+    "definition": {
+      "description": "Baidu Search Box is a feature integrated within web pages enabling users to conduct searches directly on the site.",
+      "dom": "input[value='baidu'][name='tn']",
+      "saas": true
+    },
+    "icon": "BaiduSearchBox.png",
+    "website": "https://www.baidu.com/search/sug/sugcode.html"
+  },
+  {
+    "name": "Balance",
+    "category": "Ecommerce",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "Balance is a B2B commerce platform that provides payment and checkout infrastructure designed to streamline transactions between businesses.",
+      "js": {
+        "balanceSDK.checkout": ""
+      },
+      "saas": true,
+      "scriptSrc": "\\.getbalance\\.com/"
+    },
+    "icon": "Balance.png",
+    "website": "https://www.getbalance.com"
+  },
+  {
+    "name": "BambooHR",
+    "category": "Recruitment & staffing",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "BambooHR is an American technology company that provides human resources software as a service.",
+      "dom": "a[href*='.bamboohr.com/'][target='_blank']",
+      "headers": {
+        "Content-Security-Policy": "\\.bamboohr\\.com"
+      },
+      "js": {
+        "scrollToBambooHR": ""
+      },
+      "pricing": [
+        "payg",
+        "recurring"
+      ],
+      "saas": true,
+      "scriptSrc": "\\.bamboohr\\.com/"
+    },
+    "icon": "BambooHR.png",
+    "website": "https://www.bamboohr.com"
+  },
+  {
+    "name": "Bambuser",
+    "category": "Livestreaming",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Bambuser is a SaaS company based in Stockholm that provides live video shopping technology.",
+      "js": {
+        "BambuserLiveShopping": "",
+        "_bambuser": ""
+      },
+      "pricing": [
+        "poa"
+      ],
+      "saas": true,
+      "scriptSrc": "\\.bambuser\\.com/"
+    },
+    "icon": "Bambuser.png",
+    "website": "https://bambuser.com"
+  },
+  {
+    "name": "Banana Splash",
+    "category": "Marketing automation",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Banana Splash is a mobile lead generation system designed to help businesses attract and capture potential customer information.",
+      "saas": true,
+      "scriptSrc": "my\\.banana-splash\\.com/",
+      "scripts": "my\\.banana-splash\\.com"
+    },
+    "icon": "",
+    "website": "https://www.banana-splash.com"
+  },
+  {
+    "name": "BandsInTown Events Widget",
+    "category": "Widgets",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Bandsintown Events Widget is a free widget which allows users to embed your event listings and allow fans to buy tickets, RSVP, follow you and join your Email & SMS lists.",
+      "scriptSrc": "widget\\.bandsintown\\.com/"
+    },
+    "icon": "BandsInTown.png",
+    "website": "https://artists.bandsintown.com/support/events-widget"
+  },
+  {
+    "name": "Bandwango",
+    "category": "Customer data platform",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Bandwango is a platform that boosts community revenue by promoting local businesses and attractions while tracking visitor interactions to support economic growth.",
+      "dom": "a[href*='www.bandwango.com'] > img[src*='app.bandwango.com']"
+    },
+    "icon": "Bandwango.png",
+    "website": "https://www.bandwango.com"
+  },
+  {
+    "name": "BannerBoo",
+    "category": "Editors",
+    "categoryPriority": 4,
+    "definition": {
+      "description": "BannerBoo is a graphic design software that enables users to create display banners in various sizes.",
+      "pricing": [
+        "freemium",
+        "low",
+        "recurring"
+      ],
+      "saas": true,
+      "scriptSrc": "\\.bannerboo\\.com/"
+    },
+    "icon": "BannerBoo.png",
+    "website": "https://bannerboo.com"
+  },
+  {
+    "name": "Banno Banking",
+    "category": "CMS",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "Banno Banking is a digital banking platform designed to deliver a branded, experience by leveraging advanced fintech tools.",
+      "js": {
+        "banno.site": "",
+        "com.banno": ""
+      },
+      "saas": true
+    },
+    "icon": "Banno.png",
+    "website": "https://banno.com/digital-banking"
+  },
+  {
+    "name": "Banshee",
+    "category": "CMS",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "Banshee is a PHP website framework with a main focus on security.",
+      "headers": {
+        "X-Powered-By": "Banshee PHP framework v([\\d\\.]+)\\;version:\\1"
+      },
+      "implies": "PHP",
+      "meta": {
+        "generator": "Banshee PHP"
+      }
+    },
+    "icon": "Banshee.png",
+    "website": "https://www.banshee-php.org"
+  },
+  {
+    "name": "Bant",
+    "category": "Marketing automation",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Bant is a B2B lead generation platform that automates client prospecting and engagement to streamline business development processes.",
+      "saas": true,
+      "scripts": "app\\.bant\\.io"
+    },
+    "icon": "Bant.png",
+    "website": "https://bant.io"
+  },
+  {
+    "name": "Barba.js",
+    "category": "JavaScript libraries",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Barba.js is a small and javascript library that helps you creating fluid and smooth transitions between a website's pages.",
+      "js": {
+        "barba.version": "^([\\d\\.]+)$\\;version:\\1"
+      },
+      "oss": true
+    },
+    "icon": "Barba.js.png",
+    "website": "https://barba.js.org"
+  },
+  {
+    "name": "Baremetrics",
+    "category": "Analytics",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Baremetrics is a subscription analytics platform offering insights for payment providers like Stripe, Braintree, and others.",
+      "pricing": [
+        "payg",
+        "recurring",
+        "poa"
+      ],
+      "saas": true,
+      "scriptSrc": "\\.baremetrics\\.com/"
+    },
+    "icon": "Baremetrics.png",
+    "website": "https://baremetrics.com"
+  },
+  {
+    "name": "Barilliance",
+    "category": "Personalization",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Barilliance is an ecommerce personalization tools including cart abandonment emails, personalized product recommendations, onsite personalization, and live notifications.",
+      "pricing": [
+        "poa"
+      ],
+      "saas": true,
+      "scriptSrc": "\\.barilliance\\.net/"
+    },
+    "icon": "Barilliance.png",
+    "website": "https://www.barilliance.com"
+  },
+  {
+    "name": "Barion",
+    "category": "Payment processors",
+    "categoryPriority": 8,
+    "definition": {
+      "description": "Barion is a payment gateway and card acceptance system facilitating secure online transactions for businesses and consumers.",
+      "js": {
+        "BarionAnalyticsObject": "",
+        "barion_pixel_id": ""
+      },
+      "pricing": [
+        "poa"
+      ],
+      "saas": true,
+      "scriptSrc": "pixel\\.barion\\.com/"
+    },
+    "icon": "Barion.png",
+    "website": "https://www.barion.com"
+  },
+  {
+    "name": "Base",
+    "category": "Ecommerce",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "Base is a hosted ecommerce platform that allows business owners to set up an online store and sell their products online.",
+      "dom": "link[href*='.thebase.in/']",
+      "js": {
+        "BASE_API.shop_id": "",
+        "Base.App.open_nav": ""
+      },
+      "meta": {
+        "base-theme-name": "\\;confidence:50",
+        "base-theme-version": "\\d+\\;confidence:50"
+      },
+      "pricing": [
+        "recurring",
+        "payg",
+        "mid"
+      ],
+      "saas": true,
+      "scriptSrc": "thebase\\.in/js"
+    },
+    "icon": "Base.png",
+    "website": "https://thebase.com"
+  },
+  {
+    "name": "Base UI",
+    "category": "UI frameworks",
+    "categoryPriority": 7,
+    "definition": {
+      "description": "Base UI is a unstyled React component library that provides accessible, high-performance building blocks for creating user interfaces, emphasizing accessibility, performance, and developer experience.",
+      "dom": "div[data-base-ui-focusable]",
+      "saas": true,
+      "scripts": "base-ui\\.com"
+    },
+    "icon": "BaseUI.png",
+    "website": "https://base-ui.com/react/overview/quick-start"
+  },
+  {
+    "name": "Base44",
+    "category": "Web frameworks",
+    "categoryPriority": 7,
+    "definition": {
+      "description": "Base44 is an AI app builder platform for creating and deploying web applications from natural language prompts.",
+      "dom": "link[href*='supabase.co/storage/v1/object/public/base44-prod/public/'], meta[property='og:image'][content*='supabase.co/storage/v1/render/image/public/base44-prod/public/']",
+      "pricing": [
+        "low",
+        "recurring"
+      ],
+      "saas": true
+    },
+    "icon": "default.png",
+    "website": "https://base44.com"
+  },
+  {
+    "name": "Baseet",
+    "category": "Ecommerce",
+    "categoryPriority": 1,
+    "definition": {
+      "cookies": {
+        "_baseet_landing_page": ""
+      },
+      "description": "Baseet is an ecommerce platform for building and managing online stores.",
+      "pricing": [
+        "freemium",
+        "payg",
+        "recurring"
+      ],
+      "saas": true,
+      "url": "^https?://[^/]+\\.baseet\\.cc"
+    },
+    "icon": "Baseet.png",
+    "website": "https://www.baseet.cc"
+  },
+  {
+    "name": "BaseKit",
+    "category": "Page builders",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "BaseKit is a platform offering website-building solutions for small businesses and individuals.",
+      "js": {
+        "BaseKit": ""
+      },
+      "meta": {
+        "generator": "^BaseKit$"
+      },
+      "saas": true
+    },
+    "icon": "BaseKit.png",
+    "website": "https://www.basekit.com/"
+  },
+  {
+    "name": "Basic",
+    "category": "Security",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Basic is an authetication method used by some web servers.",
+      "headers": {
+        "WWW-Authenticate": "^Basic"
+      }
+    },
+    "icon": "",
+    "website": "https://tools.ietf.org/html/rfc7617"
+  },
+  {
+    "name": "Basin",
+    "category": "Form builders",
+    "categoryPriority": 8,
+    "definition": {
+      "description": "Basin is a plug-and-play form backend for designers and developers, allowing users to collect submissions and track conversions without coding.",
+      "dom": "form[action*='usebasin.com/']",
+      "js": {
+        "onloadBasinCallback": ""
+      },
+      "pricing": [
+        "freemium",
+        "low",
+        "recurring"
+      ],
+      "saas": true,
+      "scriptSrc": "js\\.usebasin\\.com/v([\\d\\.]+)\\.min\\.js\\;version:\\1"
+    },
+    "icon": "Basin.png",
+    "website": "https://usebasin.com"
+  },
+  {
+    "name": "Basis Technologies",
+    "category": "Advertising",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Basis Technologies, formerly ‘Centro,’ provides cloud-based workflow automation and business intelligence software for marketing.",
+      "scriptSrc": "cdn01\\.basis\\.net"
+    },
+    "icon": "Basis.png",
+    "website": "https://basis.net/"
+  },
+  {
+    "name": "Bask Health",
+    "category": "PaaS",
+    "categoryPriority": 8,
+    "definition": {
+      "description": "Bask Health is a telehealth platform that enables the creation of custom digital health solutions for virtual care delivery and patient engagement.",
+      "saas": true,
+      "scriptSrc": "analytics\\.bask\\.health"
+    },
+    "icon": "BaskHealth.png",
+    "website": "https://bask.health"
+  },
+  {
+    "name": "basket.js",
+    "category": "JavaScript libraries",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "basket.js is a JavaScript library for caching and loading scripts with localStorage.",
+      "js": {
+        "basket.isValidItem": ""
+      }
+    },
+    "icon": "basket.js.png",
+    "website": "https://addyosmani.github.io/basket.js/"
+  },
+  {
+    "name": "Batch",
+    "category": "Marketing automation",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Batch is a web-push notifications technology provider.",
+      "js": {
+        "batchSDK": "",
+        "batchSDKUIConfig": "",
+        "reregisterBatchPushIfNeeded": ""
+      },
+      "saas": true
+    },
+    "icon": "Batch.png",
+    "website": "https://batch.com"
+  },
+  {
+    "name": "Batchbook",
+    "category": "CRM",
+    "categoryPriority": 5,
+    "definition": {
+      "description": "Batchbook is a customer relationship management (CRM) tool designed for small businesses.",
+      "dom": "iframe[src*='.batchbook.com']",
+      "saas": true,
+      "scriptSrc": "\\.batchbook\\.com"
+    },
+    "icon": "",
+    "website": "https://batchbook.com"
+  },
+  {
+    "name": "Batflat",
+    "category": "CMS",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "Batflat is a lightweight CMS for free.",
+      "implies": [
+        "PHP",
+        "SQLite"
+      ],
+      "meta": {
+        "generator": "^Batflat$"
+      },
+      "oss": true
+    },
+    "icon": "Batflat.png",
+    "website": "https://batflat.org"
+  },
+  {
+    "name": "Batman.js",
+    "category": "JavaScript frameworks",
+    "categoryPriority": 8,
+    "definition": {
+      "description": "Batman.js is a framework for building rich web applications using CoffeeScript or JavaScript.",
+      "pricing": [
+        "freemium"
+      ],
+      "saas": true,
+      "scriptSrc": "(^|/)(batman\\.js)(\\?|$)"
+    },
+    "icon": "BatmanJS.png",
+    "website": "https://batmanjs.org"
+  },
+  {
+    "name": "Baya",
+    "category": "Page builders",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "Baya is a platform that enables the creation of professional websites for small businesses, offering tools to design, build, and manage an online presence.",
+      "saas": true,
+      "scriptSrc": "www\\.baya\\.co/"
+    },
+    "icon": "Baya.png",
+    "website": "https://baya.co"
+  },
+  {
+    "name": "Baycloud",
+    "category": "Cookie compliance",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Baycloud is an ePrivacy compliance tool that manages user consent, data handling, and regulatory requirements for websites and digital services.",
+      "dom": "link[href*='cdn.baycloud.com']",
+      "pricing": [],
+      "saas": true,
+      "scriptSrc": "cdn\\.baycloud\\.com"
+    },
+    "icon": "Baycloud.png",
+    "website": "https://baycloud.com"
+  },
+  {
+    "name": "Bazaarvoice Curation",
+    "category": "Content curation",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Bazaarvoice Curation is a content curation service Bazaarvoice provides post it's acquisition of Curalate.",
+      "pricing": [
+        "high",
+        "recurring"
+      ],
+      "saas": true,
+      "scriptSrc": [
+        "edge\\.curalate\\.com",
+        "cdn\\.curalate\\.com"
+      ]
+    },
+    "icon": "Bazaarvoice.png",
+    "website": "https://www.bazaarvoice.com/products/visual-and-social-content/"
+  },
+  {
+    "name": "Bazaarvoice Reviews",
+    "category": "Reviews",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Bazaarvoice is a provider of user-generated content solutions like ratings and reviews and Q&A.",
+      "js": {
+        "BV.api": ""
+      },
+      "pricing": [
+        "high",
+        "recurring"
+      ],
+      "saas": true,
+      "scriptSrc": [
+        "apps\\.bazaarvoice\\.com"
+      ],
+      "scripts": "apps\\.bazaarvoice\\.com/"
+    },
+    "icon": "Bazaarvoice.png",
+    "website": "https://www.bazaarvoice.com/products/ratings-and-reviews/"
+  },
+  {
+    "name": "Bazo",
+    "category": "Analytics",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Bazo is a tool that identifies the company or organization that visited a website and tracks its activities.",
+      "js": {
+        "_bazoq": "",
+        "_bazou": "\\.bazo\\.io/",
+        "_bazov": "([\\d\\.]+)\\;version:\\1"
+      },
+      "pricing": [
+        "mid",
+        "recurring"
+      ],
+      "saas": true,
+      "scriptSrc": "\\.bazo\\.io/"
+    },
+    "icon": "BazoIO.png",
+    "website": "https://bazo.io"
+  },
+  {
+    "name": "bbPress",
+    "category": "Message boards",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "bbPress is a forum software built to integrate with WordPress, allowing discussion forums to run directly within a WordPress blog.",
+      "js": {
+        "gdbbPressAttachmentsInit": ""
+      },
+      "requires": "WordPress",
+      "saas": true
+    },
+    "icon": "bbPress.png",
+    "website": "https://bbpress.org"
+  },
+  {
+    "name": "bdok",
+    "category": "Ecommerce",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "bdok is a cloud-based platform which provides the capability to create and manage online stores with no technical knowledge.",
+      "meta": {
+        "bdok": ""
+      },
+      "pricing": [
+        "low",
+        "recurring"
+      ],
+      "saas": true,
+      "scriptSrc": "cdn\\.ibdok\\.ir/"
+    },
+    "icon": "bdok.png",
+    "website": "https://bdok.ir"
+  },
+  {
+    "name": "BDOW",
+    "category": "Widgets",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "BDOW is a plugin offering set of marketing tools to automate a website's growth.",
+      "js": {
+        "sumo": "",
+        "sumome": ""
+      },
+      "pricing": [
+        "freemium",
+        "low",
+        "recurring"
+      ],
+      "saas": true,
+      "scriptSrc": "\\.sumo(?:me)?\\.com/"
+    },
+    "icon": "Bdow.png",
+    "website": "https://bdow.com/"
+  },
+  {
+    "name": "Beacons",
+    "category": "Marketing automation",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Beacons is an AI-based creator platform that enables selling through a creator store, building an email marketing strategy, and securing brand deals in one place.",
+      "pricing": [
+        "freemium",
+        "low",
+        "recurring"
+      ],
+      "saas": true,
+      "scripts": "cdn\\.beacons\\.ai"
+    },
+    "icon": "Beacons.png",
+    "website": "https://beacons.ai"
+  },
+  {
+    "name": "Beae",
+    "category": "Page builders",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "Beae is a Shopify page builder that enables the creation of landing, home, and product pages designed to improve store sales and conversion rates.",
+      "js": {
+        "BEAEBASE": "",
+        "BEAEVIDEO": ""
+      },
+      "pricing": [
+        "freemium",
+        "low",
+        "recurring"
+      ],
+      "saas": true,
+      "scriptSrc": "beae\\.base\\.min\\.js"
+    },
+    "icon": "Beae.png",
+    "website": "https://beae.com"
+  },
+  {
+    "name": "Beam AfterSell",
+    "category": "Shopify apps",
+    "categoryPriority": 8,
+    "definition": {
+      "description": "AfterSell is a Shopify app by Beam which helps brands create post purchase offers.",
+      "implies": "Shopify",
+      "js": {
+        "aftersell.hooks": ""
+      },
+      "pricing": [
+        "freemium",
+        "recurring",
+        "low"
+      ],
+      "saas": true,
+      "scriptSrc": "\\.aftersell\\.app/"
+    },
+    "icon": "AfterSell.png",
+    "website": "https://www.aftersell.com"
+  },
+  {
+    "name": "Beam Impact",
+    "category": "Marketing automation",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Beam Impact is a marketing platform that provides end-to-end solutions designed to support consumer-focused campaigns.",
+      "saas": true,
+      "scriptSrc": "sdk\\.beamimpact\\.com",
+      "scripts": "sdk\\.beamimpact\\.com"
+    },
+    "icon": "BeamImpact.png",
+    "website": "https://www.beamimpact.com"
+  },
+  {
+    "name": "Beam OutSell",
+    "category": "Shopify apps",
+    "categoryPriority": 8,
+    "definition": {
+      "description": "OutSell is a Shopify app by Beam. Frequently Bought Together, Discounted Upsell, Also Bought.",
+      "implies": "Shopify",
+      "js": {
+        "outsellAiRecommendationsIsEnabled": "",
+        "outsellApp": ""
+      },
+      "pricing": [
+        "freemium"
+      ],
+      "saas": true,
+      "scriptSrc": "//outsellapp\\.com/"
+    },
+    "icon": "Beam.png",
+    "website": "https://apps.shopify.com/outsell"
+  },
+  {
+    "name": "Beamer",
+    "category": "Feature management",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Beamer is a feature management platform that allows businesses to manage and share new product releases, feature updates, and bug fixes with their customers.",
+      "js": {
+        "Beamer.enabled": "true",
+        "_BEAMER_URL": "//app\\.getbeamer\\.com/"
+      },
+      "pricing": [
+        "mid",
+        "recurring"
+      ],
+      "saas": true
+    },
+    "icon": "Beamer.png",
+    "website": "https://www.getbeamer.com"
+  },
+  {
+    "name": "Beamery",
+    "category": "Recruitment & staffing",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Beamery is an AI platform that helps organizations transform their workforce by optimizing talent acquisition, development, and management through data-driven insights and automation.",
+      "headers": {
+        "Access-Control-Allow-Headers": "^X-BEAMERY"
+      },
+      "saas": true,
+      "scripts": "\\.beamery\\.com"
+    },
+    "icon": "Beamery.png",
+    "website": "https://beamery.com"
+  },
+  {
+    "name": "Beans",
+    "category": "Loyalty & rewards",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Beans is a provider of ecommerce loyalty programs.",
+      "js": {
+        "Beans3": ""
+      },
+      "pricing": [
+        "low",
+        "recurring"
+      ],
+      "saas": true,
+      "scriptSrc": "cdn\\.trybeans\\.com"
+    },
+    "icon": "Beans.png",
+    "website": "https://www.trybeans.com/"
+  },
+  {
+    "name": "Bear Blog",
+    "category": "Blogs",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "BearBlog is a privacy-first blogging platform that uses no trackers, JavaScript, or stylesheets, delivering plain text publishing focused solely on content.",
+      "dom": {
+        "footer a[href='https://bearblog.dev'], footer a[href='https://bearblog.dev/']": {
+          "text": "Bear"
+        }
+      },
+      "oss": true
+    },
+    "icon": "BearBlog.png",
+    "website": "https://bearblog.dev"
+  },
+  {
+    "name": "Beaver Builder",
+    "category": "WordPress plugins",
+    "categoryPriority": 8,
+    "definition": {
+      "description": "Beaver Builder is a drag-and-drop page builder for WordPress.",
+      "dom": "link[href*='/wp-content/uploads/bb-plugin/']",
+      "pricing": [
+        "low",
+        "recurring"
+      ],
+      "requires": "WordPress",
+      "saas": true
+    },
+    "icon": "BeaverBuilder.png",
+    "website": "https://www.wpbeaverbuilder.com/"
+  },
+  {
+    "name": "BedBooking",
+    "category": "Reservations & delivery",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "BedBooking is a software platform designed to manage short-term and vacation rental operations, including reservations.",
+      "js": {
+        "bedbookingAsyncInit": ""
+      },
+      "pricing": [
+        "poa"
+      ],
+      "saas": true,
+      "scriptSrc": "panel\\.bed-booking\\.com/"
+    },
+    "icon": "BedBooking.png",
+    "website": "https://bed-booking.com"
+  },
+  {
+    "name": "Beddy",
+    "category": "CRM",
+    "categoryPriority": 5,
+    "definition": {
+      "description": "Beddy is a hospitality management software designed to streamline operations, enhance guest experiences, and improve efficiency in hotels and other hospitality establishments.",
+      "pricing": [
+        "poa"
+      ],
+      "saas": true,
+      "scriptSrc": "cdn\\.beddy\\.io/"
+    },
+    "icon": "Beddy.png",
+    "website": "https://www.beddy.io"
+  },
+  {
+    "name": "Beehiiv",
+    "category": "Blogs",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "Beehiiv is a relatively young, hosted newsletter platform built for businesses and creators.",
+      "dom": "link[href*='media.beehiiv.com/']",
+      "pricing": [
+        "freemium",
+        "low",
+        "recurring"
+      ],
+      "saas": true
+    },
+    "icon": "Beehiiv.png",
+    "website": "https://www.beehiiv.com"
+  },
+  {
+    "name": "Beehiiv RSS feed",
+    "category": "Feed readers",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "Beehiiv RSS feed is a feature of the Beehiiv.",
+      "dom": "iframe[src*='embeds.beehiiv.com/']",
+      "pricing": [
+        "freemium",
+        "low",
+        "recurring"
+      ],
+      "saas": true
+    },
+    "icon": "Beehiiv.png",
+    "website": "https://www.beehiiv.com"
+  },
+  {
+    "name": "Beeketing",
+    "category": "Marketing automation",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Beeketing is a suite of marketing apps for ecommerce shop owners.",
+      "js": {
+        "beeketingAnalyticsParams": "",
+        "beeketingSDKLoaded": ""
+      },
+      "pricing": [
+        "freemium",
+        "low",
+        "recurring"
+      ],
+      "saas": true,
+      "scriptSrc": "sdk\\.beeketing\\.com/"
+    },
+    "icon": "Beeketing.png",
+    "website": "https://beeketing.com"
+  },
+  {
+    "name": "Beepworld",
+    "category": "Page builders",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "Beepworld is a modular website-building platform that enables the creation of websites quickly without requiring technical knowledge.",
+      "pricing": [
+        "freemium",
+        "low",
+        "recurring"
+      ],
+      "saas": true,
+      "scripts": "\\.beepworld\\.de"
+    },
+    "icon": "Beepworld.png",
+    "website": "https://beepworld.de"
+  },
+  {
+    "name": "Beeshop",
+    "category": "Ecommerce",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "Beeshop is a SaaS platform that enables the creation of B2C and B2B ecommerce sites.",
+      "js": {
+        "BsCart.cartData": ""
+      },
+      "saas": true,
+      "scriptSrc": "/beeshop/js/BeeShop\\.Ajax\\.js"
+    },
+    "icon": "Beeshop.png",
+    "website": "https://beeshop.pro"
+  },
+  {
+    "name": "Beeswax",
+    "category": "Advertising",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Beeswax offers Bidder-as-a-Service solution.",
+      "scriptSrc": "segment\\.prod\\.bidr\\.io"
+    },
+    "icon": "Beeswax.png",
+    "website": "https://www.beeswax.com/"
+  },
+  {
+    "name": "Beezer",
+    "category": "Page builders",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "Beezer is a no-code web app builder with drag-and-drop functionality for creating applications.",
+      "pricing": [
+        "low",
+        "recurring"
+      ],
+      "saas": true,
+      "scripts": "\\.beezer\\.com"
+    },
+    "icon": "Beezer.png",
+    "website": "https://www.beezer.com"
+  },
+  {
+    "name": "Behzi",
+    "category": "Page builders",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "Behzi is an Iranian platform providing services such as event organization, tours, school registrations, and store discounts.",
+      "meta": {
+        "generator": "^Behzi$"
+      },
+      "saas": true
+    },
+    "icon": "Behzi.png",
+    "website": "https://behzi.com"
+  },
+  {
+    "name": "Belliza",
+    "category": "Shopify themes",
+    "categoryPriority": 7,
+    "definition": {
+      "description": "Belliza is a Shopify theme built for modern brands, offering a performance-focused foundation for creating online storefronts.",
+      "dom": "script[data-theme-name*='Belliza']",
+      "pricing": [
+        "low",
+        "onetime"
+      ],
+      "requires": "Shopify"
+    },
+    "icon": "Belliza.png",
+    "website": "https://themes.templatescoder.com/belliza/shopify/demo/"
+  },
+  {
+    "name": "BEM",
+    "category": "JavaScript frameworks",
+    "categoryPriority": 8,
+    "definition": {
+      "description": "BEM (Block, Element, Modifier) is a naming convention for classes in HTML and CSS that was developed by Yandex.",
+      "oss": true
+    },
+    "icon": "BEM.png",
+    "website": "https://en.bem.info"
+  },
+  {
+    "name": "Bench",
+    "category": "Marketing automation",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Bench is a provider of omnichannel programmatic media and performance marketing solutions.",
+      "pricing": [
+        "poa"
+      ],
+      "saas": true,
+      "scriptSrc": "tag\\.benchplatform\\.com/"
+    },
+    "icon": "Bench.png",
+    "website": "https://benchmedia.com"
+  },
+  {
+    "name": "Benchmark",
+    "category": "Email",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Benchmark is an email marketing tool used to create, send, and manage email campaigns, track performance metrics, and support audience communication through automated and scheduled messaging.",
+      "pricing": [
+        "mid",
+        "recurring",
+        "poa"
+      ],
+      "saas": true,
+      "scriptSrc": "\\.benchmarkemail\\.com/",
+      "scripts": "\\.benchmarkemail\\.com/"
+    },
+    "icon": "Benchmark.png",
+    "website": "https://www.benchmarkemail.com"
+  },
+  {
+    "name": "Bento",
+    "category": "Marketing automation",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Bento is an email marketing and automation platform designed for startups.",
+      "js": {
+        "bento.identify": "",
+        "bento_wordpress_sdk_params": ""
+      },
+      "pricing": [
+        "low",
+        "recurring",
+        "poa"
+      ],
+      "saas": true,
+      "scriptSrc": "app\\.bentonow\\.com/"
+    },
+    "icon": "Bento.png",
+    "website": "https://bentonow.com"
+  },
+  {
+    "name": "Bentobox",
+    "category": "CMS",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "Bentobox is a restaurant website platform that handles menus, reservations, gift cards and more.",
+      "js": {
+        "BentoAnalytics": ""
+      },
+      "pricing": [
+        "poa"
+      ],
+      "saas": true,
+      "scriptSrc": "\\.getbento\\.com/"
+    },
+    "icon": "Bentobox.png",
+    "website": "https://getbento.com"
+  },
+  {
+    "name": "Bernet Cloud",
+    "category": "PaaS",
+    "categoryPriority": 8,
+    "definition": {
+      "description": "Bernet Cloud is a cloud management platform that enables global application deployment without requiring advanced technical expertise.",
+      "headers": {
+        "Bc-Powered-By": "bernet\\.cloud"
+      },
+      "pricing": [
+        "recurring",
+        "payg",
+        "freemium"
+      ],
+      "saas": true
+    },
+    "icon": "BernetCloud.png",
+    "website": "https://bernet.cloud"
+  },
+  {
+    "name": "BerqWP",
+    "category": "Performance",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "BerqWP is a speed optimization plugin designed to help websites pass the core web vitals assessment and improve overall speed scores for better performance.",
+      "js": {
+        "BerqWPcacheResource": "",
+        "berqwp_add_assets_browser_cache": "",
+        "berqwp_readyState": ""
+      },
+      "pricing": [
+        "low",
+        "recurring"
+      ],
+      "requires": "WordPress",
+      "saas": true
+    },
+    "icon": "BerqWP.png",
+    "website": "https://berqwp.com/"
+  },
+  {
+    "name": "beseller",
+    "category": "Ecommerce",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "beseller is a website builder for creating ecommerce websites and online stores.",
+      "meta": {
+        "cms": "beSeller\\.by",
+        "generator": "beSeller\\.by"
+      },
+      "pricing": [
+        "low",
+        "recurring"
+      ],
+      "saas": true
+    },
+    "icon": "beseller.png",
+    "website": "https://beseller.by"
+  },
+  {
+    "name": "BespokeChat",
+    "category": "Live chat",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "BespokeChat is a Polish-developed chat solution designed to support real-time online communication.",
+      "pricing": [
+        "high",
+        "recurring"
+      ],
+      "saas": true,
+      "scriptSrc": "cdn\\.bespokechat\\.com"
+    },
+    "icon": "BespokeChat.png",
+    "website": "https://www.bespokechat.com"
+  },
+  {
+    "name": "Bestie",
+    "category": "Surveys",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Bestie is a platform that provides AI-based post-purchase surveys for Shopify brands, automating the survey creation process.",
+      "pricing": [
+        "low",
+        "recurring"
+      ],
+      "requires": "Shopify",
+      "saas": true,
+      "scripts": "app\\.bestie\\.ai"
+    },
+    "icon": "Bestie.png",
+    "website": "https://www.bestie.ai"
+  },
+  {
+    "name": "BeTheme",
+    "category": "WordPress themes",
+    "categoryPriority": 7,
+    "definition": {
+      "description": "BeTheme is a collection of WordPress themes developed by Muffin Group.",
+      "pricing": [
+        "onetime"
+      ],
+      "requires": "WordPress",
+      "saas": true,
+      "scriptSrc": [
+        "/betheme/js/scripts(?:\\.min)?\\.js\\?ver=([\\d.]+)\\;version:\\1"
+      ]
+    },
+    "icon": "BeTheme.png",
+    "website": "https://www.betheme.com"
+  },
+  {
+    "name": "Better Cart",
+    "category": "Ecommerce",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "Better Cart is an ecommerce checkout powered by AI and predictive machine learning models.",
+      "js": {
+        "betterCart$": ""
+      },
+      "pricing": [
+        "freemium",
+        "mid",
+        "recurring"
+      ],
+      "saas": true
+    },
+    "icon": "BetterCart.png",
+    "website": "https://www.getbettercart.com/"
+  },
+  {
+    "name": "Better Price",
+    "category": "Shopify apps",
+    "categoryPriority": 8,
+    "definition": {
+      "description": "Better Price is a Shopify app which provide coupons to real leads only when discounted price is requested build by Architechpro.",
+      "implies": "Shopify",
+      "js": {
+        "fc_metafield_betterprice.betterpricesuccess": ""
+      },
+      "pricing": [
+        "low",
+        "recurring"
+      ],
+      "saas": true,
+      "scriptSrc": "/shopify-apps//js/betterprice/betterprice\\.js"
+    },
+    "icon": "Better Price.png",
+    "website": "https://apps.shopify.com/better-price"
+  },
+  {
+    "name": "Better Replay",
+    "category": "Analytics",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Better Replay is a platform for session recording and replay, designed to capture and review content efficiently.",
+      "pricing": [
+        "freemium",
+        "mid",
+        "recurring"
+      ],
+      "saas": true,
+      "scriptSrc": ".api\\.better-replay\\.com/"
+    },
+    "icon": "BetterReplay.png",
+    "website": "https://www.better-replay.com"
+  },
+  {
+    "name": "Better Search",
+    "category": "WordPress plugins",
+    "categoryPriority": 8,
+    "definition": {
+      "description": "Better Search is a WordPress plugin designed to enhance your search experience.",
+      "dom": "link[href*='/wp-content/plugins/better-search/']",
+      "pricing": [
+        "freemium"
+      ],
+      "requires": "WordPress",
+      "saas": true
+    },
+    "icon": "BetterSearch.png",
+    "website": "https://webberzone.com/plugins/better-search/"
+  },
+  {
+    "name": "Better Stack",
+    "category": "Issue trackers",
+    "categoryPriority": 2,
+    "definition": {
+      "description": "Better Stack is the infrastructure monitoring platform for your incident management, uptime monitoring, and status pages.",
+      "pricing": [
+        "freemium",
+        "low",
+        "recurring"
+      ],
+      "saas": true,
+      "scriptSrc": "//(?:uptime\\.)?(?:betteruptime|betterstack)\\.com/",
+      "xhr": "\\.betterstackdata\\.com/"
+    },
+    "icon": "Better Stack.png",
+    "website": "https://betterstack.com/uptime"
+  },
+  {
+    "name": "BetterBot",
+    "category": "Live chat",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "BetterBot is a conversational leasing tool tailored for real estate.",
+      "pricing": [
+        "poa"
+      ],
+      "saas": true,
+      "scriptSrc": "(?:dashboard\\.betterbot\\.ai|\\.betterbot\\.com)"
+    },
+    "icon": "BetterBot.png",
+    "website": "https://betterbot.com"
+  },
+  {
+    "name": "BetterDocs",
+    "category": "Documentation",
+    "categoryPriority": 2,
+    "definition": {
+      "description": "BetterDocs is an advanced documentation and knowledge base plugin for WordPress and Shopify.",
+      "js": {
+        "betterdocs.FEEDBACK": "",
+        "betterdocs_pro.FEEDBACK": "",
+        "betterdocspublic.post_id": ""
+      },
+      "pricing": [
+        "onetime"
+      ]
+    },
+    "icon": "BetterDocs.png",
+    "website": "https://betterdocs.co"
+  },
+  {
+    "name": "BetterDocs plugin",
+    "category": "WordPress plugins",
+    "categoryPriority": 8,
+    "definition": {
+      "description": "BetterDocs plugin is an advanced documentation and knowledge base plugin for WordPress.",
+      "implies": "BetterDocs",
+      "pricing": [
+        "onetime"
+      ],
+      "requires": "WordPress",
+      "scriptSrc": "/wp-content/plugins/betterdocs(?:-pro)?/.+\\.js(?:\\?ver=(\\d+(?:\\.\\d+)+))?\\;version:\\1"
+    },
+    "icon": "BetterDocs.png",
+    "website": "https://betterdocs.co/docs/wordpress"
+  },
+  {
+    "name": "Bettermode",
+    "category": "CRM",
+    "categoryPriority": 5,
+    "definition": {
+      "description": "Bettermode is a community engagement platform designed to help businesses streamline the customer experience and build better relationships.",
+      "pricing": [
+        "freemium",
+        "low",
+        "recurring"
+      ],
+      "saas": true,
+      "scripts": "bettermode\\.com"
+    },
+    "icon": "Bettermode.png",
+    "website": "https://bettermode.com"
+  },
+  {
+    "name": "Betty Blocks",
+    "category": "Development",
+    "categoryPriority": 2,
+    "definition": {
+      "description": "Betty Blocks is a cloud-based application development solution featuring a no-code, drag-and-drop interface for developing business applications.",
+      "implies": "React",
+      "meta": {
+        "description": "^Made with Betty Blocks$"
+      },
+      "pricing": [
+        "poa"
+      ],
+      "saas": true
+    },
+    "icon": "Betty Blocks.png",
+    "website": "https://www.bettyblocks.com"
+  },
+  {
+    "name": "Beusable",
+    "category": "Analytics",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Beusable is a tool that visualises site visitors' behavior, offering insights through graphical data representations.",
+      "js": {
+        "__beusablerumclient__": ""
+      },
+      "pricing": [
+        "freemium",
+        "high",
+        "recurring"
+      ],
+      "saas": true,
+      "scriptSrc": "\\.beusable\\.net/"
+    },
+    "icon": "Beusable.png",
+    "website": "https://www.beusable.net"
+  },
+  {
+    "name": "Bevy",
+    "category": "CRM",
+    "categoryPriority": 5,
+    "definition": {
+      "description": "Bevy is a platform designed to elevate communities by transforming engagement into measurable enterprise return on investment (ROI).",
+      "js": {
+        "_BEVY_LANGUAGE_": "",
+        "_BEVY_SETTINGS_": "",
+        "_BEVY_STYLES_": ""
+      },
+      "pricing": [
+        "mid",
+        "recurring"
+      ],
+      "saas": true
+    },
+    "icon": "Bevy.png",
+    "website": "https://bevy.com"
+  },
+  {
+    "name": "Beyable",
+    "category": "Personalization",
+    "categoryPriority": 9,
+    "definition": {
+      "cookies": {
+        "beyable-cart": "",
+        "beyable-cartd": ""
+      },
+      "description": "Beyable is a suite of tools that analyze website traffic to understand visitors' behaviors in real-time, through multi-channel in order to optimize conversion rate.",
+      "js": {
+        "BEYABLE": "",
+        "beYableDomain": "",
+        "beYableKey": ""
+      },
+      "pricing": [
+        "poa"
+      ],
+      "saas": true,
+      "scriptSrc": "msecnd\\.net/api/beYableJSv(\\d+)\\;version:\\1"
+    },
+    "icon": "Beyable.png",
+    "website": "https://beyable.com"
+  },
+  {
+    "name": "Beyond",
+    "category": "Widgets",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Beyond is a slide-out panels system designed to expand or retract sections within a structure for flexible space management.",
+      "pricing": [
+        "low",
+        "recurring",
+        "poa"
+      ],
+      "saas": true,
+      "scriptSrc": "cdn\\.getbeyond\\.io"
+    },
+    "icon": "Beyond.png",
+    "website": "https://www.getbeyond.io"
+  },
+  {
+    "name": "BeyondMenu",
+    "category": "Page builders",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "BeyondMenu is an online food ordering service.",
+      "pricing": [
+        "payg"
+      ],
+      "saas": true,
+      "scriptSrc": "static\\.beyondmenu\\.com/"
+    },
+    "icon": "BeyondMenu.png",
+    "website": "https://www.beyondmenu.com/contactus.aspx"
+  },
+  {
+    "name": "Beyonk",
+    "category": "Ticket booking",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Beyonk is an online ticketing software that provides EPOS and booking management solutions for businesses.",
+      "pricing": [
+        "freemium",
+        "payg"
+      ],
+      "saas": true,
+      "scriptSrc": "\\.beyonk\\.com"
+    },
+    "icon": "Beyonk.png",
+    "website": "https://beyonk.com"
+  },
+  {
+    "name": "Biano",
+    "category": "Analytics",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Biano is a furnisher store tracking pixel designed to gather data on user interactions with furniture items for analytical purposes.",
+      "js": {
+        "bianoTrack": ""
+      },
+      "pricing": [
+        "poa"
+      ],
+      "saas": true,
+      "scriptSrc": "pixel\\.biano\\.ro/"
+    },
+    "icon": "Biano.png",
+    "website": "https://www.biano.ro"
+  },
+  {
+    "name": "Bidmatic",
+    "category": "Advertising",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Bidmatic is a platform providing publisher-centric monetization solutions, enabling publishers to manage their ad stack and maximise revenue through demand sources and advanced optimization technology.",
+      "js": {
+        "nobidVersion": "([\\d.]+)\\;version:\\1"
+      },
+      "pricing": [
+        "poa"
+      ],
+      "saas": true,
+      "scriptSrc": "\\.bidmatic\\.io/"
+    },
+    "icon": "Bidmatic.png",
+    "website": "https://bidmatic.io"
+  },
+  {
+    "name": "Big Cartel",
+    "category": "Ecommerce",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "Big Cartel is a cloud-hosted ecommerce platform.",
+      "meta": {
+        "generator": "Big Cartel"
+      }
+    },
+    "icon": "Big Cartel.png",
+    "website": "https://www.bigcartel.com"
+  },
+  {
+    "name": "Big Tuna",
+    "category": "CMS",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "Big Tuna is a website platform designed to help small businesses create, manage, and maintain an online presence through integrated site-building and content management tools.",
+      "saas": true,
+      "scripts": "staging\\.bigtuna\\.com"
+    },
+    "icon": "BigTuna.png",
+    "website": "https://bigtuna.com"
+  },
+  {
+    "name": "BIGACE",
+    "category": "CMS",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "Bigace is a free open-source content management developed in PHP and JavaScript that uses a MySQL or ADOdb environment.",
+      "implies": "PHP",
+      "meta": {
+        "generator": "BIGACE ([\\d.]+)\\;version:\\1"
+      },
+      "oss": true
+    },
+    "icon": "BIGACE.png",
+    "website": "https://github.com/bigace"
+  },
+  {
+    "name": "BigBlueButton",
+    "category": "Livestreaming",
+    "categoryPriority": 9,
+    "definition": {
+      "cookies": {
+        "_greenlight-3_0_session": ""
+      },
+      "description": "BigBlueButton is an open-source virtual classroom and web conferencing platform for online teaching and collaboration.",
+      "dom": "meta[property='og:title'][content='BigBlueButton']",
+      "oss": true
+    },
+    "icon": "",
+    "website": "https://bigbluebutton.org"
+  },
+  {
+    "name": "BigCommerce",
+    "category": "Ecommerce",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "BigCommerce is a hosted ecommerce platform that allows business owners to set up an online store and sell their products online.",
+      "dom": "img[data-src*='.bigcommerce.com'], img[src*='.bigcommerce.com'], link[href*='.bigcommerce.com']",
+      "js": {
+        "bigcommerce_config": "",
+        "bigcommerce_i18n": ""
+      },
+      "meta": {
+        "platform": "^bigcommerce"
+      },
+      "pricing": [
+        "low",
+        "recurring"
+      ],
+      "saas": true,
+      "scriptSrc": "(?:\\.|plugins/)?bigcommerce(?:\\.com)?/(?:assets)?",
+      "scripts": "bigcommerceProductId",
+      "url": "mybigcommerce\\.com"
+    },
+    "icon": "BigCommerce.png",
+    "website": "https://www.bigcommerce.com"
+  },
+  {
+    "name": "BigCommerce B2B Edition",
+    "category": "Ecommerce",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "BigCommerce B2B Edition is a specialized version of the BigCommerce ecommerce platform tailored for B2B companies.",
+      "excludes": "BigCommerce",
+      "js": {
+        "bundleB2BFeatureFlags": "",
+        "bundleb2b.text.tpa": ""
+      },
+      "pricing": [
+        "mid",
+        "recurring"
+      ],
+      "requires": "BigCommerce",
+      "saas": true,
+      "scriptSrc": "cdn\\.bundleb2b\\.net/"
+    },
+    "icon": "BigCommerce B2B Edition.png",
+    "website": "https://www.bundleb2b.com"
+  },
+  {
+    "name": "BigDataCloud IP Geolocation",
+    "category": "Geolocation",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "BigDataCloud IP Geolocation API provides detailed and accurate locality and security metrics of an IP address.",
+      "pricing": [
+        "freemium",
+        "low",
+        "recurring"
+      ],
+      "saas": true,
+      "scriptSrc": "bigdatacloud\\.net",
+      "xhr": "api\\.bigdatacloud\\.net"
+    },
+    "icon": "BigDataCloud-IPGeolocation.png",
+    "website": "https://www.bigdatacloud.com/packages/ip-geolocation"
+  },
+  {
+    "name": "Bigin",
+    "category": "CRM",
+    "categoryPriority": 5,
+    "definition": {
+      "description": "Bigin is a cloud-based customer relationship management (CRM) software.",
+      "js": {
+        "BIGIN_SDK_API": "",
+        "bigin._checkDataSize": "",
+        "biginCafe24DisableOptions": "",
+        "bigin_search": ""
+      },
+      "pricing": [
+        "freemium",
+        "high",
+        "recurring"
+      ],
+      "saas": true,
+      "scriptSrc": "sdk\\.bigin\\.io/"
+    },
+    "icon": "Bigin.png",
+    "website": "https://en.bigin.io"
+  },
+  {
+    "name": "BIGLIST",
+    "category": "Email",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "BIGLIST is an opt-in email newsletter system designed to collect, manage, and distribute email updates to subscribers.",
+      "meta": {
+        "author": "^BIGLIST Inc.$"
+      },
+      "saas": true
+    },
+    "icon": "BIGLIST.png",
+    "website": "https://www.biglist.com"
+  },
+  {
+    "name": "BigMarker",
+    "category": "Livestreaming",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "BigMarker is a platform for hosting webinars, virtual, and hybrid events, providing tools for presentations, audience engagement, and event management in one solution.",
+      "dom": "input[value*='.bigmarker.com/']",
+      "pricing": [
+        "poa"
+      ],
+      "saas": true,
+      "scriptSrc": "\\.bigmarker\\.com/"
+    },
+    "icon": "BigMarker.png",
+    "website": "https://www.bigmarker.com"
+  },
+  {
+    "name": "BigPoint",
+    "category": "Media servers",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "BigPoint is a browser game portal that offers a collection of free online games.",
+      "dom": "form[action*='/Authentication/Bigpoint']",
+      "meta": {
+        "author": "Bigpoint GmbH"
+      },
+      "pricing": [
+        "poa"
+      ],
+      "saas": true
+    },
+    "icon": "BigPoint.png",
+    "website": "https://www.bigpoint.net"
+  },
+  {
+    "name": "Bigshop",
+    "category": "Ecommerce",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "Bigshop is a platform for creating and managing online stores.",
+      "pricing": [
+        "low",
+        "recurring",
+        "poa"
+      ],
+      "saas": true,
+      "scripts": "\\.bigshop\\.com\\.br"
+    },
+    "icon": "Bigshop.png",
+    "website": "https://www.bigshop.com.br"
+  },
+  {
+    "name": "BigTree CMS",
+    "category": "CMS",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "BigTree CMS is an extremely extensible open-source CMS built on PHP and MySQL.",
+      "implies": [
+        "PHP",
+        "MySQL"
+      ],
+      "js": {
+        "BigTree.Growling": "",
+        "BigTreeMatrix": "",
+        "BigTreeTagAdder": ""
+      },
+      "oss": true
+    },
+    "icon": "BigTree CMS.png",
+    "website": "https://www.bigtreecms.org"
+  },
+  {
+    "name": "Bikayi",
+    "category": "Ecommerce",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "Bikayi is a WhatsApp-integrated ecommerce store.",
+      "pricing": [
+        "freemium",
+        "low",
+        "recurring"
+      ],
+      "saas": true,
+      "scriptSrc": "assets\\.bikayi\\.com/",
+      "scripts": "bikayi-chat\\.appspot\\.com"
+    },
+    "icon": "Bikayi.png",
+    "website": "https://bikayi.com"
+  },
+  {
+    "name": "Bileto",
+    "category": "Ticket booking",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Bileto is a platform for ticket sale and inspection.",
+      "saas": true,
+      "scriptSrc": "\\.bileto\\.com/"
+    },
+    "icon": "Bileto.png",
+    "website": "https://www.bileto.com"
+  },
+  {
+    "name": "Billbee",
+    "category": "Shipping carriers",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Billbee is an order processing and inventory management solution.",
+      "pricing": [
+        "poa"
+      ],
+      "requiresCategory": 6,
+      "saas": true,
+      "text": [
+        "\\bBillbee\\b"
+      ]
+    },
+    "icon": "Billbee.png",
+    "website": "https://www.billbee.io"
+  },
+  {
+    "name": "Billgang",
+    "category": "Ecommerce",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "Billgang is a digital commerce platform built for internet entrepreneurs.",
+      "dom": "link[href*='.billgang.com']",
+      "pricing": [
+        "freemium",
+        "low",
+        "recurring",
+        "poa"
+      ],
+      "saas": true
+    },
+    "icon": "Billgang.png",
+    "website": "https://billgang.com"
+  },
+  {
+    "name": "BILLmanager",
+    "category": "Hosting panels",
+    "categoryPriority": 2,
+    "definition": {
+      "description": "BILLmanager is a hosting billing panel used to manage service provisioning, invoicing, and client accounts for hosting providers.",
+      "js": {
+        "binary": "/manager/billmgr",
+        "pageInfo.binary": "/billmgr"
+      },
+      "pricing": [
+        "recurring",
+        "poa"
+      ],
+      "saas": true
+    },
+    "icon": "BILLmanager.png",
+    "website": "https://www.ispsystem.ru/billmanager-host"
+  },
+  {
+    "name": "Binance Pay",
+    "category": "Payment processors",
+    "categoryPriority": 8,
+    "definition": {
+      "description": "Binance Pay is a contactless, borderless, and secure cryptocurrency payment technology designed by Binance.",
+      "dom": "a[href*='app.binance.com/payment/secpay']",
+      "pricing": [
+        "freemium"
+      ]
+    },
+    "icon": "Binance.png",
+    "website": "https://pay.binance.com"
+  },
+  {
+    "name": "BinderPOS",
+    "category": "Ecommerce",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "Binder POS is an ecommerce platform designed for local game stores to manage inventories, automate pricing, and integrate with online marketplaces.",
+      "js": {
+        "binderPOSBuylist": ""
+      },
+      "pricing": [
+        "mid",
+        "recurring"
+      ],
+      "saas": true,
+      "scriptSrc": "\\.binderpos\\.com/"
+    },
+    "icon": "BinderPOS.png",
+    "website": "https://www.binderpos.com"
+  },
+  {
+    "name": "Birdeye",
+    "category": "Marketing automation",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Birdeye is a customer experience platform for reviews, messaging, surveys, and listings.",
+      "js": {
+        "bfiframe": ""
+      },
+      "pricing": [
+        "mid",
+        "recurring"
+      ],
+      "saas": true,
+      "scriptSrc": [
+        "birdeye\\.com/embed",
+        "birdeye\\.com"
+      ]
+    },
+    "icon": "Birdeye.png",
+    "website": "https://birdeye.com"
+  },
+  {
+    "name": "BirdSeed",
+    "category": "CRM",
+    "categoryPriority": 5,
+    "definition": {
+      "description": "BirdSeed is a suite of website tools designed to enhance customer experience, enable real-time engagement, and support revenue growth.",
+      "js": {
+        "birdseed_widget_controller": ""
+      },
+      "pricing": [
+        "freemium",
+        "low",
+        "recurring"
+      ],
+      "saas": true,
+      "scriptSrc": "\\.birdseed\\.io/"
+    },
+    "icon": "BirdSeed.png",
+    "website": "https://birdseed.io"
+  },
+  {
+    "name": "biskoui",
+    "category": "Cookie compliance",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "biskoui is a Swiss platform designed to manage digital consent across services and technologies beyond traditional cookie-based methods.",
+      "js": {
+        "biskouiScriptLoaded": "",
+        "biskouiSettings": ""
+      },
+      "pricing": [
+        "freemium",
+        "low",
+        "recurring",
+        "poa"
+      ],
+      "saas": true,
+      "scriptSrc": "cdn\\.biskoui\\.com"
+    },
+    "icon": "biskoui.png",
+    "website": "https://biskoui.ch"
+  },
+  {
+    "name": "Bitcoin",
+    "category": "Payment processors",
+    "categoryPriority": 8,
+    "definition": {
+      "description": "Bitcoin is a decentralized digital currency, without a central bank or single administrator, that can be sent from user to user on the peer-to-peer bitcoin network without the need for intermediaries.",
+      "dom": "[aria-labelledby='pi-bitcoin']"
+    },
+    "icon": "Bitcoin.png",
+    "website": "https://en.wikipedia.org/wiki/Bitcoin"
+  },
+  {
+    "name": "BITE",
+    "category": "Recruitment & staffing",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "BITE is an e-recruiting software platform that supports digital recruitment processes, including candidate sourcing, application management, and hiring workflow automation.",
+      "js": {
+        "Bite.JobAdsLoaderFilterCreator": "",
+        "BiteJobsApiV5.BUILD": ""
+      },
+      "saas": true
+    },
+    "icon": "BITE.png",
+    "website": "https://www.b-ite.de"
+  },
+  {
+    "name": "BiteSpeed",
+    "category": "Shopify apps",
+    "categoryPriority": 8,
+    "definition": {
+      "description": "BiteSpeed is a Shopify marketing app which helps ecommerce brands recover revenue.",
+      "pricing": [
+        "freemium",
+        "low",
+        "recurring"
+      ],
+      "requires": "Shopify",
+      "saas": true,
+      "scriptSrc": "cdn\\.bitespeed\\.co/",
+      "scripts": "app\\.bitespeed\\.co/"
+    },
+    "icon": "BiteSpeed.png",
+    "website": "https://www.bitespeed.co"
+  },
+  {
+    "name": "Bitmovin",
+    "category": "Video players",
+    "categoryPriority": 7,
+    "definition": {
+      "description": "Bitmovin is a platform that enables live and on-demand video workflows, supporting video processing, delivery, and playback across different streaming environments.",
+      "js": {
+        "bitmovin.player": ""
+      },
+      "pricing": [
+        "payg"
+      ],
+      "saas": true,
+      "scripts": "bitmovin\\.com"
+    },
+    "icon": "Bitmovin.png",
+    "website": "https://bitmovin.com"
+  },
+  {
+    "name": "BitPay",
+    "category": "Payment processors",
+    "categoryPriority": 8,
+    "definition": {
+      "description": "BitPay is a payment processing platform that enables websites to accept bitcoins as a form of payment.",
+      "dom": "form[action*='bitpay.com']",
+      "pricing": [
+        "payg"
+      ],
+      "saas": true,
+      "scripts": "bitpay"
+    },
+    "icon": "BitPay.png",
+    "website": "https://www.bitpay.com"
+  },
+  {
+    "name": "Bitrix24",
+    "category": "CRM",
+    "categoryPriority": 5,
+    "definition": {
+      "description": "Bitrix24 is a set of tools for the organization and management of business processes.",
+      "headers": {
+        "server": "^Bitrix24\\.Sites$",
+        "x-powered-cms": "^Bitrix24\\.Sites$"
+      },
+      "js": {
+        "Bitrix24FormLoader": "",
+        "Bitrix24FormObject": "",
+        "b24Tracker": ""
+      },
+      "meta": {
+        "bitrix24sitetype": ""
+      },
+      "pricing": [
+        "freemium",
+        "low",
+        "recurring"
+      ],
+      "saas": true,
+      "scriptSrc": [
+        "cdn\\.bitrix24\\.com",
+        "cdn-[a-z]+\\.bitrix24\\.[a-z.]+/",
+        "\\.bitrix24\\..+/bitrix/js/crm/form_loader\\.js"
+      ]
+    },
+    "icon": "Bitrix24.png",
+    "website": "https://www.bitrix24.com"
+  },
+  {
+    "name": "BittAds",
+    "category": "Advertising",
+    "categoryPriority": 9,
+    "definition": {
+      "js": {
+        "bitt": ""
+      },
+      "scriptSrc": "bittads\\.com/js/bitt\\.js$"
+    },
+    "icon": "BittAds.png",
+    "website": "https://bittads.com"
+  },
+  {
+    "name": "BizSpring",
+    "category": "Analytics",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "BizSpring is a data analytics platform focused on understanding online customer behavior and analyzing marketing data for business insights.",
+      "saas": true,
+      "scriptSrc": "fs\\.bizspring\\.net"
+    },
+    "icon": "BizSpring.png",
+    "website": "https://bizspring.co.kr"
+  },
+  {
+    "name": "Black Book",
+    "category": "Analytics",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Black Book is a provider of precise data and analytics for the automotive industry, offering market insights to support informed decision-making.",
+      "pricing": [
+        "low",
+        "recurring"
+      ],
+      "saas": true,
+      "scriptSrc": "\\.blackbookinformation\\.com",
+      "scripts": "\\.blackbookinformation\\.com"
+    },
+    "icon": "BlackBook.png",
+    "website": "https://www.hearst.com/black-book"
+  },
+  {
+    "name": "Black Crow",
+    "category": "Marketing automation",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Blackcrow is a platform that analyzes data to improve conversion funnels using AI-driven insights and automated actions.",
+      "js": {
+        "blackcrow.BUILD_NUMBER": "",
+        "blackcrowpreconnected": ""
+      },
+      "saas": true,
+      "scriptSrc": "\\.blackcrow\\.ai"
+    },
+    "icon": "BlackCrow.png",
+    "website": "https://www.blackcrow.ai"
+  },
+  {
+    "name": "Blackbaud CRM",
+    "category": "Fundraising & donations",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Blackbaud CRM gathers fundraising, online applications, actionable prospect research and analytics, and multichannel direct marketing into one platform.",
+      "js": {
+        "BLACKBAUD": "",
+        "don_premium_map": ""
+      },
+      "pricing": [
+        "low",
+        "recurring"
+      ],
+      "saas": true,
+      "scriptSrc": "js/convio/modules\\.js",
+      "url": "/site/Donation2?.*df_id="
+    },
+    "icon": "Blackbaud.png",
+    "website": "https://www.blackbaud.com"
+  },
+  {
+    "name": "Blackcart",
+    "category": "Ecommerce",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "Blackcart is a try-before-you-buy platform that enables customers to test products at home before completing a purchase.",
+      "js": {
+        "BlackCartShopify": ""
+      },
+      "pricing": [],
+      "requires": "Shopify",
+      "saas": true,
+      "scriptSrc": "\\.blackcart\\.co/"
+    },
+    "icon": "Blackcart.png",
+    "website": "https://blackcart.co"
+  },
+  {
+    "name": "Blade",
+    "category": "Web frameworks",
+    "categoryPriority": 7,
+    "definition": {
+      "headers": {
+        "X-Powered-By": "blade-([\\w.]+)?\\;version:\\1"
+      },
+      "implies": "Java"
+    },
+    "icon": "Blade.png",
+    "website": "https://lets-blade.com"
+  },
+  {
+    "name": "Blankshield",
+    "category": "Security",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Blankshield is a security tool that prevents reverse tabnabbing phishing attacks by blocking exploitation of links that open in new browser tabs using _blank targets.",
+      "js": {
+        "blankshield.open": ""
+      },
+      "oss": true,
+      "scriptSrc": "/js/blankshield/blankshield\\.min\\.js"
+    },
+    "icon": "",
+    "website": "https://danielstjules.github.io/blankshield"
+  },
+  {
+    "name": "BLAZE",
+    "category": "Ecommerce",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "BLAZE is a cannabis software POS system for dispensaries and delivery services, offering integrated payment processing and a range of industry-rated features.",
+      "saas": true,
+      "scripts": "gateway\\.blaze\\.me"
+    },
+    "icon": "BLAZE.png",
+    "website": "https://www.blaze.me"
+  },
+  {
+    "name": "Blazor",
+    "category": "Web frameworks",
+    "categoryPriority": 7,
+    "definition": {
+      "description": "Blazor is an ASP.NET web UI framework for building interactive web apps with C# and Razor components.",
+      "implies": "Microsoft ASP.NET",
+      "js": {
+        "Blazor": ""
+      },
+      "scriptSrc": [
+        "blazor\\.server\\.js",
+        "blazor\\.host\\.min\\.js",
+        "blazor\\.webassembly\\.js"
+      ]
+    },
+    "icon": "Blazor.png",
+    "website": "https://dotnet.microsoft.com/apps/aspnet/web-apps/blazor"
+  },
+  {
+    "name": "Bleckmann",
+    "category": "Fulfilment",
+    "categoryPriority": 6,
+    "definition": {
+      "description": "Bleckmann is a logistics provider offering services to fashion and lifestyle brands, ensuring they meet customer delivery promises.",
+      "js": {
+        "API_BASE_URL_FE": "\\.bleckmann\\.com",
+        "apiCall": "\\.bleckmann\\.com"
+      },
+      "saas": true
+    },
+    "icon": "Bleckmann.png",
+    "website": "https://www.bleckmann.com"
+  },
+  {
+    "name": "Blendee",
+    "category": "Marketing automation",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Blendee is a marketing automation platform that streamlines campaign management and performance tracking across digital channels.",
+      "saas": true,
+      "scripts": "\\.blendee\\.com"
+    },
+    "icon": "Blendee.png",
+    "website": "https://www.blendee.com"
+  },
+  {
+    "name": "Blendle",
+    "category": "Feed readers",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "Blendle is a digital magazine system that allows users to access and read articles from various publications.",
+      "js": {
+        "asyncBlendleButtonInit": "",
+        "blendleButtonInit.locale": ""
+      },
+      "saas": true
+    },
+    "icon": "Blendle.png",
+    "website": "https://www.blendle.com"
+  },
+  {
+    "name": "Blessing Skin",
+    "category": "Photo galleries",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "Blessing Skin is a plubin that brings your custom skins back in offline Minecraft servers.",
+      "implies": "Laravel",
+      "js": {
+        "blessing.version": "^(.+)$\\;version:\\1"
+      }
+    },
+    "icon": "Blessing Skin.png",
+    "website": "https://github.com/bs-community/blessing-skin-server"
+  },
+  {
+    "name": "Blesta",
+    "category": "Feature management",
+    "categoryPriority": 9,
+    "definition": {
+      "cookies": {
+        "blesta_sid": ""
+      },
+      "description": "Blesta is a billing platform tailored for web hosting providers, featuring client management, automated billing, and support systems.",
+      "pricing": [
+        "onetime",
+        "low",
+        "recurring"
+      ],
+      "saas": true
+    },
+    "icon": "Blesta.png",
+    "website": "https://www.blesta.com"
+  },
+  {
+    "name": "Blinger",
+    "category": "CRM",
+    "categoryPriority": 5,
+    "definition": {
+      "description": "Blinger is an omnichannel customer support and sales platform that aggregates messaging apps and live chat into a single helpdesk interface.",
+      "js": {
+        "Blinger": "",
+        "blingerInit": ""
+      },
+      "pricing": [
+        "low",
+        "recurring"
+      ],
+      "saas": true,
+      "scriptSrc": "app\\.blinger\\.io/"
+    },
+    "icon": "Blinger.png",
+    "website": "https://blinger.io"
+  },
+  {
+    "name": "BLiNK AI",
+    "category": "Appointment scheduling",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "BLiNK AI is a platform that assists businesses in automating service scheduling and marketing operations for dealerships.",
+      "js": {
+        "BlinkAI": "",
+        "blinkai.autoOpen": ""
+      },
+      "pricing": [],
+      "saas": true,
+      "scriptSrc": "cdn\\.blinkai\\.com"
+    },
+    "icon": "BLiNKAI.png",
+    "website": "https://blinkai.com"
+  },
+  {
+    "name": "Blinklink",
+    "category": "Video players",
+    "categoryPriority": 7,
+    "definition": {
+      "description": "Blinklink is a platform that offers enterprises AI-curated short-form video solutions.",
+      "saas": true,
+      "scriptSrc": "\\.blinklink\\.com/"
+    },
+    "icon": "Blinklink.png",
+    "website": "https://blinklink.com"
+  },
+  {
+    "name": "Blip",
+    "category": "Live chat",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Blip is an intelligent conversation platform designed to facilitate interactive communication.",
+      "pricing": [
+        "poa"
+      ],
+      "saas": true,
+      "scriptSrc": "/santander-partner-blipchat\\.min\\.js"
+    },
+    "icon": "Blip.png",
+    "website": "https://www.blip.ai"
+  },
+  {
+    "name": "Blitz",
+    "category": "Performance",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Blitz provides intelligent static page caching for creating lightning-fast sites with Craft CMS.",
+      "headers": {
+        "X-Powered-By": "^Blitz$"
+      },
+      "implies": "Craft CMS",
+      "js": {
+        "Blitz": "",
+        "blitzReplace": ""
+      },
+      "pricing": [
+        "onetime",
+        "low"
+      ]
+    },
+    "icon": "Blitz.png",
+    "website": "https://putyourlightson.com/plugins/blitz"
+  },
+  {
+    "name": "Blitz.js",
+    "category": "Web frameworks",
+    "categoryPriority": 7,
+    "definition": {
+      "description": "Blitz.js is a web development framework that uses Next.js and React and includes features for authentication, authorization, and database integration to simplify the creation of high-performance and scalable web applications.",
+      "headers": {
+        "X-Powered-By": "^Blitz\\.js?([0-9.]+)?\\;version:\\1"
+      },
+      "implies": "Next.js",
+      "js": {
+        "__BLITZ_MIDDLEWARE_HOOKS": "",
+        "__BLITZ_SUSPENSE_ENABLED": ""
+      },
+      "oss": true
+    },
+    "icon": "blitzjs.png",
+    "website": "https://blitzjs.com"
+  },
+  {
+    "name": "Blockly",
+    "category": "Editors",
+    "categoryPriority": 4,
+    "definition": {
+      "description": "Blockly is a visual programming editor by Google that enables drag-and-drop block-based coding and serves as the underlying engine for many widely used coding education platforms.",
+      "js": {
+        "Blockly.Block": "",
+        "BlocklyStorage": ""
+      },
+      "saas": true
+    },
+    "icon": "Blockly.png",
+    "website": "https://developers.google.com/blockly"
+  },
+  {
+    "name": "Blocksy",
+    "category": "WordPress themes",
+    "categoryPriority": 7,
+    "definition": {
+      "description": "Blocksy is a modern and lightweight WordPress theme designed for a variety of websites, including blogs, portfolios, ecommerce stores, and business websites.",
+      "dom": "link[href*='/wp-content/themes/blocksy/']",
+      "js": {
+        "blocksyJsonP": "",
+        "blocksyResponsiveMenuCache": ""
+      },
+      "pricing": [
+        "freemium",
+        "low",
+        "recurring",
+        "onetime"
+      ],
+      "requires": "WordPress",
+      "scriptSrc": "/wp-content/themes/blocksy/(?:.+main\\.js(?:\\?ver=([\\d\\.]+)))?\\;version:\\1"
+    },
+    "icon": "Blocksy.png",
+    "website": "https://creativethemes.com/blocksy"
+  },
+  {
+    "name": "Blocksy Companion",
+    "category": "WordPress plugins",
+    "categoryPriority": 8,
+    "definition": {
+      "description": "Blocksy Companion is a WordPress plugin that provides additional functionality and features for the Blocksy theme.",
+      "dom": {
+        "link[href*='/wp-content/plugins/blocksy-companion']": {
+          "attributes": {
+            "href": "/wp-content/plugins/blocksy-companion(?:-pro)?/.+\\.css(?:\\?ver=(\\d+(?:\\.\\d+)+))?\\;version:\\1"
+          }
+        }
+      },
+      "implies": "Blocksy",
+      "pricing": [
+        "freemium",
+        "low",
+        "recurring"
+      ],
+      "requires": "WordPress",
+      "scriptSrc": "/wp-content/plugins/blocksy-companion(?:-pro)?/"
+    },
+    "icon": "Blocksy.png",
+    "website": "https://creativethemes.com/blocksy/companion/"
+  },
+  {
+    "name": "Blogger",
+    "category": "Blogs",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "Blogger is a blog-publishing service that allows multi-user blogs with time-stamped entries.",
+      "implies": "Python",
+      "meta": {
+        "generator": "^Blogger$"
+      },
+      "scripts": "blogger\\.googleusercontent\\.com",
+      "url": "^https?://[^/]+\\.(?:blogspot|blogger)\\.com"
+    },
+    "icon": "Blogger.png",
+    "website": "https://www.blogger.com"
+  },
+  {
+    "name": "BlogHunch",
+    "category": "SEO",
+    "categoryPriority": 8,
+    "definition": {
+      "description": "BlogHunch is a content optimization platform that uses data-driven insights to help produce search-optimized articles designed to improve rankings and conversion performance with minimal manual effort.",
+      "meta": {
+        "generator": "^BlogHunch$"
+      },
+      "saas": true,
+      "scripts": "api\\.bloghunch\\.test/"
+    },
+    "icon": "BlogHunch.png",
+    "website": "https://bloghunch.com"
+  },
+  {
+    "name": "BlokID",
+    "category": "Advertising",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "BlokID is a real-time digital ad auditing tool, ensuring accurate tracking of all ad interactions with secure records.",
+      "pricing": [
+        "high",
+        "recurring",
+        "poa"
+      ],
+      "saas": true,
+      "scriptSrc": "pixel\\.blokid\\.com/"
+    },
+    "icon": "BlokID.png",
+    "website": "https://www.blokid.com"
+  },
+  {
+    "name": "Bloom",
+    "category": "Ecommerce",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "Bloom is a provider of commerce services for the alcohol industry.",
+      "js": {
+        "Bloom.Cookie": "",
+        "BloomController": ""
+      },
+      "pricing": [
+        "mid",
+        "recurring"
+      ],
+      "saas": true
+    },
+    "icon": "BloomWine.png",
+    "website": "https://bloom.wine/"
+  },
+  {
+    "name": "Bloom Portfolio",
+    "category": "Photo galleries",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "Bloom Portfolio is an online platform for showcasing work in a structured manner.",
+      "meta": {
+        "application-name": "Bloom\\.io"
+      },
+      "pricing": [
+        "low",
+        "recurring"
+      ],
+      "saas": true,
+      "scriptSrc": "code\\.bloom\\.io"
+    },
+    "icon": "BloomIO.png",
+    "website": "https://bloom.io/features/website-portfolio"
+  },
+  {
+    "name": "Bloomreach",
+    "category": "CMS",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "Bloomreach is a digital experience platform for ecommerce search, merchandising, content, and personalization."
+    },
+    "icon": "Bloomreach.png",
+    "website": "https://developers.bloomreach.com"
+  },
+  {
+    "name": "Bloomreach Discovery",
+    "category": "Search engines",
+    "categoryPriority": 4,
+    "definition": {
+      "description": "Bloomreach Discovery is a combination of AI-based site search, SEO, recommendations, and product merchandising.",
+      "js": {
+        "BrTrk.scriptVersion": "([\\d\\.]+)\\;version:\\1",
+        "br_data.acct_id": ""
+      },
+      "pricing": [
+        "high",
+        "recurring"
+      ],
+      "saas": true,
+      "scriptSrc": [
+        "\\.brsrvr\\.com/",
+        "\\.brcdn\\.com/"
+      ]
+    },
+    "icon": "Bloomreach.png",
+    "website": "https://www.bloomreach.com/en/products/discovery"
+  },
+  {
+    "name": "Blossom Travel",
+    "category": "WordPress themes",
+    "categoryPriority": 7,
+    "definition": {
+      "description": "Blossom Travel is a free WordPress theme which allows you to create various types of feminine blogs such as travel blog, personal blog, fashion blog, beauty blog, and many more.",
+      "js": {
+        "blossom_travel_data": "",
+        "blossom_travel_pro_data": ""
+      },
+      "pricing": [
+        "freemium",
+        "onetime"
+      ],
+      "requires": "WordPress",
+      "scriptSrc": "/wp-content/themes/blossom-travel(?:-pro)?/.+custom\\.min\\.js(?:\\?ver=(\\d+(?:\\.\\d+)+))?\\;version:\\1"
+    },
+    "icon": "Blossom.png",
+    "website": "https://blossomthemes.com/wordpress-themes/blossom-travel"
+  },
+  {
+    "name": "Blotout EdgeTag",
+    "category": "Marketing automation",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Blotout EdgeTag is a technology provided by Blotout that tackles the effects of privacy changes on C-API signals by reconstructing signals around a lifetime ID, allowing for real-time remarketing of site visits.",
+      "js": {
+        "edgetag": "",
+        "edgetagProviders": ""
+      },
+      "pricing": [
+        "recurring"
+      ],
+      "saas": true
+    },
+    "icon": "Blotout.png",
+    "website": "https://blotout.io"
+  },
+  {
+    "name": "BLR",
+    "category": "LMS",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "BLR is a compliance and training partner that provides resources and support for HR and EHS teams.",
+      "saas": true,
+      "scriptSrc": "\\.blr\\.com",
+      "scripts": "\\.blr\\.com"
+    },
+    "icon": "BLR.png",
+    "website": "https://blr.com"
+  },
+  {
+    "name": "Bludit",
+    "category": "CMS",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "Bludit is a flat file content management system that stores data in text files.",
+      "meta": {
+        "generator": "^Bludit$"
+      },
+      "saas": true
+    },
+    "icon": "Bludit.png",
+    "website": "https://www.bludit.com"
+  },
+  {
+    "name": "Blue",
+    "category": "Retargeting",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Blue is an ecommerce data marketing, lead generation, real time bidding and recommendation solutions.",
+      "dom": "iframe[src*='.getblue.io']",
+      "js": {
+        "blueProductId": "",
+        "bluecpy_id": ""
+      },
+      "pricing": [
+        "poa"
+      ],
+      "saas": true,
+      "scriptSrc": "\\.getblue\\.io"
+    },
+    "icon": "Blue.png",
+    "website": "https://web.getblue.io/en/"
+  },
+  {
+    "name": "Blue Corona",
+    "category": "Marketing automation",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Blue Corona is a provider of digital strategies and marketing systems designed to support the promotion and management of commercial services.",
+      "saas": true,
+      "scripts": "reports\\.bluecorona\\.com"
+    },
+    "icon": "BlueCorona.png",
+    "website": "https://www.bluecorona.com"
+  },
+  {
+    "name": "Blue Triangle",
+    "category": "Security",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Blue Triangle is a connected view of marketing, web performance, and third-party tag analytics while constantly monitoring website code for security vulnerabilities.",
+      "js": {
+        "_bttUtil.version": "([\\d.]+)\\;version:\\1"
+      },
+      "pricing": [
+        "poa",
+        "high",
+        "recurring"
+      ],
+      "saas": true,
+      "scriptSrc": "\\.btttag\\.com/btt\\.js",
+      "xhr": "\\.btttag\\.com"
+    },
+    "icon": "Blue Triangle.png",
+    "website": "https://bluetriangle.com"
+  },
+  {
+    "name": "bluebarry",
+    "category": "Personalization",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "bluebarry is a tool that helps increase customer retention by guiding shoppers to relevant products.",
+      "js": {
+        "barry.baseUrl": ""
+      },
+      "pricing": [
+        "low",
+        "recurring",
+        "poa"
+      ],
+      "saas": true,
+      "scripts": "bluebarrycdn\\.blob\\.core"
+    },
+    "icon": "bluebarry.png",
+    "website": "https://bluebarry.ai"
+  },
+  {
+    "name": "BlueConic",
+    "category": "Customer data platform",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "BlueConic is the advanced customer data platform that liberates companies' first-party data from disparate systems.",
+      "js": {
+        "BlueConicEngagement": "",
+        "blueConicClient": "",
+        "blueConicPreListeners": "",
+        "loadValuesFromBlueConic": ""
+      },
+      "pricing": [
+        "poa"
+      ],
+      "saas": true
+    },
+    "icon": "BlueConic.png",
+    "website": "https://www.blueconic.com"
+  },
+  {
+    "name": "Bluecore",
+    "category": "Marketing automation",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Bluecore is a retail marketing technology that uses data gained from direct marketing like email, social media, site activity.",
+      "js": {
+        "_bluecoreTrack": "",
+        "bluecore_action_trigger": "",
+        "triggermail": "",
+        "triggermail_email_address": ""
+      },
+      "pricing": [
+        "poa"
+      ],
+      "saas": true,
+      "scriptSrc": "\\.bluecore\\.com"
+    },
+    "icon": "Bluecore.png",
+    "website": "https://www.bluecore.com"
+  },
+  {
+    "name": "Bluefish",
+    "category": "Editors",
+    "categoryPriority": 4,
+    "definition": {
+      "description": "Bluefish is a free software text editor with a variety of tools for programming in general and the development of websites.",
+      "meta": {
+        "generator": "Bluefish(?:\\s([\\d.]+))?\\;version:\\1"
+      }
+    },
+    "icon": "Bluefish.png",
+    "website": "https://sourceforge.net/projects/bluefish"
+  },
+  {
+    "name": "Bluehost",
+    "category": "Hosting",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Bluehost is a large web host known for its WordPress expertise, variety of “one-stop-shop” services, and bargain prices.",
+      "dns": {
+        "NS": "\\.bluehost\\.com",
+        "SOA": "\\.bluehost\\.com"
+      },
+      "headers": {
+        "host-header": "c2hhcmVkLmJsdWVob3N0LmNvbQ=="
+      },
+      "pricing": [
+        "payg",
+        "recurring"
+      ]
+    },
+    "icon": "Bluehost.png",
+    "website": "https://www.bluehost.com"
+  },
+  {
+    "name": "Blueknow",
+    "category": "Personalization",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Blueknow is an ecommerce personalization software designed to serve enterprises, SMEs.",
+      "js": {
+        "Blueknow": "",
+        "BlueknowTracker": ""
+      },
+      "pricing": [
+        "poa"
+      ],
+      "saas": true,
+      "scriptSrc": "\\.blueknow\\.com"
+    },
+    "icon": "Blueknow.png",
+    "website": "https://www.blueknow.com"
+  },
+  {
+    "name": "Blueshift",
+    "category": "Analytics",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Blueshift offers the SmartHub CDP, which helps brands deliver relevant and connected experiences across every customer interaction.",
+      "pricing": [
+        "poa"
+      ],
+      "saas": true,
+      "scriptSrc": "cdn.getblueshift.com/"
+    },
+    "icon": "Blueshift.png",
+    "website": "https://blueshift.com"
+  },
+  {
+    "name": "Bluestone PIM",
+    "category": "Digital asset management",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Bluestone PIM is primarily a product information management (PIM) solution, which is focused on managing and distributing product data across multiple channels.",
+      "dom": "img[src*='media.bluestonepim.com/'], img[data-srcset*='media.bluestonepim.com/']",
+      "pricing": [
+        "poa"
+      ],
+      "saas": true
+    },
+    "icon": "Bluestone PIM.png",
+    "website": "https://www.bluestonepim.com"
+  },
+  {
+    "name": "Blutui",
+    "category": "Page builders",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "Blutui is a web platform designed for creative agencies to build, manage, and deploy client websites.",
+      "pricing": [
+        "low",
+        "recurring"
+      ],
+      "saas": true,
+      "scriptSrc": "cdn\\.blutui\\.com"
+    },
+    "icon": "Blutui.png",
+    "website": "https://blutui.com"
+  },
+  {
+    "name": "BMT Micro",
+    "category": "Ecommerce",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "BMT Micro is a provider of turnkey e-commerce solutions and order fulfillment services for digital and physical products.",
+      "js": {
+        "bmt_ShoppingCart": "",
+        "bmt_showcart": ""
+      },
+      "pricing": [
+        "payg",
+        "poa"
+      ],
+      "saas": true,
+      "scriptSrc": "secure\\.bmtmicro\\.com"
+    },
+    "icon": "BMTMicro.png",
+    "website": "https://bmtmicro.com"
+  },
+  {
+    "name": "Bnovo",
+    "category": "CRM",
+    "categoryPriority": 5,
+    "definition": {
+      "description": "Bnovo is a hotel industry management system.",
+      "js": {
+        "Bnovo_Widget": "",
+        "_bnovo_widget": ""
+      },
+      "pricing": [
+        "low",
+        "recurring"
+      ],
+      "saas": true
+    },
+    "icon": "Bnovo.png",
+    "website": "https://bnovo.ru"
+  },
+  {
+    "name": "BoardDocs",
+    "category": "CMS",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "BoardDocs is a school board management software that supports the creation, distribution, and archival of meeting agendas, documents, and records for governing bodies.",
+      "saas": true,
+      "scriptSrc": "cdn\\.boarddocs\\.com"
+    },
+    "icon": "Diligent.png",
+    "website": "https://www.diligent.com/lp/boarddocs"
+  },
+  {
+    "name": "BoatChat",
+    "category": "Live chat",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "BoatChat is a customer service tool that provides live chat support for inquiries and assistance related to boat dealerships.",
+      "pricing": [
+        "poa"
+      ],
+      "saas": true,
+      "scripts": "\\.boatchat\\.com"
+    },
+    "icon": "BoatChat.png",
+    "website": "https://www.boatchat.com"
+  },
+  {
+    "name": "Boats Group",
+    "category": "Page builders",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "Boats Group is a website platform for boat dealers and brokers.",
+      "dom": "a[href*='.boatsgroup.com/'][target='_blank']",
+      "pricing": [
+        "poa"
+      ],
+      "requires": "WordPress",
+      "saas": true
+    },
+    "icon": "Boats Group.png",
+    "website": "https://www.boatsgroup.com/websites"
+  },
+  {
+    "name": "Boba.js",
+    "category": "JavaScript libraries",
+    "categoryPriority": 9,
+    "definition": {
+      "implies": "Google Analytics",
+      "scriptSrc": "boba(?:\\.min)?\\.js"
+    },
+    "icon": "",
+    "website": "https://boba.space150.com"
+  },
+  {
+    "name": "Boberdoo",
+    "category": "Marketing automation",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Boberdoo is a performance marketing software platform that connects buyers and sellers in real time, enabling scalable lead distribution and transaction management.",
+      "dom": "link[href*='cdn.boberdoo.com/']",
+      "pricing": [
+        "high",
+        "recurring",
+        "poa"
+      ],
+      "saas": true
+    },
+    "icon": "Boberdoo.png",
+    "website": "https://www.boberdoo.com"
+  },
+  {
+    "name": "Bobgo",
+    "category": "Fulfilment",
+    "categoryPriority": 6,
+    "definition": {
+      "description": "Bobgo is a smart shipping and order management solution designed to streamline logistics and simplify order fulfillment for businesses.",
+      "pricing": [
+        "freemium",
+        "low",
+        "recurring"
+      ],
+      "saas": true,
+      "scripts": "api\\.bobgo\\.co\\.za"
+    },
+    "icon": "Bobgo.png",
+    "website": "https://www.bobgo.co.za"
+  },
+  {
+    "name": "Bodygram",
+    "category": "Ecommerce",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "Bodygram is a tool for obtaining body measurements, allowing businesses to tailor products and services to customers at scale.",
+      "js": {
+        "Body2FitWidget": ""
+      },
+      "saas": true,
+      "scriptSrc": "\\.bodygram\\.com/"
+    },
+    "icon": "Bodygram.png",
+    "website": "https://bodygram.com"
+  },
+  {
+    "name": "Boei",
+    "category": "Marketing automation",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Boei is a platform that uses AI to capture leads and engage website visitors.",
+      "js": {
+        "Boei": "",
+        "BoeiWidget": ""
+      },
+      "pricing": [
+        "low",
+        "recurring",
+        "poa"
+      ],
+      "saas": true,
+      "scriptSrc": "app\\.boei\\.help"
+    },
+    "icon": "Boei.png",
+    "website": "https://boei.help"
+  },
+  {
+    "name": "Bogos",
+    "category": "Shopify apps",
+    "categoryPriority": 8,
+    "definition": {
+      "description": "Bogos is a Shopify app for free gift promotions, enabling sales growth through offers such as Buy X Get Y and other customizable promotional campaigns.",
+      "pricing": [
+        "low",
+        "recurring"
+      ],
+      "requires": "Shopify",
+      "saas": true,
+      "scripts": "collect\\.bogos\\.io"
+    },
+    "icon": "Bogos.png",
+    "website": "https://bogos.io"
+  },
+  {
+    "name": "BokaBord",
+    "category": "Reservations & delivery",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "BokaBord is a platform that enables users to discover restaurants and book tables across Sweden.",
+      "saas": true,
+      "scriptSrc": "www\\.bokabord\\.se"
+    },
+    "icon": "BokaBord.png",
+    "website": "https://www.bokabord.se"
+  },
+  {
+    "name": "Bokeh",
+    "category": "JavaScript graphics",
+    "categoryPriority": 6,
+    "definition": {
+      "description": "Bokeh is an open-source Python library for interactive data visualization in web browsers.",
+      "implies": "Python",
+      "js": {
+        "Bokeh": "",
+        "Bokeh.version": "^(.+)$\\;version:\\1"
+      },
+      "scriptSrc": "bokeh.*\\.js"
+    },
+    "icon": "Bokeh.png",
+    "website": "https://bokeh.org"
+  },
+  {
+    "name": "Bokun",
+    "category": "Widgets",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Bokun is a cloud-based booking management solution which enables small to large travel and tourism businesses manage reservations, products content, images, categorisation, pricing, inventory, and payments.",
+      "js": {
+        "BokunWidgetEmbedder": "",
+        "BokunWidgets": "",
+        "__BokunWidgetsLoader": "",
+        "__bokunWidgets": "",
+        "bokunBookingChannelUUID": "",
+        "bokunPolyfillReady": "",
+        "bokunSessionId": ""
+      },
+      "pricing": [
+        "freemium",
+        "payg",
+        "recurring"
+      ],
+      "saas": true
+    },
+    "icon": "Bokun.png",
+    "website": "https://www.bokun.io"
+  },
+  {
+    "name": "Bold Brain",
+    "category": "Shopify apps",
+    "categoryPriority": 8,
+    "definition": {
+      "description": "Bold Brain help customers discover more products and add more to their cart with dynamic recommendations for Shopify and use advanced analytics.",
+      "implies": [
+        "Shopify",
+        "Bold Commerce"
+      ],
+      "js": {
+        "BOLD.brain": ""
+      },
+      "pricing": [
+        "freemium",
+        "low",
+        "recurring"
+      ],
+      "saas": true,
+      "scriptSrc": "brain-assets\\.boldapps\\.net/"
+    },
+    "icon": "Bold.png",
+    "website": "https://boldcommerce.com/bold-brain"
+  },
+  {
+    "name": "Bold Bundles",
+    "category": "Shopify apps",
+    "categoryPriority": 8,
+    "definition": {
+      "description": "Bold Bundles Shopify app is designed to present recommended product widgets to cross-sell your products.",
+      "implies": [
+        "Shopify",
+        "Bold Commerce"
+      ],
+      "js": {
+        "BOLD.bundles": ""
+      },
+      "pricing": [
+        "low",
+        "recurring"
+      ],
+      "saas": true,
+      "scriptSrc": "bundles\\.boldapps\\.net/"
+    },
+    "icon": "Bold.png",
+    "website": "https://boldcommerce.com/bundles"
+  },
+  {
+    "name": "Bold Commerce",
+    "category": "Personalization",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Bold Commerce is a software company that specializes in ecommerce websites and app development.",
+      "pricing": [
+        "recurring",
+        "payg",
+        "low",
+        "poa"
+      ],
+      "saas": true,
+      "scriptSrc": [
+        "\\.boldapps\\.net/",
+        "\\.boldcommerce\\.com"
+      ]
+    },
+    "icon": "Bold.png",
+    "website": "https://boldcommerce.com"
+  },
+  {
+    "name": "Bold Custom Pricing",
+    "category": "Shopify apps",
+    "categoryPriority": 8,
+    "definition": {
+      "description": "Bold Custom Pricing is an app that makes it easy to create a tiered pricing structure for customers.",
+      "implies": [
+        "Shopify",
+        "Bold Commerce"
+      ],
+      "js": {
+        "BOLD.csp.version": "([\\d\\.]+)\\;version:\\1"
+      },
+      "pricing": [
+        "low",
+        "recurring"
+      ],
+      "saas": true,
+      "scriptSrc": "cp.\\.boldapps\\.net/"
+    },
+    "icon": "Bold.png",
+    "website": "https://boldcommerce.com/custom-pricing"
+  },
+  {
+    "name": "Bold Motivator",
+    "category": "Shopify apps",
+    "categoryPriority": 8,
+    "definition": {
+      "description": "Bold Motivator motivate customers to spend more on a store with free shipping and gifts using a customizable banner that counts down how much more they have to buy.",
+      "implies": [
+        "Shopify",
+        "Bold Commerce"
+      ],
+      "pricing": [
+        "recurring",
+        "low"
+      ],
+      "saas": true,
+      "scriptSrc": "motivate\\.boldapps\\.net/"
+    },
+    "icon": "Bold.png",
+    "website": "https://boldcommerce.com/motivator"
+  },
+  {
+    "name": "Bold Options",
+    "category": "Ecommerce",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "Bold Options is a system that provides unlimited product options for selection and management.",
+      "js": {
+        "BOLD.options": "",
+        "BOLD.options.app_script_version": "([\\d\\.]+)\\;version:\\1"
+      },
+      "requires": "Shopify",
+      "saas": true,
+      "scriptSrc": "option\\.boldapps\\.net"
+    },
+    "icon": "BoldOptions.png",
+    "website": "https://boldcommerce.com/shopify"
+  },
+  {
+    "name": "Bold Page Builder",
+    "category": "Page builders",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "Bold Page Builder is a plugin or a theme component that allows users to structure and design responsive pages.",
+      "requires": "WordPress",
+      "scriptSrc": "/wp-content/plugins/bold-page-builder/"
+    },
+    "icon": "Bold Page Builder.png",
+    "website": "https://wordpress.org/plugins/bold-page-builder"
+  },
+  {
+    "name": "Bold Product Options",
+    "category": "Shopify apps",
+    "categoryPriority": 8,
+    "definition": {
+      "description": "Product Options is a Shopify app which allows customers to customize products with unlimited custom options built by Bold.",
+      "implies": [
+        "Shopify",
+        "Bold Commerce"
+      ],
+      "js": {
+        "BOLD.options.version": "([\\d\\.]+)\\;version:\\1"
+      },
+      "pricing": [
+        "low",
+        "recurring"
+      ],
+      "saas": true,
+      "scriptSrc": "option\\.boldapps\\.net/"
+    },
+    "icon": "Bold.png",
+    "website": "https://boldcommerce.com/product-options"
+  },
+  {
+    "name": "Bold Subscriptions",
+    "category": "Shopify apps",
+    "categoryPriority": 8,
+    "definition": {
+      "description": "Bold Subscriptions provides, API-driven customization options to build and scale a subscription service that fits a business.",
+      "implies": [
+        "Shopify",
+        "Bold Commerce"
+      ],
+      "js": {
+        "BOLD.subscriptions": ""
+      },
+      "pricing": [
+        "recurring",
+        "low",
+        "payg",
+        "poa"
+      ],
+      "saas": true,
+      "scriptSrc": "sub\\.boldapps\\.net/"
+    },
+    "icon": "Bold.png",
+    "website": "https://boldcommerce.com/shopify-subscription-app"
+  },
+  {
+    "name": "Bold Themes",
+    "category": "WordPress themes",
+    "categoryPriority": 7,
+    "definition": {
+      "description": "Bold Themes is an and WordPress themes.",
+      "implies": "WordPress",
+      "js": {
+        "BoldThemesURI": "",
+        "boldthemes_theme_loaded": "^true$"
+      },
+      "pricing": [
+        "onetime"
+      ]
+    },
+    "icon": "Bold Themes.png",
+    "website": "https://bold-themes.com/wordpress-themes-plugins/"
+  },
+  {
+    "name": "Bold Upsell",
+    "category": "Shopify apps",
+    "categoryPriority": 8,
+    "definition": {
+      "description": "Bold Upsell allows the substitution or attachment of products to the customers' carts.",
+      "implies": [
+        "Shopify",
+        "Bold Commerce"
+      ],
+      "js": {
+        "BOLD.upsell": ""
+      },
+      "pricing": [
+        "payg",
+        "recurring",
+        "low"
+      ],
+      "saas": true,
+      "scriptSrc": "upsells\\.boldapps\\.net/"
+    },
+    "icon": "Bold.png",
+    "website": "https://boldcommerce.com/upsell"
+  },
+  {
+    "name": "BoldGrid",
+    "category": "CMS",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "BoldGrid is a free website builder for WordPress websites.",
+      "dom": "link[rel='stylesheet'][href*='boldgrid'], link[rel='stylesheet'][href*='post-and-page-builder'], link[href*='.boldgrid.com']",
+      "requires": "WordPress",
+      "scriptSrc": "/wp-content/plugins/post-and-page-builder"
+    },
+    "icon": "",
+    "website": "https://boldgrid.com"
+  },
+  {
+    "name": "Bolt CMS",
+    "category": "CMS",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "Bolt is an open-source content management system (CMS) focused on simplicity and flexibility for developers building and managing websites and web applications.",
+      "implies": "PHP",
+      "meta": {
+        "generator": "Bolt"
+      },
+      "oss": true
+    },
+    "icon": "Bolt CMS.png",
+    "website": "https://bolt.cm"
+  },
+  {
+    "name": "Bolt Payments",
+    "category": "Payment processors",
+    "categoryPriority": 8,
+    "definition": {
+      "description": "Bolt powers a checkout experience designed to convert shoppers.",
+      "dom": "bolt-checkout-button",
+      "js": {
+        "BoltCheckout": "",
+        "BoltPopup": "",
+        "BoltTrack": "",
+        "bolt_callbacks": ""
+      },
+      "pricing": [
+        "poa"
+      ],
+      "saas": true,
+      "scriptSrc": [
+        "connect\\.bolt\\.com/",
+        "account\\.bolt\\.com/"
+      ],
+      "xhr": "connect\\.bolt\\.com"
+    },
+    "icon": "Bolt.png",
+    "website": "https://www.bolt.com/"
+  },
+  {
+    "name": "Bomb Bomb",
+    "category": "CRM",
+    "categoryPriority": 5,
+    "definition": {
+      "description": "BombBomb is a CRM platform that integrates lead capture and video messaging to manage customer relationships and enhance engagement throughout the sales process.",
+      "pricing": [
+        "low",
+        "recurring",
+        "poa"
+      ],
+      "saas": true,
+      "scripts": "\\.bombbomb\\.com"
+    },
+    "icon": "BombBomb.png",
+    "website": "https://bombbomb.com"
+  },
+  {
+    "name": "BON Loyalty",
+    "category": "Shopify apps",
+    "categoryPriority": 8,
+    "definition": {
+      "description": "BON Loyalty is a free rewards and referrals app that helps merchants increase customer engagement with captivating points, rewards & referral program.",
+      "js": {
+        "bonShopInfo.appearance": ""
+      },
+      "pricing": [
+        "freemium"
+      ],
+      "requires": "Shopify",
+      "saas": true,
+      "scriptSrc": "app\\.bonloyalty\\.com/"
+    },
+    "icon": "BON Loyalty.png",
+    "website": "https://bonloyalty.com"
+  },
+  {
+    "name": "Bonsai",
+    "category": "CRM",
+    "categoryPriority": 5,
+    "definition": {
+      "description": "Bonsai is a platform that creates, sends, and tracks proposals online for streamlined client communication and project management.",
+      "dom": "iframe[src*='app.hellobonsai.com/']",
+      "meta": {
+        "apple-mobile-web-app-title": "^Bonsai$"
+      },
+      "pricing": [
+        "low",
+        "recurring"
+      ],
+      "saas": true
+    },
+    "icon": "Bonsai.png",
+    "website": "https://www.hellobonsai.com"
+  },
+  {
+    "name": "Bontii",
+    "category": "Payment processors",
+    "categoryPriority": 8,
+    "definition": {
+      "description": "Bontii is a subscription module facilitating integration between webshop and payment solutions.",
+      "pricing": [
+        "mid",
+        "recurring"
+      ],
+      "saas": true,
+      "scriptSrc": "api\\.bontii\\.dk/"
+    },
+    "icon": "Bontii.png",
+    "website": "https://bontii.dk"
+  },
+  {
+    "name": "Book N Pay",
+    "category": "Ticket booking",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Book N Pay is a platform for booking and paying for various services and activities.",
+      "saas": true,
+      "scriptSrc": "\\.booknpay\\.net/"
+    },
+    "icon": "BookNPay.png",
+    "website": "https://booknpay.net"
+  },
+  {
+    "name": "Bookafy",
+    "category": "Appointment scheduling",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Bookafy is a service that offers appointment scheduling and booking solutions for businesses and professionals.",
+      "js": {
+        "bookafyPopup": "",
+        "openBookafyPopup": ""
+      },
+      "pricing": [
+        "freemium",
+        "low",
+        "recurring"
+      ],
+      "saas": true
+    },
+    "icon": "Bookafy.png",
+    "website": "https://bookafy.com"
+  },
+  {
+    "name": "Bookatable",
+    "category": "Reservations & delivery",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Bookatable is a restaurant table booking widget.",
+      "scriptSrc": "bda\\.bookatable\\.com/deploy/lbui\\.direct\\.min\\.js"
+    },
+    "icon": "Bookatable.png",
+    "website": "https://www.bookatable.co.uk"
+  },
+  {
+    "name": "BookBanket",
+    "category": "Appointment scheduling",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "BookBanket is a banquet management service designed to coordinate event planning and organize venue arrangements.",
+      "js": {
+        "bbanketMetrikaIdInc": "",
+        "bbanketWidget.addStyle": ""
+      },
+      "pricing": [
+        "mid",
+        "recurring"
+      ],
+      "saas": true,
+      "scriptSrc": "api\\.bbanket\\.com/"
+    },
+    "icon": "BookBanket.png",
+    "website": "https://bookbanket.ru"
+  },
+  {
+    "name": "Bookboost",
+    "category": "CRM",
+    "categoryPriority": 5,
+    "definition": {
+      "description": "Bookboost is a CRM designed to manage hotel guest interactions and improve guest retention.",
+      "js": {
+        "BookboostWebMessengerObject": ""
+      },
+      "pricing": [
+        "mid",
+        "recurring",
+        "poa"
+      ],
+      "saas": true,
+      "scriptSrc": "web-messenger\\.bookboost\\.io"
+    },
+    "icon": "Bookboost.png",
+    "website": "https://www.bookboost.io"
+  },
+  {
+    "name": "BookDinners",
+    "category": "Reservations & delivery",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "BookDinners is a restaurant table booking widget.",
+      "scriptSrc": "bookdinners\\.nl/widget\\.js"
+    },
+    "icon": "BookDinners.png",
+    "website": "https://www.bookdinners.nl"
+  },
+  {
+    "name": "Booked",
+    "category": "Appointment scheduling",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Booked is a scheduling solution designed for organizational use.",
+      "dom": "link[href*='css/booked.css']",
+      "pricing": [
+        "low",
+        "recurring"
+      ],
+      "saas": true
+    },
+    "icon": "Booked.png",
+    "website": "https://www.bookedscheduler.com/"
+  },
+  {
+    "name": "Bookeo",
+    "category": "Appointment scheduling",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Bookeo is a cloud-based booking and reservation solution that caters to tour operators, travel agencies, schools, therapists, photographers and event organizers.",
+      "dom": "a[href*='//bookeo.com/'], iframe[src*='//bookeo.com/']",
+      "js": {
+        "bookeo_start": "",
+        "bookeo_startMobileLabel": ""
+      },
+      "pricing": [
+        "low",
+        "recurring"
+      ],
+      "saas": true
+    },
+    "icon": "Bookeo.png",
+    "website": "https://www.bookeo.com"
+  },
+  {
+    "name": "Booker",
+    "category": "Appointment scheduling",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Booker is a spa and salon management platform that supports scheduling, client management, staff coordination, and payment processing.",
+      "saas": true,
+      "scripts": "api\\.booker\\.com"
+    },
+    "icon": "Booker.png",
+    "website": "https://www.mindbodyonline.com/business/booker"
+  },
+  {
+    "name": "Bookero",
+    "category": "Appointment scheduling",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Bookero is online booking system for you website or Facebook page.",
+      "js": {
+        "bookero_config": ""
+      },
+      "pricing": [
+        "low",
+        "recurring"
+      ],
+      "scriptSrc": "cdn\\.bookero\\.pl",
+      "url": "\\.bookero\\.(?:org|pl)"
+    },
+    "icon": "Bookero.png",
+    "website": "https://www.bookero.org"
+  },
+  {
+    "name": "Booking Experts",
+    "category": "Reservations & delivery",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Booking Experts is a reservation management system that integrates booking, availability, and pricing into a single platform.",
+      "pricing": [
+        "mid",
+        "recurring",
+        "poa"
+      ],
+      "saas": true,
+      "scriptSrc": "cdn-cms\\.bookingexperts\\.com"
+    },
+    "icon": "BookingExperts.png",
+    "website": "https://www.bookingexperts.com"
+  },
+  {
+    "name": "Booking Factory",
+    "category": "Reservations & delivery",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Booking Factory is a hotel management system that facilitates management of hotel operations.",
+      "pricing": [
+        "poa"
+      ],
+      "saas": true,
+      "scripts": "app\\.thebookingbutton\\.com"
+    },
+    "icon": "BookingFactory.png",
+    "website": "https://bookingfactory.io"
+  },
+  {
+    "name": "Booking.com",
+    "category": "Affiliate programs",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Booking.com is one of the largest ecommerce travel companies in the world.",
+      "scriptSrc": "aff\\.bstatic\\.com/"
+    },
+    "icon": "Booking.com.png",
+    "website": "https://www.booking.com/affiliate-program/v2/selfmanaged.html"
+  },
+  {
+    "name": "Booking.com widget",
+    "category": "Widgets",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Booking.com is one of the largest ecommerce travel companies in the world.",
+      "dom": "form[action*='.booking.com/'][target='_blank'], img[src*='q-xx.bstatic.com/']",
+      "implies": "Booking.com",
+      "scriptSrc": "q\\.bstatic\\.com/"
+    },
+    "icon": "Booking.com.png",
+    "website": "https://www.booking.com/affiliate-program/v2/selfmanaged.html"
+  },
+  {
+    "name": "Bookingkit",
+    "category": "Widgets",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Bookingkit is an online booking management solution.",
+      "js": {
+        "BookingKitApp": ""
+      },
+      "pricing": [
+        "low",
+        "recurring"
+      ],
+      "saas": true
+    },
+    "icon": "Bookingkit.png",
+    "website": "https://bookingkit.net/"
+  },
+  {
+    "name": "BookingKoala",
+    "category": "CMS",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "BookingKoala is a specialized SaaS for service businesses to automate scheduling, quotes, and billing.",
+      "pricing": [
+        "mid",
+        "recurring",
+        "onetime"
+      ],
+      "saas": true,
+      "scriptSrc": "cdn\\.bookingkoala\\.com"
+    },
+    "icon": "BookingKoala.png",
+    "website": "https://www.bookingkoala.com"
+  },
+  {
+    "name": "Bookitit",
+    "category": "Appointment scheduling",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Bookitit is an online scheduling system.",
+      "pricing": [
+        "low",
+        "recurring"
+      ],
+      "saas": true,
+      "scriptSrc": "app\\.bookitit\\.com/"
+    },
+    "icon": "Bookitit.png",
+    "website": "https://www.bookitit.com"
+  },
+  {
+    "name": "Booklux",
+    "category": "Appointment scheduling",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Booklux is an online booking system that enables users to schedule, manage, and organize reservations through a centralized digital platform.",
+      "pricing": [
+        "freemium",
+        "low",
+        "poa"
+      ],
+      "saas": true,
+      "scriptSrc": "app\\.booklux\\.com",
+      "scripts": "app\\.booklux\\.com"
+    },
+    "icon": "Booklux.png",
+    "website": "https://www.booklux.com"
+  },
+  {
+    "name": "Bookly",
+    "category": "WordPress plugins",
+    "categoryPriority": 8,
+    "definition": {
+      "description": "Bookly is a WordPress scheduling plugin that allows you to accept online reservations on a website and automate your booking system.",
+      "js": {
+        "BooklyL10n.daysShort": "",
+        "bookly": "",
+        "booklyCustomerProfile": ""
+      },
+      "pricing": [
+        "low",
+        "onetime"
+      ],
+      "requires": "WordPress",
+      "scriptSrc": "/wp-content/plugins/bookly-responsive-appointment-booking-tool/.+\\.js(?:\\?ver=(\\d+(?:\\.\\d+)+))?\\;version:\\1"
+    },
+    "icon": "bookly.png",
+    "website": "https://www.booking-wp-plugin.com"
+  },
+  {
+    "name": "BookManager",
+    "category": "Ecommerce",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "BookManager is a software solution for booksellers and vendors.",
+      "js": {
+        "webpackJsonpbookmanager": ""
+      },
+      "pricing": [
+        "poa"
+      ],
+      "saas": true,
+      "scriptSrc": "\\.bookmanager\\.com/"
+    },
+    "icon": "BookManager.png",
+    "website": "https://bookmanager.com"
+  },
+  {
+    "name": "BookStack",
+    "category": "Documentation",
+    "categoryPriority": 2,
+    "definition": {
+      "cookies": {
+        "bookstack_session": ""
+      },
+      "description": "BookStack is a simple, open-source, self-hosted, platform for organizing and storing information.",
+      "implies": [
+        "PHP",
+        "MySQL",
+        "Laravel"
+      ],
+      "oss": true
+    },
+    "icon": "BookStack.png",
+    "website": "https://www.bookstackapp.com"
+  },
+  {
+    "name": "Bookster",
+    "category": "CRM",
+    "categoryPriority": 5,
+    "definition": {
+      "description": "Bookster is a property management software designed for holiday rental owners and managers.",
+      "js": {
+        "bookster": ""
+      },
+      "pricing": [
+        "low",
+        "recurring"
+      ],
+      "saas": true,
+      "scriptSrc": "cdn\\.booksterhq\\.com/"
+    },
+    "icon": "Bookster.png",
+    "website": "https://www.booksterhq.com"
+  },
+  {
+    "name": "Booksy",
+    "category": "Widgets",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Booksy is a booking system for people looking to schedule appointments for health and beauty services.",
+      "js": {
+        "booksy": ""
+      },
+      "pricing": [
+        "low",
+        "recurring"
+      ],
+      "scriptSrc": "booksy\\.com/widget/code\\.js"
+    },
+    "icon": "Booksy.png",
+    "website": "https://booksy.com/"
+  },
+  {
+    "name": "Bookteq",
+    "category": "Reservations & delivery",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Bookteq is a sports facility booking software that enables schools, clubs, and councils to manage reservations online.",
+      "dom": "link[href*='.bookteq.com']",
+      "pricing": [
+        "low",
+        "recurring",
+        "poa"
+      ],
+      "saas": true,
+      "scripts": "widget\\.bookteq\\.com"
+    },
+    "icon": "Bookteq.png",
+    "website": "https://www.bookteq.com"
+  },
+  {
+    "name": "BookThatApp",
+    "category": "Shopify apps",
+    "categoryPriority": 8,
+    "definition": {
+      "description": "BookThatApp is a Shopify appointment booking, product rental and class booking app.",
+      "implies": "Shopify",
+      "js": {
+        "BookThatApp": ""
+      },
+      "pricing": [
+        "low",
+        "recurring"
+      ],
+      "scriptSrc": "\\.bookthatapp\\.com/"
+    },
+    "icon": "BookThatApp.png",
+    "website": "https://www.bookthatapp.com"
+  },
+  {
+    "name": "BookVisit",
+    "category": "Appointment scheduling",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "BookVisit is an online booking and channel management platform used by hotels and tourism organizations, primarily in Scandinavia.",
+      "js": {
+        "initBookVisitWidget": ""
+      },
+      "pricing": [
+        "poa"
+      ],
+      "saas": true,
+      "scriptSrc": "\\.bookvisit\\.com/"
+    },
+    "icon": "BookVisit.png",
+    "website": "https://bookvisit.com"
+  },
+  {
+    "name": "Booljs",
+    "category": "JavaScript frameworks",
+    "categoryPriority": 8,
+    "definition": {
+      "description": "Booljs is a JavaScript framework for building web applications on the Bun runtime.",
+      "headers": {
+        "x-powered-by": "^Bool Typescript$"
+      },
+      "oss": true
+    },
+    "icon": "Booljs.png",
+    "website": "https://booljs.com"
+  },
+  {
+    "name": "BOOM",
+    "category": "CMS",
+    "categoryPriority": 1,
+    "definition": {
+      "headers": {
+        "X-Supplied-By": "MANA"
+      },
+      "implies": "WordPress",
+      "meta": {
+        "generator": "^boom site builder$"
+      }
+    },
+    "icon": "boom.png",
+    "website": "https://manaandisheh.com"
+  },
+  {
+    "name": "Boomerang",
+    "category": "JavaScript libraries",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "boomerang is a JavaScript library that measures the page load time experienced by real users, commonly called RUM (Real User Measurement).",
+      "js": {
+        "BOOMR": "",
+        "BOOMR_lstart": "",
+        "BOOMR_mq": ""
+      },
+      "oss": true
+    },
+    "icon": "boomerang.png",
+    "website": "https://akamai.github.io/boomerang"
+  },
+  {
+    "name": "boomtime",
+    "category": "Marketing automation",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "boomtime is a full-service digital marketing platform.",
+      "dom": "form[action*='.boomtime.com']",
+      "saas": true,
+      "scriptSrc": "\\.boomtime\\.com"
+    },
+    "icon": "boomtime.png",
+    "website": "https://www.boomtime.com"
+  },
+  {
+    "name": "Boost Commerce",
+    "category": "Search engines",
+    "categoryPriority": 4,
+    "definition": {
+      "description": "Boost Commerce provides beautiful and advanced product filter and smart site search for Shopify stores to boost sales.",
+      "js": {
+        "bcSfFilterConfig.api.filterUrl": "services\\.mybcapps\\.com/",
+        "boostPFSAppConfig.api.filterUrl": "services\\.mybcapps\\.com/"
+      },
+      "pricing": [
+        "payg",
+        "recurring"
+      ],
+      "requires": "Shopify",
+      "saas": true
+    },
+    "icon": "Boost Commerce.png",
+    "website": "https://boostcommerce.net"
+  },
+  {
+    "name": "Boost.ai",
+    "category": "CRM",
+    "categoryPriority": 5,
+    "definition": {
+      "description": "Boost.ai is a conversational AI platform designed to increase self-service rates and elevate customer satisfaction levels through end-to-end solutions.",
+      "dom": "link[href*='.boost.ai']",
+      "js": {
+        "boost": "",
+        "boostChatPanel": "",
+        "boostInit": ""
+      },
+      "scriptSrc": "\\.boost\\.ai/chatPanel/"
+    },
+    "icon": "BoostAI.png",
+    "website": "https://boost.ai"
+  },
+  {
+    "name": "Booster Page Speed Optimizer",
+    "category": "Shopify apps",
+    "categoryPriority": 8,
+    "definition": {
+      "description": "The Page Speed Optimizer is a Shopify app built by BoosterApps.",
+      "pricing": [
+        "freemium"
+      ],
+      "requires": "Shopify",
+      "scriptSrc": "/assets/booster-page-speed-optimizer\\.js"
+    },
+    "icon": "BoosterApps.png",
+    "website": "https://apps.shopify.com/page-speed-optimizer"
+  },
+  {
+    "name": "Bootic",
+    "category": "Ecommerce",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "Bootic is an ecommerce platform from Chile.",
+      "js": {
+        "Bootic.assetsHost": "assets\\.btcdn\\.co"
+      },
+      "meta": {
+        "author": "^Bootic$"
+      },
+      "pricing": [
+        "mid",
+        "recurring"
+      ],
+      "saas": true
+    },
+    "icon": "Bootic.png",
+    "website": "https://www.bootic.io"
+  },
+  {
+    "name": "Bootpay",
+    "category": "Payment processors",
+    "categoryPriority": 8,
+    "definition": {
+      "description": "Bootpay is a payment integration service from Korea that enables businesses to process online transactions.",
+      "pricing": [
+        "payg"
+      ],
+      "saas": true,
+      "scriptSrc": "\\.bootpay\\.co\\.kr/"
+    },
+    "icon": "Bootpay.png",
+    "website": "https://www.bootpay.co.kr"
+  },
+  {
+    "name": "Bootstrap",
+    "category": "UI frameworks",
+    "categoryPriority": 7,
+    "definition": {
+      "description": "Bootstrap is an open-source front-end framework with CSS and JavaScript components for responsive sites.",
+      "dom": {
+        "body[data-bs-theme]": {
+          "attributes": {
+            "data-bs-theme": "^(.*)$"
+          }
+        },
+        "link[href*=\"cdn.jsdelivr.net/npm/bootstrap\"]": {
+          "attributes": {
+            "href": "bootstrap@([\\d.]+)"
+          }
+        },
+        "style": {
+          "text": "--bs-(?:gutter|emphasis|space-x|tertiary-bg|secondary-color)"
+        }
+      },
+      "js": {
+        "bootstrap.Alert": "",
+        "bootstrap.Alert.VERSION": "^(.+)$\\;version:\\1",
+        "jQuery.fn.tooltip.Constructor.VERSION": "^(.+)$\\;version:\\1"
+      },
+      "scriptSrc": [
+        "bootstrap(?:[^>]*?([0-9a-fA-F]{7,40}|[\\d]+(?:.[\\d]+(?:.[\\d]+)?)?)|)[^>]*?(?:\\.min)?\\.js\\;version:\\1"
+      ]
+    },
+    "icon": "Bootstrap.png",
+    "website": "https://getbootstrap.com"
+  },
+  {
+    "name": "Bootstrap Icons",
+    "category": "Font scripts",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Bootstrap Icons is a growing library of SVG icons that are designed by @mdo and maintained by the Bootstrap Team.",
+      "dom": {
+        "link[href*='bootstrap-icons']": {
+          "attributes": {
+            "href": "bootstrap-icons(?:@|/)?([\\d\\.]+)?\\;version:\\1"
+          }
+        }
+      },
+      "oss": true
+    },
+    "icon": "Bootstrap Icons.png",
+    "website": "https://icons.getbootstrap.com"
+  },
+  {
+    "name": "Bootstrap Table",
+    "category": "JavaScript libraries",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Bootstrap Table is a JavaScript plugin for building data tables with Bootstrap.",
+      "dom": "link[href*='bootstrap-table.min.css']",
+      "implies": [
+        "Bootstrap",
+        "jQuery"
+      ],
+      "scriptSrc": "bootstrap-table(?:\\.min)?\\.js"
+    },
+    "icon": "Bootstrap Table.png",
+    "website": "https://bootstrap-table.wenzhixin.net.cn/"
+  },
+  {
+    "name": "Booxi",
+    "category": "Appointment scheduling",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Booxi is a cloud-based appointment management platform for small to midsize businesses.",
+      "js": {
+        "booxi": "",
+        "booxiController": "",
+        "bxe_core": ""
+      },
+      "pricing": [
+        "low",
+        "recurring"
+      ],
+      "saas": true,
+      "scriptSrc": "/bxe_core\\.js"
+    },
+    "icon": "Booxi.png",
+    "website": "https://www.booxi.com"
+  },
+  {
+    "name": "Borderfree",
+    "category": "Cross border ecommerce",
+    "categoryPriority": 6,
+    "definition": {
+      "cookies": {
+        "bfx.apiKey:": "^[\\w\\d-]+$",
+        "bfx.country:": "^\\w+$",
+        "bfx.language": "^\\w+$",
+        "bfx.logLevel": "^\\w+$"
+      },
+      "description": "Borderfree is a cross-border ecommerce solutions provider.",
+      "js": {
+        "bfx._apiKey": "",
+        "bfx._brand": ""
+      },
+      "pricing": [
+        "poa"
+      ],
+      "saas": true,
+      "scriptSrc": [
+        "global\\.prd\\.borderfree\\.com",
+        "wm\\.prd\\.borderfree\\.com",
+        "bfx-objects\\.prd\\.borderfree\\.com"
+      ]
+    },
+    "icon": "Borderfree.png",
+    "website": "https://www.borderfree.com"
+  },
+  {
+    "name": "Borlabs Cookie",
+    "category": "WordPress plugins",
+    "categoryPriority": 8,
+    "definition": {
+      "description": "Borlabs Cookie is a GDPR cookie consent plugin for WordPress.",
+      "dom": "#BorlabsCookieBox",
+      "js": {
+        "borlabsCookieConfig": ""
+      },
+      "pricing": [
+        "low",
+        "onetime"
+      ],
+      "requires": "WordPress"
+    },
+    "icon": "Borlabs Cookie.png",
+    "website": "https://borlabs.io/borlabs-cookie/"
+  },
+  {
+    "name": "Bot9",
+    "category": "Live chat",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Bot9 is an AI chatbot builder, tailored for customer support.",
+      "js": {
+        "BOT9_DATA.bot9Id": "",
+        "Bot9ChatbotInstance": "",
+        "bot9CopyCodeToClipboard": ""
+      },
+      "pricing": [
+        "mid",
+        "recurring",
+        "poa"
+      ],
+      "saas": true
+    },
+    "icon": "Bot9.png",
+    "website": "https://bot9.ai"
+  },
+  {
+    "name": "Botble CMS",
+    "category": "CMS",
+    "categoryPriority": 1,
+    "definition": {
+      "cookies": {
+        "botble_session": ""
+      },
+      "description": "Botble CMS is an open-source content management system built on Laravel.",
+      "headers": {
+        "CMS-Version": "^(.+)$\\;version:\\1\\;confidence:0"
+      },
+      "implies": "Laravel"
+    },
+    "icon": "BotbleCMS.png",
+    "website": "https://botble.com"
+  },
+  {
+    "name": "botBrains",
+    "category": "Live chat",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "botBrains is an AI-based platform offering customer support chatbots that handle inquiries and improve response times.",
+      "js": {
+        "$botbrains": "",
+        "botbrainsCleanup": ""
+      },
+      "pricing": [
+        "mid",
+        "recurring",
+        "poa"
+      ],
+      "saas": true,
+      "scriptSrc": "chat\\.botbrains\\.io"
+    },
+    "icon": "botBrains.png",
+    "website": "https://www.botbrains.io"
+  },
+  {
+    "name": "Botco.ai",
+    "category": "Live chat",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Botco.ai is a platform that provides generative AI chatbot solutions to support customer engagement, automate conversations, and deliver information across digital channels.",
+      "js": {
+        "BotcoWebchat.Events": ""
+      },
+      "pricing": [],
+      "saas": true,
+      "scriptSrc": "\\.botco\\.ai/"
+    },
+    "icon": "Botco.png",
+    "website": "https://botco.ai"
+  },
+  {
+    "name": "Botfaqtor",
+    "category": "Security",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Botfaqtor is a cybersecurity platform that aims to mitigate bot traffic and click fraud using customizable filtering rules.",
+      "js": {
+        "Botfaqtor": ""
+      },
+      "pricing": [
+        "low",
+        "recurring"
+      ],
+      "saas": true,
+      "scriptSrc": "cdn\\.botfaqtor\\.ru"
+    },
+    "icon": "Botfaqtor.png",
+    "website": "https://botfaqtor.ru"
+  },
+  {
+    "name": "Bothive",
+    "category": "Marketing automation",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Bothive is a platform that automates repetitive tasks, enhances collaboration, reduces email reliance, and improves customer relationships by prioritizing meaningful interactions.",
+      "js": {
+        "Bothive.widget": ""
+      },
+      "saas": true
+    },
+    "icon": "Bothive.png",
+    "website": "https://bothive.be"
+  },
+  {
+    "name": "Botmind",
+    "category": "Live chat",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Botmind is a software that automates responses to frequently asked questions.",
+      "js": {
+        "botmindWidget": ""
+      },
+      "pricing": [
+        "recurring",
+        "poa"
+      ],
+      "saas": true,
+      "scriptSrc": "\\.botmind\\.io/"
+    },
+    "icon": "Botmind.png",
+    "website": "https://www.botmind.io"
+  },
+  {
+    "name": "BotPenguin",
+    "category": "Live chat",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "BotPenguin is an AI chatbot creator for websites, WhatsApp, Facebook, and Telegram.",
+      "js": {
+        "BotPenguin": "",
+        "BotPenguinWindow": ""
+      },
+      "pricing": [
+        "freemium",
+        "low",
+        "recurring",
+        "poa"
+      ],
+      "saas": true,
+      "scriptSrc": "cdn\\.botpenguin\\.com/"
+    },
+    "icon": "BotPenguin.png",
+    "website": "https://botpenguin.com"
+  },
+  {
+    "name": "Botpress",
+    "category": "Live chat",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Botpress is a conversational AI platform that empowers individuals and teams of all sizes to design, build, and deploy AI-based chatbots for various applications.",
+      "js": {
+        "botpressWebChat.init": ""
+      },
+      "pricing": [
+        "freemium",
+        "mid",
+        "recurring",
+        "poa"
+      ],
+      "saas": true
+    },
+    "icon": "Botpress.png",
+    "website": "https://botpress.com"
+  },
+  {
+    "name": "Botsify",
+    "category": "Live chat",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Botsify is a platform that enables businesses to create chatbots without requiring any coding knowledge.",
+      "js": {
+        "botsify.load": "",
+        "setbotsifyIcon": ""
+      },
+      "pricing": [
+        "low",
+        "recurring",
+        "poa"
+      ],
+      "saas": true
+    },
+    "icon": "Botsify.png",
+    "website": "https://botsify.com"
+  },
+  {
+    "name": "Botsonic",
+    "category": "Live chat",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Botsonic is a no-code, custom AI chatbot builder that enables businesses to interact with their website visitors/users through natural language conversations.",
+      "js": {
+        "Botsonic": "",
+        "botsonicConfig-Botsonic": "",
+        "botsonic_widget": "",
+        "loaded-Botsonic": ""
+      },
+      "pricing": [
+        "low",
+        "recurring"
+      ],
+      "saas": true
+    },
+    "icon": "Botsonic.png",
+    "website": "https://botsonic.com"
+  },
+  {
+    "name": "Botsplash",
+    "category": "Live chat",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Botsplash is a communication platform that manages conversations across SMS, web chat, email, voice, and AI in real time from a single interface.",
+      "js": {
+        "$botsplash": "",
+        "BOTSPLASH_APP_ID": ""
+      },
+      "pricing": [
+        "poa"
+      ],
+      "saas": true,
+      "scriptSrc": "chatcdn\\.botsplash\\.com/"
+    },
+    "icon": "Botsplash.png",
+    "website": "https://www.botsplash.com"
+  },
+  {
+    "name": "BotStar",
+    "category": "Live chat",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "BotStar is a platform for creating chatbots for websites and messaging applications.",
+      "js": {
+        "BotStar.appId": "",
+        "BotStarApi": "",
+        "BotStarUp": ""
+      },
+      "pricing": [
+        "freemium",
+        "mid",
+        "recurring",
+        "payg"
+      ],
+      "saas": true
+    },
+    "icon": "BotStar.png",
+    "website": "https://botstar.com"
+  },
+  {
+    "name": "Bottle",
+    "category": "Reservations & delivery",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Bottle is a software for meal delivery businesses, enhancing operational efficiency and customer management.",
+      "implies": [
+        "Vue.js",
+        "Stripe"
+      ],
+      "js": {
+        "webpackChunkbottle_merchant_vue": ""
+      },
+      "pricing": [
+        "mid",
+        "recurring",
+        "payg"
+      ],
+      "saas": true
+    },
+    "icon": "Bottle.png",
+    "website": "https://bottle.com"
+  },
+  {
+    "name": "Bottle360",
+    "category": "Ecommerce",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "Bottle360 is a winery ecommerce platform that provides branded storefronts and order management for direct-to-consumer wine sales.",
+      "meta": {
+        "platform": "B360\\shttps?://www.bottlethreesixty.com"
+      },
+      "pricing": [
+        "mid",
+        "recurring"
+      ],
+      "saas": true
+    },
+    "icon": "Bottle360.png",
+    "website": "https://bottlethreesixty.com"
+  },
+  {
+    "name": "BotUp",
+    "category": "Live chat",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "BotUp is a chatbot software that helps build your chatbot without coding.",
+      "js": {
+        "_Botup": ""
+      },
+      "pricing": [
+        "low",
+        "recurring",
+        "poa"
+      ],
+      "saas": true
+    },
+    "icon": "BotUp.png",
+    "website": "https://botup.com"
+  },
+  {
+    "name": "Boulevard",
+    "category": "Appointment scheduling",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Boulevard is a business management platform tailored to streamline appointment-based operations, specifically designed for the wellness industry.",
+      "dom": "iframe[src*='.boulevard.io']",
+      "pricing": [
+        "mid",
+        "recurring"
+      ],
+      "saas": true,
+      "scriptSrc": "\\.joinboulevard\\.com/"
+    },
+    "icon": "Boulevard.png",
+    "website": "https://www.joinblvd.com"
+  },
+  {
+    "name": "Bounce Commerce",
+    "category": "Personalization",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Bounce Commerce is a provider of AI-based engagement solutions that enhance conversion rates by assisting customers in finding the right products.",
+      "js": {
+        "baBounceManagement": "",
+        "bavBounceManagement": ""
+      },
+      "saas": true,
+      "scriptSrc": "api\\.bounce-commerce\\.de"
+    },
+    "icon": "BounceCommerce.png",
+    "website": "https://www.bounce-commerce.de"
+  },
+  {
+    "name": "BounceHelp",
+    "category": "Analytics",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "BounceHelp is a website engagement platform that enables real-time visitor interaction, behavior tracking, and on-site communication tools to help analyze user activity and improve engagement across web pages.",
+      "saas": true,
+      "scripts": "code\\.bouncehelp\\.com"
+    },
+    "icon": "BounceHelp.png",
+    "website": "https://bouncehelp.com"
+  },
+  {
+    "name": "Boutiq",
+    "category": "Shopify apps",
+    "categoryPriority": 8,
+    "definition": {
+      "description": "Boutiq is a personal video shopping solution.",
+      "js": {
+        "caazamApp": ""
+      },
+      "pricing": [
+        "mid",
+        "recurring"
+      ],
+      "requires": "Shopify",
+      "saas": true
+    },
+    "icon": "Boutiq.png",
+    "website": "https://www.getboutiq.com"
+  },
+  {
+    "name": "Boutir",
+    "category": "Ecommerce",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "Boutir is a platform offering a minimalist shop interface and design system.",
+      "pricing": [
+        "mid",
+        "recurring",
+        "poa"
+      ],
+      "saas": true,
+      "scriptSrc": "static\\.boutir\\.com/"
+    },
+    "icon": "Boutir.png",
+    "website": "https://www.boutir.com"
+  },
+  {
+    "name": "BowNow",
+    "category": "Marketing automation",
+    "categoryPriority": 9,
+    "definition": {
+      "cookies": {
+        "bownow_act": "",
+        "bownow_aid": "",
+        "bownow_cid": "",
+        "bownow_mbid": ""
+      },
+      "description": "BowNow is a marketing automation tool with business card management, sales support, analysis, and email magazine functions.",
+      "js": {
+        "_bownow_ts": ""
+      },
+      "pricing": [
+        "freemium",
+        "low",
+        "recurring"
+      ],
+      "saas": true
+    },
+    "icon": "BowNow.png",
+    "website": "https://bow-now.jp"
+  },
+  {
+    "name": "Bowtie",
+    "category": "CRM",
+    "categoryPriority": 5,
+    "definition": {
+      "description": "Bowtie is an AI-based messaging platform for businesses that allows customers to book appointments, buy products, and ask questions.",
+      "dom": "div#bowtie-widget-container",
+      "js": {
+        "bowtieDataToken": ""
+      },
+      "pricing": [
+        "poa"
+      ],
+      "saas": true
+    },
+    "icon": "Bowtie.png",
+    "website": "https://www.bowtie.ai"
+  },
+  {
+    "name": "Boxmode",
+    "category": "Page builders",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "Boxmode is a drag-and-drop website builder designed for creating websites across various niches.",
+      "js": {
+        "BOXMODE_PROJECT_ID": "",
+        "_BoxmodeConfig": ""
+      },
+      "pricing": [
+        "freemium",
+        "low",
+        "recurring"
+      ],
+      "saas": true,
+      "scriptSrc": "storage\\.boxmode\\.com"
+    },
+    "icon": "Boxmode.png",
+    "website": "https://www.boxmode.com"
+  },
+  {
+    "name": "Boxtal",
+    "category": "Shipping carriers",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Boxtal is a cloud-based multi-carrier shipping solution.",
+      "requiresCategory": 6,
+      "text": [
+        "\\bBoxtal\\b"
+      ]
+    },
+    "icon": "Boxtal.png",
+    "website": "https://www.boxtal.com"
+  },
+  {
+    "name": "Bpost",
+    "category": "Shipping carriers",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Bpost, also known as the Belgian Post Group, is the Belgian company responsible for the delivery of national and international mail.",
+      "requiresCategory": 6,
+      "text": [
+        "\\bBpost\\b"
+      ]
+    },
+    "icon": "Bpost.png",
+    "website": "https://www.bpost.be"
+  },
+  {
+    "name": "Brafton",
+    "category": "Marketing automation",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Brafton is a creative content marketing platform that provides services for content strategy, creation, and distribution to help organizations engage audiences and support digital marketing efforts.",
+      "saas": true,
+      "scriptSrc": "\\.brafton\\.com"
+    },
+    "icon": "Brafton.png",
+    "website": "https://www.brafton.com"
+  },
+  {
+    "name": "Brainlead",
+    "category": "Marketing automation",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Brainlead is a marketing automation software.",
+      "saas": true,
+      "scripts": "app\\.brainlead\\.it"
+    },
+    "icon": "Brainlead.png",
+    "website": "https://brainlead.it"
+  },
+  {
+    "name": "Braintree",
+    "category": "Payment processors",
+    "categoryPriority": 8,
+    "definition": {
+      "description": "Braintree, a division of PayPal, specializes in mobile and web payment systems for ecommerce companies.",
+      "js": {
+        "Braintree": "",
+        "Braintree.version": "^(.+)$\\;version:\\1"
+      },
+      "scriptSrc": "js\\.braintreegateway\\.com"
+    },
+    "icon": "Braintree.png",
+    "website": "https://www.braintreepayments.com"
+  },
+  {
+    "name": "Branch",
+    "category": "Marketing automation",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Branch is a mobile deep linking system to increase engagement and retention.",
+      "js": {
+        "branch.setBranchViewData": "",
+        "branch_callback__0": ""
+      },
+      "pricing": [
+        "poa",
+        "freemium"
+      ],
+      "saas": true,
+      "scriptSrc": [
+        "cdn\\.branch\\.io",
+        "app\\.link/_r\\?sdk=web([\\d.]+)\\;version:\\1"
+      ]
+    },
+    "icon": "Branch.png",
+    "website": "https://branch.io"
+  },
+  {
+    "name": "BrandBuilderAI",
+    "category": "Marketing automation",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "BrandBuilderAI is a system designed to automate marketing and lead generation processes.",
+      "pricing": [
+        "mid",
+        "recurring"
+      ],
+      "saas": true,
+      "scripts": "\\.brandbuilderai\\.com"
+    },
+    "icon": "BrandBuilderAI.png",
+    "website": "https://brandbuilderai.com"
+  },
+  {
+    "name": "Brandfolder",
+    "category": "Digital asset management",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Brandfolder is a cloud-based digital asset management platform.",
+      "js": {
+        "Brandfolder.account": ""
+      },
+      "pricing": [
+        "poa"
+      ],
+      "saas": true,
+      "scriptSrc": "cdn\\.brandfolder\\.com/"
+    },
+    "icon": "Brandfolder.png",
+    "website": "https://brandfolder.com"
+  },
+  {
+    "name": "Brandnamic",
+    "category": "Marketing automation",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Brandnamic is a hospitality platform that provides software, marketing, and consulting services for managing operations, customer engagement, and digital presence.",
+      "js": {
+        "brandnamic.constants": ""
+      },
+      "meta": {
+        "publisher": "^Brandnamic GmbH"
+      },
+      "saas": true
+    },
+    "icon": "Brandnamic.png",
+    "website": "https://www.brandnamic.com"
+  },
+  {
+    "name": "Brandquiz",
+    "category": "Surveys",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Brandquiz is a platform for creating quizzes and surveys to capture leads, collect feedback, and engage audiences.",
+      "js": {
+        "brandquizEmbed": ""
+      },
+      "pricing": [
+        "mid",
+        "recurring",
+        "poa"
+      ],
+      "saas": true,
+      "scriptSrc": "app\\.brandquiz\\.io"
+    },
+    "icon": "Brandquiz.png",
+    "website": "https://www.brandquiz.io"
+  },
+  {
+    "name": "BrandRep",
+    "category": "Marketing automation",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "BrandRep is a local internet marketing solution that supports website online presence, search visibility, and customer engagement across digital channels.",
+      "pricing": [
+        "high",
+        "recurring",
+        "poa"
+      ],
+      "saas": true,
+      "scriptSrc": "www\\.brandrep\\.com/"
+    },
+    "icon": "BrandRep.png",
+    "website": "https://www.brandrep.com"
+  },
+  {
+    "name": "Braze",
+    "category": "Marketing automation",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Braze is a customer engagement platform that delivers messaging experiences across push, email, in-product, and more.",
+      "js": {
+        "appboy": "",
+        "appboyQueue": "",
+        "braze.BrazeSdkMetadata": "",
+        "brazeQueue": ""
+      },
+      "pricing": [
+        "poa"
+      ],
+      "saas": true,
+      "scriptSrc": "js\\.appboycdn\\.com/web-sdk/([\\d.]+)\\;version:\\1"
+    },
+    "icon": "Braze.png",
+    "website": "https://www.braze.com"
+  },
+  {
+    "name": "Bread",
+    "category": "Payment processors",
+    "categoryPriority": 8,
+    "definition": {
+      "description": "Bread is a buy now, pay later platform for ecommerce websites.",
+      "dom": "#bread-mini-cart-btn",
+      "js": {
+        "BreadCalc": "",
+        "BreadError": "",
+        "BreadLoaded": "",
+        "BreadShopify": "",
+        "bread.appHost": ""
+      },
+      "pricing": [
+        "poa"
+      ],
+      "saas": true,
+      "scriptSrc": "\\.getbread\\.com"
+    },
+    "icon": "Bread.png",
+    "website": "https://www.breadpayments.com"
+  },
+  {
+    "name": "Bread & Butter",
+    "category": "Customer data platform",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Bread & Butter is a platform that offers a first-party data CDP for lead generation.",
+      "js": {
+        "BreadButter.breadbutter": ""
+      },
+      "pricing": [
+        "freemium",
+        "mid",
+        "recurring"
+      ],
+      "saas": true,
+      "scriptSrc": "api\\.breadbutter\\.io"
+    },
+    "icon": "BreadButter.png",
+    "website": "https://breadbutter.io"
+  },
+  {
+    "name": "Breakdance",
+    "category": "Page builders",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "Breakdance is a page builder that features a drag-and-drop interface for users to create pages using full site editing functionality.",
+      "js": {
+        "BreakdanceFrontend": "",
+        "BreakdanceHeaderBuilder": "",
+        "BreakdanceSwiper": ""
+      },
+      "pricing": [
+        "freemium",
+        "low",
+        "recurring"
+      ],
+      "saas": true
+    },
+    "icon": "Breakdance.png",
+    "website": "https://breakdance.com"
+  },
+  {
+    "name": "Breeze",
+    "category": "Ecommerce frontends",
+    "categoryPriority": 6,
+    "definition": {
+      "description": "Breeze is an open-source frontend framework designed for Magento.",
+      "js": {
+        "breeze.getScopeId": ""
+      },
+      "oss": true,
+      "pricing": [
+        "freemium"
+      ],
+      "requires": "Magento"
+    },
+    "icon": "Breeze.png",
+    "website": "https://breezefront.com"
+  },
+  {
+    "name": "Breezy HR",
+    "category": "Recruitment & staffing",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Breezy HR is a recruiting software and applicant tracking system designed to streamline hiring processes.",
+      "pricing": [
+        "freemium",
+        "mid",
+        "recurring"
+      ],
+      "saas": true,
+      "scripts": "\\.breezy\\.hr"
+    },
+    "icon": "BreezyHR.png",
+    "website": "https://breezy.hr"
+  },
+  {
+    "name": "Breinify",
+    "category": "Personalization",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Breinify is a personalization engine that enables brands to create personalized digital experiences at an individual level across web, email, SMS and app channels.",
+      "js": {
+        "Breinify.version": "([\\d\\.]+)\\;version:\\1"
+      },
+      "pricing": [
+        "poa"
+      ],
+      "saas": true
+    },
+    "icon": "Breinify.png",
+    "website": "https://home.breinify.ai"
+  },
+  {
+    "name": "Brella",
+    "category": "Appointment scheduling",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Brella is an event networking platform that matches attendees, enables meeting scheduling, and supports in-person, virtual, and hybrid events.",
+      "headers": {
+        "X-Brella-Media-Type": ""
+      },
+      "pricing": [],
+      "saas": true,
+      "scriptSrc": "\\.brella\\.io/"
+    },
+    "icon": "Brella.png",
+    "website": "https://www.brella.io"
+  },
+  {
+    "name": "Brevo",
+    "category": "Live chat",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Brevo is a live chat system designed for customer support and engagement on websites.",
+      "dom": "iframe[src*='meet.brevo.com']",
+      "js": {
+        "BrevoConversations": ""
+      },
+      "pricing": [
+        "freemium",
+        "low",
+        "recurring",
+        "poa"
+      ],
+      "saas": true
+    },
+    "icon": "Brevo.png",
+    "website": "https://www.brevo.com"
+  },
+  {
+    "name": "Bricks",
+    "category": "Page builders",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "Bricks is a WordPress theme that lets you visually build performant WordPress sites.",
+      "pricing": [
+        "low",
+        "onetime"
+      ],
+      "requires": "WordPress",
+      "scriptSrc": "/wp-content/themes/bricks/assets/"
+    },
+    "icon": "Bricks.png",
+    "website": "https://bricksbuilder.io"
+  },
+  {
+    "name": "Bricksite",
+    "category": "Page builders",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "Bricksite is a free website online tool where clients can create free accounts with various themes and features.",
+      "js": {
+        "brickSite.common.apiUrls.base": "\\.bricksite\\.com"
+      },
+      "meta": {
+        "generator": "^Bricksite$"
+      },
+      "pricing": [
+        "freemium",
+        "low",
+        "recurring"
+      ],
+      "saas": true
+    },
+    "icon": "Bricksite.png",
+    "website": "https://bricksite.io"
+  },
+  {
+    "name": "BridgerPay",
+    "category": "Payment processors",
+    "categoryPriority": 8,
+    "definition": {
+      "description": "BridgerPay is a payment operations platform designed to scale with businesses of any size.",
+      "headers": {
+        "Content-Security-Policy": "\\.bridgerpay\\.com"
+      },
+      "saas": true
+    },
+    "icon": "BridgerPay.png",
+    "website": "https://bridgerpay.com"
+  },
+  {
+    "name": "Bridgetown",
+    "category": "Static site generator",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "Bridgetown is an open-source static site generator built with Ruby, facilitating the creation of fast and efficient websites by generating static HTML and CSS files.",
+      "dom": "link[href^='/_bridgetown/static/']",
+      "implies": "Ruby",
+      "oss": true,
+      "scriptSrc": "^/_bridgetown/static/.+\\.js$"
+    },
+    "icon": "Bridgetown.png",
+    "website": "https://www.bridgetownrb.com"
+  },
+  {
+    "name": "Brightcove",
+    "category": "Video players",
+    "categoryPriority": 7,
+    "definition": {
+      "description": "Brightcove is an online video platform for hosting, streaming, monetizing, and analyzing video.",
+      "dom": "iframe[src*='players.brightcove.'], link[href*='players.brightcove.']",
+      "pricing": [
+        "mid",
+        "recurring"
+      ],
+      "saas": true,
+      "scripts": "players\\.brightcove\\.net/"
+    },
+    "icon": "Brightcove.png",
+    "website": "https://www.brightcove.com"
+  },
+  {
+    "name": "BrightEdge",
+    "category": "SEO",
+    "categoryPriority": 8,
+    "definition": {
+      "description": "BrightEdge is a SEO solution and content performance marketing platform.",
+      "js": {
+        "BEJSSDK.CLIENT_VERSION": "([\\d\\.]+)\\;version:\\1",
+        "_bright3.VERSION": "([\\d\\.]+)\\;version:\\1",
+        "be_sdk_options": ""
+      },
+      "pricing": [
+        "poa"
+      ],
+      "saas": true,
+      "scriptSrc": "\\.brightedge\\.com/"
+    },
+    "icon": "BrightEdge.png",
+    "website": "https://www.brightedge.com"
+  },
+  {
+    "name": "BrightInfo",
+    "category": "Marketing automation",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "BrightInfo is an automated content personalization solution.",
+      "js": {
+        "_BI_": "\\;confidence:50",
+        "_biq": "\\;confidence:50",
+        "biJsUrl": "//app\\.brightinfo\\.com"
+      },
+      "pricing": [
+        "poa",
+        "recurring"
+      ],
+      "saas": true,
+      "scriptSrc": "app\\.brightinfo\\.com"
+    },
+    "icon": "BrightInfo.png",
+    "website": "https://www.brightinfo.com"
+  },
+  {
+    "name": "BrightLocal",
+    "category": "SEO",
+    "categoryPriority": 8,
+    "definition": {
+      "description": "BrightLocal is a local SEO dashboard for websites.",
+      "pricing": [
+        "low",
+        "recurring",
+        "poa"
+      ],
+      "saas": true,
+      "scriptSrc": "\\.brightlocal\\.com/"
+    },
+    "icon": "BrightLocal.png",
+    "website": "https://www.brightlocal.com"
+  },
+  {
+    "name": "Brightspot",
+    "category": "CMS",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "Brightspot is an enterprise content management system for managing and publishing digital content.",
+      "headers": {
+        "X-Powered-By": "^Brightspot$"
+      },
+      "implies": "Java",
+      "js": {
+        "wpJsonpBrightspot": ""
+      },
+      "scriptSrc": "\\.brightspotcdn\\.com"
+    },
+    "icon": "Brightspot.png",
+    "website": "https://www.brightspot.com"
+  },
+  {
+    "name": "Brilliant Web-to-Lead",
+    "category": "WordPress plugins",
+    "categoryPriority": 8,
+    "definition": {
+      "description": "Brilliant Web-to-Lead plugin facilitates the technical integration between WordPress installations and Salesforce CRM accounts, enabling the exchange and synchronization of data.",
+      "implies": "Salesforce",
+      "requires": "WordPress",
+      "scriptSrc": "/wp-content/plugins/salesforce-wordpress-to-lead/"
+    },
+    "icon": "Brilliant Web-to-Lead.png",
+    "website": "https://brilliantplugins.com/downloads/salesforce/"
+  },
+  {
+    "name": "Brimble",
+    "category": "PaaS",
+    "categoryPriority": 8,
+    "definition": {
+      "description": "Brimble is a cloud platform for deploying frontend web applications.",
+      "headers": {
+        "server": "^Brimble$",
+        "x-brimble-id": ""
+      },
+      "pricing": [
+        "freemium",
+        "low",
+        "recurring"
+      ]
+    },
+    "icon": "brimble.png",
+    "website": "https://brimble.io"
+  },
+  {
+    "name": "Bringie",
+    "category": "A/B Testing",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Bringie is a conversion optimization platform that analyzes user behavior and performance metrics to enhance website effectiveness and increase engagement outcomes.",
+      "saas": true,
+      "scriptSrc": "app\\.bringie\\.com"
+    },
+    "icon": "Bringie.png",
+    "website": "https://www.bringie.com"
+  },
+  {
+    "name": "Brink Commerce",
+    "category": "Ecommerce",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "Brink Commerce is a headless commerce API platform enabling businesses to manage and deliver ecommerce functionality through decoupled APIs.",
+      "pricing": [
+        "poa"
+      ],
+      "saas": true,
+      "scripts": "\\.brinkcommerce\\.com"
+    },
+    "icon": "BrinkCommerce.png",
+    "website": "https://www.brinkcommerce.com"
+  },
+  {
+    "name": "Briqpay",
+    "category": "Payment processors",
+    "categoryPriority": 8,
+    "definition": {
+      "description": "Briqpay is a payment optimization platform that streamlines business payment processes through its Payments Unleashed solution.",
+      "js": {
+        "_briqpay.checkout": ""
+      },
+      "saas": true,
+      "scriptSrc": "api\\.briqpay\\.com"
+    },
+    "icon": "Briqpay.png",
+    "website": "https://briqpay.com"
+  },
+  {
+    "name": "Brivity",
+    "category": "CRM",
+    "categoryPriority": 5,
+    "definition": {
+      "description": "Brivity is a real estate CRM and software platform that helps agents manage contacts, automate workflows, track transactions, and support business development and deal management.",
+      "js": {
+        "getBrivityHomeMiddlewareBaseUrl": ""
+      },
+      "pricing": [
+        "poa"
+      ],
+      "saas": true,
+      "scriptSrc": "cdn1\\.brivityidx\\.com"
+    },
+    "icon": "Brivity.png",
+    "website": "https://www.brivity.com"
+  },
+  {
+    "name": "Brizy",
+    "category": "Page builders",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "Brizy is a visual website builder that allows users to create and design websites using drag-and-drop functionality without the need for coding skills.",
+      "js": {
+        "BrizyLibs.Flatpickr": "",
+        "BrizyProLibs": "",
+        "Brz.emit": ""
+      },
+      "pricing": [
+        "low",
+        "recurring"
+      ],
+      "saas": true
+    },
+    "icon": "Brizy.png",
+    "website": "https://www.brizy.io"
+  },
+  {
+    "name": "Broadstreet",
+    "category": "Advertising",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Broadstreet is an ad manager that caters specifically to the needs of direct, digital ad sales.",
+      "js": {
+        "broadstreet": ""
+      },
+      "pricing": [
+        "mid",
+        "recurring"
+      ],
+      "saas": true,
+      "scriptSrc": "cdn\\.broadstreetads\\.com"
+    },
+    "icon": "Broadstreet.png",
+    "website": "https://broadstreetads.com"
+  },
+  {
+    "name": "Bronto",
+    "category": "Marketing automation",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Bronto is a cloud-based email marketing automation software.",
+      "js": {
+        "BrontoShopify": "",
+        "bronto.versions.sca": "(.+)\\;version:\\1",
+        "brontoCookieConsent": ""
+      },
+      "pricing": [
+        "poa"
+      ],
+      "saas": true,
+      "scriptSrc": "(?:snip|cdn)\\.bronto\\.com"
+    },
+    "icon": "Bronto.png",
+    "website": "https://bronto.com"
+  },
+  {
+    "name": "Brownie",
+    "category": "CMS",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "Brownie is a framework, CMS, ecommerce and ERP omni-channel platform to manage your entire business in one cloud solution.",
+      "dom": "a[href*='browniesuite.com'][target='_blank'] img[src*='brownie']",
+      "headers": {
+        "X-Powered-By": "Brownie"
+      },
+      "implies": [
+        "PHP",
+        "MySQL",
+        "Amazon Web Services",
+        "Bootstrap",
+        "jQuery"
+      ],
+      "pricing": [
+        "mid",
+        "recurring",
+        "poa",
+        "payg"
+      ],
+      "saas": true,
+      "scriptSrc": "assets\\.youthsrl\\.com/brownie"
+    },
+    "icon": "Brownie.png",
+    "website": "https://www.browniesuite.com"
+  },
+  {
+    "name": "Browsee",
+    "category": "Analytics",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Browsee is a user behavior analytics tool that helps track and understand visitor interactions on a website.",
+      "js": {
+        "_browsee.apiKey": ""
+      },
+      "pricing": [
+        "low",
+        "recurring"
+      ],
+      "saas": true
+    },
+    "icon": "Browsee.png",
+    "website": "https://browsee.io"
+  },
+  {
+    "name": "Browser-Update.org",
+    "category": "Widgets",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Browser-update.org is a tool to unobtrusively notify visitors that they should update their web browser in order to use a website.",
+      "js": {
+        "$bu_.version": "^([\\d\\.]+)$\\;version:\\1",
+        "$bu_getBrowser": ""
+      }
+    },
+    "icon": "Browser-Update.org.png",
+    "website": "https://browser-update.org"
+  },
+  {
+    "name": "BRT",
+    "category": "Shipping carriers",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "BRT, also known as Bartolini, is an Italian-based logistics service provider.",
+      "requiresCategory": 6,
+      "text": [
+        "\\bBRT\\b"
+      ]
+    },
+    "icon": "BRT.png",
+    "website": "https://www.brt.it"
+  },
+  {
+    "name": "BRYNK",
+    "category": "Fundraising & donations",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "BRYNK is a platform for managing memberships, donors, events, and payments or fundraising activities.",
+      "pricing": [
+        "mid",
+        "recurring"
+      ],
+      "saas": true,
+      "scriptSrc": "cdn\\.brynk\\.org"
+    },
+    "icon": "BRYNK.png",
+    "website": "https://www.brynk.com"
+  },
+  {
+    "name": "Bsale",
+    "category": "Ecommerce",
+    "categoryPriority": 1,
+    "definition": {
+      "cookies": {
+        "_bsalemarket_session": ""
+      },
+      "description": "Bsale is a store management solution for retail businesses that sell both in store and online.",
+      "implies": "Nginx",
+      "js": {
+        "Bsale.version": "([\\d.]+)\\;version:\\1"
+      },
+      "meta": {
+        "autor": "Bsale",
+        "generator": "Bsale"
+      },
+      "pricing": [
+        "mid",
+        "recurring"
+      ],
+      "saas": true
+    },
+    "icon": "Bsale.png",
+    "website": "https://www.bsale.cl"
+  },
+  {
+    "name": "bSecure",
+    "category": "Payment processors",
+    "categoryPriority": 8,
+    "definition": {
+      "description": "bSecure is an one-click checkout solution for selling your products all across the globe instantly.",
+      "js": {
+        "bsecure_js_object": ""
+      },
+      "pricing": [
+        "payg"
+      ],
+      "saas": true
+    },
+    "icon": "bSecure.png",
+    "website": "https://www.bsecure.pk"
+  },
+  {
+    "name": "BSmart",
+    "category": "Ecommerce",
+    "categoryPriority": 1,
+    "definition": {
+      "cookies": {
+        "bsmartstate": ""
+      },
+      "description": "BSmart is an ecommerce platform, programmed by Microline.",
+      "js": {
+        "BSmartConfirmWindow": "",
+        "bsGetBSmartStock": "",
+        "bsmartPriceList": ""
+      },
+      "pricing": [
+        "poa"
+      ],
+      "saas": true
+    },
+    "icon": "BSmart.png",
+    "website": "https://www.bsmart.co.il/?utm_source=wappalyzer&utm_medium=referral"
+  },
+  {
+    "name": "Bsport",
+    "category": "Appointment scheduling",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Bsport is a fitness/boutique studio management software for scheduling, memberships, and client management.",
+      "js": {
+        "BsportWidget.el_list_id": "",
+        "runtimeBsport": ""
+      },
+      "pricing": [
+        "poa"
+      ],
+      "saas": true,
+      "scriptSrc": "cdn\\.bsport\\.io"
+    },
+    "icon": "Bsport.png",
+    "website": "https://pro.bsport.io"
+  },
+  {
+    "name": "BSS Commerce",
+    "category": "Ecommerce",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "BSS Commerce is an ecommerce platform providing technology solutions for B2B, B2C, and B2B2C businesses.",
+      "js": {
+        "BSS_PL.$": "",
+        "bss-po-js": ""
+      },
+      "saas": true,
+      "scripts": "\\.bsscommerce\\.com"
+    },
+    "icon": "BSSCommerce.png",
+    "website": "https://bsscommerce.com"
+  },
+  {
+    "name": "BTOLEAD",
+    "category": "Marketing automation",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "BTOLEAD is B2B lead generation software that enables businesses to identify and connect with potential customers.",
+      "pricing": [
+        "low",
+        "recurring"
+      ],
+      "saas": true,
+      "scripts": "track\\.btolead\\.it"
+    },
+    "icon": "BTOLEAD.png",
+    "website": "https://btolead.it"
+  },
+  {
+    "name": "Bubble",
+    "category": "Page builders",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "Bubble is a no-code platform that lets anyone build web apps without writing any code.",
+      "headers": {
+        "x-bubble-capacity-limit": "",
+        "x-bubble-capacity-used": "",
+        "x-bubble-perf": ""
+      },
+      "implies": "Node.js",
+      "js": {
+        "_bubble_page_load_data": "",
+        "bubble_environment": "",
+        "bubble_hostname_modifier": "",
+        "bubble_version": ""
+      },
+      "pricing": [
+        "low",
+        "freemium",
+        "recurring"
+      ],
+      "saas": true
+    },
+    "icon": "Bubble.png",
+    "website": "https://bubble.io"
+  },
+  {
+    "name": "BuckyDrop",
+    "category": "Fulfilment",
+    "categoryPriority": 6,
+    "definition": {
+      "description": "BuckyDrop is a drop-shipping service specializing in sourcing, fulfillment, and operations across Chinese ecommerce platforms.",
+      "js": {
+        "buckyShop.addCSS": ""
+      },
+      "pricing": [
+        "freemium",
+        "low",
+        "recurring"
+      ],
+      "saas": true,
+      "scriptSrc": "cdn\\.mybuckyshop\\.com"
+    },
+    "icon": "BuckyDrop.png",
+    "website": "https://www.buckydrop.com"
+  },
+  {
+    "name": "Budbee",
+    "category": "Shipping carriers",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Budbee is a tech company that operates a logistics service for ecommerce.",
+      "requiresCategory": 6,
+      "text": [
+        "\\bBudbee\\b"
+      ]
+    },
+    "icon": "Budbee.png",
+    "website": "https://app.budbee.com/"
+  },
+  {
+    "name": "Buddy eCommerce",
+    "category": "Ecommerce",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "Buddy eCommerce is a multi-tenant software-as-a-service (SaaS) ecommerce platform that enables businesses to create and manage branded storefront websites with centralized infrastructure and scalable online retail functionality.",
+      "headers": {
+        "X-Buddy-Ecommerce": "",
+        "X-Powered-By": "^Buddy eCommerce$"
+      },
+      "meta": {
+        "generator": "^Buddy eCommerce$"
+      },
+      "saas": true
+    },
+    "icon": "BuddyeCommerce.png",
+    "website": "https://hellobuddy.app"
+  },
+  {
+    "name": "BuddyPress",
+    "category": "WordPress plugins",
+    "categoryPriority": 8,
+    "definition": {
+      "description": "BuddyPress is designed to allow schools, companies, sports teams, or any other niche community to start their own social network or communication tool.",
+      "requires": "WordPress",
+      "scriptSrc": "/wp-content/plugins/buddypress/.+\\.js(?:\\?ver=(\\d+(?:\\.\\d+)+))?\\;version:\\1"
+    },
+    "icon": "BuddyPress.png",
+    "website": "https://buddypress.org"
+  },
+  {
+    "name": "Bugcrowd",
+    "category": "Security",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Bugcrowd is a crowdsourced cybersecurity platform for bug bounties, pentesting, and vulnerability disclosure.",
+      "dns": {
+        "TXT": [
+          "bugcrowd-verification"
+        ]
+      }
+    },
+    "icon": "Bugcrowd.png",
+    "website": "https://www.bugcrowd.com"
+  },
+  {
+    "name": "BugHerd",
+    "category": "Issue trackers",
+    "categoryPriority": 2,
+    "definition": {
+      "description": "BugHerd is a cloud-based feedback collection and bug management tool.",
+      "js": {
+        "BugHerdConfig": ""
+      },
+      "pricing": [
+        "recurring",
+        "low"
+      ],
+      "saas": true,
+      "scriptSrc": "\\.bugherd\\.com/"
+    },
+    "icon": "BugHerd.png",
+    "website": "https://bugherd.com"
+  },
+  {
+    "name": "Buglog",
+    "category": "Issue trackers",
+    "categoryPriority": 2,
+    "definition": {
+      "description": "Buglog is a tool for creating and sharing bug reports in real-time directly from the browser.",
+      "js": {
+        "buglog": ""
+      },
+      "pricing": [
+        "freemium",
+        "low",
+        "recurring"
+      ],
+      "saas": true,
+      "scriptSrc": "api\\.buglog\\.io/"
+    },
+    "icon": "Buglog.png",
+    "website": "https://buglog.com"
+  },
+  {
+    "name": "BugSnag",
+    "category": "Issue trackers",
+    "categoryPriority": 2,
+    "definition": {
+      "description": "Bugsnag is a cross-platform error monitoring, reporting, and resolution software.",
+      "js": {
+        "Bugsnag": "",
+        "bugsnag": "",
+        "bugsnagClient": ""
+      },
+      "pricing": [
+        "payg",
+        "freemium",
+        "recurring"
+      ],
+      "saas": true,
+      "scriptSrc": "/bugsnag.*\\.js"
+    },
+    "icon": "BugSnag.png",
+    "website": "https://bugsnag.com"
+  },
+  {
+    "name": "Bugzilla",
+    "category": "Issue trackers",
+    "categoryPriority": 2,
+    "definition": {
+      "cookies": {
+        "Bugzilla_login_request_cookie": ""
+      },
+      "description": "Bugzilla is an open-source bug and issue tracking system.",
+      "dom": "main[id*='bugzilla-body'], span[id*='information'][class*='header_addl_info']",
+      "implies": "Perl",
+      "js": {
+        "BUGZILLA": ""
+      },
+      "meta": {
+        "generator": "Bugzilla ?([\\d.]+)?\\;version:\\1"
+      }
+    },
+    "icon": "Bugzilla.png",
+    "website": "https://www.bugzilla.org"
+  },
+  {
+    "name": "Builder.io",
+    "category": "CMS",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "Builder.io is a headless CMS with a drag-and-drop visual editor that lets you build and optimize digital experiences with speed and flexibility.",
+      "dom": "[data-builder-content-id], img[src*='cdn.builder.io']",
+      "pricing": [
+        "low",
+        "freemium",
+        "recurring"
+      ],
+      "saas": true,
+      "xhr": "cdn\\.builder\\.io"
+    },
+    "icon": "Builder.png",
+    "website": "https://builder.io"
+  },
+  {
+    "name": "Buildertrend",
+    "category": "Miscellaneous",
+    "categoryPriority": 10,
+    "definition": {
+      "dom": "iframe[src*='buildertrend.net'], script[src*='buildertrend.net']",
+      "pricing": [
+        "mid",
+        "recurring"
+      ],
+      "saas": true
+    },
+    "icon": "Buildertrend.png",
+    "website": "https://buildertrend.com"
+  },
+  {
+    "name": "Buildify",
+    "category": "Page builders",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "Buildify is a drag-and-drop page builder system that enables users to visually create and arrange web page layouts without requiring coding knowledge.",
+      "js": {
+        "buildifyFrontend": "",
+        "buildifyFrontendConfig": ""
+      },
+      "pricing": [
+        "freemium",
+        "recurring"
+      ],
+      "saas": true,
+      "scriptSrc": "/Aheadworks_Buildify/js/"
+    },
+    "icon": "Buildify.png",
+    "website": "https://buildify.shop"
+  },
+  {
+    "name": "Buildium",
+    "category": "CRM",
+    "categoryPriority": 5,
+    "definition": {
+      "description": "Buildium is a property management system that supports leasing, accounting, maintenance tracking, and communication for residential and association property portfolios.",
+      "pricing": [
+        "mid",
+        "recurring"
+      ],
+      "saas": true,
+      "scriptSrc": "info\\.buildium\\.com"
+    },
+    "icon": "Buildium.png",
+    "website": "https://www.buildium.com"
+  },
+  {
+    "name": "Buildout",
+    "category": "Marketing automation",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Buildout is a marketing platform focused on commercial real estate listings, analytics, and promotional workflows for brokers, landlords, and property teams.",
+      "js": {
+        "BuildOut.embed": ""
+      },
+      "pricing": [
+        "mid",
+        "recurring"
+      ],
+      "saas": true,
+      "scriptSrc": "//buildout\\.com/api\\.js"
+    },
+    "icon": "Buildout.png",
+    "website": "https://www.buildout.com"
+  },
+  {
+    "name": "Bullseye",
+    "category": "Geolocation",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Bullseye is a store locator software designed for location marketers, providing tools to help customers find nearby stores easily.",
+      "headers": {
+        "content-security-policy": "\\.bullseyelocations\\.com"
+      },
+      "js": {
+        "bullseyeTracking": "",
+        "bullseyelistener": ""
+      },
+      "pricing": [
+        "mid",
+        "recurring",
+        "poa"
+      ],
+      "saas": true
+    },
+    "icon": "Bullseye.png",
+    "website": "https://www.bullseyelocations.com"
+  },
+  {
+    "name": "Bulma",
+    "category": "UI frameworks",
+    "categoryPriority": 7,
+    "definition": {
+      "description": "Bulma is an open-source CSS framework based on Flexbox.",
+      "dom": {
+        "link[href*='bulma']": {
+          "attributes": {
+            "href": "(?:([\\d\\.]+)/css/)?bulma(?:-docs)?\\.min\\.css\\;version:\\1"
+          }
+        },
+        "link[href*='bulma-'][href$='.min.css']": {
+          "attributes": {
+            "href": "bulma-([\\d\\.]+)\\.min\\.css\\;version:\\1"
+          }
+        }
+      },
+      "js": {
+        "Bulma.VERSION": "([\\d\\.]+)\\;version:\\1"
+      },
+      "oss": true
+    },
+    "icon": "Bulma.png",
+    "website": "https://bulma.io"
+  },
+  {
+    "name": "Bump",
+    "category": "Documentation",
+    "categoryPriority": 2,
+    "definition": {
+      "description": "Bump is an API contract management platform that helps document and track APIs by identifying changes in API structure, and keeping developers informed through an elegant documentation.",
+      "dom": "body[data-bump]",
+      "pricing": [
+        "recurring",
+        "freemium",
+        "low"
+      ],
+      "saas": true,
+      "scriptSrc": "bump\\.sh/packs/js/"
+    },
+    "icon": "Bump.png",
+    "website": "https://bump.sh"
+  },
+  {
+    "name": "Bunny",
+    "category": "CDN",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Bunny is a content delivery and edge cloud platform with CDN, storage, streaming, and security services.",
+      "dom": "[src*='.b-cdn.net'],[data-src*='.b-cdn.net']",
+      "headers": {
+        "Server": "^BunnyCDN"
+      }
+    },
+    "icon": "Bunny.png",
+    "website": "https://bunny.net"
+  },
+  {
+    "name": "Bunny Fonts",
+    "category": "Font scripts",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Bunny Fonts is an open-source, privacy-first web font platform designed to put privacy back into the internet.",
+      "dom": "link[href*='fonts.bunny.net']",
+      "implies": "Bunny",
+      "oss": true
+    },
+    "icon": "Bunny.png",
+    "website": "https://fonts.bunny.net"
+  },
+  {
+    "name": "Bunting",
+    "category": "A/B Testing",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Bunting is a website personalization and AB testing tool.",
+      "js": {
+        "$_Bunting": ""
+      },
+      "pricing": [
+        "low",
+        "recurring"
+      ],
+      "saas": true
+    },
+    "icon": "Bunting.png",
+    "website": "http://getbunting.com"
+  },
+  {
+    "name": "Busify",
+    "category": "Ticket booking",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Busify is a bus software platform that enables operators to issue tickets, enhance customer experiences, and manage fleets.",
+      "dom": "iframe[src*='.app.busify.com/'], link[href*='app.busify.com/']",
+      "saas": true
+    },
+    "icon": "Busify.png",
+    "website": "https://www.busify.com"
+  },
+  {
+    "name": "Business Catalyst",
+    "category": "CMS",
+    "categoryPriority": 1,
+    "definition": {
+      "scriptSrc": "CatalystScripts"
+    },
+    "icon": "Business Catalyst.png",
+    "website": "https://businesscatalyst.com"
+  },
+  {
+    "name": "Business Website Builder",
+    "category": "CMS",
+    "categoryPriority": 1,
+    "definition": {
+      "url": "https?://[^.]+\\.business\\.page"
+    },
+    "icon": "Google.png",
+    "website": "https://businesswebsites.google.com/welcome"
+  },
+  {
+    "name": "ButterCMS",
+    "category": "CMS",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "ButterCMS is a SaaS headless CMS with APIs for managing website and app content.",
+      "dom": "div[data-bg*='cdn.buttercms.com/'], img[src*='cdn.buttercms.com/'], link[href*='cdn.buttercms.com'], a[href*='cdn.buttercms.com/']",
+      "pricing": [
+        "mid",
+        "recurring",
+        "poa"
+      ]
+    },
+    "icon": "butter-cms.png",
+    "website": "https://buttercms.com"
+  },
+  {
+    "name": "ButterMove",
+    "category": "Ecommerce",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "ButterMove is a platform designed to streamline the process of moving homes by offering users a simplified approach to manage tasks, schedule services, and coordinate logistics.",
+      "saas": true,
+      "scriptSrc": "widget\\.buttermove\\.com"
+    },
+    "icon": "ButterMove.png",
+    "website": "https://www.buttermove.com"
+  },
+  {
+    "name": "Buttonizer",
+    "category": "Widgets",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Buttonizer is a widget that enables website owners to incorporate custom and attention-grabbing call-to-action (CTA) buttons into their website design.",
+      "js": {
+        "Buttonizer": ""
+      },
+      "pricing": [
+        "freemium",
+        "recurring",
+        "low"
+      ],
+      "scriptSrc": [
+        "wp-content/plugins/buttonizer-multifunctional-button/",
+        "cdn\\.buttonizer\\.io/"
+      ]
+    },
+    "icon": "Buttonizer.png",
+    "website": "https://buttonizer.pro"
+  },
+  {
+    "name": "Buy me a coffee",
+    "category": "Widgets",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Buy me a coffee is a service for online content creators that they may use to receive tips and donations to support their work.",
+      "dom": "a[href*='www.buymeacoffee.com/'][target='_blank']",
+      "pricing": [
+        "payg"
+      ],
+      "saas": true,
+      "scriptSrc": "cdnjs\\.buymeacoffee\\.com/([\\d.]+)\\;version:\\1"
+    },
+    "icon": "Buy me a coffee.png",
+    "website": "https://www.buymeacoffee.com"
+  },
+  {
+    "name": "Buy with Prime",
+    "category": "Miscellaneous",
+    "categoryPriority": 10,
+    "definition": {
+      "description": "Buy with Prime is a feature offered by Amazon that allows Amazon Prime members to make purchases with the benefits associated with their Prime membership.",
+      "implies": "Amazon Pay",
+      "js": {
+        "bwp.sku": ""
+      },
+      "pricing": [
+        "recurring"
+      ],
+      "saas": true,
+      "scriptSrc": "code\\.buywithprime\\.amazon\\.com/"
+    },
+    "icon": "",
+    "website": "https://buywithprime.amazon.com"
+  },
+  {
+    "name": "Buyapowa",
+    "category": "Referral marketing",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Buyapowa is a scalable referral marketing and advocacy platform designed for all industries.",
+      "js": {
+        "Buyapowa.CanaryCheck": ""
+      },
+      "pricing": [
+        "poa",
+        "recurring"
+      ],
+      "saas": true,
+      "scriptSrc": "cdn\\.co-buying\\.com/"
+    },
+    "icon": "Buyapowa.png",
+    "website": "https://www.buyapowa.com"
+  },
+  {
+    "name": "Buyee",
+    "category": "Widgets",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Buyee is a widget that facilitates purchasing products from Japan.",
+      "saas": true,
+      "scripts": "\\.buyee\\.jp"
+    },
+    "icon": "Buyee.png",
+    "website": "https://buyee.jp"
+  },
+  {
+    "name": "Buyist",
+    "category": "Ecommerce",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "Buyist is a code-less ecommerce platform designed for performance marketers.",
+      "js": {
+        "buyistApp.buttonService": "",
+        "buyistAppData": ""
+      }
+    },
+    "icon": "Buyist.png",
+    "website": "https://buyist.com"
+  },
+  {
+    "name": "BuySafe",
+    "category": "Security",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "BuySafe is a website seal that signifies adherence to stringent safety standards, ensuring secure online transactions and safeguarding user data.",
+      "js": {
+        "buySAFE": ""
+      },
+      "pricing": [
+        "mid",
+        "recurring",
+        "poa"
+      ],
+      "saas": true,
+      "scriptSrc": "seal\\.buysafe\\.com/"
+    },
+    "icon": "BuySafe.png",
+    "website": "https://www.buysafe.com"
+  },
+  {
+    "name": "BuySellAds",
+    "category": "Advertising",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "BuySellAds is a marketplace for advertising, newsletter sponsorships, and publisher monetization.",
+      "js": {
+        "_bsa": "",
+        "_bsaPRO": "",
+        "_bsap": "",
+        "_bsap_serving_callback": ""
+      },
+      "scriptSrc": [
+        "^https?://s\\d\\.buysellads\\.com/",
+        "servedby-buysellads\\.com/monetization(?:\\.[\\w\\d]+)?\\.js"
+      ]
+    },
+    "icon": "BuySellAds.png",
+    "website": "https://buysellads.com"
+  },
+  {
+    "name": "Buz Club",
+    "category": "CRM",
+    "categoryPriority": 5,
+    "definition": {
+      "description": "Buz Club is a provider of private club management software featuring real-time integration.",
+      "pricing": [
+        "mid",
+        "recurring"
+      ],
+      "saas": true,
+      "scriptSrc": "secure\\.buzclubsoftware\\.com"
+    },
+    "icon": "BuzClub.png",
+    "website": "https://buzsoftware.com"
+  },
+  {
+    "name": "BuzzBuilder",
+    "category": "Marketing automation",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "BuzzBuilder is an automated sales platform that generates qualified leads through email campaigns, LinkedIn engagement, and follow-up calls.",
+      "js": {
+        "buzzbuilder": ""
+      },
+      "pricing": [
+        "mid",
+        "recurring"
+      ],
+      "saas": true,
+      "scriptSrc": "app\\.buzzbuilderpro\\.com/"
+    },
+    "icon": "BuzzBuilder.png",
+    "website": "https://buzzbuilderpro.com"
+  },
+  {
+    "name": "bValidator",
+    "category": "JavaScript libraries",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "bValidator is a jQuery plug-in for client side form validation.",
+      "js": {
+        "bValidator": ""
+      },
+      "oss": true,
+      "requires": "jQuery",
+      "scriptSrc": "/jquery\\.bvalidator\\.js"
+    },
+    "icon": "bValidator.png",
+    "website": "https://code.google.com/archive/p/bvalidator"
+  },
+  {
+    "name": "Bynder",
+    "category": "Digital asset management",
+    "categoryPriority": 9,
+    "definition": {
+      "cookies": {
+        "bynder": "^[\\dA-Z]+-[\\dA-Z]+-[\\dA-Z]+-[\\dA-Z]+$"
+      },
+      "description": "Bynder is a cloud-based marketing platform where brands create, find, and use all their digital content.",
+      "js": {
+        "Bynder.cloudfront": "\\.cloudfront\\.net/frontend/([\\d\\.]+)/\\;version:\\1"
+      },
+      "pricing": [
+        "payg",
+        "mid",
+        "recurring"
+      ],
+      "saas": true
+    },
+    "icon": "Bynder.png",
+    "website": "https://www.bynder.com"
+  },
+  {
+    "name": "Byscuit",
+    "category": "Cookie compliance",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Byscuit is a tool for managing cookies on websites, allowing users to control and customize their cookie preferences for enhanced privacy and browsing experience.",
+      "js": {
+        "onloadByscuit": ""
+      },
+      "pricing": [
+        "poa"
+      ],
+      "saas": true,
+      "scriptSrc": "api\\.byscuit\\.com/"
+    },
+    "icon": "Byscuit.png",
+    "website": "https://www.byscuit.com"
+  }
+]

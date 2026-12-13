@@ -1,0 +1,4232 @@
+[
+  {
+    "name": "Labrador CMS",
+    "category": "CMS",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "Labrador CMS is a cloud-based CMS for professional publishers and newsrooms.",
+      "pricing": [
+        "high",
+        "recurring"
+      ],
+      "saas": true,
+      "scripts": "Device from labrador"
+    },
+    "icon": "LabradorCMS.png",
+    "website": "https://www.labradorcms.com"
+  },
+  {
+    "name": "Ladipage",
+    "category": "Page builders",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "Ladipage is a landing page designing platform that helps businesses to promote sales by advertising their products and services.",
+      "js": {
+        "LadiPageApp": "",
+        "LadiPageCommand": "",
+        "LadiPageScript": ""
+      },
+      "pricing": [
+        "freemium",
+        "low",
+        "recurring"
+      ],
+      "saas": true,
+      "scriptSrc": "w\\.ladicdn\\.com/"
+    },
+    "icon": "Ladipage.png",
+    "website": "https://ladipage.vn"
+  },
+  {
+    "name": "Laga Widget",
+    "category": "Widgets",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Laga Widget is a tool for car dismantlers to search and manage parts within their inventory.",
+      "js": {
+        "laga-widget": "",
+        "lagaWidgetOptions": ""
+      },
+      "saas": true
+    },
+    "icon": "LagaWidget.png",
+    "website": "https://laga.se"
+  },
+  {
+    "name": "Lagoon",
+    "category": "PaaS",
+    "categoryPriority": 8,
+    "definition": {
+      "description": "The Open Source Application Delivery Platform for Kubernetes.",
+      "headers": {
+        "X-LAGOON": "",
+        "x-lagoon": ""
+      },
+      "oss": true
+    },
+    "icon": "lagoon.png",
+    "website": "https://lagoon.sh/"
+  },
+  {
+    "name": "Landbot",
+    "category": "Live chat",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Landbot is a no code conversational chatbots, conversational landing pages and website, interactive survey and lead generation bot.",
+      "js": {
+        "LandbotLivechat": "",
+        "initLandbot": ""
+      },
+      "pricing": [
+        "recurring",
+        "freemium",
+        "mid"
+      ],
+      "scriptSrc": "\\.landbot\\.io/.*-([\\d\\.]+)\\.js"
+    },
+    "icon": "landbot.png",
+    "website": "https://landbot.io"
+  },
+  {
+    "name": "Landingi",
+    "category": "Page builders",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "Landingi is a platform for automating the creation, management, and optimization of landing pages.",
+      "js": {
+        "landingiInternalDetails": ""
+      },
+      "pricing": [
+        "freemium",
+        "low",
+        "recurring"
+      ],
+      "saas": true,
+      "scriptSrc": "scripts\\.assets-landingi\\.com"
+    },
+    "icon": "Landingi.png",
+    "website": "https://landingi.com"
+  },
+  {
+    "name": "LandingPress",
+    "category": "WordPress themes",
+    "categoryPriority": 7,
+    "definition": {
+      "description": "LandingPress is a WordPress theme.",
+      "pricing": [
+        "onetime",
+        "low",
+        "recurring"
+      ],
+      "requires": "WordPress",
+      "scriptSrc": "/wp-content/themes/landingpress-wp/.+script\\.min\\.js(?:\\?ver=(\\d+(?:\\.\\d+)+))?\\;version:\\1"
+    },
+    "icon": "LandingPress.png",
+    "website": "https://landingpress.net"
+  },
+  {
+    "name": "langify",
+    "category": "Translation",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "langify translate your shop into multiple languages. langify comes with a visual configurator that allows you to add language switchers that integrate into your existing design.",
+      "js": {
+        "Langify": "",
+        "langify": "",
+        "langify.settings.switcher.version": "([\\d\\.]+)\\;version:\\1"
+      },
+      "pricing": [
+        "low",
+        "recurring"
+      ],
+      "requiresCategory": 6,
+      "saas": true
+    },
+    "icon": "langify.png",
+    "website": "https://langify-app.com"
+  },
+  {
+    "name": "LangShop",
+    "category": "Shopify apps",
+    "categoryPriority": 8,
+    "definition": {
+      "description": "LangShop is an app for translating Shopify stores.",
+      "implies": "Shopify",
+      "js": {
+        "LangShop": "",
+        "LangShopConfig": "",
+        "LangShopSDK": ""
+      },
+      "pricing": [
+        "low",
+        "recurring",
+        "freemium"
+      ],
+      "saas": true,
+      "scriptSrc": "\\.langshop\\.app/"
+    },
+    "icon": "LangShop.png",
+    "website": "https://langshop.io"
+  },
+  {
+    "name": "Laravel",
+    "category": "Web frameworks",
+    "categoryPriority": 7,
+    "definition": {
+      "cookies": {
+        "laravel_session": ""
+      },
+      "description": "Laravel is a free, open-source PHP web framework.",
+      "implies": "PHP",
+      "js": {
+        "Laravel": ""
+      },
+      "oss": true
+    },
+    "icon": "Laravel.png",
+    "website": "https://laravel.com"
+  },
+  {
+    "name": "Laravel Echo",
+    "category": "JavaScript libraries",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Laravel Echo is a JavaScript library that makes it painless to subscribe to channels and listen for events broadcast by Laravel.",
+      "implies": "Laravel",
+      "js": {
+        "Echo.connector": "",
+        "echo.connector": ""
+      }
+    },
+    "icon": "Laravel Echo.png",
+    "website": "https://laravel.com/docs/broadcasting#client-side-installation"
+  },
+  {
+    "name": "Lasso CRM",
+    "category": "CRM",
+    "categoryPriority": 5,
+    "definition": {
+      "description": "Lasso CRM is a new home sales CRM solution for builders, developers, and new homes agencies.",
+      "js": {
+        "LassoAnalytics": ""
+      },
+      "pricing": [
+        "poa"
+      ],
+      "saas": true,
+      "scriptSrc": "\\.lassocrm\\.com/"
+    },
+    "icon": "LassoCRM.png",
+    "website": "https://www.ecisolutions.com/products/lasso-crm"
+  },
+  {
+    "name": "Laterpay",
+    "category": "Payment processors",
+    "categoryPriority": 8,
+    "definition": {
+      "description": "Laterpay is a service that simplifies payments on the Internet.",
+      "meta": {
+        "laterpay:connector:callbacks:on_user_has_access": "deobfuscateText"
+      },
+      "scriptSrc": "https?://connectormwi\\.laterpay\\.net/([0-9.]+)[a-zA-z-]*/live/[\\w-]+\\.js\\;version:\\1"
+    },
+    "icon": "laterpay.png",
+    "website": "https://www.laterpay.net/"
+  },
+  {
+    "name": "LatitudePay",
+    "category": "Buy now pay later",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "LatitudePay is an interest-free, buy now, pay later solution.",
+      "dom": "a[href*='latitudepay.com/'][target='_blank'], img[src='.latitudepayapps.com/']",
+      "js": {
+        "checkout.enabledpayments.latitudepay": "^true$",
+        "wc_ga_pro.available_gateways.latitudepay": ""
+      },
+      "pricing": [
+        "freemium"
+      ],
+      "saas": true,
+      "scriptSrc": "\\.latitudepayapps\\.com/"
+    },
+    "icon": "LatitudePay.png",
+    "website": "https://www.latitudepay.com"
+  },
+  {
+    "name": "LaunchDarkly",
+    "category": "Feature management",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "LaunchDarkly is a continuous delivery and feature flags as a service platform that integrates into a company's current development cycle.",
+      "dom": "link[href*='.launchdarkly.com']",
+      "js": {
+        "DDC.WS.state": "",
+        "launchDarkly": ""
+      },
+      "pricing": [
+        "payg",
+        "recurring"
+      ],
+      "saas": true,
+      "scriptSrc": "(?:\\.|\\-)launchdarkly(?:\\.com/|\\-sdk\\.)",
+      "xhr": [
+        "app\\.launchdarkly\\.com",
+        "events\\.launchdarkly\\.com"
+      ]
+    },
+    "icon": "LaunchDarkly.png",
+    "website": "https://launchdarkly.com"
+  },
+  {
+    "name": "LaunchLMS",
+    "category": "LMS",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "LaunchLMS is a learning management system that provides a customizable platform designed to adapt to different business training and development needs.",
+      "dom": "link[href*='static.launchlab.com.br/']",
+      "pricing": [
+        "low",
+        "recurring",
+        "poa"
+      ],
+      "saas": true
+    },
+    "icon": "LaunchLMS.png",
+    "website": "https://launchlms.com.br"
+  },
+  {
+    "name": "LaunchMyStore",
+    "category": "Ecommerce",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "LaunchMyStore is an ecommerce platform for creating and managing online stores, including themes, payments, inventory, and storefront tools.",
+      "headers": {
+        "link": "(?:assets|cdn)\\.launchmystore\\.io"
+      },
+      "saas": true,
+      "scriptSrc": "assets\\.launchmystore\\.io/themes/[\\w-]+/assets/"
+    },
+    "icon": "LaunchMyStore.png",
+    "website": "https://launchmystore.io"
+  },
+  {
+    "name": "LaunchNotes",
+    "category": "Feature management",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "LaunchNotes is a platform that aligns teams with product development and release pipelines while keeping users informed and engaged with product updates.",
+      "pricing": [
+        "mid",
+        "recurring",
+        "poa"
+      ],
+      "saas": true,
+      "scriptSrc": "\\.launchnotes\\.com/"
+    },
+    "icon": "LaunchNotes.png",
+    "website": "https://launchnotes.com"
+  },
+  {
+    "name": "Launchrock",
+    "category": "Page builders",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "Launchrock is an online tool designed to help capture email addresses and create online product launching events.",
+      "js": {
+        "lrIgnition": "\\;confidence:25",
+        "lrLoadedJs": "\\;confidence:25",
+        "lrSiteRenderingData.apiEndpoint": "",
+        "lrSiteSettingAsBoolean": "\\;confidence:25",
+        "lrignition": "\\;confidence:25"
+      },
+      "pricing": [
+        "low",
+        "recurring"
+      ],
+      "saas": true,
+      "scriptSrc": "builder\\.launchrock\\.com"
+    },
+    "icon": "Launchrock.png",
+    "website": "https://www.launchrock.com"
+  },
+  {
+    "name": "Lawmatics",
+    "category": "CRM",
+    "categoryPriority": 5,
+    "definition": {
+      "description": "Lawmatics is a growth platform for law firms that streamlines client intake, marketing automation, and workflow management.",
+      "pricing": [
+        "poa"
+      ],
+      "saas": true,
+      "scriptSrc": "navi\\.lawmatics\\.com"
+    },
+    "icon": "Lawmatics.png",
+    "website": "https://www.lawmatics.com"
+  },
+  {
+    "name": "LawPay",
+    "category": "Payment processors",
+    "categoryPriority": 8,
+    "definition": {
+      "description": "Payment for law firms.",
+      "pricing": [
+        "recurring",
+        "payg"
+      ],
+      "saas": true,
+      "scriptSrc": [
+        "\\b(?:lawpay)\\b"
+      ]
+    },
+    "icon": "Lawpay.png",
+    "website": "https://www.lawpay.com"
+  },
+  {
+    "name": "LayBuy",
+    "category": "Buy now pay later",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Laybuy is a payment service that lets you receive your purchase now and spread the total cost over 6 weekly automatic payments interest free.",
+      "dom": "iframe[src='.laybuy.com/'], a[href*='.laybuy.com/what-is-laybuy']",
+      "js": {
+        "LaybuyHelper": "",
+        "checkout.enabledpayments.laybuy": "^true$",
+        "laybuyEnableCart": "",
+        "laybuyMoneyOverides": "",
+        "wc_ga_pro.available_gateways.laybuy": ""
+      },
+      "pricing": [
+        "payg"
+      ],
+      "requiresCategory": 6,
+      "saas": true,
+      "scriptSrc": [
+        "\\.laybuy\\.com/",
+        "/wp-content/plugins/woo-laybuy/"
+      ]
+    },
+    "icon": "LayBuy.png",
+    "website": "https://www.laybuy.com"
+  },
+  {
+    "name": "Laylo",
+    "category": "CRM",
+    "categoryPriority": 5,
+    "definition": {
+      "description": "Laylo is a drop CRM platform that enables artists to notify fans when merchandise, tickets, or content becomes available.",
+      "js": {
+        "layloSdkLoading": ""
+      },
+      "pricing": [
+        "low",
+        "recurring",
+        "payg",
+        "poa"
+      ],
+      "saas": true,
+      "scriptSrc": "embed\\.laylo\\.com"
+    },
+    "icon": "Laylo.png",
+    "website": "https://laylo.com"
+  },
+  {
+    "name": "LayoutHub",
+    "category": "Page builders",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "LayoutHub is an easy page builder that helps merchants quickly set up an online store with any kind of page type by using our library of pre-designed layouts and blocks.",
+      "implies": "Shopify",
+      "pricing": [
+        "freemium",
+        "low",
+        "recurring"
+      ],
+      "saas": true,
+      "scriptSrc": "app\\.layouthub\\.com/shopify/layouthub\\.js"
+    },
+    "icon": "LayoutHub.png",
+    "website": "https://layouthub.com"
+  },
+  {
+    "name": "Layui",
+    "category": "UI frameworks",
+    "categoryPriority": 7,
+    "definition": {
+      "description": "Layui is an open-source modular front-end UI component library.",
+      "js": {
+        "layui.v": "([\\d\\.]+)\\;version:\\1"
+      },
+      "oss": true
+    },
+    "icon": "Layui.png",
+    "website": "https://layui.gitee.io"
+  },
+  {
+    "name": "LayUp",
+    "category": "Payment processors",
+    "categoryPriority": 8,
+    "definition": {
+      "description": "LayUp is a payment technology platform enabling customers to pay for goods and services over time.",
+      "js": {
+        "LayUpCheckoutButton": ""
+      },
+      "pricing": [
+        "low",
+        "recurring",
+        "poa"
+      ],
+      "saas": true,
+      "scriptSrc": "\\layup\\.co\\.za"
+    },
+    "icon": "LayUp.png",
+    "website": "https://layup.co.za"
+  },
+  {
+    "name": "Lazada",
+    "category": "Ecommerce",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "Lazada is a B2B2C marketplace model in which so-called merchants sell goods on their platform.",
+      "meta": {
+        "aplus-auto-exp": "lzdhome\\.desktop\\."
+      },
+      "pricing": [
+        "poa"
+      ],
+      "saas": true
+    },
+    "icon": "Lazada.png",
+    "website": "https://www.lazada.com"
+  },
+  {
+    "name": "LazySizes",
+    "category": "JavaScript libraries",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "LazySizes is a JavaScript library used to delay the loading of images (iframes, scripts, etc) until they come into view.",
+      "js": {
+        "lazySizes": "",
+        "lazySizesConfig": ""
+      },
+      "oss": true
+    },
+    "icon": "default.png",
+    "website": "https://github.com/aFarkas/lazysizes"
+  },
+  {
+    "name": "LazySizes unveilhooks plugin",
+    "category": "JavaScript libraries",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "LazySizes unveilhooks plugin extends lazySizes to lazyload scripts/widgets, background images, styles and video/audio elements.",
+      "oss": true,
+      "scriptSrc": "ls\\.unveilhooks(?:\\.min)?\\.js"
+    },
+    "icon": "default.png",
+    "website": "https://github.com/aFarkas/lazysizes/tree/gh-pages/plugins/unveilhooks"
+  },
+  {
+    "name": "Lead Concept",
+    "category": "Marketing automation",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Lead Concept is a system designed to generate potential customer leads.",
+      "saas": true,
+      "scriptSrc": "app\\.lead-concept\\.com/"
+    },
+    "icon": "LeadConcept.png",
+    "website": "https://www.lead-concept.com"
+  },
+  {
+    "name": "Lead Forensics",
+    "category": "Analytics",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Lead Forensics is a B2B website visitor identification software that processes website traffic data to reveal the companies behind each visit.",
+      "saas": true,
+      "scriptSrc": "\\.leadforensics\\.com/"
+    },
+    "icon": "LeadForensics.png",
+    "website": "https://www.leadforensics.com"
+  },
+  {
+    "name": "Lead Generated",
+    "category": "CRM",
+    "categoryPriority": 5,
+    "definition": {
+      "description": "Lead Generated is a marketing CRM tool that centralizes customer data, tracks engagement, and automates marketing campaigns.",
+      "pricing": [
+        "mid",
+        "recurring"
+      ],
+      "saas": true,
+      "scriptSrc": "app\\.leadgenerated\\.com/"
+    },
+    "icon": "LeadGenerated.png",
+    "website": "https://leadgenerated.com"
+  },
+  {
+    "name": "Lead Prosper",
+    "category": "Marketing automation",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Lead Prosper is a lead distribution platform that facilitates connections between lead suppliers and lead buyers.",
+      "pricing": [
+        "mid",
+        "recurring"
+      ],
+      "saas": true,
+      "scripts": "api\\.leadprosper\\.io"
+    },
+    "icon": "LeadProsper.png",
+    "website": "https://leadprosper.io"
+  },
+  {
+    "name": "Leadbit",
+    "category": "Advertising",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Leadbit is an offer-based ad system designed to target users with specific ads based on their engagement and preferences.",
+      "dom": "form[action*='wapi.leadbit.com/']",
+      "saas": true,
+      "scriptSrc": "\\.leadbit\\.com/"
+    },
+    "icon": "Leadbit.png",
+    "website": "https://leadbit.com"
+  },
+  {
+    "name": "LeadBoxer",
+    "category": "Analytics",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "LeadBoxer is a lead generation program that measures invitations from website visitors, aiding businesses in tracking and analyzing potential leads.",
+      "pricing": [
+        "low",
+        "recurring"
+      ],
+      "saas": true,
+      "scriptSrc": "ip\\.leadboxer\\.com"
+    },
+    "icon": "LeadBoxer.png",
+    "website": "https://www.leadboxer.com"
+  },
+  {
+    "name": "LeadByte",
+    "category": "Marketing automation",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "LeadByte is a lead management platform that helps businesses capture, validate, and distribute leads in real time to optimize revenue conversion.",
+      "dom": "form[action*='.leadbyte.co.uk/']",
+      "pricing": [],
+      "saas": true,
+      "scriptSrc": "\\.leadbyte\\.co\\.uk/"
+    },
+    "icon": "LeadByte.png",
+    "website": "https://www.leadbyte.co.uk"
+  },
+  {
+    "name": "LeadChat",
+    "category": "CRM",
+    "categoryPriority": 5,
+    "definition": {
+      "description": "LeadChat offers live-operators and CRM solutions that use LiveChat chat software to facilitate real-time engagement with website visitors for businesses.",
+      "pricing": [
+        "recurring",
+        "payg",
+        "poa"
+      ],
+      "requires": "LiveChat",
+      "scriptSrc": "(?://|\\.)chatsystem\\.io/"
+    },
+    "icon": "LeadChat.png",
+    "website": "https://www.leadchat.com"
+  },
+  {
+    "name": "LeadDyno",
+    "category": "Affiliate programs",
+    "categoryPriority": 9,
+    "definition": {
+      "cookies": {
+        "_leaddyno_session": ""
+      },
+      "description": "LeadDyno is a platform that provides affiliate marketing and tracking services, allowing businesses to set up, manage, and analyze their affiliate programs.",
+      "js": {
+        "LeadDyno": ""
+      },
+      "pricing": [
+        "mid",
+        "recurring"
+      ],
+      "saas": true
+    },
+    "icon": "LeadDyno.png",
+    "website": "https://www.leaddyno.com"
+  },
+  {
+    "name": "Leadfeeder",
+    "category": "Analytics",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Leadfeeder is a B2B visitor identification software that tracks and identifies companies that visit a website.",
+      "headers": {
+        "Content-Security-Policy": "\\.(?:lfeeder|leadfeeder)\\.com"
+      },
+      "js": {
+        "ldfdr.getTracker": ""
+      },
+      "pricing": [
+        "freemium",
+        "mid",
+        "recurring"
+      ],
+      "saas": true,
+      "scriptSrc": "\\.leadfeeder\\.com/"
+    },
+    "icon": "Leadfeeder.png",
+    "website": "https://www.leadfeeder.com"
+  },
+  {
+    "name": "Leadferno",
+    "category": "Marketing automation",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Leadferno is a conversion platform to increase a website leads.",
+      "pricing": [
+        "mid",
+        "recurring"
+      ],
+      "saas": true,
+      "scriptSrc": "widget\\.leadferno\\.com"
+    },
+    "icon": "Leadferno.png",
+    "website": "https://leadferno.com"
+  },
+  {
+    "name": "Leadific",
+    "category": "CRM",
+    "categoryPriority": 5,
+    "definition": {
+      "description": "Leadific is a customer relationship management platform designed to help digital agencies manage clients, track communications, and streamline workflows in a single system.",
+      "saas": true,
+      "scripts": "app\\.leadific\\.io"
+    },
+    "icon": "Leadific.png",
+    "website": "https://leadific.co"
+  },
+  {
+    "name": "LEADIN",
+    "category": "Analytics",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "LEADIN is a tool that provides insights into individuals who fill out forms on a site, utilizing Hubspot's CRM for implementation.",
+      "saas": true,
+      "scriptSrc": "js\\.leadin\\.com"
+    },
+    "icon": "LEADIN.png",
+    "website": "https://leadin.com"
+  },
+  {
+    "name": "Leadinfo",
+    "category": "Analytics",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Leadinfo is a lead generation software that enables you to recognise B2B website visitors.",
+      "js": {
+        "GlobalLeadinfoNamespace": "\\;confidence:50",
+        "leadinfo": "\\;confidence:50"
+      },
+      "pricing": [
+        "mid",
+        "recurring"
+      ],
+      "saas": true,
+      "scriptSrc": "cdn\\.leadinfo\\.net"
+    },
+    "icon": "Leadinfo.png",
+    "website": "https://www.leadinfo.com"
+  },
+  {
+    "name": "LeadPages",
+    "category": "Page builders",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "LeadPages is a tool that allows users to transform their ideas into published landing pages efficiently.",
+      "dom": "link[href*='.leadpages.io']",
+      "js": {
+        "LeadPagesCenterObject": ""
+      },
+      "pricing": [
+        "low",
+        "recurring",
+        "poa"
+      ],
+      "saas": true,
+      "scripts": "\\.leadpages\\.com"
+    },
+    "icon": "LeadPages.png",
+    "website": "https://www.leadpages.com"
+  },
+  {
+    "name": "Leads2b",
+    "category": "Marketing automation",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Leads2b is a prospecting system that helps identify and access company data from Brazil for sales, marketing, and business development purposes.",
+      "pricing": [
+        "mid",
+        "recurring",
+        "poa"
+      ],
+      "saas": true,
+      "scriptSrc": "\\.app\\.leads2b\\.com/"
+    },
+    "icon": "Leads2b.png",
+    "website": "https://leads2b.com"
+  },
+  {
+    "name": "LeadsBridge",
+    "category": "Marketing automation",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "LeadsBridge is a solution for lead generation.",
+      "pricing": [
+        "freemium",
+        "mid",
+        "recurring"
+      ],
+      "saas": true,
+      "scriptSrc": "\\leadsbridge\\.com/"
+    },
+    "icon": "LeadsBridge.png",
+    "website": "https://leadsbridge.com"
+  },
+  {
+    "name": "LeadScore",
+    "category": "Marketing automation",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "LeadScore is an inbound marketing automation system facilitating streamlined digital marketing processes.",
+      "js": {
+        "trackLeadScore": ""
+      },
+      "pricing": [
+        "low",
+        "recurring"
+      ],
+      "saas": true
+    },
+    "icon": "LeadScore.png",
+    "website": "https://www.leadscore.io/"
+  },
+  {
+    "name": "LeadsLeap",
+    "category": "Marketing automation",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "LeadsLeap is a lead generation system designed to collect, manage, and organize potential customer data to support marketing and sales workflows.",
+      "saas": true,
+      "scriptSrc": "pjs\\.leadsleap\\.net"
+    },
+    "icon": "LeadsLeap.png",
+    "website": "https://leadsleap.com"
+  },
+  {
+    "name": "LeadSlide",
+    "category": "Marketing automation",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "LeadSlide is a marketing campaign software designed for wordpress, ecommerce, and Shopify.",
+      "saas": true,
+      "scriptSrc": "\\leadslide\\.com/"
+    },
+    "icon": "LeadSlide.png",
+    "website": "https://v1.leadslide.com"
+  },
+  {
+    "name": "Leadspace",
+    "category": "Customer data platform",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Leadspace is a customer data platform catering to B2B sales and marketing needs.",
+      "pricing": [
+        "poa"
+      ],
+      "saas": true,
+      "scriptSrc": "sfc\\.leadspace\\.com/"
+    },
+    "icon": "Leadspace.png",
+    "website": "https://www.leadspace.com"
+  },
+  {
+    "name": "Leadsquared",
+    "category": "Marketing automation",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Leadsquared is a marketing automation software suite.",
+      "js": {
+        "leadsquared": ""
+      },
+      "pricing": [
+        "mid",
+        "recurring",
+        "poa"
+      ],
+      "saas": true
+    },
+    "icon": "Leadsquared.png",
+    "website": "https://www.leadsquared.com"
+  },
+  {
+    "name": "LeadsSight",
+    "category": "Analytics",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "LeadsSight is a tool that converts lost visitors on a website into potential leads by tracking their behavior.",
+      "js": {
+        "postURL": "app\\.leadssight\\.com/"
+      },
+      "pricing": [
+        "mid",
+        "recurring"
+      ],
+      "saas": true,
+      "scriptSrc": "app\\.leadssight\\.com/"
+    },
+    "icon": "LeadsSight.png",
+    "website": "https://leadssight.com"
+  },
+  {
+    "name": "Leadster",
+    "category": "Live chat",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Leadster is a conversation marketing plataform based on chatbot.",
+      "js": {
+        "neurolead.convoScript": "",
+        "neurolead.elChatbot": "",
+        "neuroleadLanguage": ""
+      },
+      "pricing": [
+        "freemium",
+        "low",
+        "recurring"
+      ],
+      "saas": true
+    },
+    "icon": "Leadster.png",
+    "website": "https://leadster.com.br"
+  },
+  {
+    "name": "Leadtex",
+    "category": "Live chat",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Leadtex is a software solution focused on the development of chatbots.",
+      "pricing": [
+        "low",
+        "recurring"
+      ],
+      "saas": true,
+      "scriptSrc": "app\\.leadteh\\.ru/"
+    },
+    "icon": "Leadteh.png",
+    "website": "https://leadteh.ru"
+  },
+  {
+    "name": "Leady",
+    "category": "Analytics",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Leady is a lead generation and customer intelligence solution.",
+      "js": {
+        "_leady.push": "",
+        "leady_track_key": ""
+      },
+      "saas": true,
+      "scriptSrc": "\\.leady\\.com/"
+    },
+    "icon": "Leady.png",
+    "website": "https://leady.cz"
+  },
+  {
+    "name": "Leaflet",
+    "category": "Maps",
+    "categoryPriority": 6,
+    "definition": {
+      "description": "Leaflet is the open-source JavaScript library for mobile-friendly interactive maps.",
+      "dom": "link[href*='leaflet.css'], link[href*='leaflet.js'], script[src*='leaflet.js']",
+      "js": {
+        "L.DistanceGrid": "",
+        "L.PosAnimation": "",
+        "L.version": "^(.+)$\\;version:\\1\\;confidence:0"
+      },
+      "scriptSrc": "leaflet.{0,32}\\.js(?!.+shopify)"
+    },
+    "icon": "Leaflet.png",
+    "website": "https://leafletjs.com"
+  },
+  {
+    "name": "Leaflet platform",
+    "category": "Shopify apps",
+    "categoryPriority": 8,
+    "definition": {
+      "description": "Leaflet is the price testing platform for Shopify.",
+      "implies": "Shopify",
+      "pricing": [
+        "payg"
+      ],
+      "saas": true,
+      "scriptSrc": "scripts\\.leaflet\\.co/"
+    },
+    "icon": "Leaflet platform.png",
+    "website": "https://join.leaflet.co"
+  },
+  {
+    "name": "Leafly",
+    "category": "Ecommerce",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "Leafly is a platform that provides information on cannabis strains, products, and dispensaries, allowing users to research, locate, and order cannabis from licensed providers.",
+      "saas": true,
+      "scripts": "www\\.leafly\\.com"
+    },
+    "icon": "Leafly.png",
+    "website": "https://www.leafly.com"
+  },
+  {
+    "name": "Leaky Paywall",
+    "category": "WordPress plugins",
+    "categoryPriority": 8,
+    "definition": {
+      "description": "Leaky Paywall is a metered paywall system for WordPress websites that limits user access to content based on predefined viewing thresholds and subscription rules.",
+      "js": {
+        "leaky_paywall_quick_register": "",
+        "leaky_paywall_recurring": ""
+      },
+      "pricing": [
+        "mid",
+        "recurring",
+        "poa"
+      ],
+      "requires": "WordPress",
+      "saas": true
+    },
+    "icon": "LeakyPaywall.png",
+    "website": "https://leakypaywall.com"
+  },
+  {
+    "name": "LeanData",
+    "category": "CRM",
+    "categoryPriority": 5,
+    "definition": {
+      "description": "LeanData is a platform that enhances demand management by providing lead-to-account matching and intelligent lead routing.",
+      "js": {
+        "LDBookItPopup": "",
+        "LDBookItV2": "",
+        "LDCalendaring": ""
+      },
+      "pricing": [
+        "low",
+        "recurring",
+        "poa"
+      ],
+      "saas": true
+    },
+    "icon": "LeanData.png",
+    "website": "https://www.leandata.com"
+  },
+  {
+    "name": "Leanplum",
+    "category": "Marketing automation",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Leanplum is a multi-channel messaging and campaign orchestration platform.",
+      "js": {
+        "Leanplum": ""
+      },
+      "pricing": [
+        "poa"
+      ],
+      "saas": true,
+      "scriptSrc": "npm/leanplum-sdk\\@([\\d.]+)\\;version:\\1"
+    },
+    "icon": "Leanplum.png",
+    "website": "https://www.leanplum.com"
+  },
+  {
+    "name": "Learnbase",
+    "category": "LMS",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "Learnbase is an AI-based platform for creators and students that provides tools to support teaching, learning, and content creation.",
+      "js": {
+        "Learnbase": "",
+        "Learnbase.version": "^(.+)$\\;version:\\1"
+      },
+      "meta": {
+        "generator": "^Learnbase$"
+      },
+      "pricing": [
+        "mid",
+        "recurring"
+      ],
+      "saas": true
+    },
+    "icon": "Learnbase.png",
+    "website": "https://uselearnbase.com"
+  },
+  {
+    "name": "LearnDash",
+    "category": "LMS",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "LearnDash is a WordPress plugin that enables the creation and management of online courses, quizzes, and educational content within a website.",
+      "dom": {
+        "link[href*='/wp-content/plugins/sfwd-lms/']": {
+          "attributes": {
+            "href": "/wp-content/plugins/sfwd-lms/.+\\.css(?:\\?ver=(\\d+(?:\\.\\d+)+))?\\;version:\\1"
+          }
+        }
+      },
+      "pricing": [
+        "low",
+        "onetime",
+        "recurring"
+      ],
+      "requires": "WordPress"
+    },
+    "icon": "LearnDash.png",
+    "website": "https://www.learndash.com"
+  },
+  {
+    "name": "LearnUpon",
+    "category": "LMS",
+    "categoryPriority": 1,
+    "definition": {
+      "cookies": {
+        "_LearnUpon_session": ""
+      },
+      "description": "LearnUpon is a learning management system (LMS) that helps businesses enhance employee development by streamlining the delivery, management, and tracking of training programs.",
+      "pricing": [
+        "poa"
+      ],
+      "saas": true
+    },
+    "icon": "LearnUpon.png",
+    "website": "https://www.learnupon.com/"
+  },
+  {
+    "name": "LearnWorlds",
+    "category": "LMS",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "LearnWorlds is a lightweight, white-labeled cloud-based LMS for employee training.",
+      "js": {
+        "LWClient.ebooks": "",
+        "LWSettings.deactive_components": ""
+      },
+      "pricing": [
+        "mid",
+        "recurring"
+      ],
+      "saas": true,
+      "scriptSrc": "cdn\\.mycourse\\.app/v([\\d\\.]+)/\\;version:\\1"
+    },
+    "icon": "LearnWorlds.png",
+    "website": "https://www.learnworlds.com"
+  },
+  {
+    "name": "LearnyBox",
+    "category": "LMS",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "LearnyBox is a platform that enables users to launch, manage, and sell training courses.",
+      "js": {
+        "ExecuteActionLearnyMail": ""
+      },
+      "pricing": [
+        "low",
+        "recurring"
+      ],
+      "saas": true,
+      "scripts": "learnybox\\.com"
+    },
+    "icon": "LearnyBox.png",
+    "website": "https://learnybox.com"
+  },
+  {
+    "name": "LeaseHawk",
+    "category": "Analytics",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "LeaseHawk is a platform that provides tools to measure and improve ROI for leases through data insights and performance tracking.",
+      "pricing": [
+        "low",
+        "recurring"
+      ],
+      "saas": true,
+      "scriptSrc": "ace-chat\\.leasehawk\\.com"
+    },
+    "icon": "LeaseHawk.png",
+    "website": "https://www.leasehawk.com"
+  },
+  {
+    "name": "Leaseweb",
+    "category": "IaaS",
+    "categoryPriority": 8,
+    "definition": {
+      "description": "Leaseweb is an Infrastructure-as-a-Service (IaaS) provider offering dedicated servers, CDN, cloud hosting and hybrid cloud on a global network.",
+      "dns": {
+        "SOA": "\\.leaseweb\\.nl"
+      },
+      "pricing": [
+        "payg",
+        "recurring"
+      ]
+    },
+    "icon": "Leaseweb.png",
+    "website": "https://www.leaseweb.com"
+  },
+  {
+    "name": "Lede",
+    "category": "CMS",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "Lede is a publishing platform and growth program designed to support journalism startups and news media.",
+      "implies": [
+        "WordPress",
+        "WordPress VIP"
+      ],
+      "js": {
+        "ledeChartbeatViews": "",
+        "ledeEngagement": "",
+        "ledeEngagementReset": ""
+      },
+      "meta": {
+        "og:image": "https?\\:\\/\\/lede-admin"
+      },
+      "saas": true
+    },
+    "icon": "lede.png",
+    "website": "https://joinlede.com/"
+  },
+  {
+    "name": "Legal Monster",
+    "category": "Cookie compliance",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Legal Monster is a consent and privacy management solution, which helps businesses maintain compliance with ePrivacy, marketing requirements and General Data Protection Regulation (GDPR).",
+      "js": {
+        "legal.__VERSION__": "([\\d.]+)\\;version:\\1"
+      },
+      "pricing": [
+        "low",
+        "recurring"
+      ],
+      "saas": true,
+      "scriptSrc": "\\.legalmonster\\.com/"
+    },
+    "icon": "Legal Monster.png",
+    "website": "https://www.legalmonster.com"
+  },
+  {
+    "name": "LegitFit",
+    "category": "Appointment scheduling",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Legitfit is a booking and management platform designed to support scheduling and operations for boutique fitness studios.",
+      "meta": {
+        "application-name": "^LegitFit$"
+      },
+      "pricing": [
+        "poa"
+      ],
+      "saas": true
+    },
+    "icon": "LegitFit.png",
+    "website": "https://legitfit.com"
+  },
+  {
+    "name": "Lemon Squeezy",
+    "category": "Payment processors",
+    "categoryPriority": 8,
+    "definition": {
+      "description": "Lemon Squeezy is a platform designed for SaaS businesses.",
+      "js": {
+        "LemonSqueezy": "",
+        "lemonSqueezyAffiliateConfig": ""
+      },
+      "pricing": [
+        "payg"
+      ],
+      "saas": true
+    },
+    "icon": "Lemon Squeezy.png",
+    "website": "https://www.lemonsqueezy.com"
+  },
+  {
+    "name": "Lendi",
+    "category": "Accounting",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "Lendi is a Poland-based provider of loan system solutions designed to support financial operations and lending processes.",
+      "headers": {
+        "Access-Control-Allow-Origin": "www\\.lendi\\.pl"
+      },
+      "saas": true,
+      "scriptSrc": "\\.lendi\\.pl"
+    },
+    "icon": "Lendi.png",
+    "website": "https://www.lendi.pl"
+  },
+  {
+    "name": "Lengow",
+    "category": "Miscellaneous",
+    "categoryPriority": 10,
+    "definition": {
+      "description": "Lengow is an ecommerce automation solution that enables brands and retailers to integrate, structure and optimize their product content across all distribution channels: marketplaces, comparison shopping engines, affiliate platforms.",
+      "pricing": [
+        "payg",
+        "poa"
+      ],
+      "saas": true,
+      "scriptSrc": "\\.lengow\\.com/"
+    },
+    "icon": "Lengow.png",
+    "website": "https://www.lengow.com"
+  },
+  {
+    "name": "Lenis",
+    "category": "JavaScript libraries",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Lenis is a smooth scroll library to normalise the scrolling experience across devices.",
+      "js": {
+        "Lenis": "",
+        "lenisVersion": "([\\d\\.]+)\\;version:\\1"
+      },
+      "oss": true
+    },
+    "icon": "Lenis.png",
+    "website": "http://lenis.darkroom.engineering"
+  },
+  {
+    "name": "Lenus",
+    "category": "CRM",
+    "categoryPriority": 5,
+    "definition": {
+      "description": "Lenus is a platform that develops healthcare optimization systems designed to improve operational efficiency.",
+      "meta": {
+        "author": "^Lenus$"
+      },
+      "pricing": [
+        "poa"
+      ],
+      "saas": true
+    },
+    "icon": "Lenus.png",
+    "website": "https://lenushealth.com"
+  },
+  {
+    "name": "LEPTON",
+    "category": "CMS",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "LEPTON is a PHP-based content management system with support for MySQL/MariaDB, WYSIWYG editing, multi-language capability, and secure backend features.",
+      "implies": "PHP",
+      "meta": {
+        "generator": "LEPTON"
+      },
+      "oss": true
+    },
+    "icon": "LEPTON.png",
+    "website": "https://www.lepton-cms.org"
+  },
+  {
+    "name": "Leptos",
+    "category": "Web frameworks",
+    "categoryPriority": 7,
+    "definition": {
+      "description": "Leptos is a full-stack, isomorphic Rust web framework leveraging fine-grained reactivity to build declarative user interfaces.",
+      "dom": "link[id^='leptos']",
+      "implies": "Rust",
+      "js": {
+        "__LEPTOS_PENDING_RESOURCES": "",
+        "__LEPTOS_RESOLVED_RESOURCES": "",
+        "__LEPTOS_RESOURCE_RESOLVERS": ""
+      },
+      "oss": true,
+      "scripts": "export function microtask\\(f\\)\\;confidence:75"
+    },
+    "icon": "Leptos.png",
+    "website": "https://leptos.dev"
+  },
+  {
+    "name": "LerenTools",
+    "category": "Ecommerce frontends",
+    "categoryPriority": 6,
+    "definition": {
+      "description": "LerenTools is a suite of Tiendanube storefront apps for badges, preorder flows, business rules, and related merchandising features.",
+      "saas": true,
+      "scriptSrc": "apps-scripts\\.tiendanube\\.com/[^?#]*lerentools/",
+      "xhr": "api\\.lerentools\\.com"
+    },
+    "icon": "LerenTools.png",
+    "website": "https://lerentools.com"
+  },
+  {
+    "name": "Less",
+    "category": "Miscellaneous",
+    "categoryPriority": 10,
+    "definition": {
+      "description": "Less is a CSS preprocessor, providing a set of extensions and features to traditional Cascading Style Sheets (CSS) for improved maintainability and ease of styling in web development.",
+      "dom": "link[rel='stylesheet/less']",
+      "oss": true
+    },
+    "icon": "Less.png",
+    "website": "https://lesscss.org"
+  },
+  {
+    "name": "Let's Connect",
+    "category": "Live chat",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Let's Connect is a digital tool for businesses to manage customer interactions and communications.",
+      "pricing": [
+        "freemium",
+        "mid",
+        "recurring",
+        "poa"
+      ],
+      "saas": true,
+      "scriptSrc": "app\\.letsconnect\\.at/"
+    },
+    "icon": "LetsConnect.png",
+    "website": "https://www.letsconnect.at"
+  },
+  {
+    "name": "Let's Encrypt",
+    "category": "SSL/TLS certificate authorities",
+    "categoryPriority": 9,
+    "definition": {
+      "certIssuer": "Let's Encrypt",
+      "description": "Let's Encrypt is a free, automated, and open certificate authority."
+    },
+    "icon": "Lets Encrypt.png",
+    "website": "https://letsencrypt.org/"
+  },
+  {
+    "name": "Letro",
+    "category": "Reviews",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Letro is an UGC and review tool for ecommerce platforms.",
+      "js": {
+        "__letroUgcGadget": "",
+        "letroUgcSet": ""
+      },
+      "pricing": [
+        "recurring"
+      ],
+      "saas": true,
+      "scriptSrc": "letro\\.jp/tags"
+    },
+    "icon": "Letro.png",
+    "website": "https://service.aainc.co.jp/product/letro/"
+  },
+  {
+    "name": "Levar",
+    "category": "Augmented reality",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Levar specializes in 3D visualization technology for ecommerce stores.",
+      "js": {
+        "levARActivationHelper": "",
+        "levar.session_info": "",
+        "levar_onload_variant_id": ""
+      },
+      "pricing": [
+        "mid",
+        "recurring",
+        "poa"
+      ],
+      "saas": true
+    },
+    "icon": "Levar.png",
+    "website": "https://levar.io"
+  },
+  {
+    "name": "Level Access",
+    "category": "Accessibility",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Level Access, formerly eSSENTIAL Accessibility, is a digital accessibility solutions provider offering tools and services to ensure compliance with standards such as ADA, Section 508, and WCAG​.",
+      "dom": " a[href*='.essentialaccessibility.com'] > img, a[href*='.levelaccess.com'] > img",
+      "pricing": [
+        "poa"
+      ],
+      "saas": true
+    },
+    "icon": "Level Access.png",
+    "website": "https://www.levelaccess.com"
+  },
+  {
+    "name": "Lever",
+    "category": "Recruitment & staffing",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Lever is a software company headquartered in San Francisco, California and Toronto, Canada that provides an applicant tracking system for hiring.",
+      "dom": "a[href*='jobs.lever.co/']",
+      "headers": {
+        "Content-Security-Policy": "\\.lever\\.co"
+      },
+      "pricing": [
+        "poa"
+      ],
+      "saas": true
+    },
+    "icon": "Lever.png",
+    "website": "https://www.lever.co"
+  },
+  {
+    "name": "LEVERADE",
+    "category": "CRM",
+    "categoryPriority": 5,
+    "definition": {
+      "description": "LEVERADE is a sports management and monetization system designed to organize, track, and optimize sporting events and related financial operations.",
+      "saas": true,
+      "scriptSrc": "static\\.leverade\\.com"
+    },
+    "icon": "LEVERADE.png",
+    "website": "https://leverade.com"
+  },
+  {
+    "name": "Lexer",
+    "category": "Customer data platform",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Lexer is a platform providing AI-based tools for managing customer data and automating business workflows.",
+      "js": {
+        "___lexer_tag": ""
+      },
+      "saas": true,
+      "scriptSrc": "tag\\.lexer\\.io"
+    },
+    "icon": "Lexer.png",
+    "website": "https://www.lexer.io"
+  },
+  {
+    "name": "Lexity",
+    "category": "Analytics",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Lexity is the one-stop-shop of ecommerce services for SMBs.",
+      "scriptSrc": "\\.lexity\\.com/"
+    },
+    "icon": "Lexity.png",
+    "website": "https://lexity.com"
+  },
+  {
+    "name": "LGC",
+    "category": "CMS",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "LGC is a modern CMS designed to improve the management of a website.",
+      "meta": {
+        "generator": "^LGC$"
+      },
+      "pricing": [
+        "onetime"
+      ]
+    },
+    "icon": "LGC.png",
+    "website": "https://luigigabrieleconti.com"
+  },
+  {
+    "name": "Liana",
+    "category": "CMS",
+    "categoryPriority": 1,
+    "definition": {
+      "headers": {
+        "Content-Security-Policy": "\\.lianacms\\.com"
+      },
+      "meta": {
+        "generator": "Sivuviidakko"
+      }
+    },
+    "icon": "Liana.png",
+    "website": "https://www.lianatech.com/solutions/websites-and-commerce/websites.html"
+  },
+  {
+    "name": "Liberapay",
+    "category": "Payment processors",
+    "categoryPriority": 8,
+    "definition": {
+      "description": "Liberapay is a non-profit organization subscription payment platform.",
+      "dom": "a[href*='//liberapay.com/'][target='_blank']",
+      "scriptSrc": "//liberapay\\.com/"
+    },
+    "icon": "Liberapay.png",
+    "website": "https://liberapay.com/"
+  },
+  {
+    "name": "libphonenumber",
+    "category": "JavaScript libraries",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "libphonenumber is a JavaScript library for parsing, formatting, and validating international phone numbers.",
+      "js": {
+        "libphonenumber.AsYouType": "",
+        "libphonenumber.DIGITS": ""
+      },
+      "oss": true,
+      "scriptSrc": "(?:/([\\d\\.]+))?/libphonenumber(?:-js\\.min)?\\.js\\;version:\\1"
+    },
+    "icon": "default.png",
+    "website": "https://github.com/google/libphonenumber"
+  },
+  {
+    "name": "Libravatar",
+    "category": "Miscellaneous",
+    "categoryPriority": 10,
+    "definition": {
+      "description": "Libravatar is a service for fetching avatar images for email addresses and OpenIDs in a privacy respecting way.",
+      "dom": "img[src*='.libravatar.org/avatar/']",
+      "oss": true
+    },
+    "icon": "libravatar.png",
+    "website": "https://www.libravatar.org/"
+  },
+  {
+    "name": "libwww-perl-daemon",
+    "category": "Web servers",
+    "categoryPriority": 8,
+    "definition": {
+      "headers": {
+        "Server": "libwww-perl-daemon(?:/([\\d\\.]+))?\\;version:\\1"
+      },
+      "implies": "Perl"
+    },
+    "icon": "libwww-perl-daemon.png",
+    "website": "https://metacpan.org/pod/HTTP::Daemon"
+  },
+  {
+    "name": "Liferay",
+    "category": "CMS",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "Liferay is an open-source company that provides free documentation and paid professional service to users of its software.",
+      "headers": {
+        "Liferay-Portal": "[a-z\\s]+([\\d.]+)\\;version:\\1"
+      },
+      "implies": "Java",
+      "js": {
+        "Liferay": ""
+      },
+      "oss": true,
+      "pricing": [
+        "poa"
+      ]
+    },
+    "icon": "Liferay.png",
+    "website": "https://www.liferay.com/"
+  },
+  {
+    "name": "Lift",
+    "category": "Web frameworks",
+    "categoryPriority": 7,
+    "definition": {
+      "description": "Lift is a secure, scalable web framework written in Scala, designed for high performance and modularity, supporting AJAX and Comet for interactive applications.",
+      "headers": {
+        "X-Lift-Version": "(.+)\\;version:\\1"
+      },
+      "implies": "Scala",
+      "oss": true
+    },
+    "icon": "Lift.png",
+    "website": "https://liftweb.net"
+  },
+  {
+    "name": "Lifter Apps Pop-up Window",
+    "category": "Widgets",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Lifter Apps Pop-up Window is a customizable on-site feature designed to capture visitor emails and highlight sales promotions.",
+      "pricing": [
+        "low",
+        "recurring"
+      ],
+      "requires": "Shopify",
+      "saas": true,
+      "scripts": "(?:\\.lifterpopup\\.com|popup\\.lifterapps\\.com)"
+    },
+    "icon": "LifterApps.png",
+    "website": "https://lifterapps.com"
+  },
+  {
+    "name": "LifterLMS",
+    "category": "LMS",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "LifterLMS is a learning management system plugin for WordPress.",
+      "dom": "link#lifterlms-styles-css",
+      "pricing": [
+        "freemium",
+        "low",
+        "recurring"
+      ],
+      "saas": true,
+      "scriptSrc": "/plugins/lifterlms/assets/js/llms\\.min\\.js\\?ver=([\\d\\.]+)\\;version:\\1"
+    },
+    "icon": "LifterLMS.png",
+    "website": "https://lifterlms.com"
+  },
+  {
+    "name": "LiftIgniter",
+    "category": "Personalization",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "LiftIgniter is a personalized content system designed to tailor recommendations and content to individual users based on their preferences and behaviors.",
+      "dom": "phoenix-script[script-id*='liftigniter-init']",
+      "js": {
+        "liftIgniterLoadPromise": ""
+      },
+      "pricing": [
+        "poa"
+      ],
+      "saas": true
+    },
+    "icon": "LiftIgniter.png",
+    "website": "https://www.liftigniter.com"
+  },
+  {
+    "name": "Lightbox",
+    "category": "JavaScript libraries",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Lightbox is small javascript library used to overlay images on top of the current page.",
+      "dom": {
+        "link[href*='lightbox']": {
+          "attributes": {
+            "href": "/lightbox(?:\\.min)?\\.css"
+          }
+        }
+      },
+      "js": {
+        "Lightbox.activeImage": "",
+        "lightbox.$lightbox": ""
+      },
+      "oss": true
+    },
+    "icon": "Lightbox.png",
+    "website": "https://lokeshdhakar.com/projects/lightbox2/"
+  },
+  {
+    "name": "Lightfolio",
+    "category": "Photo galleries",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "Lightfolio is a platform that offers online photo galleries designed for easy sharing, downloading, and selling of images.",
+      "pricing": [
+        "freemium",
+        "low",
+        "recurring"
+      ],
+      "saas": true,
+      "scriptSrc": "lfpublicstatic\\.lightfolio\\.com"
+    },
+    "icon": "Lightfolio.png",
+    "website": "https://www.lightfolio.com"
+  },
+  {
+    "name": "LightMon Engine",
+    "category": "CMS",
+    "categoryPriority": 1,
+    "definition": {
+      "cookies": {
+        "lm_online": ""
+      },
+      "implies": "PHP",
+      "meta": {
+        "generator": "LightMon Engine"
+      }
+    },
+    "icon": "LightMon Engine.png",
+    "website": "https://lightmon.ru"
+  },
+  {
+    "name": "Lightning",
+    "category": "WordPress themes",
+    "categoryPriority": 7,
+    "definition": {
+      "description": "Lightning is a very simple and easy to customize WordPress theme which is based on the Bootstrap.",
+      "dom": "link[href*='/wp-content/themes/lightning/'], link[href*='/wp-content/themes/lightning-pro/']",
+      "js": {
+        "lightningOpt.header_scrool": ""
+      },
+      "pricing": [
+        "freemium",
+        "mid",
+        "recurring"
+      ],
+      "requires": "WordPress",
+      "scriptSrc": "/wp-content/themes/lightning(?:-pro)?/.+lightning\\.min\\.js(?:.+ver=([\\d\\.]+))?\\;version:\\1"
+    },
+    "icon": "Lightning.png",
+    "website": "https://lightning.vektor-inc.co.jp/en/"
+  },
+  {
+    "name": "Lightspeed eCom",
+    "category": "Ecommerce",
+    "categoryPriority": 1,
+    "definition": {
+      "pricing": [
+        "low"
+      ],
+      "saas": true,
+      "scriptSrc": "http://assets\\.webshopapp\\.com",
+      "scripts": "lightspeed\\.multisafepay\\.com",
+      "url": "seoshop.webshopapp.com"
+    },
+    "icon": "Lightspeed.png",
+    "website": "https://www.lightspeedhq.com/products/ecommerce/"
+  },
+  {
+    "name": "LightSpeed VT",
+    "category": "LMS",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "LightSpeed VT is a learning management system designed to deliver, track, and manage educational courses and training programs.",
+      "pricing": [
+        "mid",
+        "recurring",
+        "poa"
+      ],
+      "saas": true,
+      "scriptSrc": "\\.lightspeedvt\\.com"
+    },
+    "icon": "LightSPeedVT.png",
+    "website": "https://lightspeedvt.com"
+  },
+  {
+    "name": "lighttpd",
+    "category": "Web servers",
+    "categoryPriority": 8,
+    "definition": {
+      "description": "Lighttpd is an open-source web server optimized for speed-critical environment.",
+      "headers": {
+        "Server": "(?:L|l)ight(?:y)?(?:tpd)?(?:/([\\d\\.]+))?\\;version:\\1"
+      },
+      "oss": true
+    },
+    "icon": "lighttpd.png",
+    "website": "https://www.lighttpd.net"
+  },
+  {
+    "name": "Ligna",
+    "category": "CRM",
+    "categoryPriority": 5,
+    "definition": {
+      "description": "Ligna is a sales, marketing, and enablement platform offering features to close clients, manage content, oversee projects, and track details, providing a solution for business operations.",
+      "pricing": [
+        "mid",
+        "recurring"
+      ],
+      "saas": true,
+      "scriptSrc": "\\.ligna\\.io/"
+    },
+    "icon": "Ligna.png",
+    "website": "https://www.ligna.io"
+  },
+  {
+    "name": "Liine",
+    "category": "CRM",
+    "categoryPriority": 5,
+    "definition": {
+      "description": "Liine is a platform for monitoring, optimizing, and incentivizing the management of new patient calls.",
+      "js": {
+        "Liine.addURLChangeListener": ""
+      },
+      "pricing": [
+        "poa"
+      ],
+      "saas": true
+    },
+    "icon": "Liine.png",
+    "website": "https://www.liine.com"
+  },
+  {
+    "name": "Lily",
+    "category": "Loyalty & rewards",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Lily is a BigCommerce app that rewards customers with loyalty points for making purchases, signing up, following or sharing on social media, and more.",
+      "js": {
+        "lilyCustomerId": "",
+        "lilyHash": "",
+        "lilyPl": ""
+      },
+      "requires": "BigCommerce",
+      "saas": true
+    },
+    "icon": "Lily.png",
+    "website": "https://www.getlily.io"
+  },
+  {
+    "name": "Lime Talk",
+    "category": "Live chat",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Lime Talk is a real-time customer messaging platform designed for businesses to engage with website visitors and customers through live chat functionality.",
+      "js": {
+        "limetalk": "",
+        "limetalkLoader": ""
+      },
+      "saas": true,
+      "scriptSrc": "\\.limetalk\\.com/"
+    },
+    "icon": "LimeTalk.png",
+    "website": "https://www.limetalk.com"
+  },
+  {
+    "name": "Limecall",
+    "category": "Appointment scheduling",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Limecall is a software platform that facilitates instant callback requests and manages call scheduling to enhance customer engagement and lead generation processes.",
+      "dom": "script[data-api-url*='app.limecall.com']",
+      "js": {
+        "limeCallClient": ""
+      },
+      "pricing": [
+        "freemium",
+        "low",
+        "recurring",
+        "poa"
+      ],
+      "saas": true,
+      "scriptSrc": "\\.limecall\\.com/"
+    },
+    "icon": "Limecall.png",
+    "website": "https://limecall.com"
+  },
+  {
+    "name": "LimeChat",
+    "category": "Live chat",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "LimeChat is India's first level-3 AI chatbot company.",
+      "pricing": [
+        "poa"
+      ],
+      "saas": true,
+      "scriptSrc": "\\.limechat\\.ai/"
+    },
+    "icon": "LimeChat.png",
+    "website": "https://www.limechat.ai"
+  },
+  {
+    "name": "Limepay",
+    "category": "Buy now pay later",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Limepay is a buy now, pay later platform that's fully integrated with the merchant's payment platform.",
+      "js": {
+        "LimepayIdentity": "",
+        "wc_ga_pro.available_gateways.limepay": ""
+      },
+      "saas": true,
+      "scriptSrc": [
+        "/wp-content/plugins/Limepay-v\\d+/",
+        "/limepay-installment-show\\.js"
+      ]
+    },
+    "icon": "Limepay.png",
+    "website": "https://www.limepay.com.au"
+  },
+  {
+    "name": "LimeSpot",
+    "category": "Personalization",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "LimeSpot is an AI-based personalization platform for marketers and ecommerce professionals.",
+      "js": {
+        "LimeSpot.CartItems": "",
+        "LimeSpot.Recommendations": ""
+      },
+      "pricing": [
+        "low",
+        "recurring"
+      ],
+      "saas": true,
+      "scriptSrc": "\\.personalizer\\.io/"
+    },
+    "icon": "LimeSpot.png",
+    "website": "https://www.limespot.com"
+  },
+  {
+    "name": "Limit Login Attempts Reloaded",
+    "category": "WordPress plugins",
+    "categoryPriority": 8,
+    "definition": {
+      "description": "Limit Login Attempts Reloaded stops brute-force attacks and optimizes a site performance by limiting the number of login attempts that are possible through the normal login as well as XMLRPC, Woocommerce and custom login pages.",
+      "dom": "link#llar-login-page-styles-css",
+      "pricing": [
+        "freemium",
+        "low",
+        "recurring"
+      ],
+      "requires": "WordPress"
+    },
+    "icon": "Limit Login Attempts Reloaded.png",
+    "website": "https://www.limitloginattempts.com"
+  },
+  {
+    "name": "Linda",
+    "category": "Marketing automation",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Linda is a provider of local marketing software designed for businesses to enhance online marketing, generate leads, and increase revenue.",
+      "pricing": [
+        "mid",
+        "recurring",
+        "poa"
+      ],
+      "saas": true,
+      "scriptSrc": "gb-widget\\.linda\\.co"
+    },
+    "icon": "Linda.png",
+    "website": "https://linda.co"
+  },
+  {
+    "name": "Lindo.ai",
+    "category": "Page builders",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "Lindo.ai is an AI-based website builder that generates and customizes websites from user inputs without requiring coding knowledge.",
+      "pricing": [
+        "freemium",
+        "mid",
+        "recurring"
+      ],
+      "saas": true,
+      "scriptSrc": "cdn\\.lindoai\\.com"
+    },
+    "icon": "Lindo.png",
+    "website": "https://lindo.ai"
+  },
+  {
+    "name": "Lindy",
+    "category": "Live chat",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Lindy is an AI assistant that helps complete tasks using custom AI, with no coding required.",
+      "pricing": [
+        "freemium",
+        "mid",
+        "recurring",
+        "poa"
+      ],
+      "saas": true,
+      "scriptSrc": "api\\.lindy\\.ai"
+    },
+    "icon": "Lindy.png",
+    "website": "https://www.lindy.ai"
+  },
+  {
+    "name": "LINE Login",
+    "category": "Authentication",
+    "categoryPriority": 6,
+    "definition": {
+      "description": "LINE Login is an API that allows you to implement a login function into your services, regardless of whether they are web apps or native apps.",
+      "dom": "a[href*='access.line.me/']",
+      "js": {
+        "Constants.authorization_request_url": "access\\.line\\.me/oauth2/v([\\d\\.]+)/\\;version:\\1"
+      }
+    },
+    "icon": "LINE.png",
+    "website": "https://developers.line.biz/en/services/line-login/"
+  },
+  {
+    "name": "Line-Up",
+    "category": "Content curation",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Line-Up is an event discovery service that organizes and presents local activities, shows, and gatherings to help audiences access timely information about upcoming events.",
+      "js": {
+        "LineupPurchaseLoader.baseId": "",
+        "LineupSDKLoader.baseId": ""
+      },
+      "pricing": [
+        "poa"
+      ],
+      "saas": true,
+      "scriptSrc": "platform\\.lineupnow\\.com"
+    },
+    "icon": "Line-Up.png",
+    "website": "https://www.line-up.tickets"
+  },
+  {
+    "name": "Line2",
+    "category": "Affiliate programs",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Line2 is an affiliate network that enables travel-related publishers and partners to monetize web traffic through targeted travel offers and commissions.",
+      "js": {
+        "Line2_W_OBJ": ""
+      },
+      "pricing": [
+        "low",
+        "recurring"
+      ],
+      "saas": true,
+      "scriptSrc": "//Line2Text\\.Me/s/"
+    },
+    "icon": "Line2.png",
+    "website": "https://www.line2.com"
+  },
+  {
+    "name": "Linear",
+    "category": "CRM",
+    "categoryPriority": 5,
+    "definition": {
+      "description": "Linear is a platform for collecting payments and managing business operations, offering sales and marketing tools for real estate agents, extending beyond a traditional brokerage system.",
+      "js": {
+        "linearFrontend": ""
+      },
+      "pricing": [
+        "mid",
+        "recurring"
+      ],
+      "saas": true
+    },
+    "icon": "Linear.png",
+    "website": "https://linear.fi/hinnasto"
+  },
+  {
+    "name": "Linguana",
+    "category": "SEO",
+    "categoryPriority": 8,
+    "definition": {
+      "description": "Linguana is a tool that provides AI-driven multi-language support ensuring SEO performance with translations and translated slugs for multilingual user experiences.",
+      "js": {
+        "LINGUANA_MAIN_LANGUAGE_CODE": "",
+        "LINGUANA_SHOW_LANGUAGE_CODE": ""
+      },
+      "pricing": [
+        "freemium",
+        "low",
+        "recurring"
+      ],
+      "saas": true,
+      "scriptSrc": "static\\.linguana\\.io/"
+    },
+    "icon": "Linguana.png",
+    "website": "https://www.linguana.io/"
+  },
+  {
+    "name": "Linguise",
+    "category": "Translation",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Linguise is an automatic translation service with a front-end translation editor.",
+      "dom": "script[type='linguise/json]",
+      "js": {
+        "linguise_configs": ""
+      },
+      "pricing": [
+        "low",
+        "recurring"
+      ],
+      "saas": true,
+      "scriptSrc": "/modules/mod_linguise/assets/"
+    },
+    "icon": "Linguise.png",
+    "website": "https://www.linguise.com"
+  },
+  {
+    "name": "Linkedin Ads",
+    "category": "Advertising",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Linkedin Ads is a paid marketing tool that offers access to Linkedin social networks through various sponsored posts and other methods.",
+      "dom": {
+        "img[src*='dc.ads.linkedin.com']": {
+          "attributes": {
+            "src": "dc\\.ads\\.linkedin\\.com"
+          }
+        },
+        "link[href*='px.ads.linkedin.com']": {
+          "attributes": {
+            "href": "px\\.ads\\.linkedin\\.com"
+          }
+        }
+      },
+      "headers": {
+        "Content-Security-Policy": "px\\.ads\\.linkedin\\.com"
+      }
+    },
+    "icon": "Linkedin.png",
+    "website": "https://business.linkedin.com/marketing-solutions/ads"
+  },
+  {
+    "name": "Linkedin Insight Tag",
+    "category": "Analytics",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "LinkedIn Insight Tag is a lightweight JavaScript tag that powers conversion tracking, website audiences, and website demographics.",
+      "headers": {
+        "Content-Security-Policy": "\\.licdn\\.com"
+      },
+      "js": {
+        "ORIBI": "",
+        "_linkedin_data_partner_id": "",
+        "_linkedin_partner_id": ""
+      },
+      "scriptSrc": [
+        "snap\\.licdn\\.com/li\\.lms-analytics/insight\\.min\\.js",
+        "cdn\\.oribi\\.io"
+      ],
+      "scripts": "_linkedin_partner_id"
+    },
+    "icon": "Linkedin.png",
+    "website": "https://business.linkedin.com/marketing-solutions/insight-tag"
+  },
+  {
+    "name": "Linkedin Sign-in",
+    "category": "Authentication",
+    "categoryPriority": 6,
+    "definition": {
+      "description": "Linkedin Sign-In is an authentication system that reduces the burden of login for users, by enabling them to sign in with their Linkedin account.",
+      "js": {
+        "OnLinkedInAuth": "",
+        "onLinkedInLoad": ""
+      },
+      "scriptSrc": "platform\\.linkedin\\.com/(?:.*)?(?:in\\.js(?:\\?version)?([\\d.]+)?|litms/utag/[^?]+\\.js(?:\\?cb=[\\d]+)?)"
+    },
+    "icon": "Linkedin.png",
+    "website": "https://www.linkedin.com/developers"
+  },
+  {
+    "name": "Linkfire",
+    "category": "Marketing automation",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Linkfire is a smart links tool designed for music marketing.",
+      "js": {
+        "linkfire.linkfireUrl": ""
+      },
+      "pricing": [
+        "low",
+        "recurring",
+        "poa"
+      ],
+      "saas": true
+    },
+    "icon": "Linkfire.png",
+    "website": "https://www.linkfire.com"
+  },
+  {
+    "name": "LinkMink",
+    "category": "Analytics",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "LinkMink is an affiliate tracking and management for SaaS companies.",
+      "js": {
+        "LinkMink": ""
+      },
+      "pricing": [
+        "low",
+        "recurring"
+      ],
+      "saas": true,
+      "scriptSrc": "cdn\\.linkmink\\.com/lm-js/([\\d\\.]+)/\\;version:\\1"
+    },
+    "icon": "LinkMink.png",
+    "website": "https://linkmink.com"
+  },
+  {
+    "name": "Linkz",
+    "category": "Marketing automation",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Linkz is a platform designed to maximize visitor retention by optimizing user engagement and interaction across digital channels.",
+      "js": {
+        "LINKZ_AI_ACTIVATED": "",
+        "LINKZ_AI_KEY": ""
+      },
+      "pricing": [
+        "freemium",
+        "low",
+        "recurring"
+      ],
+      "saas": true,
+      "scriptSrc": "js\\.linkz\\.ai"
+    },
+    "icon": "Linkz.png",
+    "website": "https://linkz.ai"
+  },
+  {
+    "name": "Linx Commerce",
+    "category": "Ecommerce",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "Linx Commerce is an ecommerce platform, which provides and personalized cross-channel solution that enables a true omni-channel shopping experience.",
+      "js": {
+        "EzGaCfg.Config.Store": "",
+        "EzGaCfg.Shopper": "",
+        "linxImpulse.config.integrationFlags.platformProvider": "linxCommerce"
+      },
+      "pricing": [
+        "poa"
+      ],
+      "saas": true
+    },
+    "icon": "Linx.png",
+    "website": "https://www.linx.com.br/linx-commerce"
+  },
+  {
+    "name": "Linx Impulse",
+    "category": "Retargeting",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Linx Impulse is a personalization, media and retargeting solutions built by Linx.",
+      "dom": "link[href*='.linximpulse.net']",
+      "js": {
+        "linx.banner": "",
+        "linxImpulse.config": "",
+        "linxImpulseInitialized": ""
+      },
+      "pricing": [
+        "poa"
+      ],
+      "saas": true
+    },
+    "icon": "Linx.png",
+    "website": "https://www.linx.com.br/linx-impulse"
+  },
+  {
+    "name": "LipScore",
+    "category": "Reviews",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "LipScore is a ratings and reviews engine.",
+      "js": {
+        "LipscoreSwiper": "",
+        "wcLipscoreInit": ""
+      },
+      "pricing": [
+        "poa"
+      ],
+      "saas": true,
+      "scriptSrc": "\\.lipscore\\.com/"
+    },
+    "icon": "LipScore.png",
+    "website": "https://lipscore.com"
+  },
+  {
+    "name": "Liquid Web",
+    "category": "PaaS",
+    "categoryPriority": 8,
+    "definition": {
+      "description": "Liquid Web is an US-based host offering managed web hosting solutions.",
+      "dns": {
+        "SOA": "\\.liquidweb\\.com"
+      },
+      "headers": {
+        "x-lw-cache": ""
+      },
+      "pricing": [
+        "mid",
+        "recurring"
+      ]
+    },
+    "icon": "Liquid Web.png",
+    "website": "https://www.liquidweb.com"
+  },
+  {
+    "name": "Liscio",
+    "category": "Accounting",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "Liscio is an AI assistant for accounting firms that supports client communication, task coordination, and document workflows to help manage accounting operations.",
+      "js": {
+        "webpackChunkliscio_ui.push": ""
+      },
+      "pricing": [
+        "low",
+        "recurring",
+        "poa"
+      ],
+      "saas": true,
+      "scripts": "\\.liscio\\.me/"
+    },
+    "icon": "Liscio.png",
+    "website": "https://www.liscio.me"
+  },
+  {
+    "name": "List.js",
+    "category": "JavaScript libraries",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "List.js is a small, fast JavaScript library that adds search, sort, and filter functionalities to plain HTML lists, tables, or other elements without requiring any dependencies.",
+      "js": {
+        "List": "\\;confidence:50"
+      },
+      "oss": true,
+      "scriptSrc": [
+        "list\\.js/\\;confidence:50",
+        "@([\\d.]+)/(?:/dist)?list\\.(?:min\\.)?js\\;version:\\1"
+      ]
+    },
+    "icon": "List.js.png",
+    "website": "https://listjs.com"
+  },
+  {
+    "name": "Listagram",
+    "category": "Email",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Listagram is a list building tool which increases conversions by turning newsletter signups into a game.",
+      "js": {
+        "LISTAGRAM.config": "",
+        "LISTAGRAM_CFG.base_api": "www\\.listagram\\.com"
+      },
+      "pricing": [
+        "mid",
+        "recurring",
+        "poa"
+      ],
+      "saas": true,
+      "scripts": "www\\.listagram\\.com"
+    },
+    "icon": "Listagram.png",
+    "website": "https://www.listagram.com"
+  },
+  {
+    "name": "Listrak",
+    "category": "Marketing automation",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Listrak is an AI-based marketing automation and CRM solutions that unify, interpret and personalize data to engage customer across channels and devices.",
+      "js": {
+        "_LTKSignup": "",
+        "_LTKSubscriber": ""
+      },
+      "pricing": [
+        "poa"
+      ],
+      "saas": true,
+      "scriptSrc": [
+        "(?:cdn|s1)\\.listrakbi\\.com",
+        "services\\.listrak\\.com"
+      ]
+    },
+    "icon": "Listrak.png",
+    "website": "https://www.listrak.com"
+  },
+  {
+    "name": "ListTrac",
+    "category": "Analytics",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "ListTrac is a real estate marketing and monitoring system that tracks property listing performance, analyzes user engagement, and provides insights to optimize online visibility and sales strategies.",
+      "js": {
+        "listTrac.doEvent": ""
+      },
+      "saas": true,
+      "scriptSrc": "\\.listtrac\\.com"
+    },
+    "icon": "ListTrac.png",
+    "website": "https://listtrac.com"
+  },
+  {
+    "name": "lit-element",
+    "category": "JavaScript libraries",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "lit-element is a simple base class for creating web components that work in any web page with any framework. lit-element uses lit-html to render into shadow DOM, and adds API to manage properties and attributes.",
+      "js": {
+        "litElementVersions.0": "([\\d\\.]+)\\;version:\\1"
+      },
+      "oss": true
+    },
+    "icon": "Lit.png",
+    "website": "https://lit.dev"
+  },
+  {
+    "name": "lit-html",
+    "category": "JavaScript libraries",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "lit-html is a simple, modern, safe, small and fast HTML templating library for JavaScript.",
+      "js": {
+        "litHtmlVersions.0": "([\\d\\.]+)\\;version:\\1"
+      },
+      "oss": true
+    },
+    "icon": "Lit.png",
+    "website": "https://lit.dev"
+  },
+  {
+    "name": "lite-youtube-embed",
+    "category": "JavaScript libraries",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "The lite-youtube-embed technique renders the YouTube video inside the IFRAME tag only when the play button in clicked thus improving the core web vitals score of a website.",
+      "dom": "lite-youtube",
+      "implies": "YouTube",
+      "oss": true
+    },
+    "icon": "",
+    "website": "https://github.com/paulirish/lite-youtube-embed"
+  },
+  {
+    "name": "LiteSpeed",
+    "category": "Web servers",
+    "categoryPriority": 8,
+    "definition": {
+      "description": "LiteSpeed is a high-scalability web server.",
+      "headers": {
+        "Server": "^LiteSpeed$",
+        "X-Turbo-Charged-By": "^LiteSpeed$"
+      }
+    },
+    "icon": "LiteSpeed.png",
+    "website": "https://litespeedtech.com"
+  },
+  {
+    "name": "LiteSpeed Cache",
+    "category": "Caching",
+    "categoryPriority": 7,
+    "definition": {
+      "description": "LiteSpeed Cache is a site acceleration plugin for WordPress.",
+      "headers": {
+        "x-litespeed-cache": "",
+        "x-turbo-charged-by": "LiteSpeed"
+      },
+      "implies": "LiteSpeed",
+      "js": {
+        "litespeed_docref": ""
+      },
+      "requires": "WordPress",
+      "scriptSrc": "wp-content/plugins/litespeed-cache/"
+    },
+    "icon": "LiteSpeed.png",
+    "website": "https://www.litespeedtech.com/products/cache-plugins/wordpress-acceleration"
+  },
+  {
+    "name": "Lithium",
+    "category": "CMS",
+    "categoryPriority": 1,
+    "definition": {
+      "cookies": {
+        "LithiumVisitor": ""
+      },
+      "implies": "PHP",
+      "js": {
+        "LITHIUM": ""
+      }
+    },
+    "icon": "Lithium.png",
+    "website": "https://www.lithium.com"
+  },
+  {
+    "name": "Litium",
+    "category": "Ecommerce",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "Litium is an ecommerce solution tailored for businesses aiming to enhance their online presence.",
+      "meta": {
+        "generator": "^Litium$"
+      },
+      "pricing": [
+        "poa"
+      ],
+      "saas": true
+    },
+    "icon": "Litium.png",
+    "website": "https://www.litium.com"
+  },
+  {
+    "name": "Litmus",
+    "category": "Analytics",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Litmus is an Email Analytics tool that offers email designers advanced open and read statistics for their email campaigns.",
+      "dom": "img[src*='.emltrk.com/']",
+      "pricing": [
+        "mid",
+        "recurring"
+      ],
+      "saas": true
+    },
+    "icon": "Litmus.png",
+    "website": "https://emltrk.com"
+  },
+  {
+    "name": "Littledata",
+    "category": "Shopify apps",
+    "categoryPriority": 8,
+    "definition": {
+      "description": "Littledata provides a connection between your Shopify site, marketing channels, and Google Analytics.",
+      "implies": "Shopify",
+      "js": {
+        "LittledataLayer": "",
+        "LittledataLayer.version": "v([\\d\\.]+)\\;version:\\1"
+      },
+      "pricing": [
+        "mid",
+        "recurring"
+      ],
+      "requiresCategory": 6,
+      "saas": true
+    },
+    "icon": "Littledata.png",
+    "website": "https://www.littledata.io"
+  },
+  {
+    "name": "Live Story",
+    "category": "CMS",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "Live Story is a platform designed for creating interactive, visual stories and presentations, offering tools for integrating multimedia content and data to build engaging narratives for professional use.",
+      "js": {
+        "LSHelpers": "",
+        "LiveStory": ""
+      },
+      "pricing": [
+        "mid",
+        "recurring"
+      ],
+      "saas": true
+    },
+    "icon": "LiveStory.png",
+    "website": "https://www.livestory.nyc"
+  },
+  {
+    "name": "LiveAgent",
+    "category": "Live chat",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "LiveAgent is an online live chat platform.",
+      "js": {
+        "LiveAgent": ""
+      },
+      "pricing": [
+        "payg"
+      ],
+      "saas": true
+    },
+    "icon": "LiveAgent.png",
+    "website": "https://www.liveagent.com"
+  },
+  {
+    "name": "LiveBooks",
+    "category": "Page builders",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "LiveBooks is a platform offering mobile-friendly websites built using customized website templates.",
+      "dom": "div[data-img-server*='static.livebooks.com']",
+      "pricing": [
+        "low",
+        "recurring"
+      ],
+      "saas": true
+    },
+    "icon": "LiveBooks.png",
+    "website": "https://livebooks.com"
+  },
+  {
+    "name": "LiveBy",
+    "category": "Analytics",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "LiveBy is a home discovery system designed to provide users with detailed insights into properties, neighborhoods, and local amenities, enabling informed decision-making when selecting a new residence.",
+      "js": {
+        "liveby.autoInitialize": ""
+      },
+      "saas": true
+    },
+    "icon": "LiveBy.png",
+    "website": "https://liveby.com"
+  },
+  {
+    "name": "LiveCanvas",
+    "category": "Page builders",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "LiveCanvas is a Bootstrap 5 WordPress page builder.",
+      "implies": "Bootstrap",
+      "pricing": [
+        "low",
+        "recurring",
+        "onetime"
+      ],
+      "requires": "WordPress",
+      "scriptSrc": "/wp-content/plugins/livecanvas/"
+    },
+    "icon": "LiveCanvas.png",
+    "website": "https://livecanvas.com"
+  },
+  {
+    "name": "LiveChat",
+    "category": "Live chat",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "LiveChat is an online customer service software with online chat, help desk software, and web analytics capabilities.",
+      "js": {
+        "LiveChatWidget": ""
+      },
+      "pricing": [
+        "payg"
+      ],
+      "saas": true,
+      "scriptSrc": "cdn\\.livechatinc\\.com/.*tracking\\.js"
+    },
+    "icon": "LiveChat.png",
+    "website": "https://www.livechat.com/"
+  },
+  {
+    "name": "LiveEdit",
+    "category": "Page builders",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "LiveEdit is a platform that provides web design, copywriting, and other features for businesses in the health, fitness, wellness, and beauty sectors.",
+      "meta": {
+        "generator": "www\\.getLiveEdit\\.com"
+      },
+      "scriptSrc": "/js/([\\d\\.]+)/liveedit\\.base\\.min\\.js\\;version:\\1"
+    },
+    "icon": "LiveEdit.png",
+    "website": "https://liveeditplatform.com"
+  },
+  {
+    "name": "Livefyre",
+    "category": "Comment systems",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Livefyre is a platform that integrates with the social web to boost social interaction.",
+      "js": {
+        "FyreLoader": "",
+        "L.version": "^(.+)$\\;confidence:0\\;version:\\1",
+        "LF.CommentCount": "",
+        "fyre": ""
+      },
+      "scriptSrc": "livefyre_init\\.js"
+    },
+    "icon": "Livefyre.png",
+    "website": "https://livefyre.com"
+  },
+  {
+    "name": "LiveHelp",
+    "category": "CRM",
+    "categoryPriority": 5,
+    "definition": {
+      "description": "LiveHelp is an online chat tool.",
+      "js": {
+        "LHready": ""
+      },
+      "pricing": [
+        "low"
+      ],
+      "saas": true
+    },
+    "icon": "LiveHelp.png",
+    "website": "https://www.livehelp.it"
+  },
+  {
+    "name": "LiveIntent",
+    "category": "Email",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "LiveIntent is an email ad monetization platform.",
+      "js": {
+        "LI.advertiserId": "\\d+"
+      },
+      "pricing": [
+        "poa"
+      ],
+      "saas": true,
+      "scriptSrc": "\\.liadm\\.com",
+      "xhr": "\\.liadm\\.com"
+    },
+    "icon": "LiveIntent.png",
+    "website": "https://www.liveintent.com"
+  },
+  {
+    "name": "Liveinternet",
+    "category": "Analytics",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "LiveInternet is a website analytics service that provides traffic statistics and performance rankings for various websites.",
+      "dom": "a[href*='/www.liveinternet.ru/click'][target='_blank']"
+    },
+    "icon": "Liveinternet.png",
+    "website": "https://liveinternet.ru/rating/"
+  },
+  {
+    "name": "LiveJournal",
+    "category": "Blogs",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "LiveJournal is a social networking service where users can keep a blog, journal or diary.",
+      "url": "\\.livejournal\\.com"
+    },
+    "icon": "LiveJournal.png",
+    "website": "https://www.livejournal.com"
+  },
+  {
+    "name": "LivePerson",
+    "category": "Live chat",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "LivePerson is a tool for conversational chatbots and messaging.",
+      "js": {
+        "lpTag.Chronos": ""
+      },
+      "pricing": [
+        "mid",
+        "recurring",
+        "payg"
+      ],
+      "saas": true,
+      "scriptSrc": "\\.(?:liveperson|contactatonce)?\\.(?:com|net|co\\.uk)/"
+    },
+    "icon": "LivePerson.png",
+    "website": "https://www.liveperson.com"
+  },
+  {
+    "name": "LiveRamp DPM",
+    "category": "Advertising",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "LiveRamp DPM is a TV advertising metrics and analytics platform.",
+      "js": {
+        "dpmComscoreVars": ""
+      },
+      "scriptSrc": "c\\.tvpixel\\.com/js/current/dpm_pixel_min\\.js"
+    },
+    "icon": "LiveRamp.png",
+    "website": "https://liveramp.com/data-plus-math"
+  },
+  {
+    "name": "LiveRamp PCM",
+    "category": "Cookie compliance",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "LiveRamp PCM is a preference and consent management platform that enables comply with the ePrivacy Directive, GDPR, CCPA, and other data protection and privacy laws and regulations.",
+      "dom": "iframe[src*='gdpr-consent-tool\\.privacymanager\\.io']",
+      "js": {
+        "wpJsonpLiverampGdprCmp": ""
+      },
+      "scriptSrc": "gdpr\\.privacymanager\\.io"
+    },
+    "icon": "LiveRamp.png",
+    "website": "https://liveramp.com/our-platform/preference-consent-management"
+  },
+  {
+    "name": "Livescale",
+    "category": "Shopify apps",
+    "categoryPriority": 8,
+    "definition": {
+      "description": "Livescale is a video platform that enables teams to transform content and ecommerce into a live shopping experience that reaches engages and monetizes audiences with LiveShopping.",
+      "implies": "Shopify",
+      "pricing": [
+        "mid",
+        "recurring"
+      ],
+      "saas": true,
+      "scriptSrc": "\\.livescale\\.tv/"
+    },
+    "icon": "Livescale.png",
+    "website": "https://www.livescale.tv"
+  },
+  {
+    "name": "LiveSession",
+    "category": "Analytics",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "LiveSession helps increase conversion rates using session replays, and event-based product analytics.",
+      "pricing": [
+        "low",
+        "freemium",
+        "recurring"
+      ],
+      "saas": true,
+      "scriptSrc": [
+        "cdn\\.livesession\\.io"
+      ]
+    },
+    "icon": "LiveSession.png",
+    "website": "https://livesession.io/"
+  },
+  {
+    "name": "LiveSite",
+    "category": "Page builders",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "LiveSite is a professional website builder that enables users to create, manage, and publish websites.",
+      "meta": {
+        "generator": "^liveSite\\s+-\\s+https://livesite\\.com$"
+      },
+      "pricing": [
+        "low",
+        "recurring"
+      ],
+      "saas": true
+    },
+    "icon": "LiveSite.png",
+    "website": "https://livesite.com"
+  },
+  {
+    "name": "LiveStreet CMS",
+    "category": "CMS",
+    "categoryPriority": 1,
+    "definition": {
+      "headers": {
+        "X-Powered-By": "LiveStreet CMS"
+      },
+      "implies": "PHP",
+      "js": {
+        "LIVESTREET_SECURITY_KEY": ""
+      }
+    },
+    "icon": "LiveStreet CMS.png",
+    "website": "https://livestreetcms.com"
+  },
+  {
+    "name": "LiveTex",
+    "category": "Live chat",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "LiveTex is a universal chat platform that provides digital communication solutions, allowing businesses to interact with clients across various digital channels.",
+      "js": {
+        "liveTex": "",
+        "liveTexID": "",
+        "liveTex_object": ""
+      },
+      "pricing": [
+        "freemium",
+        "low",
+        "recurring",
+        "poa"
+      ],
+      "saas": true
+    },
+    "icon": "LiveTex.png",
+    "website": "https://livetex.ru"
+  },
+  {
+    "name": "Livewire",
+    "category": "Web frameworks",
+    "categoryPriority": 7,
+    "definition": {
+      "description": "Livewire is a full-stack Laravel framework for building dynamic interfaces.",
+      "implies": "Laravel",
+      "js": {
+        "livewire": "",
+        "livewireScriptConfig": ""
+      },
+      "oss": true,
+      "scriptSrc": "livewire(?:\\.min)?\\.js"
+    },
+    "icon": "Livewire.png",
+    "website": "https://laravel-livewire.com"
+  },
+  {
+    "name": "LiveZilla",
+    "category": "Live chat",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "LiveZilla is a web-based live support platform.",
+      "dom": "#lz_overlay_chat",
+      "js": {
+        "lz_chat_execute": "",
+        "lz_code_id": "(?:[\\w\\d]+)",
+        "lz_tracking_set_widget_visibility": ""
+      },
+      "pricing": [
+        "onetime",
+        "mid"
+      ],
+      "saas": false
+    },
+    "icon": "LiveZilla.png",
+    "website": "https://www.livezilla.net"
+  },
+  {
+    "name": "LKQD",
+    "category": "Advertising",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "LKQD is a video advertising platform that enables publishers to serve video ads across multiple devices and formats.",
+      "dom": "iframe[src*='.lkqd.net']",
+      "js": {
+        "lkqdCall": "",
+        "lkqdErrorCount": "",
+        "lkqdSettings": "",
+        "lkqd_http_response": ""
+      },
+      "scriptSrc": "\\.lkqd\\.net",
+      "xhr": "\\.lkqd\\.net"
+    },
+    "icon": "LKQD.png",
+    "website": "https://wiki.lkqd.com"
+  },
+  {
+    "name": "LlamaLink Cloud Server",
+    "category": "Web servers",
+    "categoryPriority": 8,
+    "definition": {
+      "description": "LlamaLink Cloud Server is a custom dynamic web server based on Nginx Web server that load balance user traffic between hosting nodes and allows fast and cached experience to web and app users.",
+      "headers": {
+        "Serverversion": "^LlamaLink"
+      },
+      "implies": "Nginx",
+      "pricing": [
+        "payg",
+        "recurring"
+      ]
+    },
+    "icon": "LlamaLink.png",
+    "website": "https://llamalink.net"
+  },
+  {
+    "name": "Loadable-Components",
+    "category": "JavaScript libraries",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Loadable-Components is a library to solve the React code-splitting client-side and server-side.",
+      "dom": "script#__LOADABLE_REQUIRED_CHUNKS__",
+      "js": {
+        "__LOADABLE_LOADED_CHUNKS__": ""
+      },
+      "oss": true
+    },
+    "icon": "Loadable-Components.png",
+    "website": "https://github.com/gregberge/loadable-components"
+  },
+  {
+    "name": "LobbyPMS",
+    "category": "Reservations & delivery",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "LobbyPMS is a platform developed to streamline daily accommodation management.",
+      "pricing": [
+        "poa"
+      ],
+      "saas": true,
+      "scriptSrc": "app\\.lobbypms\\.com"
+    },
+    "icon": "LobbyPMS.png",
+    "website": "https://lobbypms.com"
+  },
+  {
+    "name": "LocalExpress",
+    "category": "Ecommerce",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "LocalExpress is an end-to-end ecommerce solution for food retailers and local express businesses.",
+      "pricing": [
+        "poa"
+      ],
+      "saas": true,
+      "scriptSrc": "cdn\\.localexpress\\.io/"
+    },
+    "icon": "LocalExpress.png",
+    "website": "https://localexpress.io"
+  },
+  {
+    "name": "LocalFocus",
+    "category": "JavaScript graphics",
+    "categoryPriority": 6,
+    "definition": {
+      "description": "LocalFocus is a data visualization platform that allows users to create interactive maps, charts, and infographics from various data sources.",
+      "dom": "iframe[src*='//localfocus2.appspot.com/']",
+      "implies": [
+        "Angular",
+        "D3"
+      ],
+      "js": {
+        "LFlegacyManipulate": ""
+      },
+      "pricing": [
+        "mid",
+        "recurring"
+      ],
+      "saas": true
+    },
+    "icon": "LocalFocus.png",
+    "website": "https://www.localfocus.nl/en/"
+  },
+  {
+    "name": "LocalGov Drupal",
+    "category": "CMS",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "LocalGov Drupal is a web publishing platform for councils designed to enhance citizen experience, improve service delivery, and reduce operational costs.",
+      "oss": true,
+      "requires": "Drupal"
+    },
+    "icon": "LocalGovDrupal.png",
+    "website": "https://localgovdrupal.org/products/localgov-drupal-cms"
+  },
+  {
+    "name": "LocaliQ Live Chat",
+    "category": "Marketing automation",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "LocaliQ Live Chat is a customer support tool that enables real-time responses to questions while capturing essential customer information.",
+      "saas": true,
+      "scriptSrc": "\\.reachlocallivechat\\.com"
+    },
+    "icon": "LocaliQ.png",
+    "website": "https://localiq.com"
+  },
+  {
+    "name": "LocalSignal",
+    "category": "Marketing automation",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "LocalSignal is a platform that provides advanced tools for managing and optimizing local marketing activities across digital channels.",
+      "saas": true,
+      "scriptSrc": "cdn\\.localsignal\\.com/"
+    },
+    "icon": "LocalSignal.png",
+    "website": "https://www.localsignal.com"
+  },
+  {
+    "name": "Locksmith",
+    "category": "Shopify apps",
+    "categoryPriority": 8,
+    "definition": {
+      "description": "Locksmith is a shopify app for adding access control capability on shopify stores.",
+      "implies": "Shopify",
+      "js": {
+        "Locksmith": ""
+      },
+      "pricing": [
+        "low",
+        "recurring"
+      ],
+      "saas": true
+    },
+    "icon": "Locksmith.png",
+    "website": "https://apps.shopify.com/locksmith"
+  },
+  {
+    "name": "Locomotive Scroll",
+    "category": "JavaScript libraries",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Locomotive Scroll is an opinionated JavaScript library that provides smooth scrolling animations and advanced scroll interactions for web applications.",
+      "dom": "div[data-scroll-section]",
+      "implies": "Lenis",
+      "js": {
+        "LocomotiveScroll": "",
+        "locomotiveScrollVersion": "([\\d\\.]+)\\;version:\\1"
+      },
+      "oss": true
+    },
+    "icon": "",
+    "website": "https://github.com/locomotivemtl/locomotive-scroll"
+  },
+  {
+    "name": "LocomotiveCMS",
+    "category": "CMS",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "LocomotiveCMS is a Ruby on Rails-based content management system (CMS) known for its flexibility and developer-friendly approach to building and managing websites.",
+      "implies": [
+        "Ruby on Rails",
+        "MongoDB"
+      ],
+      "oss": true,
+      "scriptSrc": "cdn\\.locomotive\\.works/"
+    },
+    "icon": "LocomotiveCMS.png",
+    "website": "https://www.locomotivecms.com"
+  },
+  {
+    "name": "Lodash",
+    "category": "JavaScript libraries",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Lodash is a JavaScript library which provides utility functions for common programming tasks using the functional programming paradigm.",
+      "excludes": "Underscore.js",
+      "js": {
+        "_.VERSION": "^(.+)$\\;confidence:0\\;version:\\1",
+        "_.differenceBy": "",
+        "_.templateSettings.imports._.templateSettings.imports._.VERSION": "^(.+)$\\;version:\\1"
+      },
+      "scriptSrc": "lodash.*\\.js"
+    },
+    "icon": "Lodash.png",
+    "website": "https://www.lodash.com"
+  },
+  {
+    "name": "Lodel",
+    "category": "CMS",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "Lodel is a software designed to support editorial teams in producing academic electronic publications.",
+      "meta": {
+        "generator": "Lodel ([\\d.]+)?\\;version:\\1"
+      },
+      "oss": true,
+      "saas": true
+    },
+    "icon": "Lodel.png",
+    "website": "https://lodel.hypotheses.org"
+  },
+  {
+    "name": "Lodgify",
+    "category": "Reservations & delivery",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Lodgify is a platform facilitating vacation rentals and bookings.",
+      "pricing": [
+        "low",
+        "recurring",
+        "payg"
+      ],
+      "saas": true,
+      "scriptSrc": "\\.lodgify\\.com/"
+    },
+    "icon": "Lodgify.png",
+    "website": "https://www.lodgify.com"
+  },
+  {
+    "name": "Lofty",
+    "category": "Marketing automation",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Lofty is a platform for real estate professionals that automates marketing campaigns and facilitates lead capture and conversion.",
+      "saas": true,
+      "scripts": "cdn\\.lofty\\.com"
+    },
+    "icon": "Lofty.png",
+    "website": "https://lofty.com"
+  },
+  {
+    "name": "Logaholic",
+    "category": "Analytics",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Logaholic is a web analytics software that processes website traffic data to generate reports on visits, user behavior, and referrers.",
+      "js": {
+        "logaholic": ""
+      },
+      "pricing": [
+        "freemium",
+        "low",
+        "recurring",
+        "poa"
+      ],
+      "saas": true,
+      "scriptSrc": "logaholic\\.hostpoint\\.ch/"
+    },
+    "icon": "Logaholic.png",
+    "website": "https://www.logaholic.com"
+  },
+  {
+    "name": "Loggly",
+    "category": "Analytics",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Loggly is a cloud-based log management service provider.",
+      "dom": "link[href*='.loggly.com']",
+      "js": {
+        "LogglyTracker": ""
+      },
+      "pricing": [
+        "mid",
+        "recurring"
+      ],
+      "saas": true,
+      "scriptSrc": "\\.loggly\\.com/"
+    },
+    "icon": "Loggly.png",
+    "website": "https://www.loggly.com"
+  },
+  {
+    "name": "LogiCommerce",
+    "category": "Ecommerce",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "LogiCommerce is the headless ecommerce platform.",
+      "js": {
+        "logicommerceGlobal": ""
+      },
+      "meta": {
+        "generator": "^LogiCommerce$",
+        "logicommerce": ""
+      },
+      "pricing": [
+        "low",
+        "recurring"
+      ],
+      "saas": true
+    },
+    "icon": "LogiCommerce.png",
+    "website": "https://www.logicommerce.com"
+  },
+  {
+    "name": "Login with Amazon",
+    "category": "Authentication",
+    "categoryPriority": 6,
+    "definition": {
+      "description": "Login with Amazon allows you use your Amazon user name and password to sign into and share information with participating third-party websites or apps.",
+      "js": {
+        "onAmazonLoginReady": ""
+      }
+    },
+    "icon": "Amazon.png",
+    "website": "https://developer.amazon.com/apps-and-games/login-with-amazon"
+  },
+  {
+    "name": "LoginRadius",
+    "category": "Authentication",
+    "categoryPriority": 6,
+    "definition": {
+      "description": "LoginRadius is a cloud based SaaS Customer Identity Access Management platform based in Canada.",
+      "js": {
+        "LoginRadius": "",
+        "LoginRadiusDefaults": "",
+        "LoginRadiusSDK": "",
+        "LoginRadiusUtility": ""
+      },
+      "pricing": [
+        "low",
+        "freemium",
+        "recurring"
+      ],
+      "saas": true,
+      "scriptSrc": [
+        "\\.loginradius\\.com",
+        "\\.lrcontent\\.com"
+      ]
+    },
+    "icon": "LoginRadius.png",
+    "website": "https://www.loginradius.com"
+  },
+  {
+    "name": "Loglib",
+    "category": "Analytics",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Loglib is an Open Source and Privacy-First web analytics that aims to provide simple can be based on your needs.",
+      "js": {
+        "llc": "",
+        "lli": ""
+      },
+      "oss": true,
+      "pricing": [
+        "freemium"
+      ],
+      "saas": true
+    },
+    "icon": "Loglib.png",
+    "website": "https://www.loglib.io"
+  },
+  {
+    "name": "LogoiX",
+    "category": "Shipping carriers",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "LogoiX is a German shipping company.",
+      "requiresCategory": 6,
+      "text": [
+        "\\bLogoiX\\b"
+      ]
+    },
+    "icon": "LogoiX.png",
+    "website": "https://www.logoix.com"
+  },
+  {
+    "name": "LogRocket",
+    "category": "Analytics",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "LogRocket is a logging and session replay platform that helps developers identify and troubleshoot issues in web applications by recording and replaying user sessions, along with capturing logs and user interactions in real-time.",
+      "js": {
+        "LogRocket._buffer": ""
+      },
+      "pricing": [
+        "freemium",
+        "mid",
+        "recurring"
+      ],
+      "saas": true,
+      "scriptSrc": "cdn\\.(?:lr-ingest|logrocket)\\.(?:com|io)"
+    },
+    "icon": "LogRocket.png",
+    "website": "https://logrocket.com"
+  },
+  {
+    "name": "Loja Integrada",
+    "category": "Ecommerce",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "Loja Integrada is a platform for building and managing online stores, tailored for the Brazilian market.",
+      "headers": {
+        "X-Powered-By": "vtex-integrated-store"
+      },
+      "js": {
+        "LOJA_ID": ""
+      },
+      "pricing": [
+        "freemium",
+        "low",
+        "recurring"
+      ],
+      "saas": true
+    },
+    "icon": "Loja Integrada.png",
+    "website": "https://lojaintegrada.com.br"
+  },
+  {
+    "name": "Loja Mestre",
+    "category": "Ecommerce",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "Loja Mestre is an ecommerce platform from Brazil.",
+      "meta": {
+        "webmaster": "www\\.lojamestre\\.\\w+\\.br"
+      },
+      "pricing": [
+        "low",
+        "recurring"
+      ],
+      "saas": true,
+      "scriptSrc": "lojamestre\\.\\w+\\.br"
+    },
+    "icon": "Loja Mestre.png",
+    "website": "https://www.lojamestre.com.br/"
+  },
+  {
+    "name": "Loja Virtual",
+    "category": "Ecommerce",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "Loja Virtual is an ecommerce platform from Brazil.",
+      "js": {
+        "id_loja_virtual": "",
+        "link_loja_virtual": "",
+        "loja_sem_dominio": ""
+      },
+      "pricing": [
+        "low",
+        "recurring"
+      ],
+      "saas": true,
+      "scriptSrc": [
+        "/js/ljvt_v(\\d+)/\\;version:\\1\\;confidence:20",
+        "cdn1\\.solojavirtual\\.com"
+      ]
+    },
+    "icon": "Loja Virtual.png",
+    "website": "https://www.lojavirtual.com.br"
+  },
+  {
+    "name": "Lojas Online CTT",
+    "category": "Ecommerce",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "Lojas Online CTT is an ecommerce website builder that provides an online storefront with deliveries insured by CTT.",
+      "meta": {
+        "author": "Lojas Online CTT"
+      },
+      "pricing": [
+        "low",
+        "recurring"
+      ],
+      "saas": true,
+      "scriptSrc": "cdn\\.lojasonlinectt\\.pt"
+    },
+    "icon": "LojasOnlineCTT.png",
+    "website": "https://www.ctt.pt/empresas/e-commerce-e-logistica/e-commerce/lojas-online-ctt/index"
+  },
+  {
+    "name": "Loloyal",
+    "category": "Loyalty & rewards",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Loloyal is a loyalty and rewards program for Shopify that helps small businesses increase customer engagement and retention through features.",
+      "js": {
+        "LOLOYAL_ONSITE": "",
+        "LOLOYAL_ONSITE_ALL_LOCALE": ""
+      },
+      "pricing": [
+        "low",
+        "recurring"
+      ],
+      "saas": true,
+      "scriptSrc": "static\\.loloyal\\.com",
+      "scripts": "static\\.loloyal\\.com"
+    },
+    "icon": "Loloyal.png",
+    "website": "https://www.loloyal.com"
+  },
+  {
+    "name": "Looker",
+    "category": "Analytics",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Looker is a data platform used to analyze governed data, generate business insights, and develop AI-based applications.",
+      "headers": {
+        "Content-Security-Policy": "\\.cloud\\.looker\\.com"
+      },
+      "pricing": [
+        "payg",
+        "poa"
+      ],
+      "saas": true
+    },
+    "icon": "Google Cloud.png",
+    "website": "https://cloud.google.com/looker"
+  },
+  {
+    "name": "Looksize",
+    "category": "Ecommerce",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "Looksize is a virtual fitting room solution for ecommerce that allows customers to try on clothes digitally before making a purchase, enhancing the online shopping experience.",
+      "js": {
+        "LS.api_key": ""
+      },
+      "pricing": [
+        "low",
+        "recurring",
+        "payg"
+      ],
+      "saas": true,
+      "scriptSrc": "www\\.looksize\\.com/"
+    },
+    "icon": "Looksize.png",
+    "website": "https://www.looksize.com"
+  },
+  {
+    "name": "Loom",
+    "category": "Livestreaming",
+    "categoryPriority": 9,
+    "definition": {
+      "dns": {
+        "TXT": "loom-verification"
+      },
+      "pricing": [
+        "freemium",
+        "recurring",
+        "payg"
+      ],
+      "saas": true,
+      "xhr": [
+        "loom\\.com/api",
+        "luna\\.loom\\.com"
+      ]
+    },
+    "icon": "Loom.png",
+    "website": "https://www.loom.com"
+  },
+  {
+    "name": "Loop Returns",
+    "category": "Returns",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Loop Returns is a return portal that automated all the returns and refunds of products.",
+      "dom": "a[href*='.loopreturns.com/']",
+      "js": {
+        "Loop.config.variantParam": "",
+        "LoopOnstore": ""
+      },
+      "pricing": [
+        "low",
+        "recurring"
+      ],
+      "requiresCategory": 6,
+      "saas": true
+    },
+    "icon": "Loop.png",
+    "website": "https://www.loopreturns.com"
+  },
+  {
+    "name": "Loop Web",
+    "category": "Development",
+    "categoryPriority": 2,
+    "definition": {
+      "description": "Loop Web is a provider in web, internet, network, and design services.",
+      "dom": "link[href*='.loopweb.net']",
+      "meta": {
+        "id": "LoopWeb",
+        "loopweb": ""
+      },
+      "pricing": [
+        "low",
+        "recurring"
+      ]
+    },
+    "icon": "Loop Web.png",
+    "website": "https://www.loopweb.net"
+  },
+  {
+    "name": "Loop54",
+    "category": "Search engines",
+    "categoryPriority": 4,
+    "definition": {
+      "cookies": {
+        "Loop54User": ""
+      },
+      "description": "Loop54 is an ecommerce search and navigation SaaS product.",
+      "js": {
+        "Loop54.config.libVersion": "([\\d\\.]+)\\;version:\\1"
+      },
+      "pricing": [
+        "mid",
+        "recurring"
+      ],
+      "saas": true
+    },
+    "icon": "Loop54.png",
+    "website": "https://www.loop54.com"
+  },
+  {
+    "name": "LoopedIn",
+    "category": "Issue trackers",
+    "categoryPriority": 2,
+    "definition": {
+      "description": "LoopedIn is a tool for collecting feedback, building roadmaps, sharing changelogs, and publishing knowledge bases.",
+      "pricing": [
+        "freemium",
+        "low",
+        "recurring"
+      ],
+      "saas": true,
+      "scriptSrc": "app\\.productstash\\.io/"
+    },
+    "icon": "LoopedIn.png",
+    "website": "https://www.loopedin.io"
+  },
+  {
+    "name": "Loopi",
+    "category": "Reservations & delivery",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Loopi is a digital ecosystem offering tools, integrations, and resources for tourism professionals to create, manage, and distribute multimodal tourist circuits.",
+      "saas": true,
+      "scriptSrc": "widget\\.loopi-velo\\.fr/"
+    },
+    "icon": "Loopi.png",
+    "website": "https://www.loopi.fr"
+  },
+  {
+    "name": "Loops",
+    "category": "Marketing automation",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Loops is a platform that simplifies email marketing for SaaS companies, offering campaign creation and tracking.",
+      "dom": "form[action*='app.loops.so/']",
+      "pricing": [
+        "freemium",
+        "low",
+        "recurring",
+        "poa"
+      ],
+      "saas": true
+    },
+    "icon": "Loops.png",
+    "website": "https://loops.so"
+  },
+  {
+    "name": "Lootly",
+    "category": "Loyalty & rewards",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Lootly is a loyalty and referral marketing automation software suite for ecommerce businesses.",
+      "dom": "iframe[src*='lootly.io/']",
+      "js": {
+        "Lootly.config": "",
+        "lootlyWidgetInit": ""
+      },
+      "pricing": [
+        "mid",
+        "recurring"
+      ],
+      "saas": true,
+      "scriptSrc": "lootly\\.io/"
+    },
+    "icon": "Lootly.png",
+    "website": "https://lootly.io"
+  },
+  {
+    "name": "Loox",
+    "category": "Reviews",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Loox is a reviews app for Shopify that helps you gather reviews and user-generated photos from customers.",
+      "js": {
+        "loox_global_hash": ""
+      },
+      "pricing": [
+        "low",
+        "recurring"
+      ],
+      "saas": true,
+      "scriptSrc": "loox\\.io/widget"
+    },
+    "icon": "Loox.png",
+    "website": "https://loox.app"
+  },
+  {
+    "name": "Loqate",
+    "category": "Miscellaneous",
+    "categoryPriority": 10,
+    "definition": {
+      "description": "Loqate is an address verification solution.",
+      "js": {
+        "loqateAccountCode": "",
+        "pca.platform.productList": ""
+      },
+      "pricing": [
+        "payg"
+      ],
+      "saas": true
+    },
+    "icon": "Loqate.png",
+    "website": "https://www.loqate.com"
+  },
+  {
+    "name": "LotLinx",
+    "category": "Marketing automation",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "LotLinx is a provider of digital retailing and marketing technologies for the automotive industry.",
+      "js": {
+        "LXLoader": "",
+        "LotLinxID": ""
+      },
+      "pricing": [
+        "poa"
+      ],
+      "saas": true,
+      "scriptSrc": "\\.lotlinx\\.com/"
+    },
+    "icon": "LotLinx.png",
+    "website": "https://lotlinx.com/"
+  },
+  {
+    "name": "LottieFiles",
+    "category": "Miscellaneous",
+    "categoryPriority": 10,
+    "definition": {
+      "description": "LottieFiles is an open-source animation file format that's tiny, high quality, interactive, and can be manipulated at runtime.",
+      "dom": "lottie-player, div[data-animation-type='lottie'], div[data-testid='lottie-player'], clipPath[id*='__lottie_element_']",
+      "js": {
+        "dotlottie-player": "",
+        "lottie.version": "^(.+)$\\;version:\\1"
+      },
+      "oss": true,
+      "scriptSrc": [
+        "/dist/lottie-player\\.js",
+        "/dist/tgs-player\\.js"
+      ]
+    },
+    "icon": "LottieFiles.png",
+    "website": "https://lottiefiles.com"
+  },
+  {
+    "name": "Lovable",
+    "category": "Page builders",
+    "categoryPriority": 1,
+    "definition": {
+      "cookies": {
+        "lovable-preview-mode": ""
+      },
+      "description": "Lovable is an AI-based collaborative page builder for generating UI components, projects, and templates in real time.",
+      "js": {
+        "LOV_SELECTOR_SCRIPT_VERSION": "^[\\d\\.]+$"
+      },
+      "pricing": [
+        "freemium",
+        "low",
+        "recurring"
+      ],
+      "saas": true,
+      "scriptSrc": "\\.lovable\\.app/"
+    },
+    "icon": "Lovable.png",
+    "website": "https://lovable.dev"
+  },
+  {
+    "name": "Lovi",
+    "category": "Live chat",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Lovi is a tool that enables the creation of customized ChatGPT instances for customer support, delivering automated, and personalized customer service.",
+      "js": {
+        "__loviMsgHandler": "",
+        "__loviWidgetClicksBound": ""
+      },
+      "saas": true,
+      "scriptSrc": "widget\\.lovi\\.ai/"
+    },
+    "icon": "Lovi.png",
+    "website": "https://lovi.ai"
+  },
+  {
+    "name": "Lovingly",
+    "category": "Ecommerce",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "Lovingly is a florist website resource builder that provides tools for creating and managing online floral business platforms.",
+      "pricing": [
+        "low",
+        "recurring"
+      ],
+      "saas": true,
+      "scripts": "api\\.lovingly\\.com"
+    },
+    "icon": "Lovingly.png",
+    "website": "https://www.lovingly.com"
+  },
+  {
+    "name": "Loyalis",
+    "category": "Loyalty & rewards",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Loyalis is a loyalty program for ecommerce that enables businesses to reward customers based on purchases and engagement.",
+      "js": {
+        "loyalisOptions.key": ""
+      },
+      "saas": true
+    },
+    "icon": "",
+    "website": "https://www.loyalis.nl"
+  },
+  {
+    "name": "Loyalistic",
+    "category": "Marketing automation",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Loyalistic is a marketing automation software designed for small and medium-sized professional teams to showcase their expertise by creating content that helps people to buy.",
+      "pricing": [
+        "mid",
+        "recurring",
+        "poa"
+      ],
+      "saas": true,
+      "scriptSrc": "\\.loyalistic\\.com/"
+    },
+    "icon": "Loyalistic.png",
+    "website": "https://loyalistic.com"
+  },
+  {
+    "name": "LoyaltyLion",
+    "category": "Loyalty & rewards",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "LoyaltyLion is a data-driven ecommerce loyalty and engagement platform.",
+      "js": {
+        "loyaltylion.version": "([\\d\\-]+)\\;version:\\1"
+      },
+      "pricing": [
+        "mid",
+        "recurring"
+      ],
+      "saas": true,
+      "scriptSrc": "sdk\\.loyaltylion\\.net/"
+    },
+    "icon": "LoyaltyLion.png",
+    "website": "https://loyaltylion.com"
+  },
+  {
+    "name": "LoyaltyLoop",
+    "category": "Reviews",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "LoyaltyLoop is an online review management platform that leverages customer loyalty surveys and Net Promoter Score tracking to enhance business reputation and strengthen customer relationships.",
+      "js": {
+        "LoyaltyLoopEventListenerInitialized": "",
+        "countOfLoyaltyLoopTestimonialWidgets": ""
+      },
+      "pricing": [
+        "low",
+        "recurring",
+        "poa"
+      ],
+      "saas": true,
+      "scriptSrc": "app\\.loyaltyloop\\.com/"
+    },
+    "icon": "LoyaltyLoop.png",
+    "website": "https://loyaltyloop.com"
+  },
+  {
+    "name": "Loyalzoo",
+    "category": "Loyalty & rewards",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Loyalzoo is a platform that enables businesses to manage customer loyalty, marketing campaigns, and subscription services.",
+      "pricing": [
+        "low",
+        "recurring"
+      ],
+      "saas": true,
+      "scripts": "\\.loyalzoo\\.com"
+    },
+    "icon": "Loyalzoo.png",
+    "website": "https://loyalzoo.com"
+  },
+  {
+    "name": "Loyoly",
+    "category": "Loyalty & rewards",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Loyoly is a loyalty and referral platform integrating user-generated content and reviews, enabling customer engagement with brands.",
+      "pricing": [
+        "mid",
+        "recurring",
+        "poa"
+      ],
+      "saas": true,
+      "scriptSrc": "assets\\.loyoly\\.io/"
+    },
+    "icon": "Loyoly.png",
+    "website": "https://www.loyoly.io"
+  },
+  {
+    "name": "Lozad.js",
+    "category": "JavaScript libraries",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Lozad.js is a lightweight lazy-loading library that's just 535 bytes minified & gzipped.",
+      "js": {
+        "lozad": ""
+      },
+      "oss": true,
+      "scripts": "/lozad\\.min\\.js"
+    },
+    "icon": "default.png",
+    "website": "https://apoorv.pro/lozad.js/"
+  },
+  {
+    "name": "LPQV",
+    "category": "Ecommerce",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "LPQV is an online store that offers integrated landing pages, streamlining the entire operation in one place.",
+      "js": {
+        "LPQV.page": "",
+        "LPQV_VARS_RPL": ""
+      },
+      "pricing": [
+        "mid",
+        "recurring"
+      ],
+      "saas": true
+    },
+    "icon": "LPQV.png",
+    "website": "https://www.lpqv.com.br/"
+  },
+  {
+    "name": "LTheme",
+    "category": "WordPress themes",
+    "categoryPriority": 7,
+    "definition": {
+      "description": "LTheme is a provider of Joomla and WordPress themes.",
+      "dom": "script[id*='ltheme-custom-js']",
+      "requires": "WordPress",
+      "saas": true
+    },
+    "icon": "LTheme.png",
+    "website": "https://ltheme.com"
+  },
+  {
+    "name": "Lua",
+    "category": "Programming languages",
+    "categoryPriority": 5,
+    "definition": {
+      "description": "Lua is a multi-paradigm programming language designed primarily for embedded use in applications.",
+      "headers": {
+        "X-Powered-By": "\\bLua(?: ([\\d.]+))?\\;version:\\1"
+      }
+    },
+    "icon": "Lua.png",
+    "website": "https://www.lua.org"
+  },
+  {
+    "name": "Luana",
+    "category": "Web frameworks",
+    "categoryPriority": 7,
+    "definition": {
+      "description": "Luana is a web framework that uses web browser APIs and features to make a cross-platform web app look like a Native one and bring the same experience.",
+      "implies": "PWA",
+      "js": {
+        "luanaframework": ""
+      },
+      "meta": {
+        "generator": "^Luana\\sFramework\\s([\\d\\.]+)$\\;version:\\1"
+      },
+      "oss": true
+    },
+    "icon": "Luana.png",
+    "website": "https://luanaframework.github.io"
+  },
+  {
+    "name": "Lucene",
+    "category": "Databases",
+    "categoryPriority": 5,
+    "definition": {
+      "description": "Lucene is a free and open-source search engine software library.",
+      "implies": "Java",
+      "oss": true
+    },
+    "icon": "Lucene.png",
+    "website": "https://lucene.apache.org/core/"
+  },
+  {
+    "name": "Lucide",
+    "category": "Font scripts",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Lucide is an open-source icon library that provides 1000+ vector (svg) files for displaying icons and symbols in digital and non-digital projects.",
+      "dom": "svg.lucide",
+      "oss": true
+    },
+    "icon": "Lucide.png",
+    "website": "https://lucide.dev"
+  },
+  {
+    "name": "Lucky Orange",
+    "category": "Analytics",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Lucky Orange is a conversion optimization tool with features including heatmaps, session recording, conversion funnels, form analytics, and chat.",
+      "dom": "link[href*='.luckyorange.com']",
+      "js": {
+        "__wtw_lucky_site_id": ""
+      },
+      "pricing": [
+        "freemium",
+        "low",
+        "recurring"
+      ],
+      "saas": true,
+      "scriptSrc": "\\.luckyorange\\.com/"
+    },
+    "icon": "Lucky Orange.png",
+    "website": "https://www.luckyorange.com"
+  },
+  {
+    "name": "Luigi’s Box",
+    "category": "Search engines",
+    "categoryPriority": 4,
+    "definition": {
+      "js": {
+        "Luigis": "",
+        "LuigisBox": ""
+      }
+    },
+    "icon": "Luigisbox.png",
+    "website": "https://www.luigisbox.com"
+  },
+  {
+    "name": "Luma",
+    "category": "Ticket booking",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Luma is a platform for creating event pages, sending invites, and managing tickets.",
+      "js": {
+        "luma.initCheckout": ""
+      },
+      "saas": true,
+      "scriptSrc": "embed\\.lu\\.ma"
+    },
+    "icon": "Luma.png",
+    "website": "https://lu.ma"
+  },
+  {
+    "name": "Lume",
+    "category": "Static site generator",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "Lume is a static site generator based on Deno.",
+      "implies": "Deno",
+      "meta": {
+        "generator": "^Lume\\sv([\\d\\.]+)$\\;version:\\1"
+      },
+      "oss": true
+    },
+    "icon": "Lume.png",
+    "website": "https://lume.land"
+  },
+  {
+    "name": "Lumio",
+    "category": "Analytics",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Lumio is a tool that identifies and tracks visitors to a website, providing insights into user activity and behavior.",
+      "pricing": [
+        "poa"
+      ],
+      "saas": true,
+      "scriptSrc": "app\\.lumio-analytics\\.com/"
+    },
+    "icon": "Lumio.png",
+    "website": "https://lumio-analytics.com/"
+  },
+  {
+    "name": "Lumise",
+    "category": "Personalization",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Lumise is a solution for personalization stores, featuring a product designer tool compatible with Woocommerce, PHP, Magento, Opencart, and other CMS platforms.",
+      "js": {
+        "lumise": ""
+      },
+      "pricing": [
+        "onetime"
+      ],
+      "saas": true,
+      "scriptSrc": "app\\.lumise\\.com/"
+    },
+    "icon": "Lumise.png",
+    "website": "https://lumise.com"
+  },
+  {
+    "name": "Lumit",
+    "category": "Reservations & delivery",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Lumit is an online ordering system for restaurants.",
+      "dom": "iframe[src*='.lumit.se']",
+      "js": {
+        "injectLumit": ""
+      },
+      "pricing": [
+        "poa"
+      ],
+      "saas": true
+    },
+    "icon": "Lumit.png",
+    "website": "https://lumit.app/se"
+  },
+  {
+    "name": "Luna",
+    "category": "Augmented reality",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Luna is a company that sells software that aids eyewear companies sell their products online using virtual fitting.",
+      "dom": "link[href*='bsdk.api.ditto.com']",
+      "headers": {
+        "Content-Security-Policy": "bsdk\\.api\\.ditto.com"
+      },
+      "js": {
+        "Ditto.__esModule": "",
+        "dittoIdLifetime": "",
+        "globalDittoKey": "",
+        "globalDittoServer": "",
+        "jstextmap.DittoSdkUrl": ""
+      },
+      "pricing": [
+        "poa"
+      ],
+      "saas": true
+    },
+    "icon": "Luna.png",
+    "website": "https://luna.io"
+  },
+  {
+    "name": "Lunio",
+    "category": "Marketing automation",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Lunio is a tool that enhances marketing efficiency by removing invalid traffic from paid marketing channels, enabling advertisers to reach a larger audience within the same budget.",
+      "js": {
+        "LunioClientData": "",
+        "LunioTrackConversion": "",
+        "lunioScript": ""
+      },
+      "pricing": [
+        "poa"
+      ],
+      "saas": true
+    },
+    "icon": "Lunio.png",
+    "website": "https://lunio.ai"
+  },
+  {
+    "name": "Luveedu Cloud",
+    "category": "Hosting",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Luveedu Cloud is a domain and web hosting platform.",
+      "pricing": [
+        "low",
+        "recurring"
+      ],
+      "saas": true,
+      "scriptSrc": "cdn\\.luveedu\\.com/"
+    },
+    "icon": "LuveeduCloud.png",
+    "website": "https://cloud.luveedu.com"
+  },
+  {
+    "name": "Lychee",
+    "category": "Photo galleries",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "Lychee is a photo-management tool designed to operate on your server or web-space.",
+      "js": {
+        "lychee": "",
+        "lychee.version": "^(.+)$\\;version:\\1"
+      },
+      "meta": {
+        "generator": "Lychee v([\\d\\.]+)\\;version:\\1"
+      },
+      "oss": true
+    },
+    "icon": "Lychee.png",
+    "website": "https://lycheeorg.github.io"
+  },
+  {
+    "name": "LyraThemes Kale",
+    "category": "WordPress themes",
+    "categoryPriority": 7,
+    "definition": {
+      "description": "LyraThemes Kale is a charming and elegant, aesthetically minimal and uncluttered food blog WordPress theme.",
+      "js": {
+        "kale_responsive_videos": ""
+      },
+      "pricing": [
+        "freemium",
+        "low",
+        "recurring"
+      ],
+      "requires": "WordPress",
+      "scriptSrc": "/wp-content/themes/kale(?:-pro)?/"
+    },
+    "icon": "LyraThemes.png",
+    "website": "https://www.lyrathemes.com/kale"
+  },
+  {
+    "name": "Lytics",
+    "category": "Customer data platform",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Lytics is a customer data platform built for marketing teams.",
+      "js": {
+        "__lytics__jstag__.version": "(.+)\\;version:\\1"
+      },
+      "pricing": [
+        "high",
+        "recurring"
+      ],
+      "saas": true,
+      "scriptSrc": "\\.lytics\\.io/"
+    },
+    "icon": "Lytics.png",
+    "website": "https://www.lytics.com"
+  }
+]

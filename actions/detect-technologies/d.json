@@ -1,0 +1,4327 @@
+[
+  {
+    "name": "D.Engage",
+    "category": "Marketing automation",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "D. Engage is a platform that enhances customer experiences by leveraging data-driven marketing automation to deliver targeted and efficient campaigns.",
+      "js": {
+        "_dengageConf": "",
+        "dengage.q": ""
+      },
+      "saas": true,
+      "scriptSrc": "pcdn\\.dengage\\.com"
+    },
+    "icon": "Dengage.png",
+    "website": "https://dengage.com"
+  },
+  {
+    "name": "D3",
+    "category": "JavaScript graphics",
+    "categoryPriority": 6,
+    "definition": {
+      "description": "D3.js is a JavaScript library for producing dynamic, interactive data visualizations in web browsers.",
+      "js": {
+        "d3.version": "^(.+)$\\;version:\\1"
+      },
+      "scriptSrc": "/d3(?:\\. v\\d+)?(?:\\.min)?\\.js"
+    },
+    "icon": "D3.png",
+    "website": "https://d3js.org"
+  },
+  {
+    "name": "Dable",
+    "category": "Advertising",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Dable is a content discovery platform for the open web that uses AI to deliver engaging content through native advertising.",
+      "js": {
+        "dable.q": ""
+      },
+      "saas": true,
+      "scripts": "static\\.dable\\.io"
+    },
+    "icon": "Dable.png",
+    "website": "https://dable.io"
+  },
+  {
+    "name": "Dachser",
+    "category": "Shipping carriers",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Dachser is a German freight company.",
+      "requiresCategory": 6,
+      "text": [
+        "\\bDachser\\b"
+      ]
+    },
+    "icon": "Dachser.png",
+    "website": "https://www.dachser.com"
+  },
+  {
+    "name": "Daily Deals",
+    "category": "Widgets",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Daily Deals is a flash sale, limited-time discounts, countdown timers, and sales analytics solution.",
+      "js": {
+        "ddAddToCheckout": "\\;confidence:50",
+        "ddAddToOrder": "\\;confidence:50"
+      },
+      "pricing": [
+        "poa"
+      ],
+      "saas": true,
+      "scriptSrc": "assets\\.dailydeals\\.ai/"
+    },
+    "icon": "Daily Deals.png",
+    "website": "https://dailydeals.ai"
+  },
+  {
+    "name": "DailyKarma",
+    "category": "Widgets",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "DailyKarma is a turnkey cause marketing solutions for ecommerce merchants.",
+      "js": {
+        "dkWidgetInit": "\\;confidence:50",
+        "dk_widget": "\\;confidence:50"
+      },
+      "pricing": [
+        "freemium",
+        "mid",
+        "recurring"
+      ],
+      "saas": true,
+      "scriptSrc": "assets\\.dailykarma\\.io/"
+    },
+    "icon": "DailyKarma.png",
+    "website": "https://www.dailykarma.com"
+  },
+  {
+    "name": "Dailymotion",
+    "category": "Video players",
+    "categoryPriority": 7,
+    "definition": {
+      "description": "Dailymotion is a French video-sharing technology platform.",
+      "dom": "img[data-src*='.dailymotion.com/'], iframe[scr*='.dailymotion.com/']",
+      "meta": {
+        "name": "dailymotion-domain-verification"
+      }
+    },
+    "icon": "Dailymotion.png",
+    "website": "https://www.dailymotion.com"
+  },
+  {
+    "name": "daisyUI",
+    "category": "UI frameworks",
+    "categoryPriority": 7,
+    "definition": {
+      "description": "daisyUI is a customizable Tailwind CSS component library that prevents verbose markup in frontend applications.",
+      "dom": {
+        "link[href*='npm/daisyui']": {
+          "attributes": {
+            "href": "/npm/daisyui@([\\d\\.]+)/dist/\\;version:\\1"
+          }
+        }
+      },
+      "implies": "Tailwind CSS",
+      "oss": true,
+      "scripts": "daisyUI"
+    },
+    "icon": "daisyUI.png",
+    "website": "https://daisyui.com"
+  },
+  {
+    "name": "Dakno",
+    "category": "Marketing automation",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Dakno is a lead generation and conversion system designed for the real estate industry.",
+      "dom": "iframe[src*='www.dakno.com/'], div[class*='dakno'] a[href*='www.dakno.com']",
+      "saas": true
+    },
+    "icon": "Dakno.png",
+    "website": "https://www.dakno.com"
+  },
+  {
+    "name": "Daktela Omnichannel",
+    "category": "CRM",
+    "categoryPriority": 5,
+    "definition": {
+      "description": "Daktela Omnichannel is a unified platform that streamlines customer interactions across multiple channels to enhance satisfaction and support business growth.",
+      "js": {
+        "daktelaCli": "",
+        "daktelaGuiConfig": ""
+      },
+      "pricing": [
+        "low",
+        "recurring"
+      ],
+      "saas": true,
+      "scriptSrc": "\\.daktela\\.com/"
+    },
+    "icon": "Daktela.png",
+    "website": "https://daktela.com"
+  },
+  {
+    "name": "Dalue",
+    "category": "Search engines",
+    "categoryPriority": 4,
+    "definition": {
+      "description": "Dalue is a cloud-based search engine developed in South Korea that enables information retrieval and indexing across online data sources.",
+      "js": {
+        "DalueSearch.Consts": ""
+      },
+      "pricing": [
+        "mid",
+        "recurring"
+      ],
+      "saas": true,
+      "scriptSrc": "api\\.dalue\\.io"
+    },
+    "icon": "Dalue.png",
+    "website": "https://dalue.io/dalue"
+  },
+  {
+    "name": "DanAds",
+    "category": "Advertising",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "DanAds is an infrastructure platform that enables customization and automation of ad sales, operations, and creative management.",
+      "saas": true,
+      "scripts": "danads-event"
+    },
+    "icon": "DanAds.png",
+    "website": "https://danads.com"
+  },
+  {
+    "name": "Dancer",
+    "category": "Web frameworks",
+    "categoryPriority": 7,
+    "definition": {
+      "description": "Mono.net delivers the a Software-as-a-Service (SaaS) platform to build and sell websites and other digital products.",
+      "headers": {
+        "Server": "Perl Dancer ([\\d.]+)\\;version:\\1",
+        "X-Powered-By": "Perl Dancer ([\\d.]+)\\;version:\\1"
+      },
+      "implies": "Perl",
+      "pricing": [
+        "poa"
+      ],
+      "saas": true
+    },
+    "icon": "Dancer.png",
+    "website": "https://perldancer.org"
+  },
+  {
+    "name": "DanDomain",
+    "category": "Ecommerce",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "Dandomain is a Danish company specializing in website creation, hosting, and domain registration services.",
+      "meta": {
+        "generator": "^SmartWeb$"
+      },
+      "pricing": [
+        "low",
+        "recurring"
+      ],
+      "requires": "AngularJS",
+      "saas": true
+    },
+    "icon": "DanDomain.png",
+    "website": "https://dandomain.dk"
+  },
+  {
+    "name": "DanDomain Webshop",
+    "category": "Ecommerce",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "DanDomain Webshop is a Danish ecommerce platform provided by DanDomain, offering businesses the tools to create and manage their online stores.",
+      "meta": {
+        "generator": "^DanDomain\\sWebshop$"
+      },
+      "pricing": [
+        "low",
+        "recurring"
+      ],
+      "saas": true
+    },
+    "icon": "DanDomain.png",
+    "website": "https://dandomain.dk/webshop"
+  },
+  {
+    "name": "Danneo CMS",
+    "category": "CMS",
+    "categoryPriority": 1,
+    "definition": {
+      "headers": {
+        "X-Powered-By": "CMS Danneo ([\\d.]+)\\;version:\\1"
+      },
+      "implies": [
+        "Apache HTTP Server",
+        "PHP",
+        "MySQL"
+      ],
+      "meta": {
+        "generator": "Danneo CMS ([\\d.]+)\\;version:\\1"
+      },
+      "oss": true
+    },
+    "icon": "",
+    "website": "https://danneo.ru/"
+  },
+  {
+    "name": "Daphne",
+    "category": "Web servers",
+    "categoryPriority": 8,
+    "definition": {
+      "description": "Daphne is an ASGI server used with Django and Channels.",
+      "headers": {
+        "Server": "Daphne"
+      },
+      "implies": [
+        "TwistedWeb",
+        "Python",
+        "Zope"
+      ],
+      "oss": true
+    },
+    "icon": "daphne.png",
+    "website": "https://github.com/django/daphne"
+  },
+  {
+    "name": "Dapta",
+    "category": "Personalization",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Dapta is a real-time visitor segmentation and website personalization platform that uses AI to accelerate sales, marketing, and operations workflows for small and medium-sized businesses.",
+      "js": {
+        "daptaAgent.agent_context": "",
+        "toggleDaptaWidgetChat": ""
+      },
+      "pricing": [
+        "mid",
+        "recurring",
+        "poa"
+      ],
+      "saas": true,
+      "scriptSrc": "\\.dapta\\.ai/"
+    },
+    "icon": "Dapta.png",
+    "website": "https://dapta.ai"
+  },
+  {
+    "name": "Darkmode.js",
+    "category": "JavaScript libraries",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Darkmode.js is a JavaScript library that enables an HTML element to switch between CSS themes.",
+      "js": {
+        "Darkmode": ""
+      },
+      "oss": true,
+      "scriptSrc": "darkmode-js@([\\d\\.]+)/lib/darkmode-js\\.min\\.js\\;version:\\1"
+    },
+    "icon": "default.png",
+    "website": "https://github.com/sandoche/Darkmode.js"
+  },
+  {
+    "name": "Dart",
+    "category": "Programming languages",
+    "categoryPriority": 5,
+    "definition": {
+      "cookies": {
+        "DARTSESSID": ""
+      },
+      "description": "Dart is an open-source, general-purpose, object-oriented programming language developed by Google.",
+      "js": {
+        "$__dart_deferred_initializers__": "",
+        "___dart__$dart_dartObject_ZxYxX_0_": "",
+        "___dart_dispatch_record_ZxYxX_0_": ""
+      },
+      "oss": true,
+      "scriptSrc": "/(?:\\.)?(?:dart)(?:\\.js)?/"
+    },
+    "icon": "Dart.png",
+    "website": "https://dart.dev"
+  },
+  {
+    "name": "Darwin",
+    "category": "Operating systems",
+    "categoryPriority": 6,
+    "definition": {
+      "description": "Darwin is the open-source operating system from Apple that forms the basis for macOS.",
+      "headers": {
+        "Server": "Darwin",
+        "X-Powered-By": "Darwin"
+      }
+    },
+    "icon": "Apple.png",
+    "website": "https://opensource.apple.com"
+  },
+  {
+    "name": "Darwin Pricing",
+    "category": "Personalization",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Darwin Pricing is a data science platform that applies dynamic pricing strategies by analyzing market conditions and customer behavior to optimize revenue and pricing decisions.",
+      "pricing": [
+        "high",
+        "recurring"
+      ],
+      "saas": true,
+      "scriptSrc": "\\.darwinpricing\\.com"
+    },
+    "icon": "DarwinPriicing.png",
+    "website": "https://www.darwinpricing.com"
+  },
+  {
+    "name": "Dashly",
+    "category": "Marketing automation",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Dashly is a conversational marketing platform designed to increase quality lead encounters and reduce customer acquisition costs.",
+      "js": {
+        "dashly": ""
+      },
+      "pricing": [
+        "low",
+        "recurring",
+        "payg",
+        "poa"
+      ],
+      "saas": true,
+      "scriptSrc": "cdn\\.dashly\\.app/"
+    },
+    "icon": "Dashly.png",
+    "website": "https://www.dashly.io"
+  },
+  {
+    "name": "data nugget",
+    "category": "Marketing automation",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "data nugget is a brand growth platform designed to help businesses analyze performance, identify opportunities, and manage strategies.",
+      "saas": true,
+      "scriptSrc": "analytics\\.datanugget\\.io"
+    },
+    "icon": "DataNugget.png",
+    "website": "https://datanugget.io"
+  },
+  {
+    "name": "Data8",
+    "category": "DMS",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "Data8 is a data quality management and validation platform.",
+      "js": {
+        "data8": ""
+      },
+      "pricing": [
+        "low",
+        "recurring",
+        "poa"
+      ],
+      "saas": true
+    },
+    "icon": "Data8.png",
+    "website": "https://www.data-8.co.uk"
+  },
+  {
+    "name": "Databuddy",
+    "category": "Analytics",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Databuddy is an analytics platform designed for developers.",
+      "meta": {
+        "creator": "^Databuddy$",
+        "publisher": "^Databuddy$"
+      },
+      "pricing": [
+        "freemium",
+        "low",
+        "recurring"
+      ],
+      "saas": true,
+      "scriptSrc": "cdn\\.databuddy\\.cc",
+      "scripts": "cdn\\.databuddy\\.cc"
+    },
+    "icon": "Databuddy.png",
+    "website": "https://www.databuddy.cc"
+  },
+  {
+    "name": "Datacrush",
+    "category": "Marketing automation",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Datacrush is a marketing automation platform.",
+      "pricing": [
+        "freemium",
+        "low",
+        "recurring"
+      ],
+      "saas": true,
+      "scripts": "js\\.datacrush\\.la"
+    },
+    "icon": "Datacrush.png",
+    "website": "https://www.datacrush.la"
+  },
+  {
+    "name": "Datadog",
+    "category": "RUM",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Datadog is a SaaS-based monitoring and analytics platform for large-scale applications and infrastructure.",
+      "js": {
+        "DD_LOGS": "\\;confidence:1",
+        "DD_RUM": "\\;confidence:99"
+      },
+      "pricing": [
+        "low",
+        "payg",
+        "recurring",
+        "freemium"
+      ],
+      "saas": true,
+      "scriptSrc": "www\\.datadoghq-browser-agent\\.com"
+    },
+    "icon": "Datadog.png",
+    "website": "https://www.datadoghq.com"
+  },
+  {
+    "name": "DataDojo",
+    "category": "Marketing automation",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "DataDojo is an AI platform that converts high-intent and anonymous website visitors into marketable leads, helping businesses increase sales.",
+      "saas": true,
+      "scripts": "pixel\\.datadojocdp\\.com"
+    },
+    "icon": "DataDojo.png",
+    "website": "https://datadojo.ai"
+  },
+  {
+    "name": "DataDome",
+    "category": "Security",
+    "categoryPriority": 9,
+    "definition": {
+      "cookies": {
+        "datadome": "",
+        "datadome-_zldp": "",
+        "datadome-_zldt": ""
+      },
+      "description": "DataDome is a cybersecurity platform that specializes in bot protection and mitigation.",
+      "headers": {
+        "Server": "^DataDome$",
+        "X-DataDome": "",
+        "X-DataDome-CID": ""
+      },
+      "pricing": [
+        "high",
+        "recurring"
+      ],
+      "scriptSrc": "^https://ct\\.datadome\\.co/[a-z]\\.js$"
+    },
+    "icon": "DataDome.png",
+    "website": "https://datadome.co"
+  },
+  {
+    "name": "DataGrail",
+    "category": "Security",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "DataGrail is an AI-based privacy automation platform designed to help organizations manage data privacy compliance, automate risk assessments, and maintain regulatory alignment across data processing activities.",
+      "pricing": [
+        "low",
+        "recurring"
+      ],
+      "saas": true,
+      "scriptSrc": "\\.datagrail\\.io/"
+    },
+    "icon": "DataGrail.png",
+    "website": "https://www.datagrail.io"
+  },
+  {
+    "name": "DataLife Engine",
+    "category": "CMS",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "DataLife Engine is a PHP content management system and blog engine.",
+      "implies": [
+        "PHP",
+        "Apache HTTP Server"
+      ],
+      "js": {
+        "dle_root": ""
+      },
+      "meta": {
+        "generator": "DataLife Engine"
+      }
+    },
+    "icon": "DataLife Engine.png",
+    "website": "https://dle-news.ru"
+  },
+  {
+    "name": "Datalitics",
+    "category": "Marketing automation",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Datalitics is a platform designed for advanced lead tracking, offering tools to monitor, analyze, and optimize customer acquisition efforts.",
+      "js": {
+        "createWPDatalitics": "",
+        "createWPRedirectDatalitics": ""
+      },
+      "pricing": [
+        "mid",
+        "recurring"
+      ],
+      "saas": true,
+      "scriptSrc": "app\\.datalitics\\.com\\.br/"
+    },
+    "icon": "Datalitics.png",
+    "website": "https://datalitics.com.br"
+  },
+  {
+    "name": "DataMilk",
+    "category": "Analytics",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "DataMilk is an AI tool which autonomously optimizes customer UI for ecommerce customers in order to increase conversions.",
+      "js": {
+        "datamilkMagicAiExecuted": ""
+      },
+      "pricing": [
+        "payg"
+      ],
+      "saas": true
+    },
+    "icon": "DataMilk.png",
+    "website": "https://www.datamilk.ai"
+  },
+  {
+    "name": "Datanyze",
+    "category": "Analytics",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Datanyze is a provider of visitor tracking script, offering sales intelligence and lead generation software solutions.",
+      "pricing": [
+        "freemium",
+        "low",
+        "recurring"
+      ],
+      "saas": true,
+      "scriptSrc": "\\.datanyze\\.com/"
+    },
+    "icon": "Datanyze.png",
+    "website": "https://www.datanyze.com"
+  },
+  {
+    "name": "Datarize",
+    "category": "CRM",
+    "categoryPriority": 5,
+    "definition": {
+      "description": "Datarize is a CRM marketing solution designed to streamline customer relationship management and enhance targeted marketing efforts.",
+      "pricing": [
+        "high",
+        "recurring",
+        "poa"
+      ],
+      "saas": true,
+      "scriptSrc": "assets\\.datarize\\.ai/"
+    },
+    "icon": "Datarize.png",
+    "website": "https://datarize.ai"
+  },
+  {
+    "name": "Datascape",
+    "category": "CRM",
+    "categoryPriority": 5,
+    "definition": {
+      "description": "Datascape is a cloud-based ERP solution that enables councils to manage services while supporting transparent and collaborative communication.",
+      "js": {
+        "DatacomSphere": ""
+      },
+      "saas": true
+    },
+    "icon": "Datascape.png",
+    "website": "https://datacom.com/nz/en/products/datascape/digital-experience/my-datascape"
+  },
+  {
+    "name": "Dataships",
+    "category": "Security",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Dataships is a platform that ensures compliance with global data privacy regulations, helping businesses manage and protect customer data according to international standards.",
+      "pricing": [
+        "mid",
+        "recurring"
+      ],
+      "saas": true,
+      "scriptSrc": "\\.dataships\\.io/"
+    },
+    "icon": "Dataships.png",
+    "website": "https://dataships.io"
+  },
+  {
+    "name": "Datastar",
+    "category": "JavaScript frameworks",
+    "categoryPriority": 8,
+    "definition": {
+      "description": "Datastar is a lightweight framework for developing websites and real-time collaborative web applications.",
+      "oss": true,
+      "scriptSrc": "https?://(?:[^/]+/.*)?datastar\\.js(?:\\?.*)?$"
+    },
+    "icon": "Datastar.png",
+    "website": "https://data-star.dev"
+  },
+  {
+    "name": "DataTables",
+    "category": "JavaScript libraries",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "DataTables is a plug-in for the jQuery JavaScript library adding advanced features like pagination, instant search, themes, and more to any HTML table.",
+      "implies": "jQuery",
+      "js": {
+        "$.fn.dataTable.version": "^(.+)$\\;version:\\1",
+        "jQuery.fn.dataTable.version": "^(.+)$\\;version:\\1"
+      },
+      "oss": true,
+      "scriptSrc": "dataTables.*\\.js"
+    },
+    "icon": "DataTables.png",
+    "website": "https://datatables.net"
+  },
+  {
+    "name": "Datatrics",
+    "category": "Customer data platform",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Datatrics is a data-driven marketing platform that provides businesses with advanced tools and analytics to optimize customer experiences, personalize marketing campaigns, and drive engagement through data-driven insights and automation.",
+      "dom": "link[href*='.datatrics.com']",
+      "js": {
+        "DatatricsClick": "",
+        "datatricsEvents": ""
+      },
+      "pricing": [
+        "freemium",
+        "mid",
+        "recurring"
+      ],
+      "saas": true
+    },
+    "icon": "Datatrics.png",
+    "website": "https://datatrics.com"
+  },
+  {
+    "name": "DatHuis",
+    "category": "Marketing automation",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "DatHuis is a platform providing marketing automation tools for real estate professionals, designed to enhance visibility and streamline operations.",
+      "js": {
+        "DatHuisObject": ""
+      },
+      "pricing": [
+        "freemium",
+        "mid",
+        "recurring"
+      ],
+      "saas": true
+    },
+    "icon": "DatHuis.png",
+    "website": "https://dathuis.nl"
+  },
+  {
+    "name": "DatoCMS",
+    "category": "CMS",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "DatoCMS is a cloud-based headless Content as a service (CaaS) platform created to work with static websites, mobile apps and server-side applications of any kind.",
+      "dom": "link[href*='datocms-assets.com'], img[src*='datocms-assets.com'], source[src*='datocms-assets.com'], div[style*='datocms-assets.com']",
+      "headers": {
+        "content-security-policy": "\\.datocms-assets\\.com"
+      },
+      "pricing": [
+        "freemium",
+        "mid",
+        "recurring"
+      ]
+    },
+    "icon": "DatoCMS.png",
+    "website": "https://www.datocms.com"
+  },
+  {
+    "name": "Daxko",
+    "category": "CMS",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "Daxko is a member-based health and wellness management system.",
+      "headers": {
+        "Reporting-Endpoints": "daxkosecurity\\.report-uri\\.com"
+      },
+      "saas": true,
+      "scriptSrc": "\\.daxko\\.com/"
+    },
+    "icon": "Daxko.png",
+    "website": "https://www.daxko.com"
+  },
+  {
+    "name": "Day.js",
+    "category": "JavaScript libraries",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Day.js is a lightweight JavaScript library for parsing, validating, and formatting dates.",
+      "js": {
+        "dayjs": ""
+      }
+    },
+    "icon": "Day.js.png",
+    "website": "https://github.com/iamkun/dayjs"
+  },
+  {
+    "name": "db-ip",
+    "category": "Geolocation",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "dbip is a geolocation API and database.",
+      "js": {
+        "ENV.dbip": ""
+      },
+      "pricing": [
+        "mid",
+        "recurring"
+      ],
+      "saas": true,
+      "scriptSrc": "cdn\\.db-ip\\.com",
+      "xhr": "api\\.db-ip\\.com"
+    },
+    "icon": "db-ip.png",
+    "website": "https://db-ip.com/"
+  },
+  {
+    "name": "DCKAP Commerce",
+    "category": "Ecommerce",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "DCKAP Commerce is a B2B ecommerce platform for distributors and manufacturers.",
+      "pricing": [
+        "mid",
+        "recurring",
+        "poa"
+      ],
+      "saas": true,
+      "scripts": "assets\\.mydckapcommerce\\.com"
+    },
+    "icon": "DCKAPCommerce.png",
+    "website": "https://www.dckap.com/commerce"
+  },
+  {
+    "name": "DDoS-Guard",
+    "category": "Security",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "DDoS-Guard is a Russian Internet infrastructure company which provides DDoS protection, content delivery network services, and web hosting services.",
+      "headers": {
+        "server": "^ddos-guard$"
+      },
+      "pricing": [
+        "freemium",
+        "low",
+        "recurring"
+      ]
+    },
+    "icon": "DDoS-Guard.png",
+    "website": "https://ddos-guard.net"
+  },
+  {
+    "name": "Deadline Funnel",
+    "category": "Marketing automation",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Deadline is a tool used to automate marketing funnels by managing time-based campaigns and creating urgency-driven conversion strategies.",
+      "js": {
+        "SendUrlToDeadlineFunnel": "",
+        "afterDeadline": ""
+      },
+      "pricing": [
+        "mid",
+        "recurring"
+      ],
+      "saas": true,
+      "scriptSrc": "a\\.deadlinefunnel\\.com/"
+    },
+    "icon": "DeadlineFunnel.png",
+    "website": "https://www.deadlinefunnel.com"
+  },
+  {
+    "name": "Deal.ai",
+    "category": "Marketing automation",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Deal.ai is an AI-based white-label platform designed to support marketing, content creation, and business growth.",
+      "pricing": [
+        "poa"
+      ],
+      "saas": true,
+      "scriptSrc": "api\\.marketing\\.deal\\.ai"
+    },
+    "icon": "DealAI.png",
+    "website": "https://home.deal.ai"
+  },
+  {
+    "name": "Dealer Spike",
+    "category": "Advertising",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Dealer Spike is a digital marketing and advertising company focused that helps dealers grow their business.",
+      "dom": "meta[name='author'][content*='Dealer Spike']",
+      "pricing": [
+        "poa"
+      ],
+      "saas": true,
+      "scriptSrc": "cdn\\.dealerspike\\.com",
+      "xhr": "\\.dealerspike\\.com"
+    },
+    "icon": "Dealer Spike.png",
+    "website": "https://www.dealerspike.com"
+  },
+  {
+    "name": "Dealspotr",
+    "category": "Ecommerce",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "Dealspotr is a deal finder platform that helps display and organize discounts, coupons, and promotional offers from various retailers on a website.",
+      "dom": "a[href*='dealspotr.com'] > img[src*='cdn.dealspotr.com']",
+      "saas": true,
+      "scripts": "cdn\\.dealspotr\\.com"
+    },
+    "icon": "Dealspotr.png",
+    "website": "https://dealspotr.com"
+  },
+  {
+    "name": "DearDoc",
+    "category": "Appointment scheduling",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "DearDoc is an appointment scheduling system that organizes, manages, and tracks appointments to streamline booking processes.",
+      "pricing": [
+        "poa"
+      ],
+      "saas": true,
+      "scriptSrc": "ai\\.getdeardoc\\.com"
+    },
+    "icon": "DearDoc.png",
+    "website": "https://www.getdeardoc.com"
+  },
+  {
+    "name": "Dearnex",
+    "category": "Ecommerce",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "Dearnex is an ecommerce platform that enables the creation and management of online stores.",
+      "pricing": [
+        "freemium",
+        "low",
+        "recurring"
+      ],
+      "saas": true,
+      "scriptSrc": "cdn\\.dearnex\\.cloud"
+    },
+    "icon": "Dearnex.png",
+    "website": "https://www.dearnex.com"
+  },
+  {
+    "name": "Debian",
+    "category": "Operating systems",
+    "categoryPriority": 6,
+    "definition": {
+      "description": "Debian is a Linux software which is a free open-source software.",
+      "headers": {
+        "Server": "Debian",
+        "X-Powered-By": "(?:Debian|dotdeb|(potato|woody|sarge|etch|lenny|squeeze|wheezy|jessie|stretch|buster|sid))\\;version:\\1"
+      }
+    },
+    "icon": "Debian.png",
+    "website": "https://debian.org"
+  },
+  {
+    "name": "Decap CMS",
+    "category": "CMS",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "Decap CMS is an open-source content management system designed to integrate with Git workflows.",
+      "js": {
+        "DecapCms.getBackend": "",
+        "DecapCmsApp.getBackend": "",
+        "webpackChunkdecap_website": ""
+      },
+      "oss": true
+    },
+    "icon": "DecapCMS.png",
+    "website": "https://decapcms.org"
+  },
+  {
+    "name": "Decibel",
+    "category": "Analytics",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Decibel is a behavioral analysis solution that helps users gain actionable insights about their digital audience.",
+      "js": {
+        "decibelInsight": "",
+        "decibelInsightLayer": ""
+      },
+      "pricing": [
+        "poa"
+      ],
+      "saas": true,
+      "scriptSrc": "cdn\\.decibelinsight\\.net"
+    },
+    "icon": "Decibel.png",
+    "website": "https://decibel.com"
+  },
+  {
+    "name": "decimal.js",
+    "category": "JavaScript libraries",
+    "categoryPriority": 9,
+    "definition": {
+      "js": {
+        "Decimal.ROUND_HALF_FLOOR": ""
+      },
+      "scriptSrc": [
+        "decimal[.-]([\\d.]*\\d+)(?:\\.min)?\\.js\\;version:\\1",
+        "/([\\d.]*\\d+)/decimal(?:\\.min)?\\.js\\;version:\\1",
+        "decimal(?:\\.min)?\\.js(?:\\?ver(?:sion)?=([\\d.]*\\d+))?\\;version:\\1"
+      ]
+    },
+    "icon": "decimal.js.png",
+    "website": "https://mikemcl.github.io/decimal.js/"
+  },
+  {
+    "name": "Deco.cx",
+    "category": "Ecommerce frontends",
+    "categoryPriority": 6,
+    "definition": {
+      "description": "Deco.cx is an enterprise frontend platform designed to optimize and accelerate ecommerce performance.",
+      "js": {
+        "DECO.events": "",
+        "DECO_SITES_STD": ""
+      },
+      "pricing": [
+        "freemium",
+        "low",
+        "recurring"
+      ],
+      "saas": true
+    },
+    "icon": "Deco.png",
+    "website": "https://deco.cx"
+  },
+  {
+    "name": "DedeCMS",
+    "category": "CMS",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "DedeCMS is an open-source content management system developed by Shanghai Zhi Zhuo Network Technology, known for its customizable templates and strong SEO capabilities.",
+      "implies": "PHP",
+      "js": {
+        "DedeContainer": ""
+      },
+      "scriptSrc": "dedeajax"
+    },
+    "icon": "DedeCMS.png",
+    "website": "https://dedecms.com"
+  },
+  {
+    "name": "Deep Lawn",
+    "category": "Marketing automation",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Deep Lawn is a sales tool designed for lawn care and pest control companies.",
+      "pricing": [
+        "mid",
+        "recurring"
+      ],
+      "saas": true,
+      "scriptSrc": "api\\.deeplawn\\.com/"
+    },
+    "icon": "DeepLawn.png",
+    "website": "https://deeplawn.com"
+  },
+  {
+    "name": "DeepAR",
+    "category": "Augmented reality",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "DeepAR is SDK that integrates AR face filters, 3D masks, effects, and background removal into websites, apps, or games.",
+      "dom": "source[src*='demo.deepar.ai/']",
+      "pricing": [
+        "freemium",
+        "mid",
+        "recurring",
+        "poa"
+      ],
+      "saas": true
+    },
+    "icon": "DeepAR.png",
+    "website": "https://www.deepar.ai"
+  },
+  {
+    "name": "DeepMarkit",
+    "category": "Marketing automation",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Deepmarkit is a customer acquisition platform designed to help businesses attract, engage, and convert potential clients through targeted digital marketing and promotional campaigns.",
+      "saas": true,
+      "scriptSrc": "portal\\.deepmarkit\\.com"
+    },
+    "icon": "DeepMarkit.png",
+    "website": "https://www.deepmarkit.com"
+  },
+  {
+    "name": "deepMiner",
+    "category": "Cryptominers",
+    "categoryPriority": 5,
+    "definition": {
+      "js": {
+        "deepMiner": ""
+      },
+      "scriptSrc": "deepMiner\\.js"
+    },
+    "icon": "deepminer.png",
+    "website": "https://github.com/deepwn/deepMiner"
+  },
+  {
+    "name": "Deko",
+    "category": "Buy now pay later",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Deko is a retail finance technology platform used by UK merchants, formerly known as Pay4Later.",
+      "saas": true,
+      "scriptSrc": "secure\\.dekopay\\.com"
+    },
+    "icon": "Deko.png",
+    "website": "https://www.dekopay.com"
+  },
+  {
+    "name": "Delacon",
+    "category": "Analytics",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Delacon provides Australian businesses with Call Tracking, Call Management and Speech Analytics solutions.",
+      "js": {
+        "dela_247_call": "",
+        "delaconphonenums": ""
+      },
+      "pricing": [
+        "payg",
+        "recurring"
+      ],
+      "saas": true
+    },
+    "icon": "Delacon.png",
+    "website": "https://www.delacon.com.au"
+  },
+  {
+    "name": "Delera",
+    "category": "Marketing automation",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Delera is a platform that helps increase turnover by managing and automating marketing and sales processes.",
+      "pricing": [
+        "poa"
+      ],
+      "saas": true,
+      "scripts": "app\\.delera\\.io"
+    },
+    "icon": "Delera.png",
+    "website": "https://delera.io"
+  },
+  {
+    "name": "Delight XR",
+    "category": "Video players",
+    "categoryPriority": 7,
+    "definition": {
+      "description": "Delight XR is a video platform catering to regular, AR, and VR content with delivery.",
+      "js": {
+        "DelightVR": ""
+      },
+      "pricing": [
+        "low",
+        "recurring",
+        "poa"
+      ],
+      "saas": true,
+      "scriptSrc": "cdn\\.delight-vr\\.com"
+    },
+    "icon": "DelightXR.png",
+    "website": "https://delight-vr.com"
+  },
+  {
+    "name": "DelightChat",
+    "category": "Shopify apps",
+    "categoryPriority": 8,
+    "definition": {
+      "description": "DelightChat is a customer service platform for Shopify, offering omnichannel support via Email, Live Chat, Facebook, Instagram, and WhatsApp, all managed through a shared inbox.",
+      "dom": "div#delightchat-widget, div#delightchat-welcome-widget",
+      "pricing": [
+        "mid",
+        "recurring",
+        "poa"
+      ],
+      "requires": "Shopify",
+      "saas": true
+    },
+    "icon": "DelightChat.png",
+    "website": "https://www.delightchat.io"
+  },
+  {
+    "name": "Delighted",
+    "category": "Surveys",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Delighted is a feedback collection and analysis SaaS, offering a web and mobile solution that uses the Net Promoter System (NPS) to gauge and score customer experience.",
+      "js": {
+        "_delighted": ""
+      },
+      "pricing": [
+        "freemium",
+        "mid",
+        "recurring"
+      ],
+      "saas": true
+    },
+    "icon": "Delighted.png",
+    "website": "https://delighted.com"
+  },
+  {
+    "name": "Delivengo",
+    "category": "Shipping carriers",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Delivengo is an international shipping service powered by La Poste.",
+      "requiresCategory": 6,
+      "text": [
+        "\\bDelivengo\\b"
+      ]
+    },
+    "icon": "La Poste.png",
+    "website": "https://mydelivengo.laposte.fr/"
+  },
+  {
+    "name": "Deliverr",
+    "category": "Fulfilment",
+    "categoryPriority": 6,
+    "definition": {
+      "description": "Deliverr is a fulfillment service that facilitates shipping services for ecommerce businesses.",
+      "implies": [
+        "Cart Functionality"
+      ],
+      "js": {
+        "deliverrScript": ""
+      },
+      "pricing": [
+        "payg",
+        "recurring"
+      ],
+      "scriptSrc": "fast-tags\\.deliverr\\.com"
+    },
+    "icon": "Deliverr.png",
+    "website": "https://deliverr.com"
+  },
+  {
+    "name": "Delivra",
+    "category": "Marketing automation",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Delivra is an email marketing tracking software.",
+      "pricing": [
+        "low",
+        "recurring",
+        "poa"
+      ],
+      "saas": true,
+      "scriptSrc": "integration\\.delivra\\.com"
+    },
+    "icon": "Delivra.png",
+    "website": "https://www.delivra.com"
+  },
+  {
+    "name": "Delm",
+    "category": "Shopify apps",
+    "categoryPriority": 8,
+    "definition": {
+      "description": "Delm is a customizable and multilingual delivery date estimation app for Shopify, providing shipping information.",
+      "pricing": [
+        "low",
+        "recurring"
+      ],
+      "requires": "Shopify",
+      "saas": true,
+      "scriptSrc": "cdn\\.delm\\.io/"
+    },
+    "icon": "Delm.png",
+    "website": "https://delm.io"
+  },
+  {
+    "name": "Delta Commerce",
+    "category": "Cookie compliance",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Delta Commerce is a cookie registration and consent management platform that enables websites to comply with privacy regulations by collecting, storing, and managing user consent preferences.",
+      "saas": true,
+      "scriptSrc": "\\.deltacommerce\\.com"
+    },
+    "icon": "DeltaCommerce.png",
+    "website": "https://www.deltacommerce.com"
+  },
+  {
+    "name": "Dema",
+    "category": "Analytics",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Dema is an ecommerce analytics system designed to provide insights and data-driven solutions for online businesses.",
+      "saas": true,
+      "scriptSrc": "\\.dema\\.ai",
+      "scripts": "\\.dema\\.ai"
+    },
+    "icon": "Dema.png",
+    "website": "https://www.dema.ai"
+  },
+  {
+    "name": "Demandbase",
+    "category": "Analytics",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Demandbase is a targeting and personalization platform for business-to-business companies.",
+      "js": {
+        "Demandbase": "",
+        "Demandbase.version": "^(.+)$\\;version:\\1"
+      },
+      "pricing": [
+        "high",
+        "poa"
+      ],
+      "saas": true,
+      "scriptSrc": [
+        "\\.engagio\\.com/",
+        "\\.demandbase\\.com/"
+      ]
+    },
+    "icon": "demandbase.png",
+    "website": "https://www.demandbase.com"
+  },
+  {
+    "name": "Demandforce",
+    "category": "CRM",
+    "categoryPriority": 5,
+    "definition": {
+      "description": "Demandforce is an AI-based patient communication platform that helps healthcare practices attract and retain patients.",
+      "dom": "link[href*='.demandforce.com/']",
+      "pricing": [
+        "poa"
+      ],
+      "saas": true,
+      "scripts": "\\.demandforce\\.com"
+    },
+    "icon": "Demandforce.png",
+    "website": "https://www.demandforce.com"
+  },
+  {
+    "name": "Demio",
+    "category": "CMS",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "Demio is a webinar platform designed for marketing purposes.",
+      "dom": "script#demio-js",
+      "js": {
+        "DEMIO_API_URI": ""
+      },
+      "pricing": [
+        "mid",
+        "recurring"
+      ],
+      "saas": true
+    },
+    "icon": "Demio.png",
+    "website": "https://www.demio.com"
+  },
+  {
+    "name": "DenGro",
+    "category": "CRM",
+    "categoryPriority": 5,
+    "definition": {
+      "description": "DenGro is a software solution tailored for dental practitioners, facilitating streamlined practice operations.",
+      "dom": "form[action*='app.dengro.com/']",
+      "js": {
+        "dengro.version": "^([\\d\\.]+)$\\;version:\\1"
+      },
+      "pricing": [
+        "mid",
+        "recurring"
+      ],
+      "saas": true
+    },
+    "icon": "DenGro.png",
+    "website": "https://dengro.com"
+  },
+  {
+    "name": "Deno",
+    "category": "Web servers",
+    "categoryPriority": 8,
+    "definition": {
+      "description": "A modern runtime for JavaScript and TypeScript.",
+      "oss": true
+    },
+    "icon": "deno.png",
+    "website": "https://deno.land"
+  },
+  {
+    "name": "Deno Deploy",
+    "category": "PaaS",
+    "categoryPriority": 8,
+    "definition": {
+      "description": "Deno Deploy is a distributed system that runs JavaScript, TypeScript, and WebAssembly at the edge, worldwide.",
+      "headers": {
+        "server": "^deno/*"
+      },
+      "implies": [
+        "Deno"
+      ],
+      "pricing": [
+        "freemium",
+        "low"
+      ],
+      "saas": true
+    },
+    "icon": "deno.png",
+    "website": "https://deno.land/"
+  },
+  {
+    "name": "Depict",
+    "category": "Personalization",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Depict is an ecommerce personalization solution for fashion.",
+      "dom": "link[href*='.depict.ai/']",
+      "pricing": [
+        "poa"
+      ],
+      "saas": true
+    },
+    "icon": "Depict.png",
+    "website": "https://depict.ai"
+  },
+  {
+    "name": "DERAK.CLOUD",
+    "category": "CDN",
+    "categoryPriority": 9,
+    "definition": {
+      "cookies": {
+        "__derak_auth": "",
+        "__derak_user": ""
+      },
+      "headers": {
+        "Derak-Umbrage": "",
+        "Server": "^DERAK\\.CLOUD$"
+      },
+      "js": {
+        "derakCloud.init": ""
+      }
+    },
+    "icon": "DerakCloud.png",
+    "website": "https://derak.cloud"
+  },
+  {
+    "name": "Deriv",
+    "category": "Analytics",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Deriv is an online platform that allows users to track trading activities.",
+      "saas": true,
+      "scripts": "track\\.deriv\\.com"
+    },
+    "icon": "Deriv.png",
+    "website": "https://deriv.com"
+  },
+  {
+    "name": "Descartes",
+    "category": "Fulfilment",
+    "categoryPriority": 6,
+    "definition": {
+      "description": "Descartes is a technology platform that offers solutions for logistics and supply chain management.",
+      "saas": true,
+      "scriptSrc": "\\.descartes\\.com/",
+      "scripts": "ies\\.descartes"
+    },
+    "icon": "Descartes.png",
+    "website": "https://www.descartes.com"
+  },
+  {
+    "name": "Deskero",
+    "category": "CRM",
+    "categoryPriority": 5,
+    "definition": {
+      "description": "Deskero is a customizable cloud-based help desk software and support ticket system designed to manage customer service.",
+      "js": {
+        "deskeroUser": "",
+        "deskeroWidget.init": ""
+      },
+      "pricing": [
+        "low",
+        "recurring"
+      ],
+      "saas": true,
+      "scriptSrc": "\\.deskero\\.com/"
+    },
+    "icon": "Deskero.png",
+    "website": "https://www.deskero.com/"
+  },
+  {
+    "name": "DeskPro",
+    "category": "CMS",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "DeskPro is multi channel helpdesk software for managing customer and citizen requests via email, forms, chat, social and voice.",
+      "meta": {
+        "generator": "^DeskPRO.+$"
+      },
+      "pricing": [
+        "low",
+        "recurring"
+      ],
+      "saas": true
+    },
+    "icon": "DeskPro.png",
+    "website": "https://www.deskpro.com"
+  },
+  {
+    "name": "DeskPro Chat",
+    "category": "Live chat",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "DeskPro is multi channel helpdesk software for managing customer and citizen requests via email, forms, chat, social and voice.",
+      "js": {
+        "DESKPRO_WIDGET_OPTIONS.chat": ""
+      },
+      "pricing": [
+        "low",
+        "recurring"
+      ],
+      "saas": true
+    },
+    "icon": "DeskPro.png",
+    "website": "https://www.deskpro.com/product/chat"
+  },
+  {
+    "name": "Desku",
+    "category": "CRM",
+    "categoryPriority": 5,
+    "definition": {
+      "description": "Desku is a customer support tool that helps ecommerce businesses manage and respond to customer inquiries.",
+      "js": {
+        "Desku": "",
+        "isDeskuManagerRunning": "",
+        "isDeskuWidgetAuthSetup": "",
+        "isdeskuManagerRunning": ""
+      },
+      "pricing": [
+        "freemium",
+        "low",
+        "recurring"
+      ],
+      "saas": true,
+      "scriptSrc": [
+        "widget\\.desku\\.io/chat-widget\\.js",
+        "livechat\\.desku\\.io/cdn/widget\\.js"
+      ]
+    },
+    "icon": "Desku.png",
+    "website": "https://desku.io"
+  },
+  {
+    "name": "Destinet",
+    "category": "Page builders",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "Destinet is a homepage generator system designed to streamline the creation of customizable web pages.",
+      "headers": {
+        "server": "Destinet"
+      },
+      "js": {
+        "DestinetMap.SetMap": ""
+      },
+      "saas": true
+    },
+    "icon": "",
+    "website": "https://www.destinet.no"
+  },
+  {
+    "name": "Destini",
+    "category": "Ecommerce",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "Destini is a product locator solution that offers automated store-level data, advanced analytics, and customizable web and mobile applications.",
+      "js": {
+        "destini.init": "",
+        "destiniAddProducts": "",
+        "destiniDataLayer": "",
+        "destiniReset": ""
+      },
+      "saas": true
+    },
+    "icon": "Destini.png",
+    "website": "https://destini.co/"
+  },
+  {
+    "name": "DESTOON",
+    "category": "CMS",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "DESTOON is a website management solution designed to support the creation, organization, and operation of online platforms through integrated tools and features.",
+      "js": {
+        "destoon_cart": "",
+        "destoon_chat": ""
+      },
+      "meta": {
+        "generator": "^DESTOON B2B - www\\.destoon\\.com$"
+      },
+      "pricing": [
+        "onetime"
+      ],
+      "saas": true
+    },
+    "icon": "DESTOON.png",
+    "website": "https://destoon.com"
+  },
+  {
+    "name": "Desty",
+    "category": "Ecommerce",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "Desty is a platform offering product and order management services, enabling handling of inventory, orders, and related processes for businesses.",
+      "js": {
+        "DestyBp": ""
+      },
+      "pricing": [
+        "low",
+        "recurring"
+      ],
+      "saas": true
+    },
+    "icon": "Desty.png",
+    "website": "https://www.desty.app"
+  },
+  {
+    "name": "Detectify",
+    "category": "Security",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Detectify is an automated scanner that checks your web application for vulnerabilities.",
+      "dns": {
+        "TXT": [
+          "detectify-verification"
+        ]
+      }
+    },
+    "icon": "Detectify.png",
+    "website": "https://detectify.com/"
+  },
+  {
+    "name": "Detectizr",
+    "category": "Analytics",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Detectizr is a Modernizr extension to detect device, browser, operating system and screen size.",
+      "js": {
+        "Detectizr": ""
+      },
+      "oss": true,
+      "requires": "Modernizr"
+    },
+    "icon": "",
+    "website": "https://baris.aydinoglu.net/Detectizr"
+  },
+  {
+    "name": "DEUNA",
+    "category": "Payment processors",
+    "categoryPriority": 8,
+    "definition": {
+      "description": "DEUNA is an AI-based platform that orchestrates global payments and enhances commerce performance.",
+      "js": {
+        "DeunaCDL": "",
+        "DunaCheckout": ""
+      },
+      "saas": true
+    },
+    "icon": "DEUNA.png",
+    "website": "https://www.deuna.com"
+  },
+  {
+    "name": "Deutsche Post",
+    "category": "Shipping carriers",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Deutsche Post is a German multinational package delivery and supply chain management company in Germany.",
+      "requiresCategory": 6,
+      "text": [
+        "\\bDeutsche Post\\b"
+      ]
+    },
+    "icon": "Deutsche Post.png",
+    "website": "https://www.deutschepost.de"
+  },
+  {
+    "name": "DevBlox Hub",
+    "category": "Development",
+    "categoryPriority": 2,
+    "definition": {
+      "description": "DevBlox is a Roblox asset marketplace for developers offering scripts and models, with an emphasis on curated, secure assets for game development.",
+      "headers": {
+        "Content-Security-Policy": "devbloxhub\\.com"
+      },
+      "saas": true
+    },
+    "icon": "DevBloxHub.png",
+    "website": "https://www.devbloxhub.com"
+  },
+  {
+    "name": "Develic Omnium Maps",
+    "category": "Maps",
+    "categoryPriority": 6,
+    "definition": {
+      "description": "Develic Omnium Maps is a store locator application for Shopify stores designed to help users display and manage physical store locations.",
+      "pricing": [
+        "low",
+        "recurring"
+      ],
+      "saas": true,
+      "scriptSrc": "maps\\.develic\\.com",
+      "scripts": "maps\\.develic\\.com"
+    },
+    "icon": "Develic.png",
+    "website": "https://www.develic.com"
+  },
+  {
+    "name": "Developing Azerbaijan",
+    "category": "Development",
+    "categoryPriority": 2,
+    "definition": {
+      "description": "Developing Azerbaijan is a provider of services including website creation, optimization, technical support, and hosting.",
+      "meta": {
+        "author": "Developing.az"
+      },
+      "saas": true
+    },
+    "icon": "DevelopingAzerbaijan.png",
+    "website": "https://www.developing.az/"
+  },
+  {
+    "name": "DevExtreme",
+    "category": "UI frameworks",
+    "categoryPriority": 7,
+    "definition": {
+      "description": "DevExtreme is a collection of JavaScript UI components designed for Angular, React, Vue, and jQuery, developed by DevExpress.",
+      "implies": [
+        "React",
+        "Vue.js",
+        "jQuery",
+        "Angular"
+      ],
+      "js": {
+        "DevExpress._DEVEXTREME_BUNDLE_INITIALIZED": ""
+      },
+      "oss": true
+    },
+    "icon": "DevExtreme.png",
+    "website": "https://js.devexpress.com"
+  },
+  {
+    "name": "DevRev",
+    "category": "CRM",
+    "categoryPriority": 5,
+    "definition": {
+      "description": "DevRev PLuG is a customer support platform offering live chat, help documentation, search functionality, an observability engine, and product announcements, all integrated within a widget similar to a support chat widget for website assistance.",
+      "pricing": [
+        "freemium",
+        "payg",
+        "poa"
+      ],
+      "saas": true,
+      "scriptSrc": "plug-platform\\.devrev\\.ai/"
+    },
+    "icon": "DevRev.png",
+    "website": "https://devrev.ai/plug-observability"
+  },
+  {
+    "name": "Devuelving",
+    "category": "Ecommerce",
+    "categoryPriority": 1,
+    "definition": {
+      "cookies": {
+        "devuelving_session": ""
+      },
+      "description": "Devuelving is an online store franchise system designed to support the management, operation, and scaling of e-commerce businesses through centralized tools and processes.",
+      "saas": true
+    },
+    "icon": "Devuelving.png",
+    "website": "https://www.devuelving.com"
+  },
+  {
+    "name": "Devup UI",
+    "category": "UI frameworks",
+    "categoryPriority": 7,
+    "definition": {
+      "description": "Devup UI is a tool for analyzing CSS-in-JS scenarios, delivering fast styling with optimal performance.",
+      "oss": true,
+      "scripts": "Devup-ui"
+    },
+    "icon": "DevupUI.png",
+    "website": "https://devup-ui.com"
+  },
+  {
+    "name": "DevzCart",
+    "category": "Ecommerce",
+    "categoryPriority": 1,
+    "definition": {
+      "cookies": {
+        "devzcart_session": ""
+      },
+      "description": "DevzCart is a platform that offers automated courier updates, real-time order tracking, and custom landing pages to simplify operational workflows.",
+      "pricing": [
+        "low",
+        "recurring"
+      ],
+      "saas": true
+    },
+    "icon": "DevzCart.png",
+    "website": "https://devzcart.com"
+  },
+  {
+    "name": "Dexem",
+    "category": "Analytics",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Dexem is an AI-based platform for managing and analyzing calls, offering tools to track, monitor, and improve call performance.",
+      "pricing": [
+        "poa"
+      ],
+      "saas": true,
+      "scriptSrc": "cdn\\.dexem\\.net/"
+    },
+    "icon": "Dexem.png",
+    "website": "https://www.dexem.com"
+  },
+  {
+    "name": "Dexter",
+    "category": "A/B Testing",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Dexter is a tool that analyzes product pricing through A/B testing to identify potential revenue opportunities.",
+      "js": {
+        "dexterLiquidVariables": "",
+        "dexterProduct": ""
+      },
+      "pricing": [
+        "low",
+        "recurring",
+        "payg"
+      ],
+      "requires": "Shopify",
+      "saas": true
+    },
+    "icon": "Dexter.png",
+    "website": "https://www.thedexterapp.com"
+  },
+  {
+    "name": "Dezrez",
+    "category": "CRM",
+    "categoryPriority": 5,
+    "definition": {
+      "description": "Dezrez is an estate agent software platform that provides tools for property listings, client relationship management, marketing, and transaction handling within real estate agencies.",
+      "dom": "iframe[src*='www.dezrez.com']",
+      "saas": true,
+      "scriptSrc": "www\\.dezrez\\.com"
+    },
+    "icon": "Dezrez.png",
+    "website": "https://www.dezrez.com"
+  },
+  {
+    "name": "DHL",
+    "category": "Shipping carriers",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "DHL is an international courier, package delivery and express mail service, which is a division of the German logistics firm Deutsche Post.",
+      "dom": {
+        "img[alt*='dhl' i]": {
+          "attributes": {
+            "alt": "\\bDHL\\b"
+          }
+        }
+      },
+      "requiresCategory": 6,
+      "text": [
+        "\\bUK Mail\\b",
+        "\\bDHL\\b"
+      ]
+    },
+    "icon": "DHL.png",
+    "website": "https://www.dhl.com"
+  },
+  {
+    "name": "DHTMLX",
+    "category": "JavaScript libraries",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "DHTMLX specializes in building JavaScript UI libraries for project management, event planning, big data visualization, and reporting.",
+      "js": {
+        "dhtmlDragAndDropObject": "",
+        "dhtmlXTreeItemObject": ""
+      },
+      "pricing": [
+        "onetime"
+      ],
+      "scriptSrc": "/dhtmlxcommon\\.js"
+    },
+    "icon": "DHTMLX.png",
+    "website": "https://dhtmlx.com"
+  },
+  {
+    "name": "Dialog Insight",
+    "category": "Marketing automation",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Dialog Insight is a multi-channel marketing automation platform that enables personalization and campaign management across digital channels.",
+      "saas": true,
+      "scripts": "app\\.dialoginsight\\.com"
+    },
+    "icon": "DialogInsight.png",
+    "website": "https://www.dialoginsight.com"
+  },
+  {
+    "name": "Dialogity",
+    "category": "Live chat",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Dialogity Chat is a customer service chatbot platform.",
+      "pricing": [
+        "low",
+        "recurring",
+        "poa"
+      ],
+      "saas": true,
+      "scriptSrc": "js\\.dialogity\\.com"
+    },
+    "icon": "Dialogity.png",
+    "website": "https://dialogity.com"
+  },
+  {
+    "name": "DialogShift",
+    "category": "Live chat",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "DialogShift is a hotel AI solution for chat, email, and telephone communication.",
+      "js": {
+        "Dialogshift.instance": ""
+      },
+      "pricing": [
+        "low",
+        "recurring"
+      ],
+      "saas": true,
+      "scriptSrc": "assets\\.dialogshift\\.com"
+    },
+    "icon": "DialogShift.png",
+    "website": "https://www.dialogshift.com"
+  },
+  {
+    "name": "DialogTab",
+    "category": "Ecommerce",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "DialogTab is a conversational commerce platform that automates order intake and product guidance for users through WhatsApp-based messaging interactions.",
+      "pricing": [
+        "low",
+        "recurring",
+        "poa"
+      ],
+      "saas": true,
+      "scriptSrc": "cdn\\.dialogtab\\.com/",
+      "scripts": "cdn\\.dialogtab\\.com/"
+    },
+    "icon": "DialogTab.png",
+    "website": "https://dialogtab.com"
+  },
+  {
+    "name": "Dialogue",
+    "category": "Personalization",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Dialogue is an ecommerce personalization platform that helps brands increase sales and conversion rates through AI-driven recommendations.",
+      "js": {
+        "DialogueAI": ""
+      },
+      "pricing": [
+        "freemium",
+        "low",
+        "recurring",
+        "poa"
+      ],
+      "saas": true
+    },
+    "icon": "Dialogue.png",
+    "website": "https://nowdialogue.com/"
+  },
+  {
+    "name": "Dianomi",
+    "category": "Advertising",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Dianomi is an advertiser campaign management software for financial services, lifestyle, technology and corporate sectors.",
+      "dom": "iframe[src*='.dianomi.com/']",
+      "pricing": [
+        "high",
+        "recurring",
+        "payg"
+      ],
+      "saas": true,
+      "scriptSrc": "\\.dianomi\\.com/"
+    },
+    "icon": "Dianomi.png",
+    "website": "https://www.dianomi.com"
+  },
+  {
+    "name": "Dice",
+    "category": "Ticket booking",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Dice is an event and ticketing platform that enables users to discover, access, and attend live events through a streamlined digital experience.",
+      "js": {
+        "DiceEventListWidget": ""
+      },
+      "saas": true,
+      "scriptSrc": "widgets\\.dice\\.fm",
+      "scripts": "\\.dice\\.fm"
+    },
+    "icon": "Dice.png",
+    "website": "https://dice.fm"
+  },
+  {
+    "name": "Didar",
+    "category": "CRM",
+    "categoryPriority": 5,
+    "definition": {
+      "description": "Didar is a platform offering tools for managing relationships and enhancing sales.",
+      "js": {
+        "webpackChunkdidarx": ""
+      },
+      "meta": {
+        "apple-mobile-web-app-title": "^Didar CRM$"
+      },
+      "pricing": [
+        "low",
+        "recurring"
+      ],
+      "saas": true
+    },
+    "icon": "Didar.png",
+    "website": "https://didar.me"
+  },
+  {
+    "name": "Didomi",
+    "category": "Cookie compliance",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Didomi is a consent management platform helping brands and businesses collect, store and leverage their customer consents.",
+      "scriptSrc": "sdk\\.privacy-center\\.org/.*/loader\\.js"
+    },
+    "icon": "didomi.png",
+    "website": "https://www.didomi.io/en/consent-preference-management"
+  },
+  {
+    "name": "Digest",
+    "category": "Security",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Digest is an authentication method based on a MD5 hash used by web servers.",
+      "headers": {
+        "WWW-Authenticate": "^Digest"
+      }
+    },
+    "icon": "",
+    "website": "https://tools.ietf.org/html/rfc7616"
+  },
+  {
+    "name": "digi·access",
+    "category": "Accessibility",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "digi·access is a solution designed to improve web accessibility by helping organizations align digital content with WCAG 2.1 standards.",
+      "pricing": [
+        "low",
+        "recurring"
+      ],
+      "saas": true,
+      "scriptSrc": "download\\.digiaccess\\.org"
+    },
+    "icon": "digi·access.png",
+    "website": "https://www.digiaccess.org"
+  },
+  {
+    "name": "DigiCDN",
+    "category": "CDN",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "DigiCDN by Digicloud is a content delivery network featuring multiple servers and Anycast architecture, safeguarding a website against cyber attacks.",
+      "pricing": [
+        "freemium",
+        "mid",
+        "poa"
+      ],
+      "saas": true,
+      "xhr": [
+        "digicloud"
+      ]
+    },
+    "icon": "DigicloudCDN.png",
+    "website": "https://digicloud.ir"
+  },
+  {
+    "name": "DigiCert",
+    "category": "SSL/TLS certificate authorities",
+    "categoryPriority": 9,
+    "definition": {
+      "certIssuer": "DigiCert"
+    },
+    "icon": "DigiCert.png",
+    "website": "https://www.digicert.com/"
+  },
+  {
+    "name": "DigiFi",
+    "category": "Ecommerce",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "DigiFi is a subscription-based software that allows anyone to set up an online store and sell their products.",
+      "meta": {
+        "generator": "^Digify$"
+      },
+      "pricing": [
+        "recurring",
+        "low"
+      ],
+      "saas": true
+    },
+    "icon": "DigiFi.png",
+    "website": "https://digify.shop"
+  },
+  {
+    "name": "Digismoothie Candy Rack",
+    "category": "Shopify apps",
+    "categoryPriority": 8,
+    "definition": {
+      "description": "Digismoothie Candy Rack is an upsell app for Shopify which allow merchants to offer custom services or bundle products.",
+      "implies": "Shopify",
+      "js": {
+        "CANDYRACK_DOCUMENT_LISTENER": "",
+        "candyrackEnableDebug": ""
+      },
+      "pricing": [
+        "low",
+        "recurring"
+      ],
+      "saas": true
+    },
+    "icon": "Digismoothie.png",
+    "website": "https://www.digismoothie.com/apps/candy-rack"
+  },
+  {
+    "name": "Digistore24",
+    "category": "Affiliate programs",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Digistore24 is a German digital reselling and affiliate marketing platform.",
+      "dom": "a[href*='www.digistore24.com'][target='_blank']",
+      "js": {
+        "DIGISTORE_LINK_ID_KEY": "",
+        "DIGISTORE_VENDORKEY": "",
+        "getTheSourceForDigistoreLinks": ""
+      },
+      "pricing": [
+        "payg"
+      ],
+      "saas": true,
+      "scriptSrc": [
+        "digistore/digistore\\.js",
+        "www\\.digistore24\\.com"
+      ]
+    },
+    "icon": "Digistore24.png",
+    "website": "https://www.digistore24.com"
+  },
+  {
+    "name": "Digital Showroom",
+    "category": "Ecommerce",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "Digital Showroom is an ecommerce platform.",
+      "dom": "div.dd-showrom__layout",
+      "pricing": [
+        "freemium",
+        "payg"
+      ],
+      "saas": true
+    },
+    "icon": "Digital Showroom.png",
+    "website": "https://digitalshowroom.in"
+  },
+  {
+    "name": "DigitalOcean Spaces",
+    "category": "IaaS",
+    "categoryPriority": 8,
+    "definition": {
+      "description": "DigitalOcean Spaces is a cloud-based object storage service provided by DigitalOcean, a cloud infrastructure provider.",
+      "dom": "img[data-src*='.digitaloceanspaces.com'], img[src*='.digitaloceanspaces.com']",
+      "pricing": [
+        "payg",
+        "recurring"
+      ]
+    },
+    "icon": "DigitalOcean.png",
+    "website": "https://www.digitalocean.com/products/spaces"
+  },
+  {
+    "name": "DigitalRiver",
+    "category": "Ecommerce",
+    "categoryPriority": 1,
+    "definition": {
+      "cookies": {
+        "X-DR-SHOPPER-ets": "",
+        "X-DR-THEME": "^\\d+$"
+      },
+      "description": "Digital River provides global ecommerce, payments and marketing services.",
+      "js": {
+        "DigitalRiver": ""
+      },
+      "pricing": [
+        "poa"
+      ],
+      "saas": true,
+      "scriptSrc": "\\.digitalriver\\.com/"
+    },
+    "icon": "DigitalRiver.png",
+    "website": "https://www.digitalriver.com"
+  },
+  {
+    "name": "Digizuite",
+    "category": "Digital asset management",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Digizuite is a Digital Asset Management software for enterprises.",
+      "dom": "img[src^='/globalassets/digizuite/']",
+      "pricing": [
+        "poa"
+      ],
+      "saas": true
+    },
+    "icon": "Digizuite.png",
+    "website": "https://www.digizuite.com"
+  },
+  {
+    "name": "Dimensions AI",
+    "category": "Databases",
+    "categoryPriority": 5,
+    "definition": {
+      "description": "Dimensions AI is an advanced research database linking grants, publications, datasets, clinical trials, patents, and policy documents to support efficient translation from idea to impact.",
+      "js": {
+        "__dimensions_badge_config_loaded__": "",
+        "__dimensions_badge_server": ""
+      },
+      "pricing": [
+        "low",
+        "recurring"
+      ],
+      "saas": true,
+      "scriptSrc": "\\.dimensions\\.ai"
+    },
+    "icon": "Dimensions.png",
+    "website": "https://www.dimensions.ai"
+  },
+  {
+    "name": "Dimml",
+    "category": "Development",
+    "categoryPriority": 2,
+    "definition": {
+      "description": "Dimml is a data flow management software.",
+      "oss": true,
+      "saas": true,
+      "scriptSrc": "\\.dimml\\.io/"
+    },
+    "icon": "Dimml.png",
+    "website": "https://www.dimml.io"
+  },
+  {
+    "name": "DirectAdmin",
+    "category": "Hosting panels",
+    "categoryPriority": 2,
+    "definition": {
+      "description": "DirectAdmin is a graphical web-based web hosting control panel designed to make administration of websites easier.",
+      "headers": {
+        "Server": "DirectAdmin Daemon v([\\d.]+)\\;version:\\1"
+      },
+      "implies": [
+        "PHP",
+        "Apache HTTP Server"
+      ]
+    },
+    "icon": "DirectAdmin.png",
+    "website": "https://www.directadmin.com"
+  },
+  {
+    "name": "Directorist",
+    "category": "Page builders",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "Directorist is a business directory plugin that streamlines the creation of scalable, and user-focused online business directories.",
+      "js": {
+        "directorist": "",
+        "directoristCustomRangeSlider": ""
+      },
+      "pricing": [
+        "onetime",
+        "low",
+        "recurring"
+      ],
+      "requires": "WordPress",
+      "saas": true
+    },
+    "icon": "Directorist.png",
+    "website": "https://directorist.com"
+  },
+  {
+    "name": "Directus",
+    "category": "CMS",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "Directus is a free and open-source headless CMS framework for managing custom SQL-based databases.",
+      "headers": {
+        "x-powered-by": "^Directus$"
+      },
+      "implies": [
+        "Vue.js",
+        "TinyMCE",
+        "core-js"
+      ],
+      "oss": true,
+      "pricing": [
+        "freemium",
+        "low",
+        "recurring"
+      ],
+      "saas": true
+    },
+    "icon": "Directus.png",
+    "website": "https://directus.io"
+  },
+  {
+    "name": "Disciple",
+    "category": "CMS",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "Disciple is a platform for managing memberships and hosting private online communities in one centralized space.",
+      "js": {
+        "discipleFlashMessages": ""
+      },
+      "pricing": [
+        "mid",
+        "poa"
+      ],
+      "saas": true,
+      "scriptSrc": "pwa\\.disciplemedia\\.com"
+    },
+    "icon": "Disciple.png",
+    "website": "https://www.disciple.community"
+  },
+  {
+    "name": "Discourse",
+    "category": "Message boards",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "Discourse is an open-source internet forum and mailing list management software application.",
+      "implies": "Ruby on Rails",
+      "js": {
+        "Discourse": ""
+      },
+      "meta": {
+        "generator": "Discourse(?: ?/?([\\d.]+\\d))?\\;version:\\1"
+      }
+    },
+    "icon": "Discourse.png",
+    "website": "https://discourse.org"
+  },
+  {
+    "name": "Discuz! X",
+    "category": "Message boards",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "Discuz! X is an internet forum software written in PHP and supports MySQL and PostgreSQL databases.",
+      "implies": "PHP",
+      "js": {
+        "DISCUZCODE": "",
+        "discuzVersion": "^(.+)$\\;version:\\1",
+        "discuz_uid": ""
+      },
+      "meta": {
+        "generator": "Discuz! X([\\d\\.]+)?\\;version:\\1"
+      }
+    },
+    "icon": "Discuz X.png",
+    "website": "https://www.discuz.net"
+  },
+  {
+    "name": "DISH",
+    "category": "Reservations & delivery",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "DISH is a platform that allows restaurants to independently manage online reservations and customer orders.",
+      "saas": true,
+      "scriptSrc": "\\.dish\\.co"
+    },
+    "icon": "DISH.png",
+    "website": "https://www.dish.co/XX"
+  },
+  {
+    "name": "Disqus",
+    "category": "Comment systems",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Disqus is a worldwide blog comment hosting service for web sites and online communities that use a networked platform.",
+      "dom": "div#disqus_thread",
+      "js": {
+        "DISQUS": "",
+        "disqus_shortname": "",
+        "disqus_url": ""
+      },
+      "pricing": [
+        "low",
+        "recurring"
+      ],
+      "scriptSrc": "disqus_url"
+    },
+    "icon": "Disqus.png",
+    "website": "https://disqus.com"
+  },
+  {
+    "name": "Distributor",
+    "category": "WordPress plugins",
+    "categoryPriority": 8,
+    "definition": {
+      "description": "Distributor is a WordPress plugin that helps distribute and reuse content across your websites.",
+      "headers": {
+        "x-distributor": "yes"
+      },
+      "oss": true,
+      "requires": [
+        "WordPress"
+      ],
+      "scriptSrc": "/wp-content/plugins/distributor"
+    },
+    "icon": "distributor.png",
+    "website": "https://distributorplugin.com"
+  },
+  {
+    "name": "District M",
+    "category": "Advertising",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "District M is a programmatic advertising exchange.",
+      "dom": "iframe[src*='.districtm.io']",
+      "saas": true,
+      "xhr": "\\.districtm\\.io"
+    },
+    "icon": "District M.png",
+    "website": "https://districtm.net"
+  },
+  {
+    "name": "Dito",
+    "category": "CRM",
+    "categoryPriority": 5,
+    "definition": {
+      "description": "Dito is a tool that centralizes and manages the relationship between brands and their customers.",
+      "js": {
+        "dito.AppSettings": ""
+      },
+      "pricing": [
+        "poa"
+      ],
+      "saas": true,
+      "scriptSrc": "storage\\.googleapis\\.com/dito/sdk\\.js"
+    },
+    "icon": "Dito.png",
+    "website": "https://www.dito.com.br"
+  },
+  {
+    "name": "Ditto",
+    "category": "Ecommerce",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "Ditto is a system that enables personalized selection and fitting of eyewear based on individual preferences and measurements.",
+      "dom": "link[href*='.api.ditto.com']",
+      "pricing": [
+        "freemium",
+        "mid",
+        "recurring",
+        "poa"
+      ],
+      "saas": true
+    },
+    "icon": "Ditto.png",
+    "website": "https://www.ditto.com"
+  },
+  {
+    "name": "Divhunt",
+    "category": "Page builders",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "Divhunt is a SPA builder.",
+      "js": {
+        "Divhunt": ""
+      },
+      "pricing": [
+        "onetime",
+        "recurring"
+      ],
+      "saas": true,
+      "scriptSrc": "divhunt-site\\.\\w-cdn\\.net/"
+    },
+    "icon": "Divhunt.png",
+    "website": "https://www.divhunt.com"
+  },
+  {
+    "name": "Divi",
+    "category": "Page builders",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "Divi is a WordPress Theme and standalone WordPress plugin from Elegant themes that allows users to build websites using the visual drag-and-drop Divi page builder.",
+      "dom": {
+        "body.et_divi_theme, body.wp-theme-Divi, link#divi-style-parent-css[href*='/wp-content/themes/Divi/']": {
+          "exists": ""
+        },
+        "style#divi-style-parent-inline-inline-css": {
+          "text": "Version\\:\\s([\\d\\.]+)\\;version:\\1"
+        }
+      },
+      "js": {
+        "DIVI": "",
+        "DiviArea": "",
+        "DiviAreaConfig": ""
+      },
+      "meta": {
+        "generator": "Divi(?:\\sv\\.([\\d\\.]+))?\\;version:\\1"
+      },
+      "pricing": [
+        "low",
+        "recurring",
+        "onetime"
+      ],
+      "requires": "WordPress",
+      "saas": true,
+      "scriptSrc": [
+        "Divi/js/custom\\.(?:min|unified)\\.js\\?ver=([\\d.]+)\\;version:\\1",
+        "wp-content/themes/Divi/js/(?:scripts\\.min|smoothscroll)\\.js\\?ver=([\\d.]+)\\;version:\\1"
+      ]
+    },
+    "icon": "Divi.png",
+    "website": "https://www.elegantthemes.com/gallery/divi"
+  },
+  {
+    "name": "Divide",
+    "category": "Ecommerce",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "Divide is an ecommerce platform developed in the Netherlands.",
+      "js": {
+        "divide.cookies": "",
+        "setDivideCookiePreferences": ""
+      },
+      "saas": true
+    },
+    "icon": "Divide.png",
+    "website": "https://www.divide.nl"
+  },
+  {
+    "name": "DivideBuy",
+    "category": "Payment processors",
+    "categoryPriority": 8,
+    "definition": {
+      "description": "Dividebuy provides retailer financing solutions.",
+      "dom": "div[class*='dividebuy-softcredit']",
+      "js": {
+        "display_dividebuy_modal": ""
+      },
+      "saas": true
+    },
+    "icon": "DivideBuy.png",
+    "website": "https://dividebuy.co.uk/"
+  },
+  {
+    "name": "Divido",
+    "category": "Payment processors",
+    "categoryPriority": 8,
+    "definition": {
+      "description": "Divido is a buy now, pay later platform for merchants and lenders.",
+      "saas": true,
+      "scriptSrc": "cdn\\.divido\\.com"
+    },
+    "icon": "Divido.png",
+    "website": "https://www.divido.com/"
+  },
+  {
+    "name": "Dixa",
+    "category": "CRM",
+    "categoryPriority": 5,
+    "definition": {
+      "description": "Dixa is a customer experience platform designed for consumer brands, enabling management of customer interactions across channels.",
+      "js": {
+        "_dixa_.addListener": ""
+      },
+      "pricing": [
+        "mid",
+        "recurring"
+      ],
+      "saas": true,
+      "scriptSrc": "\\.dixa\\.io"
+    },
+    "icon": "Dixa.png",
+    "website": "https://www.dixa.com"
+  },
+  {
+    "name": "Django",
+    "category": "Web frameworks",
+    "categoryPriority": 7,
+    "definition": {
+      "cookies": {
+        "django_language": ""
+      },
+      "description": "Django is a Python-based free and open-source web application framework.",
+      "dom": "input[name='csrfmiddlewaretoken']",
+      "implies": "Python",
+      "js": {
+        "__admin_media_prefix__": "",
+        "django": ""
+      },
+      "oss": true
+    },
+    "icon": "Django.png",
+    "website": "https://djangoproject.com"
+  },
+  {
+    "name": "Django CMS",
+    "category": "CMS",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "Django CMS is a free and open source content management system platform for publishing content on the World Wide Web and intranets.",
+      "implies": [
+        "Python",
+        "Django",
+        "PostgreSQL"
+      ],
+      "oss": true,
+      "scriptSrc": "/djangocms_"
+    },
+    "icon": "Django CMS.png",
+    "website": "https://www.django-cms.org"
+  },
+  {
+    "name": "DM Polopoly",
+    "category": "CMS",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "DM Polopoly is a web content management solution focused on enhancing the user experience built by Atex.",
+      "dom": "img[data-src*='/polopoly_fs/'], link[href*='/polopoly_fs/'], img[src*='/polopoly_fs/']",
+      "implies": "Java"
+    },
+    "icon": "DM Polopoly.png",
+    "website": "https://www.atex.com/products/dm-polopoly"
+  },
+  {
+    "name": "DMVCFramework",
+    "category": "Web frameworks",
+    "categoryPriority": 7,
+    "definition": {
+      "description": "DMVCFramework is an open-source Delphi framework for building web APIs and web applications.",
+      "headers": {
+        "X-Powered-By": "^DMVCFramework\\s*([\\w.-]+)?\\;version:\\1"
+      },
+      "oss": true
+    },
+    "icon": "",
+    "website": "https://github.com/danieleteti/delphimvcframework"
+  },
+  {
+    "name": "DNN",
+    "category": "CMS",
+    "categoryPriority": 1,
+    "definition": {
+      "cookies": {
+        "DotNetNukeAnonymous": ""
+      },
+      "description": "DNN, formerly DotNetNuke, is a web content management platform built on ASP.NET.",
+      "headers": {
+        "Cookie": "dnn_IsMobile=",
+        "DNNOutputCache": "",
+        "X-Compressed-By": "DotNetNuke"
+      },
+      "implies": "Microsoft ASP.NET",
+      "js": {
+        "DotNetNuke": "",
+        "__dnncore": "",
+        "dnn.apiversion": "^([\\d\\.]+)$\\;version:\\1",
+        "dnnJscriptVersion": ""
+      },
+      "meta": {
+        "generator": "DotNetNuke"
+      },
+      "oss": true,
+      "scriptSrc": [
+        "/js/dnncore\\.js",
+        "/js/dnn\\.js"
+      ]
+    },
+    "icon": "DNN.png",
+    "website": "https://www.dnnsoftware.com/"
+  },
+  {
+    "name": "Docebo",
+    "category": "LMS",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "Docebo is a learning management system for delivering, managing, and tracking online training programs.",
+      "pricing": [
+        "poa",
+        "recurring"
+      ],
+      "saas": true,
+      "scriptSrc": "cdn\\d?\\.dcbstatic\\.com/(?:public/static-content/init|(?:main|scripts|polyfills)\\.)"
+    },
+    "icon": "",
+    "website": "https://www.docebo.com"
+  },
+  {
+    "name": "DocFX",
+    "category": "Documentation",
+    "categoryPriority": 2,
+    "definition": {
+      "description": "DocFX is a tool for building and publishing API documentation for.",
+      "meta": {
+        "docfx:navrel": "toc.html",
+        "docfx:tocrel": "toc.html",
+        "generator": "docfx\\s([\\d\\.]+)\\;version:\\1"
+      },
+      "oss": true
+    },
+    "icon": "DocFX.png",
+    "website": "https://github.com/dotnet/docfx"
+  },
+  {
+    "name": "Docker",
+    "category": "Containers",
+    "categoryPriority": 8,
+    "definition": {
+      "description": "Docker is a tool designed to make it easier to create, deploy, and run applications by using containers."
+    },
+    "icon": "Docker.png",
+    "website": "https://www.docker.com/"
+  },
+  {
+    "name": "Docket",
+    "category": "CRM",
+    "categoryPriority": 5,
+    "definition": {
+      "description": "Docket is a waste management and dumpster rental software, helping businesses manage assets, invoices, accounting, and communication.",
+      "js": {
+        "DocketPay": ""
+      },
+      "pricing": [
+        "poa"
+      ],
+      "saas": true,
+      "scriptSrc": "dockethosting\\.com/"
+    },
+    "icon": "Docket.png",
+    "website": "https://www.yourdocket.com"
+  },
+  {
+    "name": "Dockvine",
+    "category": "Widgets",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Dockvine is a tool that enables visitors to browse social media pages within a website interface without navigating away.",
+      "pricing": [
+        "mid",
+        "recurring"
+      ],
+      "saas": true,
+      "scripts": "\\.dockvine\\.com"
+    },
+    "icon": "Dockvine.png",
+    "website": "https://dockvine.com"
+  },
+  {
+    "name": "docmd",
+    "category": "Documentation",
+    "categoryPriority": 2,
+    "definition": {
+      "description": "docmd is an open-source documentation generator for building static documentation websites.",
+      "meta": {
+        "generator": "^docmd\\sv([\\d.x]+)$\\;version:\\1"
+      },
+      "oss": true
+    },
+    "icon": "",
+    "website": "https://docmd.io"
+  },
+  {
+    "name": "DocsBot",
+    "category": "Live chat",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "DocsBot is an AI-based chatbot that helps automate customer support and improve team productivity.",
+      "js": {
+        "DocsBotAI.el": ""
+      },
+      "pricing": [
+        "mid",
+        "recurring",
+        "poa"
+      ],
+      "saas": true
+    },
+    "icon": "DocsBotAI.png",
+    "website": "https://docsbot.ai"
+  },
+  {
+    "name": "Docsify",
+    "category": "Documentation",
+    "categoryPriority": 2,
+    "definition": {
+      "description": "Docsify is an open-source documentation generator for creating documentation websites.",
+      "js": {
+        "Docsify.version": "^([\\d\\.]+)$\\;version:\\1",
+        "DocsifyCompiler": ""
+      },
+      "oss": true
+    },
+    "icon": "Docsify.png",
+    "website": "https://docsify.js.org"
+  },
+  {
+    "name": "Doctave",
+    "category": "Documentation",
+    "categoryPriority": 2,
+    "definition": {
+      "description": "Doctave is a platform for creating modern Markdown and OpenAPI-based developer documentation portals using a Git-friendly docs-as-code workflow.",
+      "meta": {
+        "generator": "^Doctave$"
+      },
+      "pricing": [
+        "mid",
+        "recurring"
+      ],
+      "saas": true
+    },
+    "icon": "Doctave.png",
+    "website": "https://www.doctave.com"
+  },
+  {
+    "name": "Doctena",
+    "category": "Appointment scheduling",
+    "categoryPriority": 9,
+    "definition": {
+      "cookies": {
+        "PRODDOCTENASESSID": ""
+      },
+      "description": "Doctena is an online appointment booking platform that allows users to schedule visits with doctors, dentists, and other healthcare practitioners.",
+      "pricing": [
+        "low",
+        "recurring"
+      ],
+      "saas": true,
+      "scriptSrc": "\\.doctena\\.at"
+    },
+    "icon": "Doctena.png",
+    "website": "https://www.doctena.at"
+  },
+  {
+    "name": "Doctor.com",
+    "category": "Marketing automation",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Doctor.com is a marketing automation and reputation management platform for doctors.",
+      "dom": "iframe[src*='.doctor.com/']",
+      "saas": true,
+      "scriptSrc": "\\.doctor\\.com/"
+    },
+    "icon": "Doctor.png",
+    "website": "https://www.doctor.com"
+  },
+  {
+    "name": "Docusaurus",
+    "category": "Static site generator",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "Docusaurus is a tool for teams to publish documentation websites.",
+      "implies": [
+        "React",
+        "Webpack"
+      ],
+      "js": {
+        "__DOCUSAURUS_INSERT_BASEURL_BANNER": "",
+        "docusaurus": "",
+        "search.indexName": ""
+      },
+      "meta": {
+        "docusaurus_locale": "",
+        "docusaurus_tag": "",
+        "generator": "^Docusaurus(?: v(.+))?$\\;version:\\1"
+      }
+    },
+    "icon": "docusaurus.png",
+    "website": "https://docusaurus.io/"
+  },
+  {
+    "name": "DocuSign",
+    "category": "Miscellaneous",
+    "categoryPriority": 10,
+    "definition": {
+      "description": "DocuSign allows organizations to manage electronic agreements.",
+      "dns": {
+        "TXT": [
+          "docusign"
+        ]
+      },
+      "pricing": [
+        "low",
+        "recurring"
+      ],
+      "saas": true,
+      "xhr": "docusign\\.net"
+    },
+    "icon": "DocuSign.png",
+    "website": "https://www.docusign.com"
+  },
+  {
+    "name": "Dojo",
+    "category": "JavaScript libraries",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Dojo is an open-source JavaScript toolkit for building web applications.",
+      "js": {
+        "dojo": "",
+        "dojo.version.major": "^(.+)$\\;version:\\1"
+      },
+      "scriptSrc": "([\\d.]+)/dojo/dojo(?:\\.xd)?\\.js\\;version:\\1"
+    },
+    "icon": "Dojo.png",
+    "website": "https://dojotoolkit.org"
+  },
+  {
+    "name": "Dokan",
+    "category": "Ecommerce",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "Dokan offers a multi-vendor marketplace solution built on top of wordpress and woocommerce.",
+      "js": {
+        "dokan": ""
+      },
+      "saas": true
+    },
+    "icon": "Dokan.png",
+    "website": "https://wedevs.com/dokan"
+  },
+  {
+    "name": "Dokeos",
+    "category": "LMS",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "Dokeos is an e-learning and course management web application.",
+      "headers": {
+        "X-Powered-By": "Dokeos"
+      },
+      "implies": [
+        "PHP",
+        "Xajax",
+        "jQuery"
+      ],
+      "meta": {
+        "generator": "Dokeos"
+      }
+    },
+    "icon": "Dokeos.png",
+    "website": "https://dokeos.com"
+  },
+  {
+    "name": "DokuWiki",
+    "category": "Wikis",
+    "categoryPriority": 1,
+    "definition": {
+      "cookies": {
+        "DokuWiki": ""
+      },
+      "description": "DokuWiki is an open-source wiki application that stores content in plain text files.",
+      "implies": "PHP",
+      "js": {
+        "DOKU_TPL": "\\;confidence:50",
+        "doku_edit_text_content": "\\;confidence:50"
+      },
+      "meta": {
+        "generator": "^DokuWiki( Release [\\d-]+)?\\;version:\\1"
+      },
+      "oss": true
+    },
+    "icon": "DokuWiki.png",
+    "website": "https://www.dokuwiki.org"
+  },
+  {
+    "name": "Dolead",
+    "category": "Advertising",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Dolead is an ad-based lead generation platform that helps businesses acquire potential customers through targeted advertising campaigns.",
+      "js": {
+        "dolead_affiliate_id": "",
+        "dolead_custom": ""
+      },
+      "saas": true,
+      "scriptSrc": "\\.dolead\\.com"
+    },
+    "icon": "Dolead.png",
+    "website": "https://www.dolead.com"
+  },
+  {
+    "name": "DomainFactory",
+    "category": "Hosting",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "DomainFactory has been operating as a web hosting company.",
+      "dns": {
+        "SOA": "ns(?:\\d+)?\\.namespace4you\\.de"
+      },
+      "pricing": [
+        "low",
+        "recurring"
+      ]
+    },
+    "icon": "DomainFactory.png",
+    "website": "https://www.df.eu"
+  },
+  {
+    "name": "Donorbox",
+    "category": "Fundraising & donations",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Donorbox is an online fundraising platform for donations, recurring giving, and nonprofit campaigns.",
+      "dom": "a[href*='//donorbox.org/'], iframe[src*='//donorbox.org/']",
+      "js": {
+        "DONORBOX": "",
+        "DonorBox": "",
+        "donorbox_check_donation_period": ""
+      },
+      "pricing": [
+        "payg"
+      ],
+      "saas": true
+    },
+    "icon": "Donorbox.png",
+    "website": "https://donorbox.org"
+  },
+  {
+    "name": "DonorPerfect",
+    "category": "Fundraising & donations",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "DonorPerfect is a fundraising management software.",
+      "dom": {
+        "a[href*='.donorperfect.']": {
+          "attributes": {
+            "href": "\\.donorperfect\\.(?:com|net)"
+          }
+        }
+      },
+      "pricing": [
+        "recurring",
+        "mid"
+      ],
+      "saas": true,
+      "scriptSrc": "\\.donorperfect\\.net/"
+    },
+    "icon": "DonorPerfect.png",
+    "website": "https://www.donorperfect.com"
+  },
+  {
+    "name": "Dooca",
+    "category": "Ecommerce",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "Dooca is an ecommerce platform from Brazil.",
+      "js": {
+        "dooca": ""
+      },
+      "saas": true,
+      "scriptSrc": "\\.dooca\\.store/"
+    },
+    "icon": "Dooca.png",
+    "website": "https://www.dooca.com.br"
+  },
+  {
+    "name": "Doofinder",
+    "category": "Search engines",
+    "categoryPriority": 4,
+    "definition": {
+      "description": "Doofinder is a search site solution that enables users to include advanced and smart search engine capabilities in their ecommerce website.",
+      "js": {
+        "doofinder.classic.version": "(.+)\\;version:\\1"
+      },
+      "pricing": [
+        "freemium",
+        "low",
+        "recurring"
+      ],
+      "saas": true,
+      "scriptSrc": "cdn\\.doofinder\\.com/"
+    },
+    "icon": "Doofinder.png",
+    "website": "https://www.doofinder.com"
+  },
+  {
+    "name": "Doorbell",
+    "category": "Surveys",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Doorbell is a platform that enables the collection, management, and analysis of customer feedback.",
+      "js": {
+        "Doorbell": ""
+      },
+      "pricing": [
+        "freemium",
+        "low",
+        "recurring"
+      ],
+      "saas": true,
+      "scriptSrc": "embed\\.doorbell\\.io/"
+    },
+    "icon": "Doorbell.png",
+    "website": "https://doorbell.io"
+  },
+  {
+    "name": "DoorLoop",
+    "category": "CRM",
+    "categoryPriority": 5,
+    "definition": {
+      "description": "DoorLoop is a property management software designed to streamline tasks such as leasing, accounting, maintenance tracking, and tenant communication.",
+      "pricing": [
+        "mid",
+        "recurring"
+      ],
+      "saas": true,
+      "scriptSrc": "app\\.doorloop\\.com"
+    },
+    "icon": "DoorLoop.png",
+    "website": "https://www.doorloop.com"
+  },
+  {
+    "name": "Doppler",
+    "category": "Email",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Doppler is an email marketing and transactional email service.",
+      "pricing": [
+        "recurring",
+        "payg"
+      ],
+      "saas": true,
+      "scriptSrc": "//(?:hub|cdn)\\.fromdoppler\\.com/"
+    },
+    "icon": "Doppler.png",
+    "website": "https://www.fromdoppler.com"
+  },
+  {
+    "name": "Doppler for WooCommerce",
+    "category": "WordPress plugins",
+    "categoryPriority": 8,
+    "definition": {
+      "description": "The Doppler for WooCommerce plugin adds submit your WooCommerce customers and buyers to a Doppler List.",
+      "implies": "Doppler",
+      "requires": [
+        "WordPress",
+        "WooCommerce"
+      ],
+      "scriptSrc": "/wp-content/plugins/doppler-for-woocommerce/.+\\.js(?:\\?ver=(\\d+(?:\\.\\d+)+))?\\;version:\\1"
+    },
+    "icon": "Doppler.png",
+    "website": "https://wordpress.org/plugins/doppler-for-woocommerce/"
+  },
+  {
+    "name": "Doppler Forms",
+    "category": "WordPress plugins",
+    "categoryPriority": 8,
+    "definition": {
+      "description": "The Doppler Forms plugin allows you to create fully customized subscription forms that you can add to a website or blog.",
+      "implies": "Doppler",
+      "requires": "WordPress",
+      "scriptSrc": "/wp-content/plugins/doppler-form/.+\\.js(?:\\?ver=(\\d+(?:\\.\\d+)+))?\\;version:\\1"
+    },
+    "icon": "Doppler.png",
+    "website": "https://wordpress.org/plugins/doppler-form/"
+  },
+  {
+    "name": "Dorik AI",
+    "category": "UI frameworks",
+    "categoryPriority": 7,
+    "definition": {
+      "description": "Dorik is an AI website-building platform that requires no design or coding experience.",
+      "dom": "link[href*='cdn.dorik.com'], section[class*='dorik-section'] ",
+      "pricing": [
+        "low",
+        "recurring",
+        "freemium"
+      ],
+      "saas": true
+    },
+    "icon": "DorikAI.png",
+    "website": "https://dorik.com"
+  },
+  {
+    "name": "Dotclear",
+    "category": "Blogs",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "Dotclear is an open-source blogging platform focused on ease of use and versatility, offering features like multi-blog support, customizable themes, and antispam tools.",
+      "headers": {
+        "X-Dotclear-Static-Cache": ""
+      },
+      "implies": "PHP",
+      "oss": true
+    },
+    "icon": "Dotclear.png",
+    "website": "https://dotclear.org"
+  },
+  {
+    "name": "Dotdigital",
+    "category": "Marketing automation",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Dotdigital is a cloud-based customer engagement multichannel marketing platform.",
+      "js": {
+        "dmPt": "\\;confidence:25",
+        "dm_insight_id": "",
+        "dmtrackingobjectname": "\\;confidence:75"
+      },
+      "pricing": [
+        "poa"
+      ],
+      "saas": true,
+      "scriptSrc": "js/_dmptv([\\d.]+)\\.js\\;version:\\1"
+    },
+    "icon": "Dotdigital.png",
+    "website": "https://dotdigital.com"
+  },
+  {
+    "name": "Dotdigital Chat",
+    "category": "Live chat",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Dotdigital Chat is a smart, customizable widget that makes it easy for shoppers to communicate in real-time with members of your team.",
+      "implies": "Dotdigital",
+      "js": {
+        "_ddgChatConfig.urlBase": "\\.dotdigital\\.com"
+      },
+      "pricing": [
+        "poa"
+      ],
+      "saas": true
+    },
+    "icon": "Dotdigital.png",
+    "website": "https://dotdigital.com"
+  },
+  {
+    "name": "Doteasy",
+    "category": "Hosting",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Doteasy is a web hosting company that provides web hosting services, domain registration, and other related services for businesses and individuals.",
+      "pricing": [
+        "low",
+        "recurring"
+      ]
+    },
+    "icon": "Doteasy.png",
+    "website": "https://www.doteasy.com"
+  },
+  {
+    "name": "Doteasy Website Builder",
+    "category": "Page builders",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "Doteasy Website Builder is a tool provided by Doteasy, a web hosting company that enables users to create and personalize their own websites without necessitating any technical knowledge or expertise in website design.",
+      "implies": "Doteasy",
+      "js": {
+        "fsData.fs": "\\.dotezcdn\\.com"
+      },
+      "pricing": [
+        "low",
+        "recurring"
+      ],
+      "saas": true
+    },
+    "icon": "Doteasy.png",
+    "website": "https://www.doteasy.com/website-builder/"
+  },
+  {
+    "name": "DotGo",
+    "category": "Page builders",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "DotGo is an UK-based business website builder that provides a platform for creating and managing websites.",
+      "dom": "source[src*='www.dotgo.uk/']",
+      "pricing": [
+        "low",
+        "recurring"
+      ],
+      "saas": true
+    },
+    "icon": "DotGo.png",
+    "website": "https://www.dotgo.uk"
+  },
+  {
+    "name": "DotPe",
+    "category": "Ecommerce",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "DotPe is a platform for catalog and product discovery designed to support ecommerce operations.",
+      "saas": true,
+      "scriptSrc": "cdn\\.dotpe\\.in",
+      "scripts": "cdn\\.dotpe\\.in"
+    },
+    "icon": "DotPe.png",
+    "website": "https://dotpe.in"
+  },
+  {
+    "name": "Dotter",
+    "category": "Ecommerce",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "Dotter is a platform offering solutions for making media and websites shoppable.",
+      "js": {
+        "Dotter": ""
+      },
+      "pricing": [
+        "poa"
+      ],
+      "saas": true,
+      "scriptSrc": "apps\\.dotter\\.me"
+    },
+    "icon": "Dotter.png",
+    "website": "https://www.dotter.me"
+  },
+  {
+    "name": "Douban",
+    "category": "Miscellaneous",
+    "categoryPriority": 10,
+    "definition": {
+      "description": "Douban is a Chinese social sharing service for recording books, movies, and music.",
+      "js": {
+        "doubanmovie": ""
+      },
+      "saas": true,
+      "scripts": "movie\\.douban\\.com"
+    },
+    "icon": "Douban.png",
+    "website": "https://m.douban.com"
+  },
+  {
+    "name": "DoubleClick Ad Exchange (AdX)",
+    "category": "Advertising",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "DoubleClick Ad Exchange is a real-time marketplace to buy and sell display advertising space.",
+      "saas": true,
+      "scriptSrc": [
+        "googlesyndication\\.com/pagead/show_ads\\.js",
+        "tpc\\.googlesyndication\\.com/safeframe",
+        "googlesyndication\\.com.*abg\\.js"
+      ]
+    },
+    "icon": "DoubleClick.png",
+    "website": "https://www.doubleclickbygoogle.com/solutions/digital-marketing/ad-exchange/"
+  },
+  {
+    "name": "DoubleClick Campaign Manager (DCM)",
+    "category": "Advertising",
+    "categoryPriority": 9,
+    "definition": {
+      "scriptSrc": "2mdn\\.net"
+    },
+    "icon": "DoubleClick.png",
+    "website": "https://www.doubleclickbygoogle.com/solutions/digital-marketing/campaign-manager/"
+  },
+  {
+    "name": "DoubleClick Floodlight",
+    "category": "Advertising",
+    "categoryPriority": 9,
+    "definition": {
+      "scriptSrc": "\\.doubleclick\\.net"
+    },
+    "icon": "DoubleClick.png",
+    "website": "https://support.google.com/ds/answer/6029713?hl=en"
+  },
+  {
+    "name": "DoubleClick for Publishers (DFP)",
+    "category": "Advertising",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "DoubleClick for Publishers (DFP) is a hosted ad serving platform that streamlines your ad management.",
+      "pricing": [
+        "freemium"
+      ],
+      "saas": true,
+      "scriptSrc": "googletagservices\\.com/tag/js/gpt(?:_mobile)?\\.js"
+    },
+    "icon": "DoubleClick.png",
+    "website": "https://www.google.com/dfp"
+  },
+  {
+    "name": "DoubleTick",
+    "category": "Live chat",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "DoubleTick is a phone-based WhatsApp API for B2C and B2B sales, enabling bulk messaging, chatbots, and order booking.",
+      "js": {
+        "dt.resetConfig": ""
+      },
+      "pricing": [
+        "mid",
+        "recurring",
+        "poa"
+      ],
+      "saas": true,
+      "scripts": "api\\.doubletick\\.io"
+    },
+    "icon": "DoubleTick.png",
+    "website": "https://doubletick.io"
+  },
+  {
+    "name": "DoubleVerify",
+    "category": "Advertising",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "DoubleVerify is a software platform for digital media measurement, data, and analytics.",
+      "dom": "link[href*='.doubleverify.com']",
+      "pricing": [
+        "poa"
+      ],
+      "saas": true
+    },
+    "icon": "DoubleVerify.png",
+    "website": "https://doubleverify.com"
+  },
+  {
+    "name": "Dover",
+    "category": "Recruitment & staffing",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Dover is a platform that streamlines recruiting by identifying and scheduling qualified candidates.",
+      "pricing": [
+        "freemium",
+        "poa"
+      ],
+      "saas": true,
+      "scripts": "app\\.dover\\.io"
+    },
+    "icon": "Dover.png",
+    "website": "https://www.dover.com"
+  },
+  {
+    "name": "Dovetale",
+    "category": "Affiliate programs",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Dovetale (Acquired by Shopify) helps e-commerce stores recruit, manage, & grow their sales with communities of people who love their products.",
+      "js": {
+        "Dovetale": ""
+      },
+      "scriptSrc": "dttrk\\.com"
+    },
+    "icon": "Dovetale.png",
+    "website": "https://dovetale.com/"
+  },
+  {
+    "name": "Download Monitor",
+    "category": "WordPress plugins",
+    "categoryPriority": 8,
+    "definition": {
+      "description": "Download Monitor is a plugin for selling, uploading and managing downloads, tracking downloads and displaying links.",
+      "dom": "link[href*='/wp-content/plugins/download-monitor/']",
+      "js": {
+        "DLM_XHR_Download": "",
+        "dlmXHR.prevent_duplicates": ""
+      },
+      "meta": {
+        "dlm-version": "^([\\d\\.]+)$\\;version:\\1"
+      },
+      "pricing": [
+        "freemium",
+        "onetime"
+      ],
+      "requires": "WordPress"
+    },
+    "icon": "Download Monitor.png",
+    "website": "https://www.download-monitor.com"
+  },
+  {
+    "name": "doxo",
+    "category": "Payment processors",
+    "categoryPriority": 8,
+    "definition": {
+      "description": "doxo is a bill payment service that enables users to manage and pay multiple bills in one place through a single account and login.",
+      "js": {
+        "doxoConnectWidget": ""
+      },
+      "saas": true,
+      "scriptSrc": "embed\\.doxo\\.com/"
+    },
+    "icon": "doxo.png",
+    "website": "https://www.doxo.com"
+  },
+  {
+    "name": "Doxygen",
+    "category": "Documentation",
+    "categoryPriority": 2,
+    "definition": {
+      "description": "Doxygen is a documentation generator, a tool for writing software reference documentation.",
+      "dom": "link[href*='doxygen.css']",
+      "meta": {
+        "generator": "Doxygen ([\\d.]+)\\;version:\\1"
+      },
+      "oss": true,
+      "pricing": [
+        "freemium"
+      ]
+    },
+    "icon": "Doxygen.png",
+    "website": "https://www.doxygen.nl/"
+  },
+  {
+    "name": "DPD",
+    "category": "Shipping carriers",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "DPD is an international parcel delivery service for sorter compatible parcels.",
+      "requiresCategory": 6,
+      "text": [
+        "\\bDPD\\b"
+      ]
+    },
+    "icon": "DPD.png",
+    "website": "https://www.dpd.com"
+  },
+  {
+    "name": "DPlayer",
+    "category": "Video players",
+    "categoryPriority": 7,
+    "definition": {
+      "description": "DPlayer is an HTML 5 video player that supports pop-up.",
+      "js": {
+        "DPlayer": "",
+        "DPlayer.version": "([\\d\\.]+)\\;version:\\1"
+      },
+      "oss": true,
+      "scriptSrc": "/dplayer\\.js"
+    },
+    "icon": "DPlayer.png",
+    "website": "https://dplayer.js.org"
+  },
+  {
+    "name": "Dr. Leonardo",
+    "category": "CMS",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "Dr. Leonardo is an eHealth platform designed for healthcare professionals, providing tools for patient engagement, telemedicine, and practice management.",
+      "pricing": [
+        "low",
+        "recurring"
+      ],
+      "saas": true,
+      "scriptSrc": "sitebuilder\\.dr-leonardo\\.com"
+    },
+    "icon": "DrLeonardo.png",
+    "website": "https://www.dr-leonardo.com"
+  },
+  {
+    "name": "Draft.js",
+    "category": "Editors",
+    "categoryPriority": 4,
+    "definition": {
+      "description": "Draft.js is a JavaScript rich text editor framework, built for React.",
+      "oss": true,
+      "scriptSrc": "draft-js(@|/)([\\d.]+)\\;version:\\2"
+    },
+    "icon": "draftjs.png",
+    "website": "https://draftjs.org/"
+  },
+  {
+    "name": "Draftpress HFCM",
+    "category": "WordPress plugins",
+    "categoryPriority": 8,
+    "definition": {
+      "description": "Header Footer Code Manager by Draftpress is an easy interface to add snippets to the header or footer or above or below the content of your page.",
+      "pricing": [
+        "freemium",
+        "low",
+        "recurring"
+      ],
+      "requires": "WordPress"
+    },
+    "icon": "Draftpress.png",
+    "website": "https://draftpress.com/products/header-footer-code-manager-pro/"
+  },
+  {
+    "name": "Drata",
+    "category": "Security",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Drata is an automated site compliance system designed to streamline and manage security and privacy requirements.",
+      "js": {
+        "webpackChunkdrata_web": ""
+      },
+      "meta": {
+        "author": "Drata Inc.",
+        "copyright": "Drata Inc."
+      },
+      "pricing": [
+        "low",
+        "recurring"
+      ],
+      "saas": true
+    },
+    "icon": "Drata.png",
+    "website": "https://drata.com"
+  },
+  {
+    "name": "DrChrono",
+    "category": "Appointment scheduling",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "DrChrono is an electronic health record system that centralizes clinical documentation, scheduling, billing, and patient management to support healthcare operations.",
+      "dom": "form[action*='drchrono.com/scheduling/']",
+      "js": {
+        "DRCHRONO_REACT_BUNDLE_LOADED": "",
+        "dispatchDrChronoEvent": ""
+      },
+      "saas": true
+    },
+    "icon": "DrChrono.png",
+    "website": "https://www.drchrono.com"
+  },
+  {
+    "name": "Dreamdata",
+    "category": "Marketing automation",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Dreamdata is a B2B revenue attribution platform.",
+      "dom": "link[href*='.bizible.com']",
+      "js": {
+        "BizTrackingA": "",
+        "Bizible": ""
+      },
+      "pricing": [
+        "freemium",
+        "mid",
+        "recurring"
+      ],
+      "saas": true,
+      "scriptSrc": "\\.bizible\\.com/"
+    },
+    "icon": "Dreamdata.png",
+    "website": "https://dreamdata.io"
+  },
+  {
+    "name": "DreamHost",
+    "category": "Hosting",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "DreamHost is a Los Angeles-based web hosting provider and domain name registrar.",
+      "dns": {
+        "NS": "ns\\d+\\.dreamhost\\.com",
+        "SOA": "ns\\d+\\.dreamhost\\.com"
+      },
+      "pricing": [
+        "recurring",
+        "low"
+      ]
+    },
+    "icon": "DreamHost.png",
+    "website": "https://www.dreamhost.com"
+  },
+  {
+    "name": "DreamROI",
+    "category": "Personalization",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "DreamROI is a content personalization system for eCommerce that tailors on-site experiences based on user behavior and product interactions.",
+      "js": {
+        "dreamroibox.refresh": ""
+      },
+      "pricing": [
+        "mid",
+        "recurring"
+      ],
+      "saas": true,
+      "scriptSrc": "app\\.dreamroi\\.com"
+    },
+    "icon": "DreamROI.png",
+    "website": "https://www.dreamroi.com"
+  },
+  {
+    "name": "DreamWeaver",
+    "category": "Editors",
+    "categoryPriority": 4,
+    "definition": {
+      "description": "Dreamweaver is a development tool for creating, publishing, and managing websites and mobile content.",
+      "js": {
+        "MM_preloadImages": "",
+        "MM_showHideLayers": "",
+        "MM_showMenu": ""
+      },
+      "meta": {
+        "generator": "^Adobe dreamweaver$"
+      }
+    },
+    "icon": "DreamWeaver.png",
+    "website": "https://www.adobe.com/products/dreamweaver.html"
+  },
+  {
+    "name": "Drift",
+    "category": "Live chat",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Drift is a conversational marketing and sales platform with chat, messaging, and meeting tools.",
+      "js": {
+        "drift": "",
+        "driftt": ""
+      },
+      "pricing": [
+        "poa",
+        "mid"
+      ],
+      "saas": true
+    },
+    "icon": "Drift.png",
+    "website": "https://www.drift.com/"
+  },
+  {
+    "name": "Drinks",
+    "category": "Ecommerce",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "Drinks is a real-time tax and regulatory solution that helps wineries and retailers scale online sales while integrating with Shopify's native checkout experience.",
+      "dom": "link[href*='/drinks_base.css']",
+      "js": {
+        "drinks.checkId": ""
+      },
+      "pricing": [
+        "mid",
+        "recurring"
+      ],
+      "requires": "Shopify",
+      "saas": true
+    },
+    "icon": "Drinks.png",
+    "website": "https://drinks.com"
+  },
+  {
+    "name": "Drip",
+    "category": "Marketing automation",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Drip is a marketing automation platform built for ecommerce.",
+      "pricing": [
+        "payg",
+        "recurring"
+      ],
+      "saas": true,
+      "scriptSrc": "\\.getdrip\\.com/"
+    },
+    "icon": "Drip.png",
+    "website": "https://www.drip.com"
+  },
+  {
+    "name": "Droip",
+    "category": "Page builders",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "Droip is a WordPress no-code website builder with a drag-and-drop visual interface for creating responsive websites.",
+      "js": {
+        "droipViewports": "",
+        "showDroipPopup": "",
+        "wp_droip": ""
+      },
+      "pricing": [
+        "freemium",
+        "low",
+        "recurring"
+      ],
+      "requires": "WordPress",
+      "saas": true
+    },
+    "icon": "Droip.png",
+    "website": "https://droip.com/"
+  },
+  {
+    "name": "Drop A Hint",
+    "category": "Shopify apps",
+    "categoryPriority": 8,
+    "definition": {
+      "description": "Drop A Hint is a Shopify app which help share hints via email, SMS, WhatsApp and messengers.",
+      "js": {
+        "DropAHint.BaseURL": "dropahint\\.love/",
+        "dropAHintTypeProduct": ""
+      },
+      "pricing": [
+        "payg",
+        "low",
+        "recurring"
+      ],
+      "requires": "Shopify",
+      "saas": true
+    },
+    "icon": "Drop A Hint.png",
+    "website": "https://apps.shopify.com/drop-a-hint-v2"
+  },
+  {
+    "name": "Dropbox",
+    "category": "Digital asset management",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Dropbox is a cloud storage and file synchronization service.",
+      "dns": {
+        "TXT": "dropbox-domain-verification"
+      }
+    },
+    "icon": "Dropbox.png",
+    "website": "https://www.dropbox.com"
+  },
+  {
+    "name": "DropInBlog",
+    "category": "Blogs",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "DropInBlog is a remotely hosted, cloud based platform that is designed to embed a blog into your html site.",
+      "dom": "link[href*='.dropinblog.com/']",
+      "pricing": [
+        "low",
+        "recurring"
+      ],
+      "saas": true,
+      "scriptSrc": "\\.dropinblog\\.com/"
+    },
+    "icon": "DropInBlog.png",
+    "website": "https://dropinblog.com"
+  },
+  {
+    "name": "Droplabs",
+    "category": "Ticket booking",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Droplabs is a Poland-based ticketing system, reservation system, and channel management tool designed to manage bookings and distribution across multiple sales channels.",
+      "js": {
+        "webpackChunkdroplabs_widget": ""
+      },
+      "pricing": [
+        "poa"
+      ],
+      "saas": true,
+      "scriptSrc": "widget\\.droplabs\\.pl/"
+    },
+    "icon": "Droplabs.png",
+    "website": "https://droplabs.pl"
+  },
+  {
+    "name": "Dropzone",
+    "category": "JavaScript libraries",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Dropzone is a JavaScript library that turns any HTML element into a dropzone.",
+      "js": {
+        "Dropzone": "",
+        "Dropzone.version": "([\\d\\.]+)\\;version:\\1"
+      },
+      "oss": true,
+      "pricing": [
+        "freemium",
+        "low",
+        "recurring"
+      ],
+      "saas": true
+    },
+    "icon": "Dropzone.png",
+    "website": "https://www.dropzone.dev"
+  },
+  {
+    "name": "Droxit",
+    "category": "Accessibility",
+    "categoryPriority": 9,
+    "definition": {
+      "cookies": {
+        "droxit_a11y_state": ""
+      },
+      "description": "Droxit is an automated web accessibility solution.",
+      "scriptSrc": "/droxit-a11y/js/activator\\.js"
+    },
+    "icon": "Droxit.png",
+    "website": "https://www.droxit.com"
+  },
+  {
+    "name": "Droxy",
+    "category": "Live chat",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Droxy is a tool that transforms content into interactive AI chatbots for educational and business use, enabling more engaging knowledge sharing.",
+      "pricing": [
+        "mid",
+        "recurring"
+      ],
+      "saas": true,
+      "scriptSrc": "app\\.droxy\\.ai/chat"
+    },
+    "icon": "Droxy.png",
+    "website": "https://www.droxy.ai"
+  },
+  {
+    "name": "Droz Bot",
+    "category": "Live chat",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Droz Bot is a multi-channel, customizable chatbot designed to help brands provide customer service across commonly used social apps.",
+      "pricing": [
+        "poa"
+      ],
+      "saas": true,
+      "scriptSrc": "chat-app\\.meudroz\\.com/"
+    },
+    "icon": "Droz.png",
+    "website": "https://meudroz.com/droz-bot/"
+  },
+  {
+    "name": "Drubbit",
+    "category": "Ecommerce",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "Drubbit is an ecommerce platform with a Content Management System (CMS) for creating product pages, managing checkout processes, facilitating payments, and handling shipping.",
+      "implies": [
+        "Node.js",
+        "MySQL"
+      ],
+      "meta": {
+        "generator": "^Drubbit Commerce$"
+      },
+      "pricing": [
+        "recurring",
+        "poa"
+      ],
+      "saas": true
+    },
+    "icon": "Drubbit.png",
+    "website": "https://drubbit.com"
+  },
+  {
+    "name": "Drupal",
+    "category": "CMS",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "Drupal is an open-source CMS and web application framework written in PHP.",
+      "dom": "link[href*='/sites/default/themes/'], link[href*='/sites/all/themes/'], link[href*='/sites/default/modules/'], link[href*='/sites/all/modules/'], style[href*='/sites/default/themes/'], style[href*='/sites/all/themes/'], style[href*='/sites/default/modules/'], style[href*='/sites/all/modules/']",
+      "headers": {
+        "Expires": "19 Nov 1978",
+        "X-Drupal-Cache": "",
+        "X-Generator": "^Drupal(?:\\s([\\d.]+))?\\;version:\\1"
+      },
+      "implies": "PHP",
+      "js": {
+        "Drupal": ""
+      },
+      "meta": {
+        "generator": "^Drupal(?:\\s([\\d.]+))?\\;version:\\1"
+      },
+      "oss": true,
+      "scriptSrc": "drupal\\.js"
+    },
+    "icon": "Drupal.png",
+    "website": "https://www.drupal.org/"
+  },
+  {
+    "name": "Drupal Commerce",
+    "category": "Ecommerce",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "Drupal Commerce is open-source ecommerce software that augments the content management system Drupal.",
+      "dom": "aside#cart-offcanvas, form.commerce-order-item-add-to-cart-form,form.commerce-add-to-cart",
+      "html": "<[^>]+(?:id=\"block[_-]commerce[_-]cart[_-]cart|class=\"commerce[_-]product[_-]field)",
+      "implies": "Drupal",
+      "oss": true,
+      "scriptSrc": [
+        "/modules/(?:contrib/)?commerce/js/conditions\\.js\\;confidence:50",
+        "/profiles/commerce_kickstart/modules/contrib/commerce/modules/checkout/commerce_checkout\\.js\\;confidence:50",
+        "/sites/(?:all|default)/modules/(?:contrib/)?commerce/modules/checkout/commerce_checkout\\.js\\;confidence:50"
+      ]
+    },
+    "icon": "Drupal Commerce.png",
+    "website": "https://drupalcommerce.org"
+  },
+  {
+    "name": "Drupal Multisite",
+    "category": "Hosting",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Drupal Multisite enables separate, independent sites to be served from a single codebase.",
+      "dom": {
+        "figure[style*='/sites/']": {
+          "attributes": {
+            "style": "/sites/(?!(?:default|all)/).*/(?:files|themes|modules)/"
+          }
+        },
+        "img[src*='/sites/'], img[srcset*='/sites/'], source[srcset*='/sites/']": {
+          "attributes": {
+            "src": "/sites/(?!(?:default|all)/).*/(?:files|themes|modules)/",
+            "srcset": "/sites/(?!(?:default|all)/).*/(?:files|themes|modules)/"
+          }
+        },
+        "style": {
+          "text": "/sites/(?!(?:default|all)/).*/(?:files|themes|modules)/"
+        }
+      },
+      "oss": true,
+      "requires": "Drupal",
+      "scriptSrc": [
+        "/sites/(?!(?:default|all)/).*/(?:files|themes|modules)/"
+      ]
+    },
+    "icon": "Drupal.png",
+    "website": "https://www.drupal.org/docs/multisite-drupal"
+  },
+  {
+    "name": "DSpace",
+    "category": "DMS",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "DSpace is a software platform for academic, non-profit, and commercial organizations to create and manage open digital repositories.",
+      "js": {
+        "DSpaceChoiceLookup": "",
+        "DSpaceChoicesSetup": ""
+      },
+      "meta": {
+        "generator": "DSpace ([\\d.]+)\\;version:\\1"
+      },
+      "saas": true
+    },
+    "icon": "DSpace.png",
+    "website": "https://dspace.org/"
+  },
+  {
+    "name": "DTScout",
+    "category": "Advertising",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "DTScout is a marketing data intelligence software.",
+      "pricing": [
+        "poa"
+      ],
+      "saas": true,
+      "scriptSrc": "\\.dtscout\\.com/"
+    },
+    "icon": "DTScout.png",
+    "website": "https://www.dtscout.com"
+  },
+  {
+    "name": "Duda",
+    "category": "CMS",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "Duda is a website builder and CMS platform that enables businesses and individuals to create responsive, mobile-friendly websites without extensive coding knowledge.",
+      "js": {
+        "SystemID": "^.*DIRECT.*$",
+        "d_version": "^(.*)$\\;version:\\1\\;confidence:0"
+      },
+      "pricing": [
+        "low",
+        "recurring"
+      ],
+      "saas": true,
+      "scriptSrc": "dd-cdn\\.multiscreensite\\.com/"
+    },
+    "icon": "Duda.png",
+    "website": "https://www.duda.co"
+  },
+  {
+    "name": "Duel",
+    "category": "Affiliate programs",
+    "categoryPriority": 9,
+    "definition": {
+      "cookies": {
+        "_duelcsrf": ""
+      },
+      "description": "Duel is a customer advocacy marketing platform.",
+      "implies": [
+        "Node.js",
+        "Angular",
+        "MongoDB"
+      ],
+      "js": {
+        "DUEL.apiURL": "api\\.duel\\.me"
+      },
+      "pricing": [
+        "poa",
+        "high",
+        "recurring",
+        "onetime"
+      ],
+      "saas": true,
+      "scriptSrc": "\\.duel\\.me/"
+    },
+    "icon": "Duel.png",
+    "website": "https://www.duel.tech"
+  },
+  {
+    "name": "Dukaan",
+    "category": "Ecommerce",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "Dukaan is a hosted ecommerce solution made in India.",
+      "meta": {
+        "apple-mobile-web-app-title": "^MyDukaan$"
+      },
+      "pricing": [
+        "poa"
+      ],
+      "saas": true,
+      "scriptSrc": "apps\\.mydukaan\\.io/"
+    },
+    "icon": "Dukaan.png",
+    "website": "https://mydukaan.io"
+  },
+  {
+    "name": "Durable",
+    "category": "Page builders",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "Durable is an AI-based tool that automatically builds websites, streamlining the creation process with minimal user input.",
+      "pricing": [
+        "low",
+        "recurring"
+      ],
+      "saas": true,
+      "scripts": "cdn\\.durable\\.co"
+    },
+    "icon": "Durable.png",
+    "website": "https://durable.co"
+  },
+  {
+    "name": "Dweet",
+    "category": "IaaS",
+    "categoryPriority": 8,
+    "definition": {
+      "description": "Dweet is a platform enabling data sharing across Internet of Things(IoT).",
+      "js": {
+        "dweetCallback": "",
+        "dweet_script_loader": "",
+        "dweetio.dweet": "",
+        "dweetioThing": ""
+      },
+      "saas": true
+    },
+    "icon": "Dweet.png",
+    "website": "https://dweet.io"
+  },
+  {
+    "name": "Dwolla",
+    "category": "Payment processors",
+    "categoryPriority": 8,
+    "definition": {
+      "description": "Dwolla is a payment platform that enables businesses to transfer funds electronically through the Automated Clearing House (ACH) network.",
+      "pricing": [
+        "mid",
+        "recurring"
+      ],
+      "saas": true,
+      "scriptSrc": "www\\.dwolla\\.com"
+    },
+    "icon": "Dwolla.png",
+    "website": "https://www.dwolla.com"
+  },
+  {
+    "name": "DX",
+    "category": "Shipping carriers",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "DX (also known as DX Freight) is a British mail, courier and logistics company.",
+      "requiresCategory": 6,
+      "text": [
+        "\\bDX\\b"
+      ]
+    },
+    "icon": "DX.png",
+    "website": "https://www.dxdelivery.com"
+  },
+  {
+    "name": "DX1",
+    "category": "CRM",
+    "categoryPriority": 5,
+    "definition": {
+      "description": "DX1 is an entirely cloud-based dealership management system for the motorcycle and powersports industry.",
+      "js": {
+        "Dx1.Dnn": ""
+      },
+      "pricing": [
+        "high",
+        "recurring"
+      ],
+      "requires": "DNN",
+      "saas": true,
+      "scriptSrc": "\\.dx1app\\.com/"
+    },
+    "icon": "DX1.png",
+    "website": "https://www.dx1app.com"
+  },
+  {
+    "name": "DynAd",
+    "category": "Advertising",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "DynAd is a service for advertising and dynamic content optimization.",
+      "dom": "link[href*='t.dynad.net/']",
+      "saas": true,
+      "scriptSrc": "t\\.dynad\\.net/"
+    },
+    "icon": "DynAd.png",
+    "website": "https://dynad.net"
+  },
+  {
+    "name": "Dynamic Yield",
+    "category": "A/B Testing",
+    "categoryPriority": 9,
+    "definition": {
+      "cookies": {
+        "_dy_geo": "",
+        "_dy_ses_load_seq": ""
+      },
+      "description": "Dynamic Yield is a provider of automated conversion optimization tools for marketers and retailers.",
+      "js": {
+        "DY.AdDetection": "",
+        "DYExps.sectionConfig": "",
+        "_dy_memStore": ""
+      },
+      "pricing": [
+        "poa"
+      ],
+      "saas": true,
+      "scriptSrc": "cdn(?:-eu)?\\.dynamicyield\\.\\w+/"
+    },
+    "icon": "DynamicYield.png",
+    "website": "https://www.dynamicyield.com"
+  },
+  {
+    "name": "Dynamicweb",
+    "category": "CMS",
+    "categoryPriority": 1,
+    "definition": {
+      "cookies": {
+        "Dynamicweb": ""
+      },
+      "description": "Dynamicweb is a platform for content management, ecommerce, digital marketing​, product information management (PIM) and integration.",
+      "dom": "input[value='dynamicweb.com']",
+      "implies": "Microsoft ASP.NET",
+      "meta": {
+        "generator": "Dynamicweb ([\\d.]+)\\;version:\\1"
+      }
+    },
+    "icon": "Dynamicweb.png",
+    "website": "https://www.dynamicweb.dk"
+  },
+  {
+    "name": "Dynatrace",
+    "category": "Analytics",
+    "categoryPriority": 9,
+    "definition": {
+      "cookies": {
+        "dtCookie1": ""
+      },
+      "description": "Dynatrace is a technology company that produces a software intelligence platform based on artificial intelligence to monitor and optimize application performance and development, IT infrastructure.",
+      "js": {
+        "dtrum": ""
+      },
+      "pricing": [
+        "recurring",
+        "low"
+      ],
+      "saas": true
+    },
+    "icon": "Dynatrace.png",
+    "website": "https://www.dynatrace.com"
+  },
+  {
+    "name": "Dynatrace RUM",
+    "category": "RUM",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Dynatrace RUM is an AI powered, full stack, automated real user monitoring platform built by Dynatrace.",
+      "implies": "Dynatrace",
+      "pricing": [
+        "recurring",
+        "low"
+      ],
+      "saas": true,
+      "scriptSrc": "/ruxitagentjs_(?:.+)_(?:.+)\\.js"
+    },
+    "icon": "Dynatrace.png",
+    "website": "https://www.dynatrace.com/platform/real-user-monitoring"
+  },
+  {
+    "name": "Dyte",
+    "category": "Livestreaming",
+    "categoryPriority": 9,
+    "definition": {
+      "css": "\\.dyte-client-selfVideo",
+      "description": "Dyte is a developer-friendly, real-time audio and video communication software development kit (SDK).",
+      "implies": "WebRTC",
+      "js": {
+        "triggerDyteRecording": ""
+      },
+      "pricing": [
+        "payg"
+      ],
+      "saas": true,
+      "xhr": "cdn\\.dyte\\.in/"
+    },
+    "icon": "Dyte.png",
+    "website": "https://dyte.io"
+  },
+  {
+    "name": "DZBuild",
+    "category": "Marketing automation",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "DZBuild is a data-driven marketing system that analyzes customer data to support campaign management, audience segmentation, and performance measurement across digital channels.",
+      "meta": {
+        "generator": "^DZBuild$"
+      },
+      "pricing": [
+        "low",
+        "recurring",
+        "poa"
+      ],
+      "saas": true
+    },
+    "icon": "DZBuild.png",
+    "website": "https://dzbuild.com"
+  }
+]

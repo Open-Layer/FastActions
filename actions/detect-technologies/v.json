@@ -1,0 +1,3138 @@
+[
+  {
+    "name": "V2Board",
+    "category": "Reverse proxies",
+    "categoryPriority": 7,
+    "definition": {
+      "description": "V2Board is a multi-agent protocol management system with an interface for managing multiple proxy protocols.",
+      "dom": "link[href*='/theme/v2board/assets/']",
+      "oss": true
+    },
+    "icon": "V2Board.png",
+    "website": "https://v2board.com"
+  },
+  {
+    "name": "Vaadin",
+    "category": "Web frameworks",
+    "categoryPriority": 7,
+    "definition": {
+      "description": "Vaadin is an open-source framework for building user interfaces and single-page applications using Java and TypeScript.",
+      "implies": "Java",
+      "js": {
+        "Vaadin": "",
+        "vaadin": ""
+      },
+      "scriptSrc": "vaadinBootstrap\\.js(?:\\?v=([\\d.]+))?\\;version:\\1"
+    },
+    "icon": "Vaadin.png",
+    "website": "https://vaadin.com"
+  },
+  {
+    "name": "Vacation Labs",
+    "category": "Reservations & delivery",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Vacation Labs is a travel management platform with a fully integrated booking engine that is mobile responsive.",
+      "pricing": [
+        "low",
+        "recurring",
+        "poa"
+      ],
+      "saas": true,
+      "scriptSrc": "app\\.vacationlabs\\.com",
+      "scripts": "app\\.vacationlabs\\.com"
+    },
+    "icon": "VacationLabs.png",
+    "website": "https://www.vacationlabs.com"
+  },
+  {
+    "name": "Vagaro",
+    "category": "Appointment scheduling",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Vagaro is a software platform that enables businesses to manage and book appointments online through a centralized scheduling system.",
+      "pricing": [
+        "low",
+        "recurring",
+        "poa"
+      ],
+      "saas": true,
+      "scriptSrc": "www\\.schedulicity\\.com"
+    },
+    "icon": "Vagaro.png",
+    "website": "https://www.vagaro.com/pro/schedulicity"
+  },
+  {
+    "name": "Valuad",
+    "category": "Advertising",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Valuad is a platform that provides algorithm-based header bidding for publishers to optimize advertising revenue.",
+      "saas": true,
+      "scripts": "cdn\\.valuad\\.cloud"
+    },
+    "icon": "Valuad.png",
+    "website": "https://valuad.io"
+  },
+  {
+    "name": "ValueCommerce",
+    "category": "Affiliate programs",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "ValueCommerce is a pay-per-performance advertising affiliate marketing network.",
+      "dom": {
+        "a[href*='ap.valuecommerce.com']": {
+          "attributes": {
+            "href": ""
+          }
+        },
+        "img[src*='ap.valuecommerce.com'],img[data-src*='ap.valuecommerce.com']": {
+          "attributes": {
+            "src": ""
+          }
+        }
+      },
+      "scriptSrc": "\\.valuecommerce\\.com"
+    },
+    "icon": "ValueCommerce.png",
+    "website": "https://www.valuecommerce.co.jp"
+  },
+  {
+    "name": "Vanco Payment Solutions",
+    "category": "Payment processors",
+    "categoryPriority": 8,
+    "definition": {
+      "description": "Vanco Payment Solutions provides credit card processing to nonprofits.",
+      "dom": "a[href*='.eservicepayments.com/']",
+      "pricing": [
+        "payg",
+        "recurring",
+        "low"
+      ],
+      "saas": true,
+      "scriptSrc": "\\.eservicepayments\\.com/"
+    },
+    "icon": "Vanco.png",
+    "website": "https://www.vancopayments.com"
+  },
+  {
+    "name": "Vant",
+    "category": "UI frameworks",
+    "categoryPriority": 7,
+    "definition": {
+      "description": "Vant is a lightweight, customizable Vue UI library for mobile web apps.",
+      "dom": "link[href*='/npm/vant'], link[href*='/vant-'], html[class*='van-doc-theme-dark']",
+      "implies": "TypeScript",
+      "js": {
+        "vant.version": "([\\d\\.]+)\\;version:\\1"
+      },
+      "oss": true,
+      "requires": "Vue.js"
+    },
+    "icon": "Vant.png",
+    "website": "https://github.com/youzan/vant"
+  },
+  {
+    "name": "Vanta",
+    "category": "Security",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Vanta is a compliance automation platform for SOC 2, HIPAA, ISO 27001, PCI, and GDPR.",
+      "pricing": [
+        "poa"
+      ],
+      "saas": true,
+      "scriptSrc": "static\\.vanta\\.com/"
+    },
+    "icon": "Vanta.png",
+    "website": "https://www.vanta.com"
+  },
+  {
+    "name": "Vantaca",
+    "category": "CRM",
+    "categoryPriority": 5,
+    "definition": {
+      "description": "Vantaca is a community management performance software that enables owners, operators, community management teams, accounting teams, and association boards to improve business performance.",
+      "dom": "link[href*='/style-vantaca_']",
+      "pricing": [
+        "poa"
+      ],
+      "saas": true
+    },
+    "icon": "Vantaca.png",
+    "website": "https://www.vantaca.com/"
+  },
+  {
+    "name": "VAPTCHA",
+    "category": "Security",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "VAPTCHA is the abbreviation of (Variation Analysis based Public Turing Test to Tell Computers and Humans Apart), also known as gesture verification code, is a human-machine verification solution based on artificial intelligence and big data.",
+      "js": {
+        "vaptcha": ""
+      },
+      "pricing": [
+        "poa",
+        "freemium"
+      ],
+      "saas": true,
+      "scriptSrc": "\\.vaptcha\\.com/v([\\d\\.]+)\\.js\\;version:\\1"
+    },
+    "icon": "VAPTCHA.png",
+    "website": "https://en.vaptcha.com"
+  },
+  {
+    "name": "Varbase",
+    "category": "CMS",
+    "categoryPriority": 1,
+    "definition": {
+      "dom": "meta[content='Varbase'],div[class*='varbase_'],div[class*='_varbase'],div[class*='varbase-'],div[class*='block-varbase'],div[class*='blockvarbase']",
+      "implies": "Drupal",
+      "js": {
+        "drupalSettings.ajaxPageState.libraries": ".+varbase_.+"
+      },
+      "oss": true
+    },
+    "icon": "varbase.png",
+    "website": "https://www.vardot.com/solutions/varbase"
+  },
+  {
+    "name": "Varify",
+    "category": "A/B Testing",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Varify is an A/B testing platform that provides traffic flat rates for data-driven web page optimization aimed at increasing conversions.",
+      "js": {
+        "varify.debug": "",
+        "webpackChunkvarify_io": ""
+      },
+      "pricing": [
+        "mid",
+        "recurring",
+        "poa"
+      ],
+      "saas": true,
+      "scriptSrc": "app\\.varify\\.io/"
+    },
+    "icon": "Varify.png",
+    "website": "https://varify.io"
+  },
+  {
+    "name": "Variti",
+    "category": "Security",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Variti is a network security solutions firm that blocks bad bots, protects users from various automated abuse, attacks and fraud techniques.",
+      "headers": {
+        "X-VARITI-CCR": ""
+      },
+      "pricing": [
+        "poa"
+      ]
+    },
+    "icon": "Variti.png",
+    "website": "https://variti.io"
+  },
+  {
+    "name": "Varnish",
+    "category": "Caching",
+    "categoryPriority": 7,
+    "definition": {
+      "description": "Varnish is a reverse caching proxy.",
+      "headers": {
+        "Via": "(\\d+(?:\\.\\d+)?)\\s+varnish\\;version:\\1",
+        "X-Varnish": "",
+        "X-Varnish-Action": "",
+        "X-Varnish-Age": "",
+        "X-Varnish-Cache": "",
+        "X-Varnish-Hostname": ""
+      }
+    },
+    "icon": "Varnish.png",
+    "website": "https://www.varnish-cache.org"
+  },
+  {
+    "name": "Varos",
+    "category": "Analytics",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Varos is a personal advisor for competitive intelligence, benchmarks, and market research, providing an one-time report to compare performance against the market.",
+      "saas": true,
+      "scripts": "\\.app\\.varos\\.com"
+    },
+    "icon": "Varos.png",
+    "website": "https://www.varos.com"
+  },
+  {
+    "name": "Vaven",
+    "category": "Marketing automation",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Vaven is a platform that allows users to create and display Ad widgets on websites, enabling the development of a personalized Ad network with precise targeting capabilities.",
+      "pricing": [
+        "freemium",
+        "low",
+        "recurring"
+      ],
+      "saas": true,
+      "scriptSrc": "widget\\.vaven\\.co/"
+    },
+    "icon": "Vaven.png",
+    "website": "https://vaven.co"
+  },
+  {
+    "name": "VB Media",
+    "category": "Ecommerce",
+    "categoryPriority": 1,
+    "definition": {
+      "cookies": {
+        "_vbm_session": ""
+      },
+      "description": "VB Media is an ecommerce platform designed for selling print products online.",
+      "pricing": [
+        "low",
+        "recurring",
+        "poa"
+      ],
+      "saas": true
+    },
+    "icon": "VBMedia.png",
+    "website": "https://vb.media"
+  },
+  {
+    "name": "vBulletin",
+    "category": "Message boards",
+    "categoryPriority": 1,
+    "definition": {
+      "cookies": {
+        "bblastactivity": "",
+        "bblastvisit": "",
+        "bbsessionhash": ""
+      },
+      "description": "vBulletin is tool that is used to create and manage online forums or discussion boards.",
+      "implies": "PHP",
+      "js": {
+        "vBulletin": ""
+      },
+      "meta": {
+        "generator": "vBulletin ?([\\d.]+)?\\;version:\\1"
+      }
+    },
+    "icon": "vBulletin.png",
+    "website": "https://www.vbulletin.com"
+  },
+  {
+    "name": "vChat",
+    "category": "Live chat",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "vChat is a chat solution in Vietnam.",
+      "js": {
+        "__vnpDefault.url": "core\\.vchat\\.vn"
+      },
+      "pricing": [
+        "freemium",
+        "low",
+        "recurring"
+      ],
+      "saas": true
+    },
+    "icon": "vChat.png",
+    "website": "https://vchat.vn"
+  },
+  {
+    "name": "vcita",
+    "category": "CRM",
+    "categoryPriority": 5,
+    "definition": {
+      "description": "vcita is a customer service and business management software designed for service providers.",
+      "dom": "iframe[src*='www.vcita.com/widgets/']",
+      "js": {
+        "LiveSite.btCheckout": "",
+        "Vcita": ""
+      },
+      "pricing": [
+        "low",
+        "recurring"
+      ],
+      "saas": true,
+      "scriptSrc": [
+        "www\\.vcita\\.com/widgets/",
+        "widgets\\.vcdnita\\.com/"
+      ]
+    },
+    "icon": "vcita.png",
+    "website": "https://www.vcita.com"
+  },
+  {
+    "name": "VClasses",
+    "category": "LMS",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "VClasses is a subscription-based software platform that enables users to set up a secure learning management system (LMS) and offer courses for sale.",
+      "pricing": [
+        "low",
+        "recurring"
+      ],
+      "saas": true,
+      "scripts": "\\.vclasses\\.net"
+    },
+    "icon": "VClasses.png",
+    "website": "https://vclasses.net"
+  },
+  {
+    "name": "VdoCipher",
+    "category": "Video players",
+    "categoryPriority": 7,
+    "definition": {
+      "description": "VdoCipher is a secure video hosting and DRM streaming platform.",
+      "dom": "iframe[src*='player.vdocipher.com/v2/'][allow*='encrypted-media']",
+      "pricing": [
+        "mid",
+        "recurring"
+      ],
+      "saas": true
+    },
+    "icon": "VdoCipher.png",
+    "website": "https://www.vdocipher.com"
+  },
+  {
+    "name": "VDX.tv",
+    "category": "Advertising",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "VDX.tv (formerly Exponential) is a global advertising technology company that is transforming the way brands connect with relevant audiences in today's converging video landscape.",
+      "dom": "link[href*='.tribalfusion.com'], link[href*='.exponential.com']",
+      "pricing": [
+        "poa"
+      ],
+      "saas": true,
+      "scriptSrc": [
+        "\\.tribalfusion\\.com/",
+        "\\.exponential\\.com"
+      ]
+    },
+    "icon": "VDX.tv.png",
+    "website": "https://vdx.tv"
+  },
+  {
+    "name": "Ve Global",
+    "category": "Analytics",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Ve Global, formerly known as Ve Interactive, is a global technology company that provides ecommerce businesses with a managed-service of proprietary marketing software and digital advertising solutions.",
+      "js": {
+        "veTagData.appsServicesUrl": "\\.veinteractive\\.com"
+      }
+    },
+    "icon": "Ve Global.png",
+    "website": "https://ve.com"
+  },
+  {
+    "name": "Vectary",
+    "category": "Augmented reality",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Vectary is fully-featured 3D modeling tool with photorealistic real-time rendering, augmented reality, interactions and animations.",
+      "dom": "iframe[src*='app.vectary.com/']",
+      "pricing": [
+        "low",
+        "freemium",
+        "recurring"
+      ]
+    },
+    "icon": "vectary.png",
+    "website": "https://www.vectary.com"
+  },
+  {
+    "name": "Vectera",
+    "category": "Appointment scheduling",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Vectera is an online client meeting booking system that enables scheduling, managing, and organizing virtual appointments through a web-based platform.",
+      "pricing": [
+        "low",
+        "recurring"
+      ],
+      "saas": true,
+      "scripts": "www\\.vectera\\.com"
+    },
+    "icon": "Vectera.png",
+    "website": "https://go.vectera.com"
+  },
+  {
+    "name": "Vee",
+    "category": "Accessibility",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Vee is an accessibility plugin for adding assistive browsing controls to websites.",
+      "scriptSrc": "vee-crm\\.com/js/",
+      "scripts": "Vee main\\.js - JavaScript Core // Version: ([\\d.]+)\\;version:\\1"
+    },
+    "icon": "",
+    "website": "https://vee-crm.com"
+  },
+  {
+    "name": "Velaro",
+    "category": "Live chat",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Velaro is a live chat platform designed to engage website visitors and customers, enhancing online sales conversions.",
+      "js": {
+        "Velaro.Call": "",
+        "isVelaroChatClicked": ""
+      },
+      "saas": true,
+      "scripts": "/velaroscripts/"
+    },
+    "icon": "Velaro.png",
+    "website": "https://velaro.com/product/live-chat"
+  },
+  {
+    "name": "Vello",
+    "category": "Appointment scheduling",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Vello is an online booking tool that automates business bookings.",
+      "pricing": [
+        "freemium",
+        "low",
+        "recurring"
+      ],
+      "saas": true,
+      "scriptSrc": "static\\.vello\\.fi/"
+    },
+    "icon": "Vello.png",
+    "website": "https://www.vello.fi"
+  },
+  {
+    "name": "Veloce",
+    "category": "CRM",
+    "categoryPriority": 5,
+    "definition": {
+      "description": "Veloce is a provider of CRM, marketing, and website services designed for healthcare practices to improve patient engagement and operational efficiency.",
+      "saas": true,
+      "scripts": "VeloceSolutions\\.net"
+    },
+    "icon": "Veloce.png",
+    "website": "https://www.velocesolutions.net"
+  },
+  {
+    "name": "Velocify",
+    "category": "CRM",
+    "categoryPriority": 5,
+    "definition": {
+      "description": "Velocify is a conversion optimization sales tool designed to improve sales processes and increase lead conversion rates.",
+      "saas": true,
+      "scripts": "\\.velocify\\.com"
+    },
+    "icon": "",
+    "website": "https://mortgagetech.ice.com/products/velocify"
+  },
+  {
+    "name": "Vendio",
+    "category": "Ecommerce",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "Vendio is an ecommerce software facilitating selling across platforms like eBay, Amazon, and Etsy.",
+      "pricing": [
+        "freemium",
+        "mid",
+        "recurring",
+        "poa"
+      ],
+      "saas": true,
+      "scriptSrc": "stores\\.vendio\\.com"
+    },
+    "icon": "Vendio.png",
+    "website": "https://www.vendio.com"
+  },
+  {
+    "name": "Vendre",
+    "category": "Ecommerce",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "Vendre is a module-based ecommerce system where you choose which functions your organization needs.",
+      "js": {
+        "VendreMap.maps_loaded": "",
+        "vendre_config": ""
+      },
+      "pricing": [
+        "poa",
+        "recurring"
+      ],
+      "saas": true
+    },
+    "icon": "Vendre.png",
+    "website": "https://vendre.io"
+  },
+  {
+    "name": "Venly",
+    "category": "Miscellaneous",
+    "categoryPriority": 10,
+    "definition": {
+      "description": "Venly is a blockchain technology provider creating products to help companies succeed in Web3.",
+      "js": {
+        "VenlyConnect": ""
+      },
+      "meta": {
+        "application-name": "^Venly$"
+      },
+      "pricing": [
+        "freemium",
+        "mid",
+        "recurring"
+      ],
+      "saas": true
+    },
+    "icon": "Venly.png",
+    "website": "https://www.venly.io"
+  },
+  {
+    "name": "Venmo",
+    "category": "Payment processors",
+    "categoryPriority": 8,
+    "definition": {
+      "description": "Venmo is a mobile payment service owned by PayPal.",
+      "dom": "[aria-labelledby='pi-venmo'], [data-venmo-supported='true']"
+    },
+    "icon": "Venmo.png",
+    "website": "https://venmo.com"
+  },
+  {
+    "name": "Venngage",
+    "category": "Page builders",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "Venngage is a platform that enables the creation of infographics using AI-based tools to streamline design and visualization.",
+      "js": {
+        "__venngage_embed_script_loaded": ""
+      },
+      "pricing": [
+        "low",
+        "recurring",
+        "poa"
+      ],
+      "saas": true,
+      "scriptSrc": "infograph\\.venngage\\.com"
+    },
+    "icon": "Venngage.png",
+    "website": "https://venngage.com"
+  },
+  {
+    "name": "VentasxMayor",
+    "category": "Ecommerce",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "VentasxMayor is an ecommerce platform designed for wholesalers, brands, distributors, and importers to streamline and increase wholesale sales.",
+      "pricing": [
+        "onetime",
+        "low",
+        "recurring"
+      ],
+      "saas": true,
+      "scriptSrc": "bunny-cdn\\.ventasxmayor\\.com/"
+    },
+    "icon": "VentasxMayor.png",
+    "website": "https://ventasxmayor.com"
+  },
+  {
+    "name": "VentraIP",
+    "category": "Hosting",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "VentraIP is the largest privately owned web host and domain name registrar in Australia.",
+      "dns": {
+        "NS": "\\.(?:nameserver|hostingplatform)\\.net\\.au",
+        "SOA": "\\.(?:nameserver|hostingplatform)\\.net\\.au"
+      },
+      "pricing": [
+        "recurring",
+        "payg"
+      ]
+    },
+    "icon": "VentraIP.png",
+    "website": "https://ventraip.com.au"
+  },
+  {
+    "name": "Ventrata",
+    "category": "Ticket booking",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Ventrata is a booking platform designed for high volume tours and attractions, offering ticketing systems.",
+      "dom": "script#ventratajs-js",
+      "js": {
+        "Ventrata.version": "([\\d\\.]+)\\;version:\\1"
+      },
+      "pricing": [
+        "high",
+        "recurring"
+      ],
+      "saas": true
+    },
+    "icon": "Ventrata.png",
+    "website": "https://ventrata.com"
+  },
+  {
+    "name": "VenueSumo",
+    "category": "Reservations & delivery",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "VenueSumo is a cloud-based venue management platform that centralizes sales, booking, and operational workflows to support revenue tracking and optimize administrative efficiency.",
+      "js": {
+        "venueSumo": ""
+      },
+      "pricing": [
+        "poa"
+      ],
+      "saas": true,
+      "scripts": "\\.venuesumo\\.app"
+    },
+    "icon": "VenueSumo.png",
+    "website": "https://venuesumo.com"
+  },
+  {
+    "name": "Venyoo",
+    "category": "Live chat",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Venyoo is a live and robot chat widget designed to facilitate communication.",
+      "js": {
+        "venyooProxyScript": ""
+      },
+      "pricing": [
+        "low",
+        "recurring"
+      ],
+      "saas": true,
+      "scriptSrc": "\\.venyoo\\.ru/"
+    },
+    "icon": "Venyoo.png",
+    "website": "https://venew.io"
+  },
+  {
+    "name": "Veonr",
+    "category": "Analytics",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Veonr is an analytics and tracking suite designed for business websites, offering tools to monitor site activities and optimize conversions.",
+      "saas": true,
+      "scripts": "\\.fsb\\.veonr\\.com"
+    },
+    "icon": "Veonr.png",
+    "website": "https://veonr.com"
+  },
+  {
+    "name": "Veoxa",
+    "category": "Advertising",
+    "categoryPriority": 9,
+    "definition": {
+      "js": {
+        "VuVeoxaContent": ""
+      },
+      "scriptSrc": "tracking\\.veoxa\\.com"
+    },
+    "icon": "Veoxa.png",
+    "website": "https://veoxa.com"
+  },
+  {
+    "name": "Vepaar",
+    "category": "CRM",
+    "categoryPriority": 5,
+    "definition": {
+      "description": "Vepaar is a software solution designed to help boost online businesses, providing features such as WhatsApp CRM, an online store, and a WhatsApp poll.",
+      "pricing": [
+        "freemium",
+        "low",
+        "recurring"
+      ],
+      "saas": true,
+      "scriptSrc": "analytics\\.vepaar\\.com/"
+    },
+    "icon": "Vepaar.png",
+    "website": "https://vepaar.com"
+  },
+  {
+    "name": "Vera",
+    "category": "Cookie compliance",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Vera (formerly Privasee) is a self-compliance tool designed to simplify GDPR for SMEs, enabling them to understand their data and mitigate risks effectively.",
+      "js": {
+        "privasee": ""
+      },
+      "pricing": [
+        "freemium",
+        "low",
+        "recurring"
+      ],
+      "saas": true,
+      "scriptSrc": [
+        "\\.privasee\\.io/",
+        "\\.getvera\\.ai/"
+      ]
+    },
+    "icon": "Vera.png",
+    "website": "https://www.getvera.ai"
+  },
+  {
+    "name": "VeraCore",
+    "category": "Fulfilment",
+    "categoryPriority": 6,
+    "definition": {
+      "description": "VeraCore is an order fulfillment software platform that supports inventory management, warehousing, order processing, and shipping operations.",
+      "js": {
+        "VeraCore.API": ""
+      },
+      "saas": true,
+      "scriptSrc": "www\\.veracore\\.com",
+      "scripts": "\\.veracore\\.com"
+    },
+    "icon": "VeraCore.png",
+    "website": "https://www.advantive.com/products/veracore"
+  },
+  {
+    "name": "VeraSafe",
+    "category": "Cookie compliance",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "VeraSafe is a privacy compliance system designed to help organizations adhere to global data protection regulations and maintain compliance with privacy laws.",
+      "saas": true,
+      "scriptSrc": "www\\.verasafe\\.com/"
+    },
+    "icon": "VeraSafe.png",
+    "website": "https://verasafe.com"
+  },
+  {
+    "name": "Vercel",
+    "category": "PaaS",
+    "categoryPriority": 8,
+    "definition": {
+      "description": "Vercel is a cloud platform for static frontends and serverless functions.",
+      "dns": {
+        "SOA": "\\.vercel-dns\\.com"
+      },
+      "headers": {
+        "server": "^now|Vercel$",
+        "x-now-trace": "",
+        "x-vercel-cache": ".+",
+        "x-vercel-id": ".+"
+      },
+      "pricing": [
+        "freemium",
+        "low",
+        "recurring",
+        "poa"
+      ]
+    },
+    "icon": "Vercel.png",
+    "website": "https://vercel.com"
+  },
+  {
+    "name": "Vercel Analytics",
+    "category": "Analytics",
+    "categoryPriority": 9,
+    "definition": {
+      "js": {
+        "va": ""
+      },
+      "requires": [
+        "Vercel"
+      ],
+      "scriptSrc": [
+        "/va/script\\.js",
+        "/_vercel/insights/script\\.js"
+      ]
+    },
+    "icon": "Vercel Analytics.png",
+    "website": "https://vercel.com/analytics"
+  },
+  {
+    "name": "Verfacto",
+    "category": "Marketing automation",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Verfacto is a marketing analytics tool for eCommerce that identifies factors influencing customer behavior and reveals what converts visitors into customers.",
+      "js": {
+        "VerfactoEntryPoint": "",
+        "VerfactoTracker": ""
+      },
+      "pricing": [
+        "freemium",
+        "mid",
+        "recurring"
+      ],
+      "saas": true,
+      "scriptSrc": "analytics\\.verfacto\\.com",
+      "scripts": "analytics\\.verfacto\\.com"
+    },
+    "icon": "Verfacto.png",
+    "website": "https://www.verfacto.com"
+  },
+  {
+    "name": "VergeCloud",
+    "category": "CDN",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "VergeCloud is a cloud services provider offering CDN and DNS services, security solutions, and a reliable TCP proxy to support online presence.",
+      "headers": {
+        "Server": "^vergecloud$"
+      },
+      "pricing": [
+        "mid",
+        "recurring"
+      ],
+      "saas": true
+    },
+    "icon": "VergeCloud.png",
+    "website": "https://www.vergecloud.com/"
+  },
+  {
+    "name": "Vergic",
+    "category": "Live chat",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Vergic is a platform facilitating real-time online engagement between site owners, customer service agents, and individual customers, prospects, or visitors.",
+      "pricing": [
+        "low",
+        "recurring"
+      ],
+      "saas": true,
+      "scriptSrc": "us-content\\.vergic\\.com/"
+    },
+    "icon": "Vergic.png",
+    "website": "https://www.vergic.com"
+  },
+  {
+    "name": "Verifone 2Checkout",
+    "category": "Payment processors",
+    "categoryPriority": 8,
+    "definition": {
+      "description": "Verifone is an American multinational corporation headquartered in Coral Springs, Florida, that provides technology for electronic payment transactions and value-added services at the point-of-sale.",
+      "dom": {
+        "#order__processedby": {
+          "text": "2Checkout"
+        },
+        "link[href*='.2checkout.com']": {
+          "exists": ""
+        }
+      },
+      "pricing": [
+        "payg"
+      ],
+      "saas": true,
+      "scripts": "2checkout\\.com"
+    },
+    "icon": "Verifone.png",
+    "website": "https://www.2checkout.com"
+  },
+  {
+    "name": "VerifyPass",
+    "category": "Widgets",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "VerifyPass is a company which provide secure identity proofing, authentication, and group affiliation verification for teachers and students.",
+      "js": {
+        "verifypass_api_instantiator": "",
+        "verifypass_is_loaded": "",
+        "verifypass_popup": ""
+      },
+      "pricing": [
+        "payg",
+        "recurring"
+      ],
+      "saas": true,
+      "scriptSrc": [
+        "cdn\\.id\\.services",
+        "cdn\\.verifypass\\.com"
+      ]
+    },
+    "icon": "VerifyPass.png",
+    "website": "https://verifypass.com"
+  },
+  {
+    "name": "VerifyPress",
+    "category": "Personalization",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "VerifyPress is a social proof app that enables implementation of pop-up notifications, HelloBar alerts, and social proof elements using a single line of code.",
+      "pricing": [
+        "mid",
+        "recurring"
+      ],
+      "saas": true,
+      "scriptSrc": "app\\.verifypress\\.com",
+      "scripts": "app\\.verifypress\\.com"
+    },
+    "icon": "VerifyPress.png",
+    "website": "https://verifypress.com"
+  },
+  {
+    "name": "Verisign",
+    "category": "Domain parking",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Verisign is a provider of internet infrastructure services, known for its secure domain name registry.",
+      "pricing": [
+        "poa"
+      ],
+      "saas": true,
+      "scriptSrc": "seal\\.verisign\\.com/"
+    },
+    "icon": "Verisign.png",
+    "website": "https://www.verisign.com"
+  },
+  {
+    "name": "Verizon Media",
+    "category": "Advertising",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Verizon Media is a tech and media company with global assets for advertisers, consumers and media companies.",
+      "dom": {
+        "img[src*='pixel.advertising.com']": {
+          "attributes": {
+            "src": ""
+          }
+        }
+      },
+      "scriptSrc": [
+        "\\.advertising\\.com",
+        "\\.vidible\\.tv/"
+      ]
+    },
+    "icon": "Verizon Media.png",
+    "website": "https://www.verizonmedia.com"
+  },
+  {
+    "name": "Verloop",
+    "category": "Live chat",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Verloop is a customer support and engagement platform that focuses on automating interactions with customers through AI-based chatbots and conversational interfaces.",
+      "js": {
+        "Verloop": ""
+      },
+      "pricing": [
+        "poa"
+      ],
+      "saas": true
+    },
+    "icon": "Verloop.png",
+    "website": "https://verloop.io/"
+  },
+  {
+    "name": "Vero",
+    "category": "Marketing automation",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Vero is a tool that tracks user actions and targets emails, allowing you to send more personalized emails to customers based on their behavior.",
+      "js": {
+        "__vero": "",
+        "_veroq": ""
+      },
+      "pricing": [
+        "mid",
+        "recurring",
+        "payg"
+      ],
+      "saas": true
+    },
+    "icon": "Vero.png",
+    "website": "https://www.getvero.com/"
+  },
+  {
+    "name": "Versa Commerce",
+    "category": "Ecommerce",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "Versa Commerce is an online shop and point of sale (POS) system from Germany.",
+      "dom": "link[href*='.versacommerce.de/']",
+      "pricing": [
+        "mid",
+        "recurring"
+      ],
+      "saas": true,
+      "scriptSrc": "\\.versacommerce\\.de/"
+    },
+    "icon": "VersaCommerce.png",
+    "website": "https://www.versacommerce.de"
+  },
+  {
+    "name": "VersaTailor",
+    "category": "Analytics",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "VersaTailor is a web analytics tool for online businesses that offers hour-by-hour filtering and the ability to exclude authenticated users from analytics.",
+      "js": {
+        "versatailor": ""
+      },
+      "pricing": [
+        "low",
+        "recurring",
+        "payg"
+      ],
+      "saas": true,
+      "scripts": "versatailor\\.com"
+    },
+    "icon": "VersaTailor.png",
+    "website": "https://versatailor.com"
+  },
+  {
+    "name": "VerseOne",
+    "category": "CMS",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "VerseOne is a provider of Content Management Systems (CMS) for the healthcare and housing sectors.",
+      "meta": {
+        "author": "^Intranet VerseOne$",
+        "generator": "VerseOne (?:ECM|CMS) v([\\d.]+)\\;version:\\1"
+      },
+      "saas": true
+    },
+    "icon": "VerseOne.png",
+    "website": "https://www.verseone.com"
+  },
+  {
+    "name": "Vertex",
+    "category": "WordPress themes",
+    "categoryPriority": 7,
+    "definition": {
+      "description": "Vertex is a responsive and simple theme mostly for portfolio websites or photography and blog sites powered by DessignThemes.",
+      "meta": {
+        "generator": "Vertex v\\.([\\d.]+)\\;version:\\1"
+      },
+      "requires": "WordPress",
+      "saas": true,
+      "scriptSrc": "/wp-content/themes/Vertex/js/"
+    },
+    "icon": "",
+    "website": "https://dessign.net/vertex-theme/"
+  },
+  {
+    "name": "Vertical Booking",
+    "category": "Reservations & delivery",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Vertical Booking is a central reservation system (CRS) that provides modular tools for managing bookings.",
+      "saas": true,
+      "scripts": "reservations\\.verticalbooking\\.com"
+    },
+    "icon": "VerticalBooking.png",
+    "website": "https://verticalbooking.com"
+  },
+  {
+    "name": "VerticalScope",
+    "category": "Advertising",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "VerticalScope is a Canadian-based technology company that owns and operates a network of online communities and discussion forums focused on a variety of interests and hobbies, such as cars, pets, sports, and technology.",
+      "dom": {
+        "footer > div": {
+          "text": "VerticalScope Inc\\."
+        }
+      },
+      "pricing": [
+        "payg"
+      ]
+    },
+    "icon": "VerticalScope.png",
+    "website": "https://www.verticalscope.com"
+  },
+  {
+    "name": "Very Good Security",
+    "category": "Security",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Very Good Security (VGS) is a data security and compliance platform that enables developers to securely handle sensitive data by encrypting, tokenising, and transmitting it through an intermediary service.",
+      "headers": {
+        "Content-Security-Policy": "\\.verygoodvault\\.com"
+      },
+      "js": {
+        "VGSCollect": ""
+      },
+      "pricing": [
+        "payg",
+        "recurring"
+      ],
+      "saas": true,
+      "scriptSrc": "js\\.verygoodvault\\.com/"
+    },
+    "icon": "Very Good Security.png",
+    "website": "https://www.verygoodsecurity.com"
+  },
+  {
+    "name": "Vestico",
+    "category": "Digital asset management",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Vestico is a digital asset management platform for organizing, managing, and distributing digital content.",
+      "js": {
+        "vesticoReportingDisabled": "",
+        "webpackChunk_vestico_widget": ""
+      },
+      "pricing": [
+        "poa"
+      ],
+      "saas": true
+    },
+    "icon": "Vestico.png",
+    "website": "https://vestico.co"
+  },
+  {
+    "name": "Vev",
+    "category": "Page builders",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "Vev is a cloud-based design and publishing platform that enables users to create interactive digital content without coding, using a drag-and-drop interface and built-in templates and integrations.",
+      "js": {
+        "vev.App.compare": "",
+        "vev.DEFAULT_APP_STATE": ""
+      },
+      "pricing": [
+        "freemium",
+        "low",
+        "recurring"
+      ],
+      "saas": true,
+      "scriptSrc": "\\.vev\\.design/"
+    },
+    "icon": "Vev.png",
+    "website": "https://www.vev.design"
+  },
+  {
+    "name": "Vex",
+    "category": "JavaScript libraries",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Vex is a lightweight library for creating functional dialogs using vanilla JavaScript without external dependencies.",
+      "js": {
+        "vex.close": ""
+      },
+      "oss": true
+    },
+    "icon": "HubSpot.png",
+    "website": "https://github.hubspot.com/vex"
+  },
+  {
+    "name": "Vextras",
+    "category": "Ecommerce",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "Vextras is a platform that aids online retailers in increasing sales, providing customer support, and automating various tasks.",
+      "js": {
+        "vextras": ""
+      },
+      "pricing": [
+        "poa"
+      ],
+      "saas": true,
+      "scriptSrc": "\\.vextras\\.com/"
+    },
+    "icon": "Vextras.png",
+    "website": "https://www.vextras.com"
+  },
+  {
+    "name": "vFairs",
+    "category": "Ticket booking",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "vFairs is an event management platform for organizing customizable in-person and virtual events.",
+      "dom": "scripts[data-domain*='vfairscombined.com']",
+      "pricing": [
+        "poa"
+      ],
+      "saas": true,
+      "scripts": "vfairs\\.com"
+    },
+    "icon": "vFairs.png",
+    "website": "https://www.vfairs.com"
+  },
+  {
+    "name": "Vfinder",
+    "category": "Ecommerce",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "Vfinder is a platform where users can sell and display coordinated items and recommended items simultaneously.",
+      "js": {
+        "VfinderGetCookie": ""
+      },
+      "pricing": [
+        "low",
+        "recurring"
+      ],
+      "saas": true,
+      "scriptSrc": "^(https?:)?//vfinder\\.io/js/viewfinder\\.js"
+    },
+    "icon": "Vfinder.png",
+    "website": "https://vfinder.io"
+  },
+  {
+    "name": "ViaBill",
+    "category": "Buy now pay later",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "ViaBill is a cloud-based payment management solution designed to help small to midsize retailers and webshops.",
+      "js": {
+        "viabillOptions.state.subscriptions": "",
+        "viabillPricetagInternal.conf.productsByLocale": ""
+      },
+      "pricing": [
+        "payg"
+      ],
+      "saas": true,
+      "scriptSrc": "\\.viabill\\.com/"
+    },
+    "icon": "ViaBill.png",
+    "website": "https://viabill.com"
+  },
+  {
+    "name": "Viafoura",
+    "category": "Segmentation",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Viafoura is an audience engagement and social monetization platform.",
+      "js": {
+        "dfm_viafoura_options": "",
+        "viafoura.bootstrap": "",
+        "viafoura.core": ""
+      },
+      "pricing": [
+        "poa"
+      ]
+    },
+    "icon": "viafoura.png",
+    "website": "https://viafoura.com"
+  },
+  {
+    "name": "ViArt Shop",
+    "category": "Ecommerce",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "ViArt Shop is a PHP-based shopping cart solution that includes a content management system (CMS) and integrated helpdesk functionality.",
+      "dom": "a[href*='www.viart.com'] > img[title*='ViArt - PHP Shopping Cart']",
+      "js": {
+        "viartData.init_ts": "",
+        "viartDataAppend": ""
+      },
+      "saas": true
+    },
+    "icon": "ViArtShop.png",
+    "website": "https://www.viart.com"
+  },
+  {
+    "name": "ViaSay",
+    "category": "CRM",
+    "categoryPriority": 5,
+    "definition": {
+      "description": "ViaSay is a conversational AI tool that facilitates the creation of customized automated processes, enhancing the efficiency and speed of customer service.",
+      "js": {
+        "mindsayJsonP": ""
+      },
+      "saas": true
+    },
+    "icon": "ViaSay.png",
+    "website": "http://www.viasay.io"
+  },
+  {
+    "name": "vibecommerce",
+    "category": "Ecommerce",
+    "categoryPriority": 1,
+    "definition": {
+      "excludes": "PrestaShop",
+      "implies": "PHP",
+      "meta": {
+        "designer": "vibecommerce",
+        "generator": "vibecommerce"
+      }
+    },
+    "icon": "vibecommerce.png",
+    "website": "https://vibecommerce.com.br"
+  },
+  {
+    "name": "Vicomi",
+    "category": "Analytics",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Vicomi is a tool that provides insights into audience reactions to content.",
+      "saas": true,
+      "scriptSrc": "assets-prod\\.vicomi\\.com/"
+    },
+    "icon": "",
+    "website": "https://www.vicomi.com/emotion-analytics-for-brands-and-agencies"
+  },
+  {
+    "name": "Vidazoo",
+    "category": "Advertising",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Vidazoo is a video content and yield management platform.",
+      "js": {
+        "__vidazooPlayer__": "",
+        "vidazoo": "",
+        "vidazoo.version": "(.+)\\;version:\\1"
+      },
+      "pricing": [
+        "high",
+        "recurring"
+      ],
+      "saas": true,
+      "scriptSrc": "\\.vidazoo\\.com"
+    },
+    "icon": "Vidazoo.png",
+    "website": "https://www.vidazoo.com"
+  },
+  {
+    "name": "VideoJS",
+    "category": "Video players",
+    "categoryPriority": 7,
+    "definition": {
+      "css": [
+        "\\.video-js\\;confidence:25",
+        "\\.vjs-big-play-button\\;confidence:75"
+      ],
+      "description": "Video.js is a JavaScript and CSS library that makes it easier to work with and build on HTML5 video.",
+      "dom": "div.video-js",
+      "js": {
+        "VideoJS": "",
+        "videojs": "",
+        "videojs.VERSION": "^(.+)$\\;version:\\1"
+      },
+      "scriptSrc": [
+        "zencdn\\.net/c/video\\.js",
+        "cdnjs\\.cloudflare\\.com\\/ajax\\/libs\\/video\\.js\\/([\\d\\.]+)\\/\\;version:\\1"
+      ]
+    },
+    "icon": "VideoJS.png",
+    "website": "https://videojs.com"
+  },
+  {
+    "name": "Videoo.tv",
+    "category": "Video players",
+    "categoryPriority": 7,
+    "definition": {
+      "description": "Videoo.tv is a platform that enhances website performance and user experience through video and display formats, offering advanced tools to maximize revenue generation.",
+      "js": {
+        "videooTVCtrlLoaded": "",
+        "videootv": ""
+      },
+      "saas": true,
+      "scriptSrc": "static\\.videoo\\.tv"
+    },
+    "icon": "VideooTv.png",
+    "website": "https://videoo.tv"
+  },
+  {
+    "name": "VideoPal",
+    "category": "Widgets",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "VideoPal is an avatar widget that functions as a help system, providing interactive assistance directly within the user interface.",
+      "js": {
+        "VideoPalEmbed": "",
+        "VpPlayer": ""
+      },
+      "pricing": [
+        "onetime",
+        "low",
+        "recurring"
+      ],
+      "saas": true
+    },
+    "icon": "VideoPal.png",
+    "website": "https://www.videopal.io/go/"
+  },
+  {
+    "name": "Vidjet",
+    "category": "Video players",
+    "categoryPriority": 7,
+    "definition": {
+      "description": "Vidjet is a shoppable-video platform designed for modern ecommerce stores, allowing videos to be embedded on websites and triggered based on visitor actions.",
+      "js": {
+        "Vidjet.init": ""
+      },
+      "pricing": [
+        "mid",
+        "recurring"
+      ],
+      "saas": true,
+      "scripts": "app-api\\.vidjet\\.io"
+    },
+    "icon": "Vidjet.png",
+    "website": "https://www.vidjet.com"
+  },
+  {
+    "name": "Vidora",
+    "category": "Analytics",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Vidora is a real-time machine learning platform which focuses on consumer data.",
+      "js": {
+        "vidora": ""
+      },
+      "pricing": [
+        "poa"
+      ],
+      "saas": true,
+      "scriptSrc": "\\.vidora\\.com/"
+    },
+    "icon": "Vidora.png",
+    "website": "https://www.vidora.com"
+  },
+  {
+    "name": "Vidscrip",
+    "category": "Video players",
+    "categoryPriority": 7,
+    "definition": {
+      "description": "Vidscrip is a digital platform that enables physicians to communicate with patients through personalized video content, enhancing patient engagement and improving care coordination.",
+      "js": {
+        "addVidscripWidget": ""
+      },
+      "saas": true,
+      "scriptSrc": "\\.vidscrip\\.com"
+    },
+    "icon": "Vidscrip.png",
+    "website": "https://studio.vidscrip.com"
+  },
+  {
+    "name": "Vigbo",
+    "category": "CMS",
+    "categoryPriority": 1,
+    "definition": {
+      "cookies": {
+        "_gphw_mode": ""
+      },
+      "description": "Vigbo is a platform for building and managing websites and web applications with a focus on design and minimal coding.",
+      "dom": "link[href*='.vigbo.com'], link[href*='.gophotoweb.com']",
+      "pricing": [
+        "low",
+        "recurring"
+      ],
+      "saas": true,
+      "scriptSrc": "\\.(?:vigbo|gophotoweb)\\.com/"
+    },
+    "icon": "vigbo.png",
+    "website": "https://vigbo.com"
+  },
+  {
+    "name": "Vigil",
+    "category": "Issue trackers",
+    "categoryPriority": 2,
+    "definition": {
+      "description": "Vigil is a microservices status page.",
+      "dom": {
+        "p > a[href*='github.com/valeriansaliou/vigil']": {
+          "text": "^Vigil$"
+        }
+      },
+      "implies": [
+        "Rust",
+        "Docker"
+      ],
+      "oss": true
+    },
+    "icon": "default.png",
+    "website": "https://github.com/valeriansaliou/vigil"
+  },
+  {
+    "name": "VikaOn",
+    "category": "Ecommerce",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "VikaOn is a Turkish ecommerce platform that enables businesses and consumers to buy and sell products online through a centralized digital marketplace.",
+      "headers": {
+        "X-Vikaon-Version": "(.+)\\;version:\\1"
+      },
+      "js": {
+        "_vikaLoaded": "",
+        "_vikaLoadedRender": ""
+      },
+      "pricing": [
+        "low",
+        "recurring"
+      ],
+      "saas": true
+    },
+    "icon": "VikaOn.png",
+    "website": "https://vikaon.com"
+  },
+  {
+    "name": "Vike",
+    "category": "JavaScript frameworks",
+    "categoryPriority": 8,
+    "definition": {
+      "description": "Vike is a framework that enhances Vite applications with server-side rendering (SSR) and static site generation (SSG) capabilities, allowing for flexible integration and progressive enhancement​.",
+      "dom": "script#vike_pageContext",
+      "implies": [
+        "Vite",
+        "TypeScript"
+      ],
+      "js": {
+        "__vike": ""
+      },
+      "oss": true
+    },
+    "icon": "Vike.png",
+    "website": "https://vike.dev"
+  },
+  {
+    "name": "Viloud",
+    "category": "Livestreaming",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Viloud is a platform that enables the creation of online TV channels for brands, allowing scheduled or on-demand content streaming.",
+      "dom": "iframe[src*='app.viloud.tv/']",
+      "pricing": [
+        "low",
+        "recurring",
+        "poa"
+      ],
+      "saas": true,
+      "scripts": "app\\.viloud\\.tv"
+    },
+    "icon": "Viloud.png",
+    "website": "https://viloud.tv"
+  },
+  {
+    "name": "Vimeo",
+    "category": "Video players",
+    "categoryPriority": 7,
+    "definition": {
+      "description": "Vimeo is a video hosting, sharing and services platform.",
+      "dom": "iframe[src*='vimeo.com'],embed[src*='vimeo.com']",
+      "js": {
+        "Vimeo.Player": "",
+        "VimeoPlayer": ""
+      },
+      "saas": true
+    },
+    "icon": "Vimeo.png",
+    "website": "https://vimeo.com"
+  },
+  {
+    "name": "Vimeo OTT",
+    "category": "Video players",
+    "categoryPriority": 7,
+    "definition": {
+      "description": "Vimeo OTT allows brands and creators to launch their own white-label video subscription channels, where subscribers can access video content for free, as a rental, or for purchase.",
+      "implies": "Vimeo",
+      "js": {
+        "VHX.config": "",
+        "_vhx": ""
+      },
+      "pricing": [
+        "recurring",
+        "mid"
+      ],
+      "saas": true,
+      "xhr": "api\\.vhx\\.tv"
+    },
+    "icon": "Vimeo.png",
+    "website": "https://vimeo.com/ott"
+  },
+  {
+    "name": "Vimos",
+    "category": "Marketing automation",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Vimos is a marketing SaaS specializing in marketing automation.",
+      "pricing": [
+        "freemium",
+        "mid",
+        "recurring"
+      ],
+      "saas": true,
+      "scriptSrc": "widget\\.vimos\\.io/"
+    },
+    "icon": "Vimos.png",
+    "website": "https://vimos.io"
+  },
+  {
+    "name": "Vincere",
+    "category": "Recruitment & staffing",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Vincere is a software for recruitment agencies.",
+      "dom": "link[href*='static.vincere-digital.io/']",
+      "pricing": [
+        "poa"
+      ],
+      "saas": true
+    },
+    "icon": "Vincere.png",
+    "website": "https://www.vincere.io"
+  },
+  {
+    "name": "Vinext",
+    "category": "Web frameworks",
+    "categoryPriority": 7,
+    "definition": {
+      "description": "Vinext is a Vite plugin that reimplements the Next.js API surface, enabling Next.js-compatible development and deployment across a range of hosting environments.",
+      "js": {
+        "__VINEXT_RSC_CHUNKS__": "",
+        "__VINEXT_RSC_DONE__": ""
+      },
+      "oss": true
+    },
+    "icon": "Vinext.png",
+    "website": "https://github.com/cloudflare/vinext"
+  },
+  {
+    "name": "vinSUITE",
+    "category": "Ecommerce",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "vinSUITE is a DTC software platform designed specifically for wineries, enabling streamlined management of customer relationships, inventory, sales, and marketing operations in one centralized system.",
+      "meta": {
+        "author": "^vinSUITE$"
+      },
+      "pricing": [
+        "poa"
+      ],
+      "saas": true
+    },
+    "icon": "vinSUITE.png",
+    "website": "https://vinsuite.com"
+  },
+  {
+    "name": "Vintcer",
+    "category": "Page builders",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "Vintcer is a drag-and-drop website builder that includes a built-in page manager, hosting, and email services.",
+      "pricing": [
+        "onetime",
+        "low",
+        "recurring"
+      ],
+      "saas": true,
+      "scriptSrc": "\\.vintcer\\.com/"
+    },
+    "icon": "Vintcer.png",
+    "website": "https://vintcer.com"
+  },
+  {
+    "name": "Vioma",
+    "category": "Marketing automation",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Vioma is an online marketing system.",
+      "dom": "link[href*='.viomassl.com']",
+      "js": {
+        "viomaManipulate": ""
+      },
+      "pricing": [
+        "poa"
+      ],
+      "saas": true
+    },
+    "icon": "Vioma.png",
+    "website": "https://www.vioma.de"
+  },
+  {
+    "name": "Viqeo",
+    "category": "Video players",
+    "categoryPriority": 7,
+    "definition": {
+      "description": "Viqeo is a short video platform to make media and ecommerce more visual and interesting.",
+      "js": {
+        "VIQEO": ""
+      },
+      "pricing": [
+        "freemium",
+        "low",
+        "recurring"
+      ],
+      "saas": true
+    },
+    "icon": "Viqeo.png",
+    "website": "https://viqeo.tv"
+  },
+  {
+    "name": "Viral Loops",
+    "category": "Referral marketing",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Viral Loops is a viral and referral marketing platform to launch ranking competitions, sweepstakes, pre-launch and referral programs.",
+      "dom": "link[href*='wp-content/plugins/viral-loops-wp-integration/assets/']",
+      "pricing": [
+        "low",
+        "recurring"
+      ],
+      "saas": true,
+      "scriptSrc": "app\\.viral-loops\\.com/"
+    },
+    "icon": "Viral Loops.png",
+    "website": "https://viral-loops.com"
+  },
+  {
+    "name": "VirtFusion",
+    "category": "Hosting panels",
+    "categoryPriority": 2,
+    "definition": {
+      "cookies": {
+        "virtfusion_session": ""
+      },
+      "description": "VirtFusion is a modern virtualization management platform designed for hosting providers to manage virtual machines, users, billing integrations, and infrastructure operations through a centralized interface.",
+      "pricing": [
+        "low",
+        "recurring"
+      ],
+      "saas": true
+    },
+    "icon": "VirtFusion.png",
+    "website": "https://virtfusion.com"
+  },
+  {
+    "name": "Virtooal",
+    "category": "Augmented reality",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Virtooal allows shoppers to try on and combine decorative cosmetics, sunglasses, contact lenses, jewellery and fashion accessories using models, their own photo or a live webcam feed.",
+      "pricing": [
+        "freemium",
+        "low",
+        "recurring"
+      ],
+      "requiresCategory": 6,
+      "saas": true,
+      "scriptSrc": "\\.virtooal\\.com/"
+    },
+    "icon": "Virtooal.png",
+    "website": "https://try.virtooal.com"
+  },
+  {
+    "name": "Virtuagym",
+    "category": "CRM",
+    "categoryPriority": 5,
+    "definition": {
+      "description": "Virtuagym is a cloud-based membership management and coaching platform designed for personal trainers and fitness businesses of all sizes.",
+      "dom": "a[href*='.virtuagym.com'][target='_blank'], iframe[src*='.virtuagym.com/']",
+      "js": {
+        "VGTutorial": "",
+        "open_vg_custom_modal": "",
+        "trigger_vg_neutral_message": ""
+      },
+      "pricing": [
+        "poa"
+      ],
+      "saas": true
+    },
+    "icon": "Virtuagym.png",
+    "website": "https://business.virtuagym.com"
+  },
+  {
+    "name": "Virtual Chat",
+    "category": "Live chat",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Virtual Chat is a live-chat service for web sites.",
+      "saas": true,
+      "scriptSrc": "virtual-chat\\.co\\.il/"
+    },
+    "icon": "Virtual Chat.png",
+    "website": "https://www.virtual-chat.co.il"
+  },
+  {
+    "name": "VirtualSpirits",
+    "category": "Live chat",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "VirtualSpirits is a chatbot and live-chat service for websites.",
+      "js": {
+        "vspiritbutton": "",
+        "vspirits_chat_client": "",
+        "vspiritsizeheight": ""
+      },
+      "pricing": [
+        "low",
+        "recurring"
+      ],
+      "saas": true
+    },
+    "icon": "VirtualSpirits.png",
+    "website": "https://www.virtualspirits.com"
+  },
+  {
+    "name": "VirtueMart",
+    "category": "Ecommerce",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "VirtueMart is an open-source ecommerce solution designed as an extension for Joomla, allowing users to build and manage online stores with features for product management, payment processing, and order fulfillment.",
+      "dom": "div#vmMainPage",
+      "oss": true,
+      "requires": "Joomla"
+    },
+    "icon": "VirtueMart.png",
+    "website": "https://virtuemart.net"
+  },
+  {
+    "name": "Virtuoso",
+    "category": "Databases",
+    "categoryPriority": 5,
+    "definition": {
+      "headers": {
+        "Server": "Virtuoso/?([0-9.]+)?\\;version:\\1"
+      },
+      "meta": {
+        "Copyright": "^Copyright &copy; \\d{4} OpenLink Software",
+        "Keywords": "^OpenLink Virtuoso Sparql"
+      },
+      "url": "/sparql"
+    },
+    "icon": "",
+    "website": "https://virtuoso.openlinksw.com/"
+  },
+  {
+    "name": "Virtuous",
+    "category": "Fundraising & donations",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Virtuous is the responsive fundraising software platform.",
+      "pricing": [
+        "poa"
+      ],
+      "saas": true,
+      "scriptSrc": "\\.virtuoussoftware\\.com/"
+    },
+    "icon": "Virtuous.png",
+    "website": "https://virtuous.org"
+  },
+  {
+    "name": "Virtusize",
+    "category": "Personalization",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Virtusize is a personalization service that provides size and product recommendations specific to a user's size and trend preferences.",
+      "pricing": [
+        "recurring"
+      ],
+      "saas": true,
+      "scriptSrc": "\\.virtusize\\.jp/"
+    },
+    "icon": "Virtusize.png",
+    "website": "https://www.virtusize.com"
+  },
+  {
+    "name": "Visa",
+    "category": "Payment processors",
+    "categoryPriority": 8,
+    "definition": {
+      "dom": "[aria-labelledby='pi-visa']",
+      "js": {
+        "visaApi": "",
+        "visaImage": "",
+        "visaSrc": ""
+      }
+    },
+    "icon": "Visa.png",
+    "website": "https://www.visa.com"
+  },
+  {
+    "name": "Visa Checkout",
+    "category": "Payment processors",
+    "categoryPriority": 8,
+    "definition": {
+      "description": "Visa facilitates electronic funds transfers throughout the world, most commonly through Visa-branded credit cards, debit cards and prepaid cards.",
+      "scriptSrc": "secure\\.checkout\\.visa\\.com"
+    },
+    "icon": "Visa.png",
+    "website": "https://checkout.visa.com"
+  },
+  {
+    "name": "VisBook",
+    "category": "Reservations & delivery",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "VisBook is a property management system used by hotels and accommodation providers to manage reservations, daily operations, and guest-related activities in a centralized platform.",
+      "pricing": [
+        "poa"
+      ],
+      "saas": true,
+      "scripts": "reservations\\.visbook\\.com/"
+    },
+    "icon": "VisBook.png",
+    "website": "https://visbook.com"
+  },
+  {
+    "name": "Visely",
+    "category": "Shopify apps",
+    "categoryPriority": 8,
+    "definition": {
+      "description": "Visely is a Shopify app which personalize product recommendations for Shopify sites.",
+      "js": {
+        "Visely.RecommendationsApi": "",
+        "ViselyCartProductIds": "",
+        "ViselyPage": ""
+      },
+      "pricing": [
+        "mid",
+        "recurring"
+      ],
+      "requires": "Shopify",
+      "saas": true
+    },
+    "icon": "Visely.png",
+    "website": "https://visely.io"
+  },
+  {
+    "name": "Visenze",
+    "category": "Ecommerce",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "Visenze is an AI commerce platform specializing in search and discovery solutions to help businesses improve product visibility and customer engagement.",
+      "js": {
+        "ViSenzeAnalytics": "",
+        "visenzeLayer": ""
+      },
+      "saas": true,
+      "scriptSrc": "cdn\\.visenze\\.com"
+    },
+    "icon": "Visenze.png",
+    "website": "https://www.visenze.com"
+  },
+  {
+    "name": "Visible Privacy",
+    "category": "Cookie compliance",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Visible Privacy is a privacy-focused Consent Management Platform compatible with major CMS and ecommerce systems.",
+      "saas": true,
+      "scriptSrc": "//bc-prod-config\\.empathy\\.co/"
+    },
+    "icon": "VisiblePrivacy.png",
+    "website": "https://visibleprivacy.com/"
+  },
+  {
+    "name": "Visitor Chat",
+    "category": "Live chat",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Visitor Chat is a service that provides businesses with managed automotive live chat solutions to improve customer relationships.",
+      "js": {
+        "VisitorChatInit": "",
+        "VisitorChat_Close": "",
+        "VisitorChat_Init": "",
+        "VisitorChat_clearStore": ""
+      },
+      "saas": true
+    },
+    "icon": "VisitorChat.png",
+    "website": "https://visitor.chat"
+  },
+  {
+    "name": "Visitor.js",
+    "category": "Personalization",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Visitor.js is a tool that personalizes website content to optimize user engagement and improve conversion rates.",
+      "pricing": [
+        "low",
+        "recurring",
+        "poa"
+      ],
+      "saas": true,
+      "scriptSrc": "www\\.visitorjs\\.com"
+    },
+    "icon": "Visitor.png",
+    "website": "https://www.visitorjs.com"
+  },
+  {
+    "name": "VisitorTracking",
+    "category": "Analytics",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "VisitorTracking is a website analytics solution that monitors visitor behavior and measures conversion events across web pages.",
+      "pricing": [
+        "low",
+        "recurring"
+      ],
+      "saas": true,
+      "scriptSrc": "app\\.visitortracking\\.com/"
+    },
+    "icon": "VisitorTracking.png",
+    "website": "https://visitortracking.com"
+  },
+  {
+    "name": "VisitorVille",
+    "category": "Analytics",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "VisitorVille is a tool that visualizes website visitors as a SimCity-like map, providing an interactive way to analyze traffic and user behavior.",
+      "saas": true,
+      "scriptSrc": "www\\.visitorville\\.com/"
+    },
+    "icon": "",
+    "website": "http://visitorville.com"
+  },
+  {
+    "name": "Viskan",
+    "category": "Ecommerce",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "Viskan is a scalable platform designed to support ecommerce growth.",
+      "pricing": [
+        "mid",
+        "recurring",
+        "poa"
+      ],
+      "saas": true,
+      "scriptSrc": "\\.viskan\\.com/"
+    },
+    "icon": "Viskan.png",
+    "website": "https://www.viskan.com/fi-fi"
+  },
+  {
+    "name": "Vista HCM",
+    "category": "Recruitment & staffing",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Vista HCM is a human capital management suite by PDS for HR, payroll, benefits, recruiting, onboarding, time tracking, self-service, analytics, and reporting.",
+      "dom": "link[href*='/Skin/VistaHCM/'], link[href*='/App_Themes/Vista/']",
+      "scripts": "application:'PDSVISTA'|dialogSkin:'VistaHCM'",
+      "url": "^https?://[^/]+\\.vistahrms\\.com/"
+    },
+    "icon": "",
+    "website": "https://www.pdssoftware.com/vista-overview/"
+  },
+  {
+    "name": "Visual Composer",
+    "category": "Page builders",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "Visual Composer is a web design tool for anyone who uses WordPress.",
+      "implies": [
+        "WordPress",
+        "PHP"
+      ],
+      "meta": {
+        "generator": "Powered by Visual Composer Website Builder"
+      },
+      "pricing": [
+        "low",
+        "recurring"
+      ]
+    },
+    "icon": "visualcomposer.png",
+    "website": "https://visualcomposer.com"
+  },
+  {
+    "name": "Visual Portfolio",
+    "category": "WordPress plugins",
+    "categoryPriority": 8,
+    "definition": {
+      "description": "Visual Portfolio is a plugin with a set of features, designed to help you create galleries that effectively display your creative projects.",
+      "js": {
+        "VPData.screenSizes": "",
+        "VPData.version": "([\\d\\.]+)\\;version:\\1"
+      },
+      "pricing": [
+        "onetime"
+      ],
+      "requires": "WordPress"
+    },
+    "icon": "Visual Portfolio.png",
+    "website": "https://visualportfolio.co"
+  },
+  {
+    "name": "Visual Quiz Builder",
+    "category": "Shopify apps",
+    "categoryPriority": 8,
+    "definition": {
+      "description": "Visual Quiz Builder is a Shopify app built by AskWhai.",
+      "pricing": [
+        "low",
+        "recurring"
+      ],
+      "requires": "Shopify",
+      "saas": true,
+      "scriptSrc": "//whai-cdn\\.nyc\\d\\.cdn\\.digitaloceanspaces\\.com/"
+    },
+    "icon": "Visual Quiz Builder.png",
+    "website": "https://apps.shopify.com/product-recommendation-quiz"
+  },
+  {
+    "name": "Visualsoft",
+    "category": "Ecommerce",
+    "categoryPriority": 1,
+    "definition": {
+      "cookies": {
+        "vscommerce": ""
+      },
+      "description": "Visualsoft is an ecommerce agency that delivers web design, development and marketing services to online retailers.",
+      "meta": {
+        "vs_status_checker_version": "\\d+",
+        "vsvatprices": ""
+      },
+      "pricing": [
+        "low",
+        "recurring"
+      ],
+      "saas": true
+    },
+    "icon": "Visualsoft.png",
+    "website": "https://www.visualsoft.co.uk/"
+  },
+  {
+    "name": "Visx",
+    "category": "JavaScript graphics",
+    "categoryPriority": 6,
+    "definition": {
+      "description": "Visx is a collection of React-based data visualization tools developed by Airbnb.",
+      "dom": {
+        "g.visx-group,g.vx-group": {
+          "attributes": {
+            "class": "(?:v(?:is)?x)-group"
+          }
+        }
+      },
+      "oss": true,
+      "requires": "React"
+    },
+    "icon": "Visx.png",
+    "website": "https://airbnb.io/visx/"
+  },
+  {
+    "name": "Vitals",
+    "category": "Shopify apps",
+    "categoryPriority": 8,
+    "definition": {
+      "description": "Vitals is a Shopify marketing software.",
+      "js": {
+        "VITALS": "",
+        "vitals_app_cache_keys_v1": "",
+        "vitals_country_code": "",
+        "vitals_product_data": ""
+      },
+      "pricing": [
+        "low",
+        "recurring"
+      ],
+      "requires": "Shopify",
+      "saas": true,
+      "scriptSrc": "//appsolve\\.io/"
+    },
+    "icon": "Vitals.png",
+    "website": "https://vitals.co"
+  },
+  {
+    "name": "Vite",
+    "category": "Miscellaneous",
+    "categoryPriority": 10,
+    "definition": {
+      "description": "Vite is a frontend build tool and dev server for modern web applications.",
+      "dom": "script#vite-legacy-polyfill, script#vite-legacy-entry, link[href*='vite.svg'][rel='icon'], script[id^='vite-plugin-']",
+      "js": {
+        "__vite_is_modern_browser": ""
+      },
+      "oss": true
+    },
+    "icon": "Vite.png",
+    "website": "https://vitejs.dev"
+  },
+  {
+    "name": "VitePress",
+    "category": "Static site generator",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "VitePress is a Vite & Vue Powered Static Site Generator.",
+      "implies": [
+        "Vue.js",
+        "Vite"
+      ],
+      "js": {
+        "__VP_HASH_MAP__": ""
+      },
+      "oss": true
+    },
+    "icon": "vite.png",
+    "website": "https://vitepress.vuejs.org/"
+  },
+  {
+    "name": "VIVVO",
+    "category": "CMS",
+    "categoryPriority": 1,
+    "definition": {
+      "cookies": {
+        "VivvoSessionId": ""
+      },
+      "js": {
+        "vivvo": ""
+      }
+    },
+    "icon": "VIVVO.png",
+    "website": "https://vivvo.net"
+  },
+  {
+    "name": "Vizium",
+    "category": "Reviews",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Vizium is a platform that aggregates and analyzes patient reviews to support healthcare quality assessment.",
+      "saas": true,
+      "scriptSrc": "portal\\.vizium\\.co"
+    },
+    "icon": "Vizium.png",
+    "website": "https://www.vizium.com/products/patient-surveying"
+  },
+  {
+    "name": "Vizury",
+    "category": "Marketing automation",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Vizury is an ecommerce marketing platform.",
+      "js": {
+        "safariVizury": "",
+        "vizury_data": ""
+      },
+      "pricing": [
+        "poa"
+      ],
+      "saas": true,
+      "scriptSrc": "\\.vizury\\.com"
+    },
+    "icon": "Vizury.png",
+    "website": "https://www.vizury.com"
+  },
+  {
+    "name": "VK Pixel",
+    "category": "Analytics",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "VK is a Russian online social media and social networking service.",
+      "dom": "img[src*='vk.com/rtrg?p=VK-RTRG-']",
+      "scriptSrc": "vk\\.com/js/api/openapi\\.js"
+    },
+    "icon": "vk.png",
+    "website": "https://vk.com/"
+  },
+  {
+    "name": "VKUI",
+    "category": "UI frameworks",
+    "categoryPriority": 7,
+    "definition": {
+      "description": "VKUI is a set of React components with which you can create interfaces that are visually indistinguishable from our iOS and Android applications.",
+      "dom": "html.vkui",
+      "oss": true
+    },
+    "icon": "vk.png",
+    "website": "https://vkcom.github.io/VKUI"
+  },
+  {
+    "name": "Vnda",
+    "category": "Ecommerce",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "Vnda is an omnichannel ecommerce platform.",
+      "implies": [
+        "Node.js",
+        "Amazon Web Services"
+      ],
+      "js": {
+        "Vnda.loadCartPopup": "",
+        "vnda.checkout": ""
+      },
+      "meta": {
+        "image": "cdn\\.vnda\\.com\\.br/"
+      },
+      "pricing": [
+        "poa",
+        "recurring"
+      ],
+      "saas": true
+    },
+    "icon": "Vnda.png",
+    "website": "https://www.vnda.com.br"
+  },
+  {
+    "name": "VNN Sports",
+    "category": "Marketing automation",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "VNN Sports is a school sports marketing software that connects administrators, athletes, parents, fans, and brands around high school sports.",
+      "js": {
+        "vnnEndpoints": ""
+      },
+      "saas": true
+    },
+    "icon": "VNNSports.png",
+    "website": "https://www.vnnsports.net"
+  },
+  {
+    "name": "Vntana",
+    "category": "Augmented reality",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Vntana (stylised as VNTANA) is an American social augmented reality company.",
+      "dom": "iframe[src*='embed.vntana.com/'], iframe[nitro-lazy-src*='embed.vntana.com/']",
+      "pricing": [
+        "freemium",
+        "poa"
+      ],
+      "saas": true
+    },
+    "icon": "Vntana.png",
+    "website": "https://www.vntana.com"
+  },
+  {
+    "name": "VocalReferences",
+    "category": "Reviews",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "VocalReferences is a platform offering testimonial, review, and rating tools designed to help online businesses collect and display customer feedback.",
+      "pricing": [
+        "freemium",
+        "low",
+        "recurring"
+      ],
+      "saas": true,
+      "scripts": "widgets\\.vocalreferences\\.com"
+    },
+    "icon": "VocalReferences.png",
+    "website": "https://www.vocalreferences.com"
+  },
+  {
+    "name": "VoetbalAssist",
+    "category": "Control systems",
+    "categoryPriority": 2,
+    "definition": {
+      "description": "VoetbalAssist is a club management software platform that supports administrative tasks, member registration, scheduling, communication, and performance tracking for sports organizations.",
+      "pricing": [
+        "onetime",
+        "low",
+        "recurring"
+      ],
+      "saas": true,
+      "scriptSrc": "cache\\.voetbalassist\\.nl/"
+    },
+    "icon": "VoetbalAssist.png",
+    "website": "https://www.voetbalassist.nl"
+  },
+  {
+    "name": "Voice Intuitive",
+    "category": "Accessibility",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Voice Intuitive is a platform that enhances web content accessibility by providing voice and translation services, supporting multiple languages.",
+      "saas": true,
+      "scripts": "static\\.voiceintuitive\\.com"
+    },
+    "icon": "VoiceIntuitive.png",
+    "website": "https://voiceintuitive.com/en/voice-intuitive-tm/"
+  },
+  {
+    "name": "Voizee",
+    "category": "Live chat",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Voizee is an AI-based platform that enables businesses to manage automated and human-assisted text messaging and voice calling for customer communication and operational workflows.",
+      "pricing": [
+        "mid",
+        "recurring"
+      ],
+      "saas": true,
+      "scriptSrc": "widget\\.voizee\\.com/"
+    },
+    "icon": "Voizee.png",
+    "website": "https://voizee.com"
+  },
+  {
+    "name": "Volley",
+    "category": "Widgets",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Volley is a website annotation tool that enables visual feedback on websites.",
+      "pricing": [
+        "freemium",
+        "low",
+        "recurring",
+        "poa"
+      ],
+      "saas": true,
+      "scriptSrc": "widget\\.meetvolley\\.com/"
+    },
+    "icon": "Volley.png",
+    "website": "https://meetvolley.com"
+  },
+  {
+    "name": "Voltage",
+    "category": "Payment processors",
+    "categoryPriority": 8,
+    "definition": {
+      "description": "Voltage is a payments platform that enables users to send bitcoin globally through a secure network.",
+      "pricing": [
+        "freemium",
+        "low",
+        "recurring",
+        "poa"
+      ],
+      "saas": true,
+      "scriptSrc": "btcpay0\\.voltageapp\\.io"
+    },
+    "icon": "Voltage.png",
+    "website": "https://www.voltage.cloud"
+  },
+  {
+    "name": "Voltn",
+    "category": "Marketing automation",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Voltn is a marketing technology services provider.",
+      "dom": "link[href*='//pixel.voltn.com']",
+      "saas": true
+    },
+    "icon": "Voltn.png",
+    "website": "https://voltn.agency"
+  },
+  {
+    "name": "Volument",
+    "category": "Analytics",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Volument is a conversion optimization analytics platform that analyzes user behavior, measures performance, and identifies opportunities to improve digital experience and outcomes.",
+      "pricing": [
+        "freemium"
+      ],
+      "saas": true,
+      "scriptSrc": "cdn\\.volument\\.com"
+    },
+    "icon": "Volument.png",
+    "website": "https://volument.com"
+  },
+  {
+    "name": "Volusion",
+    "category": "Ecommerce",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "Volusion is a cloud-based, hosted ecommerce solution.",
+      "dom": "body[data-vn-page-name], link[href*='/vspfiles/']",
+      "js": {
+        "VOLUSION.affixYourOrder": "",
+        "VOLUSION_HELPERS": "",
+        "VolusionChat": "",
+        "volusion": ""
+      },
+      "pricing": [
+        "low",
+        "recurring"
+      ],
+      "saas": true,
+      "scriptSrc": "/volusion\\.js(?:\\?([\\d.]*))?\\;version:\\1"
+    },
+    "icon": "Volusion.png",
+    "website": "https://www.volusion.com"
+  },
+  {
+    "name": "Vonage Video API",
+    "category": "Livestreaming",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Vonage Video API platform makes it easy to embed real-time, interactive video, messaging, screen-sharing, and more into web and mobile apps.",
+      "pricing": [
+        "recurring",
+        "payg"
+      ],
+      "saas": true,
+      "scriptSrc": "\\.opentok\\.com/"
+    },
+    "icon": "Vonage.png",
+    "website": "https://www.vonage.com/communications-apis/video/"
+  },
+  {
+    "name": "Vondera",
+    "category": "Ecommerce",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "Vondera is an eCommerce platform in Egypt that enables online store management with local shipping, secure payments, and integration with social media platforms and marketplaces.",
+      "meta": {
+        "ecommerce": "^Vondera$",
+        "vondera-ecommerce": "^Vondera$"
+      },
+      "pricing": [
+        "low",
+        "recurring"
+      ],
+      "saas": true,
+      "scripts": "(qaf\\.vondera\\.io|\\.vondera\\.shop)"
+    },
+    "icon": "Vondera.png",
+    "website": "https://www.vondera.app"
+  },
+  {
+    "name": "Voog",
+    "category": "Page builders",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "Voog is a website building platform.",
+      "pricing": [
+        "low",
+        "recurring"
+      ],
+      "saas": true,
+      "scriptSrc": "\\.voog\\.com/"
+    },
+    "icon": "Voog.png",
+    "website": "https://www.voog.com"
+  },
+  {
+    "name": "Voomly",
+    "category": "LMS",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "Voomly is a hosted video course system that facilitates the creation, management, and distribution of video-based educational content.",
+      "js": {
+        "attachVoomlyPlayer": "",
+        "voomlyEmbedPlayerApp": ""
+      },
+      "pricing": [
+        "freemium",
+        "low",
+        "recurring"
+      ],
+      "saas": true,
+      "scriptSrc": "embed\\.voomly\\.com/"
+    },
+    "icon": "Voomly.png",
+    "website": "https://www.voomly.com"
+  },
+  {
+    "name": "Vop",
+    "category": "Ecommerce",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "Vop is a service facilitating the integration of ecommerce into social content.",
+      "pricing": [
+        "freemium",
+        "poa"
+      ],
+      "saas": true,
+      "scriptSrc": "cdn\\.getvop\\.com/"
+    },
+    "icon": "Vop.png",
+    "website": "https://getvop.com"
+  },
+  {
+    "name": "Voracio",
+    "category": "Ecommerce",
+    "categoryPriority": 1,
+    "definition": {
+      "cookies": {
+        "voracio_csrf_token": "",
+        "voracio_sessionid": ""
+      },
+      "description": "Voracio is a cloud SaaS ecommerce platform powered by Microsoft.",
+      "js": {
+        "voracio": ""
+      },
+      "pricing": [
+        "poa"
+      ],
+      "saas": true
+    },
+    "icon": "Voracio.png",
+    "website": "https://www.voracio.co.uk"
+  },
+  {
+    "name": "Vortala",
+    "category": "CMS",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "Vortala is a website builder for healthcare practitioners, providing tools to create, manage, and maintain clinical websites.",
+      "pricing": [
+        "poa"
+      ],
+      "saas": true,
+      "scripts": "\\.vortala\\.com"
+    },
+    "icon": "Vortala.png",
+    "website": "https://vortala.com"
+  },
+  {
+    "name": "Vost Veter",
+    "category": "Ecommerce",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "Vost Veter is an automotive dealership platform that provides vehicle sales, maintenance, and repair services.",
+      "js": {
+        "vostveter_callback": "",
+        "vostveter_pixel": ""
+      },
+      "saas": true,
+      "scriptSrc": "app\\.vostveter\\.ru"
+    },
+    "icon": "VostVeter.png",
+    "website": "https://vostveter.ru"
+  },
+  {
+    "name": "Vouched",
+    "category": "Authentication",
+    "categoryPriority": 6,
+    "definition": {
+      "description": "Vouched is a platform designed to support identity verification across various industries.",
+      "js": {
+        "Vouched": ""
+      },
+      "pricing": [
+        "mid",
+        "recurring",
+        "poa"
+      ],
+      "saas": true
+    },
+    "icon": "Vouched.png",
+    "website": "https://www.vouched.id"
+  },
+  {
+    "name": "Voucherify",
+    "category": "Loyalty & rewards",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Voucherify is an incentive optimization engine designed for high-frequency commerce.",
+      "pricing": [
+        "mid",
+        "recurring",
+        "poa"
+      ],
+      "saas": true,
+      "scriptSrc": "\\.voucherify\\.io/"
+    },
+    "icon": "Voucherify.png",
+    "website": "https://www.voucherify.io"
+  },
+  {
+    "name": "Vox Media",
+    "category": "CMS",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "Vox Media is a digital platform that operates news and opinion websites.",
+      "js": {
+        "VoxMediaFontLoader": ""
+      },
+      "saas": true,
+      "scriptSrc": "\\.voxmedia\\.com/"
+    },
+    "icon": "VoxMedia.png",
+    "website": "https://corp.voxmedia.com"
+  },
+  {
+    "name": "Voximplant",
+    "category": "PaaS",
+    "categoryPriority": 8,
+    "definition": {
+      "description": "Voximplant is a cloud-based communication platform that enables voice calls directly from a webpage using a computer, formerly known as Zingaya.",
+      "js": {
+        "Zingaya.analytics_id": "",
+        "ZingayaClass": ""
+      },
+      "pricing": [
+        "freemium",
+        "low",
+        "recurring"
+      ],
+      "saas": true,
+      "scripts": "zingaya\\.com"
+    },
+    "icon": "Voximplant.png",
+    "website": "https://voximplant.com/products/click-to-call"
+  },
+  {
+    "name": "Voyado",
+    "category": "Marketing automation",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Voyado is a marketing automation and consumer data platform that supports brand customer loyalty by enabling data-driven engagement, personalization, and lifecycle management across marketing channels.",
+      "js": {
+        "VOYADO_GET_CART_URL": "",
+        "VoyadoAnalyticsObject": ""
+      },
+      "pricing": [],
+      "saas": true,
+      "scriptSrc": "\\.voyado\\.com/"
+    },
+    "icon": "Voyado.png",
+    "website": "https://voyado.com"
+  },
+  {
+    "name": "VP-ASP",
+    "category": "Ecommerce",
+    "categoryPriority": 1,
+    "definition": {
+      "implies": "Microsoft ASP.NET",
+      "scriptSrc": "vs350\\.js"
+    },
+    "icon": "VP-ASP.png",
+    "website": "https://www.vpasp.com"
+  },
+  {
+    "name": "VReview",
+    "category": "Reviews",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "VReview is an AI review marketing solution that boosts a shopping mall's purchase conversion rate by using customer reviews.",
+      "js": {
+        "vreviewWidget": ""
+      },
+      "pricing": [
+        "low",
+        "recurring",
+        "poa"
+      ],
+      "saas": true,
+      "scriptSrc": "script\\.vreview\\.tv/"
+    },
+    "icon": "VReview.png",
+    "website": "https://vreview.tv"
+  },
+  {
+    "name": "Vrio",
+    "category": "Ecommerce",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "Vrio is a headless ecommerce platform offering API-driven and hosted solutions for building and managing online stores.",
+      "meta": {
+        "readme-subdomain": "^vrio-api$"
+      },
+      "saas": true,
+      "scripts": "\\.vrio\\.app"
+    },
+    "icon": "Vrio.png",
+    "website": "https://www.vrio.com"
+  },
+  {
+    "name": "VTEX",
+    "category": "Ecommerce",
+    "categoryPriority": 1,
+    "definition": {
+      "cookies": {
+        "VtexFingerPrint": "",
+        "VtexStoreVersion": "",
+        "VtexWorkspace": "",
+        "vtex_session": ""
+      },
+      "description": "VTEX is an ecommerce software that manages multiple online stores.",
+      "dom": "link[href*='.vteximg.com.br'], source[srcset*='.vteximg.com.br']",
+      "headers": {
+        "Server": "^VTEX IO$",
+        "powered": "vtex"
+      },
+      "js": {
+        "vtex": ""
+      },
+      "pricing": [
+        "payg"
+      ],
+      "saas": true
+    },
+    "icon": "VTEX.png",
+    "website": "https://vtex.com/"
+  },
+  {
+    "name": "Vtiger",
+    "category": "CRM",
+    "categoryPriority": 5,
+    "definition": {
+      "description": "Vtiger is a cloud-based suite of marketing, sales and help desk offerings, which can be deployed separately or as an integrated, ecosystem.",
+      "js": {
+        "Vtiger": "",
+        "Vtiger_Base_Js": "",
+        "Vtiger_Helper_Js": ""
+      },
+      "pricing": [
+        "payg",
+        "recurring"
+      ],
+      "saas": true
+    },
+    "icon": "Vtiger.png",
+    "website": "https://www.vtiger.com"
+  },
+  {
+    "name": "Vue Storefront",
+    "category": "Ecommerce frontends",
+    "categoryPriority": 6,
+    "definition": {
+      "description": "Vue Storefront is a frontend platform for headless ecommerce.",
+      "implies": "Vue.js",
+      "meta": {
+        "generator": "^Vue Storefront ([0-9.]+)?$\\;version:\\1"
+      },
+      "scriptSrc": [
+        "vsf-layout\\;version:1"
+      ]
+    },
+    "icon": "vue-storefront.png",
+    "website": "https://www.vuestorefront.io/"
+  },
+  {
+    "name": "Vue.ai",
+    "category": "Personalization",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Vue.ai is an AI-based experience management suite which combines the power of product, customer and business intelligence using computer vision and NLP.",
+      "js": {
+        "getVueUrlSegments": "",
+        "vuex": ""
+      },
+      "saas": true,
+      "scriptSrc": [
+        "vuex\\.vue\\.ai",
+        "vue_ai\\.js"
+      ]
+    },
+    "icon": "Vue.ai.png",
+    "website": "https://vue.ai"
+  },
+  {
+    "name": "Vue.js",
+    "category": "JavaScript frameworks",
+    "categoryPriority": 8,
+    "definition": {
+      "css": "\\.vue-notification-group",
+      "description": "Vue.js is an open-source JavaScript framework for building user interfaces and single-page applications.",
+      "dom": ".vue-app, link[href*='docsify/themes/vue.css'], meta[data-vue-meta], div[class*='vue-scroll-picker-group'] > div[class*='vue-scroll-picker'], div[class*='Vue-Toastification__container']",
+      "js": {
+        "Vue": "",
+        "Vue.version": "^(.+)$\\;version:\\1",
+        "VueRoot": "",
+        "__VUE_HOT_MAP__": "",
+        "__VUE__": "",
+        "vueDLL": "",
+        "webpackChunkweb_tool_vue": ""
+      },
+      "scriptSrc": [
+        "vue[.-]([\\d.]*\\d)[^/]*\\.js\\;version:\\1",
+        "(?:/([\\d.]+))?/vue(?:\\.min)?\\.js\\;version:\\1"
+      ]
+    },
+    "icon": "Vue.png",
+    "website": "https://vuejs.org"
+  },
+  {
+    "name": "Vue2-animate",
+    "category": "Miscellaneous",
+    "categoryPriority": 10,
+    "definition": {
+      "description": "Vue2-animate is a Vue.js port of Animate.css.",
+      "dom": "link[href*='/vue2-animate.min.css']",
+      "implies": [
+        "Vue.js",
+        "Sass",
+        "Animate.css"
+      ],
+      "oss": true
+    },
+    "icon": "vue.png",
+    "website": "https://github.com/asika32764/vue2-animate"
+  },
+  {
+    "name": "VuePress",
+    "category": "Static site generator",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "VuePress is a static site generator with a Vue-powered theming system, and a default theme for writing technical documentation.",
+      "implies": "Vue.js",
+      "js": {
+        "__VUEPRESS__.version": "([\\d\\.]+)\\;version:\\1"
+      },
+      "meta": {
+        "generator": "^VuePress(?: ([0-9.]+)(-[a-z]+.[0-9]+)?)?$\\;version:\\1"
+      },
+      "oss": true
+    },
+    "icon": "VuePress.png",
+    "website": "https://vuepress.vuejs.org/"
+  },
+  {
+    "name": "VueStrap",
+    "category": "JavaScript frameworks",
+    "categoryPriority": 8,
+    "definition": {
+      "description": "VueStrap is a collection of Bootstrap components built with Vue.js.",
+      "implies": "Vue.js",
+      "js": {
+        "VueStrap.$": ""
+      },
+      "oss": true,
+      "scriptSrc": "/vue-strap/([\\d\\.]+)/vue-strap\\.min\\.js\\;version:\\1"
+    },
+    "icon": "vue.png",
+    "website": "https://yuche.github.io/vue-strap"
+  },
+  {
+    "name": "Vuetify",
+    "category": "UI frameworks",
+    "categoryPriority": 7,
+    "definition": {
+      "css": "\\.v-application \\.d-block",
+      "description": "Vuetify is a reusable semantic component framework for Vue.js that aims to provide clean, semantic and reusable components.",
+      "dom": "style#vuetify-theme-stylesheet",
+      "implies": "Vue.js",
+      "oss": true
+    },
+    "icon": "Vuetify.png",
+    "website": "https://vuetifyjs.com"
+  },
+  {
+    "name": "Vuex",
+    "category": "JavaScript libraries",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Vuex is a state management pattern + library for Vue.js applications.",
+      "implies": "Vue.js",
+      "js": {
+        "Vuex.version": "(.*)\\;version:\\1"
+      },
+      "oss": true
+    },
+    "icon": "vue.png",
+    "website": "https://vuex.vuejs.org/"
+  },
+  {
+    "name": "VuFind",
+    "category": "Search engines",
+    "categoryPriority": 4,
+    "definition": {
+      "description": "VuFind is a library resource portal designed and developed by Villanova University library.",
+      "js": {
+        "VuFind.defaultSearchBackend": ""
+      },
+      "meta": {
+        "generator": "^VuFind\\s([\\d\\.]+)$\\;version:\\1"
+      },
+      "oss": true
+    },
+    "icon": "VuFind.png",
+    "website": "https://vufind.org"
+  },
+  {
+    "name": "Vultr",
+    "category": "PaaS",
+    "categoryPriority": 8,
+    "definition": {
+      "description": "Vultr is a cloud computing service provider.",
+      "dns": {
+        "NS": "\\.vultr\\.com"
+      }
+    },
+    "icon": "Vultr.png",
+    "website": "https://www.vultr.com"
+  },
+  {
+    "name": "Vuture",
+    "category": "Marketing automation",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Vuture is a global technology platform that provides marketing solutions.",
+      "pricing": [
+        "poa"
+      ],
+      "saas": true,
+      "scripts": "\\.vuture\\.net/"
+    },
+    "icon": "Vuture.png",
+    "website": "https://vutu.re"
+  },
+  {
+    "name": "Vuukle",
+    "category": "Comment systems",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Vuukle is an audience engagement and commenting platform.",
+      "js": {
+        "VUUKLE_CONFIG": ""
+      }
+    },
+    "icon": "vuukle.png",
+    "website": "https://vuukle.com"
+  },
+  {
+    "name": "Vvveb CMS",
+    "category": "CMS",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "Vvveb CMS is software for building professional websites, blogs, and ecommerce stores.",
+      "js": {
+        "VvvebTheme": ""
+      },
+      "meta": {
+        "author": "^Vvveb$",
+        "name": "^Vvveb$"
+      },
+      "oss": true
+    },
+    "icon": "Vvveb.png",
+    "website": "https://www.vvveb.com"
+  },
+  {
+    "name": "VWO",
+    "category": "Analytics",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "VWO is a website testing and conversion optimization platform.",
+      "js": {
+        "VWO": "",
+        "__vwo": "",
+        "_vwo_code": "",
+        "_vwo_settings_timer": ""
+      },
+      "pricing": [
+        "mid",
+        "recurring"
+      ],
+      "saas": true,
+      "scriptSrc": [
+        "dev\\.visualwebsiteoptimizer\\.com/",
+        "/visual-website-optimizer/([\\d\\.])\\;version:\\1"
+      ]
+    },
+    "icon": "VWO.png",
+    "website": "https://vwo.com"
+  },
+  {
+    "name": "VWO Engage",
+    "category": "Marketing automation",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "VWO Engage is a part of the VWO Platform, which is a web-based push notification platform used by SaaS and B2B marketers, online content publishers, and ecommerce store owners.",
+      "js": {
+        "_pushcrewDebuggingQueue": ""
+      },
+      "pricing": [
+        "mid",
+        "recurring"
+      ],
+      "saas": true,
+      "scriptSrc": "cdn\\.pushcrew\\.\\w+"
+    },
+    "icon": "VWO.png",
+    "website": "https://vwo.com/engage"
+  },
+  {
+    "name": "vxe-table",
+    "category": "JavaScript libraries",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "vxe-table is a Vue.js based PC form component, support add, delete, change, virtual scroll, lazy load, shortcut menu, data validation, tree structure, print export, form rendering, data paging, virtual list, modal window, custom template, renderer.",
+      "dom": "div[class*='vxe-table']",
+      "oss": true,
+      "requires": "Vue.js"
+    },
+    "icon": "vxe-table.png",
+    "website": "https://vxetable.cn"
+  },
+  {
+    "name": "Vyper",
+    "category": "Loyalty & rewards",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Vyper is a system for creating and managing giveaways or viral contests to increase engagement and reach.",
+      "pricing": [
+        "mid",
+        "recurring"
+      ],
+      "saas": true,
+      "scripts": "vyper\\.io"
+    },
+    "icon": "Vyper.png",
+    "website": "https://vyper.io"
+  }
+]

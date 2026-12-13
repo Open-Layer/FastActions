@@ -1,0 +1,4870 @@
+[
+  {
+    "name": "W3 Ataiva",
+    "category": "Analytics",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "W3 Ataiva is a website valuation and analysis tool that estimates site value, traffic metrics, and technical indicators using publicly available web data.",
+      "saas": true,
+      "scriptSrc": "static\\.statvoo\\.com/"
+    },
+    "icon": "W3Ataiva.png",
+    "website": "https://w3.ataiva.com"
+  },
+  {
+    "name": "W3 Total Cache",
+    "category": "Caching",
+    "categoryPriority": 7,
+    "definition": {
+      "description": "W3 Total Cache (W3TC) improves the SEO and increases website performance and reducing load times by leveraging features like content delivery network (CDN) integration and the latest best practices.",
+      "headers": {
+        "X-Powered-By": "W3 Total Cache(?:/([\\d.]+))?\\;version:\\1"
+      },
+      "requires": "WordPress"
+    },
+    "icon": "W3 Total Cache.png",
+    "website": "https://www.w3-edge.com/wordpress-plugins/w3-total-cache"
+  },
+  {
+    "name": "W3.CSS",
+    "category": "UI frameworks",
+    "categoryPriority": 7,
+    "definition": {
+      "description": "W3. CSS is a CSS framework developed by the World Wide Web Consortium (W3C), the main international standards organization for the World Wide Web.",
+      "dom": "link[href*='/w3.css']",
+      "oss": true
+    },
+    "icon": "W3.CSS.png",
+    "website": "https://www.w3schools.com/w3css/"
+  },
+  {
+    "name": "W3Counter",
+    "category": "Analytics",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "W3Counter is a web analytics service that provides free and paid tools for tracking visitor statistics and offers customizable website widgets to enhance user engagement.",
+      "pricing": [
+        "freemium",
+        "low",
+        "recurring"
+      ],
+      "saas": true,
+      "scriptSrc": "w3counter\\.com/tracker\\.js"
+    },
+    "icon": "W3Counter.png",
+    "website": "https://www.w3counter.com"
+  },
+  {
+    "name": "Waaship",
+    "category": "Shipping carriers",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Waaship is a fulfillment software designed to manage orders, inventory, picking, packing, and shipping.",
+      "pricing": [
+        "low",
+        "recurring"
+      ],
+      "saas": true,
+      "scriptSrc": "platform-app\\.waaship\\.com"
+    },
+    "icon": "Waaship.png",
+    "website": "https://waaship.com"
+  },
+  {
+    "name": "Wabi",
+    "category": "CRM",
+    "categoryPriority": 5,
+    "definition": {
+      "description": "Wabi is a platform facilitating customer engagement through WhatsApp.",
+      "js": {
+        "Wabi": ""
+      },
+      "pricing": [
+        "freemium",
+        "low",
+        "recurring"
+      ],
+      "saas": true,
+      "scriptSrc": "\\.wabi-app\\.com/"
+    },
+    "icon": "Wabi.png",
+    "website": "https://wabi-app.com"
+  },
+  {
+    "name": "Wagtail",
+    "category": "CMS",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "Wagtail is a Django content management system (CMS) focused on flexibility and user experience.",
+      "dom": {
+        "[data-block-key]": {
+          "attributes": {
+            "data-block-key": "^[a-z0-9]{5}$"
+          }
+        },
+        "[style*='images/']": {
+          "attributes": {
+            "style": "(?:\\.[a-z]+|/media)(?:/[\\w-]+)?/(?:original_images/[\\w-]+|images/[\\w.-]+\\.(?:(?:fill|max|min)-\\d+x\\d+(?:-c\\d+)?|(?:width|height|scale)-\\d+|original))\\."
+          }
+        },
+        "img[src*='images/']": {
+          "attributes": {
+            "src": "(?:\\.[a-z]+|/media)(?:/[\\w-]+)?/(?:original_images/[\\w-]+|images/[\\w.-]+\\.(?:(?:fill|max|min)-\\d+x\\d+(?:-c\\d+)?|(?:width|height|scale)-\\d+|original))\\."
+          }
+        },
+        "img[srcset*='images/'], source[srcset*='images/']": {
+          "attributes": {
+            "srcset": "(?:\\.[a-z]+|/media)(?:/[\\w-]+)?/(?:original_images/[\\w-]+|images/[\\w.-]+\\.(?:(?:fill|max|min)-\\d+x\\d+(?:-c\\d+)?|(?:width|height|scale)-\\d+|original))\\."
+          }
+        },
+        "meta[content*='images/']": {
+          "attributes": {
+            "content": "(?:\\.[a-z]+|/media)(?:/[\\w-]+)?/(?:original_images/[\\w-]+|images/[\\w.-]+\\.(?:(?:fill|max|min)-\\d+x\\d+(?:-c\\d+)?|(?:width|height|scale)-\\d+|original))\\."
+          }
+        },
+        "style, script": {
+          "text": "(?:\\.[a-z]+|/media)(?:/[\\w-]+)?/(?:original_images/[\\w-]+|images/[\\w.-]+\\.(?:(?:fill|max|min)-\\d+x\\d+(?:-c\\d+)?|(?:width|height|scale)-\\d+|original))\\."
+        },
+        "video[poster*='images/']": {
+          "attributes": {
+            "poster": "(?:\\.[a-z]+|/media)(?:/[\\w-]+)?/(?:original_images/[\\w-]+|images/[\\w.-]+\\.(?:(?:fill|max|min)-\\d+x\\d+(?:-c\\d+)?|(?:width|height|scale)-\\d+|original))\\."
+          }
+        }
+      },
+      "implies": [
+        "Django",
+        "Python"
+      ],
+      "oss": true
+    },
+    "icon": "Wagtail.png",
+    "website": "https://wagtail.org"
+  },
+  {
+    "name": "Wair",
+    "category": "Personalization",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Wair is the widget to personalized fit.",
+      "js": {
+        "PredictV3.default.version": "([\\d.]+)\\;version:\\1",
+        "predictWidget": ""
+      },
+      "pricing": [
+        "poa"
+      ],
+      "saas": true,
+      "scriptSrc": "getwair\\.com"
+    },
+    "icon": "Wair.png",
+    "website": "https://getwair.com"
+  },
+  {
+    "name": "Waitlist",
+    "category": "Widgets",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Waitlist is a web-based tool that helps businesses to create a waitlist for their product or service.",
+      "js": {
+        "gw_backend_url": "//api\\.getwaitlist\\.com/",
+        "gw_waitlist_name": ""
+      },
+      "pricing": [
+        "freemium",
+        "recurring",
+        "low"
+      ],
+      "saas": true
+    },
+    "icon": "Waitlist.png",
+    "website": "https://www.getwaitlist.com"
+  },
+  {
+    "name": "Wakav Performance Monitoring",
+    "category": "RUM",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Wakav Performance Monitoring is a real user monitoring (RUM), Web/App performance and availability test platform.",
+      "pricing": [
+        "payg"
+      ],
+      "saas": true,
+      "scriptSrc": "rum\\.wakav\\.ir/"
+    },
+    "icon": "Wakav Performance Monitoring.png",
+    "website": "https://www.wakav.ir"
+  },
+  {
+    "name": "Wake Commerce",
+    "category": "Ecommerce",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "Wake Commerce is a headless ecommerce platform.",
+      "dom": "link[href*='.fbitsstatic.net/']",
+      "js": {
+        "Fbits": "",
+        "fbits": "",
+        "fbitsSearch": "",
+        "fbitsSearchConfig": ""
+      },
+      "pricing": [
+        "poa"
+      ],
+      "requires": "Cart Functionality",
+      "saas": true
+    },
+    "icon": "Wake.png",
+    "website": "https://wake.tech/wake-commerce"
+  },
+  {
+    "name": "WalkMe",
+    "category": "User onboarding",
+    "categoryPriority": 8,
+    "definition": {
+      "description": "WalkMe is a cloud-based interactive guidance and engagement platform.",
+      "dom": "link[href*='.walkme.com']",
+      "js": {
+        "WalkMeAPI": "",
+        "_walkmeConfig": ""
+      },
+      "pricing": [
+        "high",
+        "recurring"
+      ],
+      "saas": true
+    },
+    "icon": "WalkMe.png",
+    "website": "https://www.walkme.com"
+  },
+  {
+    "name": "Walla",
+    "category": "CMS",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "Walla is a cloud-based fitness studio management software.",
+      "js": {
+        "wallaWidgetLoader": ""
+      },
+      "pricing": [
+        "mid",
+        "recurring"
+      ],
+      "saas": true,
+      "scriptSrc": "\\.hellowalla\\.com"
+    },
+    "icon": "Walla.png",
+    "website": "https://www.hellowalla.com"
+  },
+  {
+    "name": "Wallkit",
+    "category": "Payment processors",
+    "categoryPriority": 8,
+    "definition": {
+      "description": "Wallkit is a plug-and-play subscription management system.",
+      "js": {
+        "WALLKIT_CDN_URL": "\\.wallkit\\.net"
+      },
+      "pricing": [
+        "high",
+        "recurring",
+        "poa"
+      ],
+      "saas": true,
+      "scriptSrc": "\\.wallkit\\.net/js/integration/latest/wallkit-integration-library\\.min\\.js\\?ver=([\\d\\.]+)\\;version:\\1"
+    },
+    "icon": "Wallkit.png",
+    "website": "https://wallkit.net"
+  },
+  {
+    "name": "Wally",
+    "category": "Reviews",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Wally is a tool that imports, manages, and displays reviews from platforms like Google and Trustpilot on a website, providing social proof to enhance credibility.",
+      "js": {
+        "wallyIsEventListenerAdded": ""
+      },
+      "pricing": [
+        "freemium",
+        "onetime"
+      ],
+      "saas": true,
+      "scriptSrc": "embed\\.getwally\\.net"
+    },
+    "icon": "Wally.png",
+    "website": "https://getwally.net"
+  },
+  {
+    "name": "wap.store",
+    "category": "Ecommerce",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "The wap.store provides a range of services for ecommerce businesses, including a platform, a marketplace hub, and a digital agency.",
+      "implies": "MySQL",
+      "js": {
+        "WapStore.categoria": ""
+      },
+      "pricing": [
+        "poa"
+      ],
+      "saas": true
+    },
+    "icon": "wap.store.png",
+    "website": "https://www.wapstore.com.br"
+  },
+  {
+    "name": "WAR.PE",
+    "category": "Security",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "WAR. PE is a platform designed to enhance the web experience by promoting user privacy and security.",
+      "saas": true,
+      "scriptSrc": "//war\\.pe/warp\\.js"
+    },
+    "icon": "WARPE.png",
+    "website": "https://war.pe"
+  },
+  {
+    "name": "Warm Welcome",
+    "category": "Live chat",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Warm Welcome is a tool that provides interactive video bubbles and video email features for personalized communication.",
+      "pricing": [
+        "low",
+        "recurring"
+      ],
+      "saas": true,
+      "scripts": "app\\.warmwelcome\\.com"
+    },
+    "icon": "WarmWelcome.png",
+    "website": "https://www.warmwelcome.com"
+  },
+  {
+    "name": "Warmly",
+    "category": "Marketing automation",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Warmly is an AI-based platform that helps generate prospect lists and automate the conversion process.",
+      "js": {
+        "warmly-widget": "",
+        "warmly-widget-config": ""
+      },
+      "pricing": [
+        "mid",
+        "recurring",
+        "poa"
+      ],
+      "saas": true,
+      "scriptSrc": "opps-widget\\.getwarmly\\.com"
+    },
+    "icon": "Warmly.png",
+    "website": "https://www.warmly.ai"
+  },
+  {
+    "name": "Warp",
+    "category": "Web servers",
+    "categoryPriority": 8,
+    "definition": {
+      "headers": {
+        "Server": "^Warp/(\\d+(?:\\.\\d+)+)?$\\;version:\\1"
+      },
+      "implies": "Haskell"
+    },
+    "icon": "Warp.png",
+    "website": "https://www.stackage.org/package/warp"
+  },
+  {
+    "name": "Wask",
+    "category": "Analytics",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Wask is a platform that offers businesses a dedicated library code to analyze website visitors, track visitor behavior, monitor website events, and gather retention cohort data effectively.",
+      "js": {
+        "wask_analytics": ""
+      },
+      "pricing": [
+        "low",
+        "recurring"
+      ],
+      "saas": true
+    },
+    "icon": "Wask.png",
+    "website": "https://www.wask.co"
+  },
+  {
+    "name": "Waste Connections",
+    "category": "Miscellaneous",
+    "categoryPriority": 10,
+    "definition": {
+      "description": "Waste Connections is a provider of waste management solutions, offering trash collection, dumpster rental, and recycling services across the United States.",
+      "saas": true,
+      "scriptSrc": "embed\\.wasteconnections\\.com/"
+    },
+    "icon": "WasteConnections.png",
+    "website": "https://www.wasteconnections.com"
+  },
+  {
+    "name": "WatchThem",
+    "category": "Analytics",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "WatchThem is a behavioral tool that allows website owners to view video recordings of their visitors' journeys on their website.",
+      "pricing": [
+        "freemium",
+        "low",
+        "recurring"
+      ],
+      "saas": true,
+      "scriptSrc": "app\\.watchthem\\.live/"
+    },
+    "icon": "WatchThem.png",
+    "website": "https://watchthem.live"
+  },
+  {
+    "name": "Wati",
+    "category": "CRM",
+    "categoryPriority": 5,
+    "definition": {
+      "description": "Wati is a WhatsApp Business API platform facilitating multiple-agent customer support.",
+      "js": {
+        "wati_options": ""
+      },
+      "pricing": [
+        "low",
+        "recurring",
+        "poa"
+      ],
+      "saas": true,
+      "scriptSrc": "wati-integration-prod-service\\.clare\\.ai/"
+    },
+    "icon": "Wati.png",
+    "website": "https://www.wati.io"
+  },
+  {
+    "name": "Wave Commerce",
+    "category": "Ecommerce",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "Wave Commerce is a platform that supports brands with Shopify development and direct-to-consumer ecommerce growth.",
+      "js": {
+        "waveLocalPickup": ""
+      },
+      "requires": "Shopify",
+      "saas": true,
+      "scriptSrc": "\\.wavecommerce\\.hk/"
+    },
+    "icon": "WaveCommerce.png",
+    "website": "https://www.wavecommerce.hk"
+  },
+  {
+    "name": "Waveform",
+    "category": "Widgets",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Waveform is a media player that supports various media formats, including audio, video, Youtube, and Vimeo, and includes a waveform visualization feature, using Web Audio API and HTML5 Canvas technologies.",
+      "js": {
+        "Waveform": ""
+      },
+      "requires": "WordPress"
+    },
+    "icon": "Waveme.png",
+    "website": "https://music.flatfull.com/waveme/about/"
+  },
+  {
+    "name": "Waveme",
+    "category": "WordPress themes",
+    "categoryPriority": 7,
+    "definition": {
+      "description": "Waveme is a WordPress theme that is suitable for individuals or businesses involved in the music industry, such as music producers, record labels, artist managers, or independent artists.",
+      "dom": "link[href*='/wp-content/themes/waveme/']",
+      "implies": [
+        "Gutenberg",
+        "Waveform"
+      ],
+      "pricing": [
+        "onetime"
+      ],
+      "requires": "WordPress"
+    },
+    "icon": "Waveme.png",
+    "website": "https://music.flatfull.com/waveme/about/"
+  },
+  {
+    "name": "WaveRez",
+    "category": "Appointment scheduling",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "WaveRez is an online booking software platform designed for the watersport and boat tour industry.",
+      "pricing": [
+        "mid",
+        "recurring",
+        "poa"
+      ],
+      "saas": true,
+      "scriptSrc": "reservations\\.waverez\\.com"
+    },
+    "icon": "WaveRez.png",
+    "website": "https://waverez.com"
+  },
+  {
+    "name": "Wavoto",
+    "category": "Ecommerce",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "Wavoto is an eCommerce platform that provides integrated tools for managing online storefronts.",
+      "dom": "link[href*='www.wavoto.com']",
+      "pricing": [
+        "low",
+        "recurring"
+      ],
+      "saas": true
+    },
+    "icon": "Wavoto.png",
+    "website": "https://www.wavoto.com"
+  },
+  {
+    "name": "WayForPay",
+    "category": "Payment processors",
+    "categoryPriority": 8,
+    "definition": {
+      "description": "WayForPay is a payment processing service provider based in Europe.",
+      "dom": "form[action*='secure.wayforpay.com']",
+      "scriptSrc": "secure\\.wayforpay\\.com"
+    },
+    "icon": "WayForPay.png",
+    "website": "https://wayforpay.com"
+  },
+  {
+    "name": "Wazala",
+    "category": "Ecommerce",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "Wazala is an ecommerce shopping cart solution, enabling users to open and manage online stores.",
+      "js": {
+        "WazalaWidget": ""
+      },
+      "pricing": [
+        "low",
+        "recurring"
+      ],
+      "saas": true,
+      "scriptSrc": "\\.wazala\\.com/"
+    },
+    "icon": "Wazala.png",
+    "website": "https://www.wazala.com"
+  },
+  {
+    "name": "Wazimo",
+    "category": "Advertising",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Wazimo is a digital media company focused on combining engaging content with advanced real-time tendering (RTB) capabilities.",
+      "js": {
+        "wz.mmConfig.buildVersion": ""
+      }
+    },
+    "icon": "wazimo.png",
+    "website": "https://wazimo.com"
+  },
+  {
+    "name": "wBuy",
+    "category": "Ecommerce",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "wBuy is a SaaS ecommerce platform.",
+      "pricing": [
+        "low",
+        "recurring"
+      ],
+      "saas": true,
+      "scriptSrc": "\\.sistemawbuy\\.com\\.br/"
+    },
+    "icon": "wBuy.png",
+    "website": "https://www.wbuy.com.br"
+  },
+  {
+    "name": "Weasy",
+    "category": "Ecommerce",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "Weasy is an AI-based platform that automatically generates websites and online stores from minimal input.",
+      "js": {
+        "weasyPixel": ""
+      },
+      "meta": {
+        "author": "^Weasy$"
+      },
+      "pricing": [
+        "low",
+        "recurring"
+      ],
+      "saas": true,
+      "scripts": "\\.weasy\\.io"
+    },
+    "icon": "Weasy.png",
+    "website": "https://weasy.io"
+  },
+  {
+    "name": "Weatherstack",
+    "category": "Miscellaneous",
+    "categoryPriority": 10,
+    "definition": {
+      "description": "Weatherstack is a weather API providing JSON and XML data for global locations in a lightweight format.",
+      "dom": "link[href*='cdn.apixu.com']",
+      "pricing": [
+        "freemium",
+        "low",
+        "recurring",
+        "poa"
+      ],
+      "saas": true
+    },
+    "icon": "Weatherstack.png",
+    "website": "https://weatherstack.com"
+  },
+  {
+    "name": "Weaver Xtreme",
+    "category": "WordPress themes",
+    "categoryPriority": 7,
+    "definition": {
+      "description": "Weaver Xtreme is the orginal options-based WordPress theme.",
+      "dom": "link#weaverx-style-sheet-css",
+      "js": {
+        "weaverxBottomFooter": "",
+        "weaverxMonitorContent": "",
+        "weaverxOnResize": ""
+      },
+      "pricing": [
+        "freemium",
+        "onetime"
+      ],
+      "requires": "WordPress",
+      "scriptSrc": "/wp-content/themes/weaver-xtreme/.+weaverxjslib-end\\.min\\.js(?:\\?ver=(\\d+(?:\\.\\d+)+))?\\;version:\\1"
+    },
+    "icon": "Weaver Xtreme.png",
+    "website": "https://weavertheme.com"
+  },
+  {
+    "name": "Weaverse",
+    "category": "Page builders",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "Weaverse is a theme customizer and headless CMS for Shopify Hydrogen.",
+      "js": {
+        "__weaverses": ""
+      },
+      "oss": true,
+      "pricing": [
+        "freemium",
+        "low",
+        "recurring",
+        "poa",
+        "payg"
+      ],
+      "saas": true
+    },
+    "icon": "Weaverse.png",
+    "website": "https://weaverse.io"
+  },
+  {
+    "name": "Web CEO",
+    "category": "SEO",
+    "categoryPriority": 8,
+    "definition": {
+      "description": "Web CEO is a platform offering tools for SEO, digital marketing, and performance analytics.",
+      "meta": {
+        "application-name": "^WebCEO$"
+      },
+      "pricing": [
+        "mid",
+        "recurring"
+      ],
+      "saas": true,
+      "scriptSrc": "\\.webceo\\.com/"
+    },
+    "icon": "WebCEO.png",
+    "website": "https://www.webceo.com"
+  },
+  {
+    "name": "Web Shop Manager",
+    "category": "Ecommerce",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "Web Shop Manager is an ecommerce and search platform for the automotive industry and markets with complex product catalogs.",
+      "js": {
+        "WSM.Tracking": "",
+        "WSM_CHART_COLORS_OPAQUE": "",
+        "wsmHideHelpBox": "",
+        "wsm_catalogTabby": ""
+      },
+      "pricing": [
+        "mid",
+        "recurring"
+      ],
+      "saas": true
+    },
+    "icon": "Web Shop Manager.png",
+    "website": "https://webshopmanager.com"
+  },
+  {
+    "name": "Web Stories",
+    "category": "Widgets",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Web Stories is a format for visual storytelling for the open web.",
+      "dom": "amp-story",
+      "implies": "AMP",
+      "oss": true
+    },
+    "icon": "Web-Stories.png",
+    "website": "https://amp.dev/about/stories/"
+  },
+  {
+    "name": "Web Stories for WordPress",
+    "category": "Editors",
+    "categoryPriority": 4,
+    "definition": {
+      "description": "Web Stories for WordPress is a visual editor for creating Web Stories.",
+      "implies": "Web Stories",
+      "meta": {
+        "amp-story-generator-name": "^Web Stories for WordPress$",
+        "amp-story-generator-version": "^(.+)$\\;version:\\1"
+      },
+      "oss": true,
+      "requires": "WordPress"
+    },
+    "icon": "Web-Stories.png",
+    "website": "https://wp.stories.google"
+  },
+  {
+    "name": "Web Wiz Forums",
+    "category": "Message boards",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "Web Wiz Forums is a web-based forum software that enables developers to create and manage online discussion boards or forums for engaging user interactions and community building.",
+      "implies": "Microsoft ASP.NET",
+      "meta": {
+        "generator": "^Web\\sWiz\\sForums(?:\\s([\\d\\.]+))?$\\;version:\\1"
+      }
+    },
+    "icon": "",
+    "website": "https://www.webwizforums.com"
+  },
+  {
+    "name": "web-vitals",
+    "category": "JavaScript libraries",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "The web-vitals JavaScript is a tiny, modular library for measuring all the web vitals metrics on real users.",
+      "js": {
+        "webVitals": ""
+      },
+      "oss": true,
+      "scriptSrc": "web-vitals@([\\d.]+)/dist/web-vitals.*\\.js\\;version:\\1",
+      "scripts": "(8999999999999[\\s\\S]+1e12[\\s\\S]+(largest-contentful-paint|first-input|layout-shift)|(largest-contentful-paint|first-input|layout-shift)[\\s\\S]+8999999999999[\\s\\S]+1e12)"
+    },
+    "icon": "web-vitals.png",
+    "website": "https://github.com/GoogleChrome/web-vitals"
+  },
+  {
+    "name": "Web2py",
+    "category": "Web frameworks",
+    "categoryPriority": 7,
+    "definition": {
+      "headers": {
+        "X-Powered-By": "web2py"
+      },
+      "implies": [
+        "Python",
+        "jQuery"
+      ],
+      "meta": {
+        "generator": "^Web2py"
+      },
+      "scriptSrc": "web2py\\.js"
+    },
+    "icon": "Web2py.png",
+    "website": "https://web2py.com"
+  },
+  {
+    "name": "Web3Forms",
+    "category": "Form builders",
+    "categoryPriority": 8,
+    "definition": {
+      "description": "Web3Forms is a contact form to email service using the Web3 API.",
+      "dom": "form[action*='api.web3forms.com/']",
+      "pricing": [
+        "freemium",
+        "low",
+        "recurring"
+      ],
+      "saas": true
+    },
+    "icon": "Web3Forms.png",
+    "website": "https://web3forms.com"
+  },
+  {
+    "name": "Web4Realty",
+    "category": "Marketing automation",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Web4Realty is a marketing and sales platform for real estate professionals.",
+      "pricing": [
+        "low",
+        "recurring"
+      ],
+      "saas": true,
+      "scriptSrc": "idxjs\\.web4realty\\.com"
+    },
+    "icon": "Web4Realty.png",
+    "website": "https://web4realty.com"
+  },
+  {
+    "name": "Webareal",
+    "category": "Ecommerce",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "Webareal is a Czech-based ecommerce platform designed for creating and managing online stores.",
+      "dom": "input[value*='www.webareal.sk']",
+      "pricing": [
+        "freemium",
+        "low",
+        "recurring"
+      ],
+      "saas": true
+    },
+    "icon": "Webareal.png",
+    "website": "https://webareal.cz"
+  },
+  {
+    "name": "WebAssembly",
+    "category": "Programming languages",
+    "categoryPriority": 5,
+    "definition": {
+      "description": "WebAssembly (abbreviated Wasm) is a binary instruction format for a stack-based virtual machine.",
+      "headers": {
+        "Content-Type": "application/wasm"
+      },
+      "js": {
+        "wasmBinary": "",
+        "wasmBinaryFile": ""
+      },
+      "oss": true,
+      "scriptSrc": "/wasm_exec\\.js"
+    },
+    "icon": "WebAssembly.png",
+    "website": "https://webassembly.org/"
+  },
+  {
+    "name": "Webasyst Shop-Script",
+    "category": "Ecommerce",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "Webasyst Shop-Script is a feature-rich PHP ecommerce framework and shopping cart solution.",
+      "implies": [
+        "PHP",
+        "MySQL"
+      ],
+      "js": {
+        "shopOrdercallConfigStaticUrl": "/wa-apps/",
+        "shop_cityselect.lib": "/wa-apps/"
+      },
+      "pricing": [
+        "low",
+        "recurring"
+      ],
+      "saas": true
+    },
+    "icon": "Webasyst Shop-Script.png",
+    "website": "https://www.shop-script.com"
+  },
+  {
+    "name": "WebAwesome",
+    "category": "UI frameworks",
+    "categoryPriority": 7,
+    "definition": {
+      "description": "Web Awesome is an open-source library of customizable, standards-based, and framework-agnostic UI components designed to support interoperable web interfaces.",
+      "dom": "wa-button, wa-combobox, wa-icon, wa-input, link[href*='/dist-cdn/styles/webawesome.css']",
+      "pricing": [
+        "low",
+        "recurring",
+        "freemium"
+      ],
+      "scriptSrc": "/webawesome\\.loader\\.js"
+    },
+    "icon": "WebAwesome.png",
+    "website": "https://webawesome.com/"
+  },
+  {
+    "name": "WebBoss",
+    "category": "Page builders",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "WebBoss is a website builder designed for professional designers and developers, offering tools for creating and managing custom websites.",
+      "meta": {
+        "generator": "WebBoss ([\\d.]+)\\;version:\\1"
+      },
+      "pricing": [
+        "low",
+        "recurring"
+      ],
+      "saas": true
+    },
+    "icon": "WebBoss.png",
+    "website": "https://webboss.io"
+  },
+  {
+    "name": "Webbotify",
+    "category": "Live chat",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Webbotify is a chatbot platform that uses AI trained specifically on a website's content to provide automated responses.",
+      "pricing": [
+        "mid",
+        "recurring"
+      ],
+      "saas": true,
+      "scriptSrc": "api\\.webbotify\\.com/"
+    },
+    "icon": "Webbotify.png",
+    "website": "https://www.webbotify.com"
+  },
+  {
+    "name": "Webcake",
+    "category": "Page builders",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "Webcake is a platform for designing visually appealing landing pages.",
+      "js": {
+        "WebcakeAddresses": "",
+        "WebcakeScript": ""
+      },
+      "pricing": [
+        "freemium",
+        "low",
+        "recurring"
+      ],
+      "saas": true
+    },
+    "icon": "Webcake.png",
+    "website": "https://webcake.io"
+  },
+  {
+    "name": "Webcool CMS",
+    "category": "CMS",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "Webcool CMS is a content management platform that automates workflows and enhances operational efficiency for organizations in the digital media and journalism industry.",
+      "headers": {
+        "X-Powered-By": "^Webcool CMS$"
+      },
+      "pricing": [
+        "mid",
+        "recurring",
+        "poa"
+      ],
+      "saas": true
+    },
+    "icon": "WebcoolCMS.png",
+    "website": "https://webcool.vn"
+  },
+  {
+    "name": "WEBDEV",
+    "category": "Editors",
+    "categoryPriority": 4,
+    "definition": {
+      "description": "WEBDEV is a tool to develop internet and intranet sites and applications that support data and processes.",
+      "headers": {
+        "WebDevSrc": ""
+      },
+      "meta": {
+        "generator": "^WEBDEV$"
+      }
+    },
+    "icon": "webdev.png",
+    "website": "https://www.windev.com/webdev/index.html"
+  },
+  {
+    "name": "webEdition",
+    "category": "CMS",
+    "categoryPriority": 1,
+    "definition": {
+      "meta": {
+        "DC.title": "webEdition",
+        "generator": "webEdition"
+      }
+    },
+    "icon": "webEdition.png",
+    "website": "https://webedition.de/en"
+  },
+  {
+    "name": "WebEngage",
+    "category": "Marketing automation",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "WebEngage is a customer data platform and marketing automation suite.",
+      "js": {
+        "webengage.__v": "([\\d.]+)\\;version:\\1"
+      },
+      "pricing": [
+        "mid",
+        "recurring"
+      ],
+      "saas": true,
+      "scriptSrc": "\\.webengage\\.co(?:m)?/"
+    },
+    "icon": "WebEngage.png",
+    "website": "https://webengage.com"
+  },
+  {
+    "name": "Webeo",
+    "category": "Personalization",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Webeo is a platform that enables website owners to customize the content on their website for each individual visitor, creating a unique experience for them.",
+      "dom": "script#__webeoCoreScript",
+      "js": {
+        "__webeoEventQueue": "",
+        "__webeoGlobals": "",
+        "__webeoRunPersonalisation": "",
+        "__webeoScriptStart": "",
+        "__webeoStarted": "",
+        "__webeoUnmask": "",
+        "__webeoVisitData": ""
+      },
+      "pricing": [
+        "poa"
+      ],
+      "saas": true
+    },
+    "icon": "Webeo.png",
+    "website": "https://www.webeo.com"
+  },
+  {
+    "name": "Weberlo",
+    "category": "Analytics",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Weberlo is a platform that enables users to track their Return on Investment (ROI) and Return on Advertising Spend (ROAS).",
+      "pricing": [
+        "freemium",
+        "mid",
+        "recurring"
+      ],
+      "saas": true,
+      "scriptSrc": "api\\.weberlo\\.com/"
+    },
+    "icon": "Weberlo.png",
+    "website": "https://www.weberlo.com"
+  },
+  {
+    "name": "Webestools",
+    "category": "Widgets",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Webestools is a platform offering online tools, including counters and widgets, for various functionalities.",
+      "dom": "iframe[src*='.webestools.com/']",
+      "saas": true,
+      "scriptSrc": "www\\.webestools\\.com/"
+    },
+    "icon": "Webestools.png",
+    "website": "https://www.webestools.com"
+  },
+  {
+    "name": "Webeyez",
+    "category": "Analytics",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Webeyez is an ecommerce monitoring and analytics solution designed to assist teams in identifying, alerting, prioritising, and resolving operational and technical issues for revenue recovery.",
+      "js": {
+        "___WEBEYEZ_CACHE": "",
+        "___WEBEYEZ_REGISTER_ERROR": "",
+        "webeyez_wzPageEntryKey": "",
+        "webeyezstartAll": ""
+      },
+      "pricing": [
+        "poa"
+      ],
+      "requiresCategory": 6,
+      "saas": true
+    },
+    "icon": "Webeyez.png",
+    "website": "https://www.webeyez.com"
+  },
+  {
+    "name": "WebFactory Maintenance",
+    "category": "WordPress plugins",
+    "categoryPriority": 8,
+    "definition": {
+      "description": "WebFactory Maintenance is a WordPress plugin which allows you to create a maintenance page.",
+      "dom": "link[href*='/wp-content/plugins/maintenance/']",
+      "js": {
+        "mtnc_front_options": ""
+      },
+      "oss": true,
+      "requires": "WordPress"
+    },
+    "icon": "WebFactory_Maintence.png",
+    "website": "https://wordpress.org/plugins/maintenance"
+  },
+  {
+    "name": "WebFactory Under Construction",
+    "category": "WordPress plugins",
+    "categoryPriority": 8,
+    "definition": {
+      "description": "WebFactory Under Construction is a WordPress plugin which allows you to create a under construction page.",
+      "dom": "link[href*='/wp-content/plugins/under-construction-page/']",
+      "oss": true,
+      "requires": "WordPress"
+    },
+    "icon": "WebFactory_Under_Construction.png",
+    "website": "https://wordpress.org/plugins/under-construction-page"
+  },
+  {
+    "name": "Webflow",
+    "category": "Page builders",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "Webflow is Software-as-a-Service (SaaS) for website building and hosting.",
+      "dom": "html[data-wf-site]",
+      "js": {
+        "Webflow": "",
+        "Webflow._.VERSION": "([\\d.]+)\\;version:\\1"
+      },
+      "meta": {
+        "generator": "Webflow"
+      },
+      "pricing": [
+        "freemium",
+        "low",
+        "recurring"
+      ],
+      "saas": true
+    },
+    "icon": "Webflow.png",
+    "website": "https://webflow.com"
+  },
+  {
+    "name": "Webflow Ecommerce",
+    "category": "Ecommerce",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "Webflow is a zero-code visual website builder, with Webflow Ecommerce, you can build and design online stores.",
+      "js": {
+        "__WEBFLOW_CURRENCY_SETTINGS": ""
+      },
+      "pricing": [
+        "low",
+        "recurring"
+      ],
+      "requires": "Webflow",
+      "saas": true
+    },
+    "icon": "webflow.png",
+    "website": "https://webflow.com/ecommerce"
+  },
+  {
+    "name": "Webgains",
+    "category": "Affiliate programs",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Webgains is an affiliate marketing network.",
+      "js": {
+        "ITCLKQ": ""
+      },
+      "scriptSrc": "analytics\\.webgains\\.io"
+    },
+    "icon": "Webgains.png",
+    "website": "https://www.webgains.com/"
+  },
+  {
+    "name": "WebGUI",
+    "category": "CMS",
+    "categoryPriority": 1,
+    "definition": {
+      "cookies": {
+        "wgSession": ""
+      },
+      "implies": "Perl",
+      "meta": {
+        "generator": "^WebGUI ([\\d.]+)\\;version:\\1"
+      }
+    },
+    "icon": "WebGUI.png",
+    "website": "https://www.webgui.org"
+  },
+  {
+    "name": "Webhealer",
+    "category": "CMS",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "Webhealer is a content management system designed for managing and updating therapy-related websites.",
+      "saas": true,
+      "scriptSrc": "umami\\.webhealer\\.net"
+    },
+    "icon": "Webhealer.png",
+    "website": "https://www.webhealer.net"
+  },
+  {
+    "name": "WebHostUK",
+    "category": "Hosting",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "WebHostUK is an UK based web hosting company offering cheap yet reliable and secure web hosting solutions on both Linux and Windows servers.",
+      "dns": {
+        "NS": "ns2\\d\\.dnshostcentral\\.com",
+        "SOA": "ns2\\d\\.dnshostcentral\\.com"
+      },
+      "pricing": [
+        "recurring",
+        "low"
+      ]
+    },
+    "icon": "WebHostUK.png",
+    "website": "https://www.webhostuk.co.uk"
+  },
+  {
+    "name": "Webica",
+    "category": "Advertising",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Webica is a web-based platform designed to manage online advertising campaigns for a website.",
+      "js": {
+        "WebicaWidget": ""
+      },
+      "pricing": [
+        "poa"
+      ],
+      "saas": true
+    },
+    "icon": "Webica.png",
+    "website": "https://webica.pro"
+  },
+  {
+    "name": "Webim",
+    "category": "Live chat",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Webim is a platform offering live chat service for website visitors, facilitating real-time communication between businesses and their online audience.",
+      "js": {
+        "webim": "",
+        "webim.version": "^(.+)$\\;version:\\1"
+      },
+      "pricing": [
+        "freemium",
+        "low",
+        "recurring"
+      ],
+      "saas": true,
+      "scriptSrc": "\\.webim\\.ru/"
+    },
+    "icon": "Webim.png",
+    "website": "https://webim.ru"
+  },
+  {
+    "name": "Webinaris",
+    "category": "Marketing automation",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Webinaris is a platform that automates customer acquisition, allowing businesses to attract more customers with significantly reduced effort.",
+      "pricing": [
+        "mid",
+        "recurring"
+      ],
+      "saas": true,
+      "scripts": "webinaris_load"
+    },
+    "icon": "Webinaris.png",
+    "website": "https://www.webinaris.com"
+  },
+  {
+    "name": "Webinato",
+    "category": "Livestreaming",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Webinato is a webinar automation software that schedules, manages, and streams online seminars for businesses and educational purposes.",
+      "saas": true,
+      "scripts": "www\\.webinato\\.com"
+    },
+    "icon": "Webinato.png",
+    "website": "https://www.webinato.com"
+  },
+  {
+    "name": "Webix",
+    "category": "JavaScript frameworks",
+    "categoryPriority": 8,
+    "definition": {
+      "description": "Webix is a JavaScript UI library that offers over 100 customizable UI components for creating web applications, supporting integration with frameworks like Angular, React, and Vue.js.",
+      "js": {
+        "webix": ""
+      },
+      "oss": true,
+      "pricing": [
+        "onetime"
+      ],
+      "scriptSrc": "\\bwebix\\.js"
+    },
+    "icon": "Webix.png",
+    "website": "https://webix.com"
+  },
+  {
+    "name": "Weblate",
+    "category": "Translation",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Weblate is a web-based continuous localization platform that enables ongoing translation management and integration across software projects.",
+      "headers": {
+        "Content-Security-Policy": "\\.weblate\\.org"
+      },
+      "pricing": [
+        "mid",
+        "recurring",
+        "poa"
+      ],
+      "saas": true
+    },
+    "icon": "Weblate.png",
+    "website": "https://weblate.org"
+  },
+  {
+    "name": "Weblication",
+    "category": "CMS",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "Weblication is an enterprise-class website content management system developed by Scholl Communications AG in Germany.",
+      "implies": [
+        "PHP",
+        "XSLT"
+      ],
+      "meta": {
+        "generator": "^Weblication® CMS$"
+      },
+      "pricing": [
+        "recurring",
+        "onetime",
+        "payg"
+      ]
+    },
+    "icon": "Weblication.png",
+    "website": "https://weblication.de"
+  },
+  {
+    "name": "Weblium",
+    "category": "CMS",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "Weblium let's you create a web site or online store without the need for a web developer or designer.",
+      "dom": "link[href*='res2.weblium.site']",
+      "implies": [
+        "Node.js",
+        "OpenResty",
+        "React"
+      ],
+      "pricing": [
+        "low",
+        "freemium",
+        "recurring"
+      ],
+      "saas": true,
+      "scriptSrc": "res2\\.weblium\\.site/common/core\\.min\\.js",
+      "url": "\\.weblium\\.site"
+    },
+    "icon": "Weblium.png",
+    "website": "https://weblium.com"
+  },
+  {
+    "name": "WeBlocks",
+    "category": "JavaScript frameworks",
+    "categoryPriority": 8,
+    "definition": {
+      "description": "WeBlocks is an educational platform for creating custom JavaScript and Webflow projects using Blocks.",
+      "pricing": [
+        "freemium",
+        "low",
+        "recurring"
+      ],
+      "requires": "Webflow",
+      "saas": true,
+      "scriptSrc": "//weblocks\\.io/"
+    },
+    "icon": "WeBlocks.png",
+    "website": "https://www.weblocks.com"
+  },
+  {
+    "name": "Webmercs",
+    "category": "Ecommerce",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "Webmercs is a platform that develops websites alongside integrated backend logistics and warehousing solutions for advanced customers operating in the B2C and B2B computer retail sector.",
+      "headers": {
+        "Server": "^Webmercs$"
+      },
+      "pricing": [
+        "mid",
+        "recurring",
+        "poa"
+      ],
+      "saas": true
+    },
+    "icon": "Webmercs.png",
+    "website": "https://www.webmercs.com"
+  },
+  {
+    "name": "WebMetric",
+    "category": "Analytics",
+    "categoryPriority": 9,
+    "definition": {
+      "cookies": {
+        "_wmuid": ""
+      },
+      "js": {
+        "_wmid": ""
+      },
+      "scriptSrc": "cdn\\.webmetric\\.ir"
+    },
+    "icon": "WebMetric.png",
+    "website": "https://webmetric.ir/"
+  },
+  {
+    "name": "Webmin",
+    "category": "Miscellaneous",
+    "categoryPriority": 10,
+    "definition": {
+      "description": "Webmin is a free, open-source application for Linux server administration.",
+      "implies": "Perl",
+      "oss": true
+    },
+    "icon": "Webmin.png",
+    "website": "https://www.webmin.com"
+  },
+  {
+    "name": "WebNode",
+    "category": "CMS",
+    "categoryPriority": 1,
+    "definition": {
+      "cookies": {
+        "_gat_wnd_header": ""
+      },
+      "description": "Webnode is a drag-and-drop online website builder.",
+      "js": {
+        "wnd.$system": ""
+      },
+      "meta": {
+        "generator": "^Webnode(?:\\s([\\d.]+))?$\\;version:\\1"
+      },
+      "pricing": [
+        "low",
+        "recurring"
+      ],
+      "saas": true
+    },
+    "icon": "WebNode.png",
+    "website": "https://www.webnode.com"
+  },
+  {
+    "name": "WeboLead",
+    "category": "Analytics",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "WeboLead is an analytics tool designed to convert anonymous website visitors into qualified prospects by analyzing user behavior and providing actionable insights.",
+      "pricing": [
+        "poa"
+      ],
+      "saas": true,
+      "scriptSrc": "\\.webolead\\.com/"
+    },
+    "icon": "WeboLead.png",
+    "website": "https://www.webolead.com/"
+  },
+  {
+    "name": "Webolytics",
+    "category": "Analytics",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Webolytics is an open API platform designed to track return on advertising spend.",
+      "js": {
+        "webo_gtm_id": "",
+        "webo_gtm_label": "",
+        "webo_gtm_prefix": "",
+        "webolytics_site_tag": "",
+        "webolytics_webhook_call": ""
+      },
+      "pricing": [
+        "poa"
+      ],
+      "saas": true
+    },
+    "icon": "Webolytics.png",
+    "website": "https://www.webolytics.com"
+  },
+  {
+    "name": "Webotit",
+    "category": "Live chat",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Webotit is a business tool that provides chatbot, callbot, and mailbot solutions powered by generative AI.",
+      "pricing": [
+        "poa"
+      ],
+      "saas": true,
+      "scriptSrc": "cdn\\.webotit\\.ai"
+    },
+    "icon": "Webotit.png",
+    "website": "https://www.webotit.ai"
+  },
+  {
+    "name": "Webpack",
+    "category": "Miscellaneous",
+    "categoryPriority": 10,
+    "definition": {
+      "description": "Webpack is a JavaScript module bundler for web applications and assets.",
+      "js": {
+        "webpackChunk": "",
+        "webpackJsonp": ""
+      },
+      "oss": true
+    },
+    "icon": "Webpack.png",
+    "website": "https://webpack.js.org/"
+  },
+  {
+    "name": "Webpushr",
+    "category": "Marketing automation",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Webpushr is a web push notification platform that supports mobile and desktop devices.",
+      "js": {
+        "WebPushr.notificationCard": "",
+        "webpushr_display_button": ""
+      },
+      "pricing": [
+        "recurring",
+        "freemium",
+        "low"
+      ],
+      "scripts": "cdn\\.webpushr\\.com/app\\.min\\.js"
+    },
+    "icon": "webpushr.png",
+    "website": "https://www.webpushr.com"
+  },
+  {
+    "name": "WebQnA",
+    "category": "CRM",
+    "categoryPriority": 5,
+    "definition": {
+      "description": "WebQnA is a platform that offers generative AI chatbots for businesses to enhance customer interactions and support.",
+      "js": {
+        "webqna": ""
+      },
+      "pricing": [
+        "low",
+        "recurring"
+      ],
+      "saas": true
+    },
+    "icon": "WebQnA.png",
+    "website": "https://webqna.ai"
+  },
+  {
+    "name": "Webready",
+    "category": "Page builders",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "Webready is a platform that enables users to create custom vacation rental websites.",
+      "js": {
+        "Webready": ""
+      },
+      "pricing": [
+        "mid",
+        "recurring"
+      ],
+      "saas": true
+    },
+    "icon": "Webready.png",
+    "website": "https://usewebready.com"
+  },
+  {
+    "name": "Webreed",
+    "category": "CMS",
+    "categoryPriority": 1,
+    "definition": {
+      "cookies": {
+        "webreed_session": ""
+      },
+      "description": "Webreed is a website-based tool designed for managing animal breeding processes.",
+      "js": {
+        "webreed.tel_view_url": ""
+      },
+      "pricing": [
+        "freemium",
+        "low",
+        "recurring"
+      ],
+      "saas": true
+    },
+    "icon": "Webreed.png",
+    "website": "https://www.webreed.pet"
+  },
+  {
+    "name": "WEBrick",
+    "category": "Web servers",
+    "categoryPriority": 8,
+    "definition": {
+      "description": "WEBrick is a lightweight HTTP server library in Ruby, included in the standard library, primarily used for local development and testing of Ruby web applications.",
+      "headers": {
+        "Server": "^WEBrick/([\\d\\.]+)\\;version:\\1"
+      },
+      "oss": true
+    },
+    "icon": "Ruby.png",
+    "website": "https://docs.ruby-lang.org/en/2.4.0/WEBrick.html"
+  },
+  {
+    "name": "Webriti Busiprof",
+    "category": "WordPress themes",
+    "categoryPriority": 7,
+    "definition": {
+      "description": "Busiprof is a fully responsive and translation-ready WordPress theme by Webriti.",
+      "pricing": [
+        "freemium",
+        "onetime"
+      ],
+      "requires": "WordPress",
+      "scriptSrc": "/wp-content/themes/busiprof(?:-pro)?/"
+    },
+    "icon": "Webriti.png",
+    "website": "https://webriti.com/busiprof-premium-wordpress-theme-1"
+  },
+  {
+    "name": "WebRTC",
+    "category": "Miscellaneous",
+    "categoryPriority": 10,
+    "definition": {
+      "description": "WebRTC is an open-source project that enables real-time voice, text and video communications capabilities between web browsers and devices.",
+      "oss": true
+    },
+    "icon": "WebRTC.png",
+    "website": "https://webrtc.org"
+  },
+  {
+    "name": "Websale",
+    "category": "Ecommerce",
+    "categoryPriority": 1,
+    "definition": {
+      "cookies": {
+        "websale_ac": ""
+      }
+    },
+    "icon": "Websale.png",
+    "website": "https://websale.de"
+  },
+  {
+    "name": "Webscribble",
+    "category": "Recruitment & staffing",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Webscribble is a career platform for associations that enhances member engagement and drives revenue growth through solutions.",
+      "saas": true,
+      "scripts": "api\\.webscribble\\.com"
+    },
+    "icon": "Webscribble.png",
+    "website": "https://www.webscribble.com"
+  },
+  {
+    "name": "Website Speedy",
+    "category": "Performance",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Website Speedy is a tool that improves website speed by identifying and optimizing render-blocking elements, enabling asynchronous resource loading for better performance.",
+      "pricing": [
+        "mid",
+        "recurring",
+        "poa"
+      ],
+      "saas": true,
+      "scripts": "websitespeedy\\.com"
+    },
+    "icon": "WebsiteSpeedy.png",
+    "website": "https://websitespeedy.com/"
+  },
+  {
+    "name": "WebSite X5",
+    "category": "CMS",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "WebSite X5 is a tools to create and publish websites.",
+      "meta": {
+        "generator": "Incomedia WebSite X5 (\\w+ [\\d.]+)\\;version:\\1"
+      },
+      "pricing": [
+        "low",
+        "recurring"
+      ],
+      "saas": true
+    },
+    "icon": "WebSite X5.png",
+    "website": "https://websitex5.com"
+  },
+  {
+    "name": "WebsiteBaker",
+    "category": "CMS",
+    "categoryPriority": 1,
+    "definition": {
+      "implies": [
+        "PHP",
+        "MySQL"
+      ],
+      "meta": {
+        "generator": "WebsiteBaker"
+      }
+    },
+    "icon": "WebsiteBaker.png",
+    "website": "https://websitebaker2.org/en/home.php"
+  },
+  {
+    "name": "WebsiteBuilder",
+    "category": "Page builders",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "WebsiteBuilder is a page-builder for creating web pages without knowledge of programming languages.",
+      "js": {
+        "_site.urls.dataproxy": "\\.mywebsitebuilder\\.com"
+      },
+      "pricing": [
+        "low",
+        "recurring"
+      ],
+      "saas": true
+    },
+    "icon": "WebsiteBuilder.png",
+    "website": "https://www.websitebuilder.com"
+  },
+  {
+    "name": "WebSocket",
+    "category": "Miscellaneous",
+    "categoryPriority": 10,
+    "definition": {
+      "description": "WebSocket is a communication protocol that provides full-duplex communication channels over a single, long-lived connection, enabling interactive communication between web browsers and servers.",
+      "dom": "link[rel='web-socket'], link[href^='ws://'],link[href^='wss://']",
+      "oss": true
+    },
+    "icon": "WebSocket.png",
+    "website": "https://en.wikipedia.org/wiki/WebSocket"
+  },
+  {
+    "name": "WebsPlanet",
+    "category": "CMS",
+    "categoryPriority": 1,
+    "definition": {
+      "meta": {
+        "generator": "WebsPlanet"
+      }
+    },
+    "icon": "WebsPlanet.png",
+    "website": "https://websplanet.com"
+  },
+  {
+    "name": "WebSTAT",
+    "category": "Analytics",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "WebSTAT is a web analytics platform designed to provide simplified tracking of website performance and visitor behavior.",
+      "saas": true,
+      "scriptSrc": "\\.webstat\\.com/"
+    },
+    "icon": "WebSTAT.png",
+    "website": "https://webstat.com"
+  },
+  {
+    "name": "Webstorio",
+    "category": "Page builders",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "Webstorio is an AI-powered website builder with built-in CMS, hosting, ecommerce, forms, and database tools.",
+      "dom": "script[data-webstorio-sdk-stub], script#webstorio-sdk",
+      "implies": [
+        "Next.js"
+      ],
+      "js": {
+        "__webstorioCallQueue__": "",
+        "__webstorioQueue__": "",
+        "webstorio": ""
+      },
+      "pricing": [
+        "low",
+        "freemium",
+        "recurring",
+        "poa"
+      ],
+      "saas": true
+    },
+    "icon": "Webstorio.png",
+    "website": "https://webstorio.com"
+  },
+  {
+    "name": "Webstudio",
+    "category": "Page builders",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "Webstudio is a platform that enables users to build custom frontends without manually writing code.",
+      "dom": "html[data-ws-last-published], div[data-ws-no-initial-animation]",
+      "pricing": [
+        "mid",
+        "recurring"
+      ],
+      "saas": true
+    },
+    "icon": "Webstudio.png",
+    "website": "https://webstudio.is"
+  },
+  {
+    "name": "WebToffee Stripe Payment Plugin for WooCommerce",
+    "category": "WordPress plugins",
+    "categoryPriority": 8,
+    "definition": {
+      "description": "WebToffee Stripe Payment Plugin for WooCommerce is a software add-on that allows online retailers using the WooCommerce ecommerce platform to accept payments through the Stripe payment gateway.",
+      "dom": "link[href*='/wp-content/plugins/payment-gateway-stripe-and-woocommerce-integration/']",
+      "implies": [
+        "Stripe",
+        "WooCommerce"
+      ],
+      "pricing": [
+        "recurring",
+        "low"
+      ],
+      "requires": "WordPress",
+      "saas": true
+    },
+    "icon": "WebToffee.png",
+    "website": "https://www.webtoffee.com/product/woocommerce-stripe-payment-gateway/"
+  },
+  {
+    "name": "Webtrends",
+    "category": "Analytics",
+    "categoryPriority": 9,
+    "definition": {
+      "js": {
+        "WTOptimize": "",
+        "WebTrends": ""
+      }
+    },
+    "icon": "Webtrends.png",
+    "website": "https://worldwide.webtrends.com"
+  },
+  {
+    "name": "Webware",
+    "category": "Page builders",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "Webware is a platform that provides a toolkit designed to help businesses establish an online presence.",
+      "saas": true,
+      "scripts": "iglu:io\\.webware/"
+    },
+    "icon": "Webware.png",
+    "website": "https://www.webware.ai"
+  },
+  {
+    "name": "WebWave",
+    "category": "Page builders",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "WebWave is a drag and drop website builder.",
+      "js": {
+        "webwave.getAppVersion": "",
+        "webwaveFontsLoadedFlag": ""
+      },
+      "pricing": [
+        "freemium",
+        "low",
+        "recurring"
+      ],
+      "saas": true
+    },
+    "icon": "WebWave.png",
+    "website": "https://webwavecms.com"
+  },
+  {
+    "name": "Webx",
+    "category": "Ecommerce",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "Webx is a hosted ecommerce solution from Pakistan.",
+      "dom": "div#divPowered > div > p > a[href*='.webx.pk']",
+      "pricing": [
+        "low",
+        "recurring"
+      ],
+      "saas": true
+    },
+    "icon": "Webx.png",
+    "website": "https://www.webx.pk"
+  },
+  {
+    "name": "WEBXPAY",
+    "category": "Payment processors",
+    "categoryPriority": 8,
+    "definition": {
+      "description": "WEBXPAY is a specialized online payment gateway that expedites buying and selling in a highly secured environment.",
+      "js": {
+        "WEBXPAY": ""
+      },
+      "pricing": [
+        "payg",
+        "recurring"
+      ],
+      "saas": true
+    },
+    "icon": "WEBXPAY.png",
+    "website": "https://webxpay.com"
+  },
+  {
+    "name": "Webydo",
+    "category": "Page builders",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "Webydo is an online website generator that enables users to create websites without coding.",
+      "pricing": [
+        "low",
+        "recurring",
+        "poa"
+      ],
+      "saas": true,
+      "scriptSrc": "global\\.webydo\\.com/"
+    },
+    "icon": "Webydo.png",
+    "website": "https://www.webydo.com"
+  },
+  {
+    "name": "Webyn",
+    "category": "Personalization",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Webyn is a SaaS platform employing AI to analyze website traffic and implement automated, personalized enhancements aimed at improving user experience and potentially increasing conversions for clients.",
+      "dom": "link[href*='files.webyn.ai']",
+      "js": {
+        "WebynInstance": ""
+      },
+      "pricing": [
+        "high",
+        "recurring"
+      ],
+      "saas": true,
+      "scriptSrc": "files\\.webyn\\.ai/"
+    },
+    "icon": "Webyn.png",
+    "website": "https://www.webyn.ai"
+  },
+  {
+    "name": "WebZi",
+    "category": "CMS",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "WebZi is a professional website builder.",
+      "js": {
+        "WebziCart": "",
+        "WebziValidate": ""
+      },
+      "meta": {
+        "generator": "^Webzi\\.ir\\sWebsite\\sBuilder$"
+      },
+      "pricing": [
+        "recurring"
+      ],
+      "saas": true,
+      "scriptSrc": "//webzi\\.ir/"
+    },
+    "icon": "Webzi.png",
+    "website": "https://webzi.ir"
+  },
+  {
+    "name": "Webzie",
+    "category": "CMS",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "Webzie is a website builder optimized for performance.",
+      "meta": {
+        "generator": "^Webzie\\.com\\sWebsite\\sBuilder$"
+      },
+      "pricing": [
+        "low",
+        "recurring"
+      ],
+      "saas": true
+    },
+    "icon": "Webzie.png",
+    "website": "https://www.webzie.com/"
+  },
+  {
+    "name": "Weebly",
+    "category": "CMS",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "Weebly is a website and ecommerce service.",
+      "implies": [
+        "PHP",
+        "MySQL"
+      ],
+      "js": {
+        "_W.configDomain": ""
+      },
+      "pricing": [
+        "low",
+        "recurring",
+        "freemium"
+      ],
+      "saas": true,
+      "scriptSrc": "cdn\\d+\\.editmysite\\.com"
+    },
+    "icon": "Weebly.png",
+    "website": "https://www.weebly.com"
+  },
+  {
+    "name": "WeeBnB",
+    "category": "Reservations & delivery",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "WeeBnB is a rental optimization platform that provides a website for managing and promoting vacation rentals.",
+      "meta": {
+        "generator": "^WeeBnB$"
+      },
+      "saas": true
+    },
+    "icon": "WeeBnB.png",
+    "website": "https://www.weebnb.com"
+  },
+  {
+    "name": "Weekdone",
+    "category": "Miscellaneous",
+    "categoryPriority": 10,
+    "definition": {
+      "description": "Weekdone is a tool for managers and leaders who want to get more insights into their teams and organizations and improve team collaboration and focus.",
+      "pricing": [
+        "freemium",
+        "mid",
+        "recurring",
+        "poa"
+      ],
+      "saas": true,
+      "scripts": "weekdone\\.com"
+    },
+    "icon": "Weekdone.png",
+    "website": "https://weekdone.com"
+  },
+  {
+    "name": "Weezbe",
+    "category": "Ecommerce",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "Weezbe is an ecommerce solution that enables businesses to create and manage online stores.",
+      "pricing": [
+        "low",
+        "recurring",
+        "payg"
+      ],
+      "saas": true,
+      "scriptSrc": "static\\.weezbe\\.com",
+      "scripts": "static\\.weezbe\\.com"
+    },
+    "icon": "Weezbe.png",
+    "website": "https://www.weezbe.com"
+  },
+  {
+    "name": "Weezevent",
+    "category": "Ticket booking",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Weezevent is an online ticketing and event management solution that enables organizers to sell tickets, manage registrations, and track attendance for events.",
+      "pricing": [
+        "freemium",
+        "payg",
+        "poa"
+      ],
+      "saas": true,
+      "scriptSrc": "widget\\.weezevent\\.com/"
+    },
+    "icon": "Weezevent.png",
+    "website": "https://weezevent.com"
+  },
+  {
+    "name": "Wegic",
+    "category": "CMS",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "Wegic is a platform that utilizes artificial intelligence to automate website design, development, and management based on user input.",
+      "js": {
+        "WegicCollect": "",
+        "WegicElementInspector": ""
+      },
+      "pricing": [
+        "low",
+        "recurring"
+      ],
+      "saas": true,
+      "scriptSrc": "cdn\\.wegic\\.ai"
+    },
+    "icon": "Wegic.png",
+    "website": "https://wegic.ai"
+  },
+  {
+    "name": "Weglot",
+    "category": "Translation",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Weglot is a website translation solution facilitating automatic and manual multilingual content management for website owners and developers.",
+      "headers": {
+        "Weglot-Translated": ""
+      },
+      "pricing": [
+        "freemium",
+        "recurring",
+        "low"
+      ],
+      "saas": true,
+      "scriptSrc": [
+        "cdn\\.weglot\\.com",
+        "wp-content/plugins/weglot"
+      ]
+    },
+    "icon": "Weglot.png",
+    "website": "https://www.weglot.com"
+  },
+  {
+    "name": "Wehaa",
+    "category": "Advertising",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Wehaa is a platform providing revenue management and monetization solutions designed to help media companies optimize earnings and streamline their business operations.",
+      "saas": true,
+      "scripts": "\\.aws\\.wehaa\\.net/"
+    },
+    "icon": "Wehaa.png",
+    "website": "https://www.wehaa.com"
+  },
+  {
+    "name": "Welcart",
+    "category": "Ecommerce",
+    "categoryPriority": 1,
+    "definition": {
+      "cookies": {
+        "usces_cookie": ""
+      },
+      "description": "Welcart is a free ecommerce plugin for WordPress with top market share in Japan.",
+      "dom": "link[href*='usces_default.css'],link[href*='usces_default.min.css']",
+      "requires": "WordPress",
+      "scriptSrc": "uscesL10n"
+    },
+    "icon": "Welcart.png",
+    "website": "https://www.welcart.com"
+  },
+  {
+    "name": "WeltPixel Pearl Theme",
+    "category": "Miscellaneous",
+    "categoryPriority": 10,
+    "definition": {
+      "description": "Pearl Theme for Magento 2 by WeltPixel.",
+      "dom": "body.theme-pearl",
+      "implies": "Magento\\;version:2",
+      "js": {
+        "Pearl": ""
+      },
+      "pricing": [
+        "high",
+        "onetime"
+      ]
+    },
+    "icon": "WeltPixel.png",
+    "website": "https://www.weltpixel.com/magento-2-theme-pearl"
+  },
+  {
+    "name": "WEN Themes Education Hub",
+    "category": "WordPress themes",
+    "categoryPriority": 7,
+    "definition": {
+      "description": "WEN Themes Education Hub is a clean and elegant WordPress education theme.",
+      "js": {
+        "EducationHubScreenReaderText": ""
+      },
+      "pricing": [
+        "freemium",
+        "onetime"
+      ],
+      "requires": "WordPress",
+      "scriptSrc": "/wp-content/themes/education-hub(?:-pro)?/"
+    },
+    "icon": "WEN Themes.png",
+    "website": "https://wenthemes.com/item/wordpress-themes/education-hub"
+  },
+  {
+    "name": "WEN Themes Signify Dark",
+    "category": "WordPress themes",
+    "categoryPriority": 7,
+    "definition": {
+      "description": "Signify Dark is a free dark blog and corporate WordPress theme that is trendy, responsive, and dynamic by WEN Themes.",
+      "js": {
+        "signifyOptions": ""
+      },
+      "pricing": [
+        "freemium",
+        "onetime"
+      ],
+      "requires": "WordPress"
+    },
+    "icon": "WEN Themes.png",
+    "website": "https://wenthemes.com/item/wordpress-themes/signify-dark"
+  },
+  {
+    "name": "Wepay",
+    "category": "Payment processors",
+    "categoryPriority": 8,
+    "definition": {
+      "description": "Wepay is a provider of integrated payments processing solutions tailored for platforms, facilitating transaction management across diverse service offerings.",
+      "dom": "link[href*='.wepay.com']",
+      "js": {
+        "WePay": ""
+      },
+      "saas": true,
+      "scriptSrc": "\\.wepay\\.com/"
+    },
+    "icon": "WePay.png",
+    "website": "https://go.wepay.com"
+  },
+  {
+    "name": "Weply",
+    "category": "Live chat",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Weply is a Nordic lead generation chat system designed to enhance lead generation from existing website traffic.",
+      "js": {
+        "$$weply": ""
+      },
+      "pricing": [
+        "poa"
+      ],
+      "saas": true,
+      "scriptSrc": "app\\.weply\\.chat/"
+    },
+    "icon": "Weply.png",
+    "website": "https://weply.chat"
+  },
+  {
+    "name": "WeTravel",
+    "category": "Ticket booking",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "WeTravel is a platform providing booking and payment solutions tailored for travel companies.",
+      "dom": "link[href*='cdn.wetravel.com/']",
+      "pricing": [
+        "freemium",
+        "low",
+        "recurring",
+        "poa"
+      ],
+      "saas": true,
+      "scriptSrc": "\\.wetravel\\.com/"
+    },
+    "icon": "WeTravel.png",
+    "website": "https://www.wetravel.com"
+  },
+  {
+    "name": "WeWeb",
+    "category": "Page builders",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "WeWeb is a no-code front-end builder that allows customers to build on-top of any back-end.",
+      "js": {
+        "wwg_designInfo.wewebPreviewURL": ""
+      },
+      "pricing": [
+        "freemium",
+        "low",
+        "recurring"
+      ],
+      "saas": true
+    },
+    "icon": "WeWeb.png",
+    "website": "https://www.weweb.io"
+  },
+  {
+    "name": "Wfolio",
+    "category": "Photo galleries",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "Wfolio is an online solution designed to help photographers showcase their work and grow their business.",
+      "js": {
+        "initWfolioCard": ""
+      },
+      "pricing": [
+        "low",
+        "recurring"
+      ],
+      "saas": true,
+      "scripts": "\\.wfolio\\.pro"
+    },
+    "icon": "Wfolio.png",
+    "website": "https://wfolio.com"
+  },
+  {
+    "name": "Whatfix",
+    "category": "User onboarding",
+    "categoryPriority": 8,
+    "definition": {
+      "description": "Whatfix is a SaaS based platform which provides in-app guidance and performance support for web applications and software products.",
+      "js": {
+        "_wfx_add_logger": "",
+        "_wfx_settings": "",
+        "wfx_is_playing__": ""
+      },
+      "pricing": [
+        "poa"
+      ],
+      "saas": true,
+      "scriptSrc": "\\.whatfix\\.com/"
+    },
+    "icon": "Whatfix.png",
+    "website": "https://whatfix.com"
+  },
+  {
+    "name": "WhatsApp Business Chat",
+    "category": "Live chat",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "WhatsApp Business is a free to download app available on Android and iPhone using which businesses can connect with their customers.",
+      "dom": "a[href*='api.whatsapp.com/send'], a[href*='web.whatsapp.com/send'], div[class*='wptwa-container'], a[href*='wa.link'][target='_blank'], link[href*='plugins/creame-whatsapp-me']",
+      "scriptSrc": [
+        "/plugins/creame-whatsapp-me.*joinchat\\.min\\.js"
+      ]
+    },
+    "icon": "WhatsApp.png",
+    "website": "https://www.whatsapp.com/business"
+  },
+  {
+    "name": "Wheel of Popups",
+    "category": "Marketing automation",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Wheel of Popups is a tool that triggers an exit-intent popup designed to capture leaving visitors and support conversion optimization.",
+      "js": {
+        "initWheelOfPopups": ""
+      },
+      "pricing": [
+        "mid",
+        "recurring"
+      ],
+      "saas": true,
+      "scriptSrc": "www\\.wheelofpopups\\.com"
+    },
+    "icon": "WheelOfPopups.png",
+    "website": "https://wheelofpopups.com"
+  },
+  {
+    "name": "Wheelio",
+    "category": "Widgets",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Wheelio is gamified pop-up/widget for ecommerce sites.",
+      "pricing": [
+        "low",
+        "recurring"
+      ],
+      "saas": true,
+      "scriptSrc": "wheelioapp\\.azureedge\\.net"
+    },
+    "icon": "Wheelio.png",
+    "website": "https://wheelio-app.com/"
+  },
+  {
+    "name": "Whelp",
+    "category": "Live chat",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Whelp is an AI-based omnichannel customer support platform that provides automated chatbot-driven assistance across multiple communication channels.",
+      "js": {
+        "Whelp.Init": "",
+        "WhelpConfig": ""
+      },
+      "pricing": [
+        "freemium",
+        "low",
+        "recurring",
+        "poa"
+      ],
+      "saas": true,
+      "scriptSrc": "widget\\.getwhelp\\.com"
+    },
+    "icon": "Whelp.png",
+    "website": "https://whelp.co"
+  },
+  {
+    "name": "Wherewolf",
+    "category": "Appointment scheduling",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Wherewolf is a platform that offers capture waivers, facilitates drive bookings, and automates review processes to streamline business operations.",
+      "pricing": [
+        "freemium",
+        "mid",
+        "recurring"
+      ],
+      "saas": true,
+      "scripts": "\\.wherewolf\\.co"
+    },
+    "icon": "Wherewolf.png",
+    "website": "https://getwherewolf.com"
+  },
+  {
+    "name": "Whistl",
+    "category": "Shipping carriers",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Whistl is a postal delivery company operating in the United Kingdom.",
+      "requiresCategory": 6,
+      "text": [
+        "\\bWhistl\\b"
+      ]
+    },
+    "icon": "Whistl.png",
+    "website": "https://www.whistl.co.uk"
+  },
+  {
+    "name": "Whitelabel MD",
+    "category": "Ecommerce",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "White Label MD is a platform for creating ecommerce telemedicine websites with on-demand prescription fulfillment capabilities.",
+      "pricing": [
+        "low",
+        "recurring"
+      ],
+      "saas": true,
+      "scripts": "api\\.whitelabelmd\\.com"
+    },
+    "icon": "WhitelabelMD.png",
+    "website": "https://whitelabelmd.com"
+  },
+  {
+    "name": "Whitespark SEO",
+    "category": "SEO",
+    "categoryPriority": 8,
+    "definition": {
+      "description": "Aims to help improve rankings and drive business via Google Search.",
+      "dom": "script[data-gfspw*='rb.whitespark.ca'], div[data-url*='rb.whitespark.ca']",
+      "pricing": [
+        "high",
+        "recurring",
+        "poa"
+      ],
+      "saas": true
+    },
+    "icon": "Whitespark.png",
+    "website": "https://whitespark.ca/seo-services"
+  },
+  {
+    "name": "WHMCS",
+    "category": "CMS",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "WHMCS is an automation platform that simplifies and automates all aspects of operating an online web hosting and domain registrar business.",
+      "js": {
+        "WHMCS": ""
+      },
+      "oss": true,
+      "pricing": [
+        "low",
+        "recurring"
+      ]
+    },
+    "icon": "WHMCS.png",
+    "website": "https://www.whmcs.com"
+  },
+  {
+    "name": "Wholesale Suite",
+    "category": "Ecommerce",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "Wholesale Suite is a plugin that enables businesses to manage and streamline wholesale operations online, supporting pricing, ordering, and workflow efficiency.",
+      "meta": {
+        "wwp": "^yes$"
+      },
+      "pricing": [
+        "low",
+        "recurring"
+      ],
+      "saas": true,
+      "scripts": "\\.wholesalesuiteplugin\\.com"
+    },
+    "icon": "WholesaleSuite.png",
+    "website": "https://wholesalesuiteplugin.com"
+  },
+  {
+    "name": "Whooshkaa",
+    "category": "Widgets",
+    "categoryPriority": 9,
+    "definition": {
+      "dom": "iframe[src*='whooshkaa.com']"
+    },
+    "icon": "Whooshkaa.png",
+    "website": "https://www.whooshkaa.com"
+  },
+  {
+    "name": "WhosOn",
+    "category": "Live chat",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "WhosOn is a secure live chat and AI platform for managing and automating customer communications.",
+      "js": {
+        "whoson_global": "",
+        "whoson_init": ""
+      },
+      "pricing": [
+        "low",
+        "recurring"
+      ],
+      "saas": true,
+      "scriptSrc": "\\.whoson\\.com/"
+    },
+    "icon": "WhosOn.png",
+    "website": "https://www.whoson.com"
+  },
+  {
+    "name": "Whova",
+    "category": "Appointment scheduling",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Whova is an event management platform supporting in-person, hybrid, and virtual events.",
+      "headers": {
+        "Content-Security-Policy": "whova\\.com"
+      },
+      "pricing": [
+        "poa"
+      ],
+      "saas": true,
+      "scriptSrc": "//whova\\.com/"
+    },
+    "icon": "Whova.png",
+    "website": "https://whova.com"
+  },
+  {
+    "name": "Wicked Reports",
+    "category": "Marketing automation",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Wicked Reports is a marketing analytics platform that provides subscription-based, actionable reports on marketing results at each stage of the customer's journey from first click to sale.",
+      "pricing": [
+        "mid",
+        "recurring",
+        "poa"
+      ],
+      "saas": true,
+      "scriptSrc": "widget\\.wickedreports\\.com/"
+    },
+    "icon": "WickedReports.png",
+    "website": "https://www.wickedreports.com"
+  },
+  {
+    "name": "Widde",
+    "category": "Video players",
+    "categoryPriority": 7,
+    "definition": {
+      "description": "Widde is a platform that enables the use of interactive ecommerce videos on webpages, enhancing the shopping experience and providing businesses with a competitive advantage.",
+      "headers": {
+        "Content-Security-Policy-Report-Only": "\\.widde\\.io"
+      },
+      "pricing": [
+        "mid",
+        "recurring",
+        "poa"
+      ],
+      "saas": true,
+      "scriptSrc": "cdn\\.widde\\.io"
+    },
+    "icon": "Widde.png",
+    "website": "https://widde.io"
+  },
+  {
+    "name": "WideBundle",
+    "category": "Shopify apps",
+    "categoryPriority": 8,
+    "definition": {
+      "description": "WideBundle is a Shopify application that allows a merchant to set up bundles on his store.",
+      "implies": "Shopify",
+      "pricing": [
+        "low",
+        "recurring"
+      ],
+      "saas": true,
+      "scriptSrc": "//widebundle\\.com/"
+    },
+    "icon": "WideBundle.png",
+    "website": "https://en.widebundle.com"
+  },
+  {
+    "name": "Widen",
+    "category": "Digital asset management",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Widen is a digital asset management and product information management solutions provider.",
+      "js": {
+        "WidenSessionTimer": "\\;confidence:50",
+        "WidenUI": "\\;confidence:50"
+      },
+      "pricing": [
+        "high",
+        "recurring"
+      ],
+      "saas": true,
+      "scriptSrc": "assets/\\d+-\\d+/stack/en/widenjs\\.js"
+    },
+    "icon": "Widen.png",
+    "website": "https://www.widen.com"
+  },
+  {
+    "name": "WiderPlanet",
+    "category": "Advertising",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "WiderPlanet is a real-time advertising platform that uses user behavior data to deliver targeted advertisements.",
+      "saas": true,
+      "scriptSrc": "\\.widerplanet\\.com/"
+    },
+    "icon": "WiderPlanet.png",
+    "website": "https://widerplanet.com"
+  },
+  {
+    "name": "WidgetWhats",
+    "category": "Live chat",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "WidgetWhats is a fully customizable chat widget with appearance, text, color, button style and position.",
+      "js": {
+        "wwwa_loaded": ""
+      },
+      "pricing": [
+        "freemium",
+        "low",
+        "recurring"
+      ],
+      "saas": true,
+      "scriptSrc": "\\.widgetwhats\\.com/"
+    },
+    "icon": "WidgetWhats.png",
+    "website": "https://widgetwhats.com"
+  },
+  {
+    "name": "Wigzo",
+    "category": "Marketing automation",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Wigzo is ecommerce marketing automation platform that helps businesses of every size dig deeper into data to find opportunities to increase their sales and revenue.",
+      "js": {
+        "wigzo": ""
+      },
+      "saas": true,
+      "scriptSrc": "app\\.wigzo\\.com"
+    },
+    "icon": "Wigzo.png",
+    "website": "https://www.wigzo.com/"
+  },
+  {
+    "name": "Wijmo",
+    "category": "JavaScript libraries",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Wijmo is a JavaScript UI component library built in TypeScript, for developing lightweight, high-speed HTML5/JavaScript applications with no dependencies, and designed for enterprise use.",
+      "js": {
+        "wijmo": ""
+      },
+      "pricing": [
+        "low",
+        "recurring"
+      ],
+      "saas": true,
+      "scriptSrc": "/Scripts/Acts/Wijmo/wijmo\\.min\\.js\\?v=([\\d]+\\.\\d+)\\;version:\\1"
+    },
+    "icon": "Wijmo.png",
+    "website": "https://developer.mescius.com/wijmo"
+  },
+  {
+    "name": "Wiki.js",
+    "category": "Documentation",
+    "categoryPriority": 2,
+    "definition": {
+      "description": "Wiki.js is a wiki engine running on Node.js and written in JavaScript.",
+      "implies": "Node.js",
+      "js": {
+        "WIKI.$_apolloInitData": "",
+        "WIKI.$apolloProvider": ""
+      },
+      "oss": true
+    },
+    "icon": "Wiki.js.png",
+    "website": "https://js.wiki"
+  },
+  {
+    "name": "Wikit Live Chat",
+    "category": "Live chat",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Wikit Live Chat is a platform that enables the creation of intelligent chatbots, leveraging the capabilities of generative AI to enhance user interactions.",
+      "pricing": [
+        "poa"
+      ],
+      "saas": true,
+      "scriptSrc": "webchat\\.wikit\\.ai"
+    },
+    "icon": "Wikit.png",
+    "website": "https://www.wikit.ai/solution/livechat"
+  },
+  {
+    "name": "WikkaWiki",
+    "category": "Wikis",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "WikkaWiki is an open-source wiki application written in PHP.",
+      "meta": {
+        "generator": "WikkaWiki"
+      }
+    },
+    "icon": "WikkaWiki.png",
+    "website": "https://wikkawiki.org"
+  },
+  {
+    "name": "WildJar",
+    "category": "Analytics",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "WildJar is a call tracking and intelligence platform which helps you understand where your leads are coming from, who is calling you, what your conversations are about and connect that data into other platforms.",
+      "pricing": [
+        "freemium",
+        "payg",
+        "recurring"
+      ],
+      "saas": true,
+      "scriptSrc": "trkcall\\.com/scripts"
+    },
+    "icon": "WildJar.png",
+    "website": "https://www.wildjar.com"
+  },
+  {
+    "name": "WinAds",
+    "category": "Analytics",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Win Ads is a Facebook pixel management app for Shopify that centralizes tracking configuration, event monitoring, and performance optimization within a single interface.",
+      "requires": "Shopify",
+      "saas": true,
+      "scripts": "winads\\.eraofecom\\.org"
+    },
+    "icon": "",
+    "website": "https://eraofecom.org/collections/tech/products/win-ads-manager"
+  },
+  {
+    "name": "Windows CE",
+    "category": "Operating systems",
+    "categoryPriority": 6,
+    "definition": {
+      "description": "Windows CE is an operating system designed for small footprint devices or embedded systems.",
+      "headers": {
+        "Server": "\\bWinCE\\b"
+      }
+    },
+    "icon": "Microsoft.png",
+    "website": "https://microsoft.com"
+  },
+  {
+    "name": "Windows Server",
+    "category": "Operating systems",
+    "categoryPriority": 6,
+    "definition": {
+      "description": "Windows Server is a brand name for a group of server operating systems.",
+      "headers": {
+        "Server": "Win32|Win64"
+      }
+    },
+    "icon": "WindowsServer.png",
+    "website": "https://microsoft.com/windowsserver"
+  },
+  {
+    "name": "WINEAROUND",
+    "category": "Reservations & delivery",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "WINEAROUND is a booking software that enables businesses to manage online and offline reservations, schedule appointments, streamline operations, and enhance customer service for guided tours and activities.",
+      "js": {
+        "_winearoundDefaultLanguage": ""
+      },
+      "pricing": [
+        "freemium",
+        "mid",
+        "recurring"
+      ],
+      "saas": true
+    },
+    "icon": "WineAround.png",
+    "website": "https://winearound.com"
+  },
+  {
+    "name": "WineDirect",
+    "category": "Ecommerce",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "WineDirect is an ecommerce and POS (Point of Sale) platform that is specifically designed for wineries and wine retailers.",
+      "js": {
+        "vin65.checkout": "",
+        "vin65remote": ""
+      },
+      "meta": {
+        "generator": "^WineDirect\\sEcommerce"
+      },
+      "pricing": [
+        "payg"
+      ],
+      "saas": true
+    },
+    "icon": "WineDirect.png",
+    "website": "https://www.winedirect.com"
+  },
+  {
+    "name": "Wink",
+    "category": "Mobile frameworks",
+    "categoryPriority": 8,
+    "definition": {
+      "description": "Wink Toolkit is a JavaScript toolkit used to build mobile web apps.",
+      "js": {
+        "wink.version": "^(.+)$\\;version:\\1"
+      },
+      "scriptSrc": "(?:_base/js/base|wink).*\\.js"
+    },
+    "icon": "Wink.png",
+    "website": "https://winktoolkit.org"
+  },
+  {
+    "name": "WinLocal",
+    "category": "Reviews",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "WinLocal is a monitoring and feedback collection service that helps businesses track reviews and improve visibility on maps and search results.",
+      "pricing": [
+        "low",
+        "recurring"
+      ],
+      "saas": true,
+      "scriptSrc": "api\\.winlocal\\.ru"
+    },
+    "icon": "",
+    "website": "https://winlocal.ru"
+  },
+  {
+    "name": "Winstone Servlet Container",
+    "category": "Web servers",
+    "categoryPriority": 8,
+    "definition": {
+      "headers": {
+        "Server": "Winstone Servlet (?:Container|Engine) v?([\\d.]+)?\\;version:\\1",
+        "X-Powered-By": "Winstone(?:\\/([\\d.]+))?\\;version:\\1"
+      }
+    },
+    "icon": "",
+    "website": "https://winstone.sourceforge.net"
+  },
+  {
+    "name": "Winter CMS",
+    "category": "CMS",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "Winter CMS is an open source content management framework built on the Laravel PHP framework for rapid development.",
+      "implies": "Laravel",
+      "meta": {
+        "author": "^Winter CMS$",
+        "generator": "^Winter CMS$"
+      },
+      "oss": true,
+      "pricing": [
+        "freemium"
+      ],
+      "saas": true
+    },
+    "icon": "WinterCMS.png",
+    "website": "https://wintercms.com"
+  },
+  {
+    "name": "Wipe Analytics",
+    "category": "Analytics",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Wipe Analytics provides user behavior analysis for high-traffic and dynamically generated websites.",
+      "pricing": [
+        "recurring",
+        "high"
+      ],
+      "saas": true,
+      "scriptSrc": "\\.wipe\\.de/wwa\\.js"
+    },
+    "icon": "Wipe Analytics.png",
+    "website": "https://wipe-analytics.de"
+  },
+  {
+    "name": "Wiqhit",
+    "category": "Personalization",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Wiqhit is an online personalization tool that customizes website content to engage visitors and increase conversions through tailored user experiences.",
+      "pricing": [
+        "mid",
+        "recurring"
+      ],
+      "saas": true,
+      "scriptSrc": "\\.wiqhit\\.com/"
+    },
+    "icon": "Wiqhit.png",
+    "website": "https://www.wiqhit.com"
+  },
+  {
+    "name": "Wirecard",
+    "category": "Payment processors",
+    "categoryPriority": 8,
+    "definition": {
+      "description": "Wirecard is a defunct German payment processor and financial services provider.",
+      "js": {
+        "WirecardHPP": "",
+        "WirecardPaymentPage": ""
+      },
+      "pricing": [
+        "payg"
+      ],
+      "saas": true,
+      "scriptSrc": "\\.wirecard\\.com/"
+    },
+    "icon": "Wirecard.png",
+    "website": "https://www.wirecard.com"
+  },
+  {
+    "name": "Wiremo",
+    "category": "Reviews",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Wiremo is a customer review platform designed for eCommerce businesses to collect, manage, and display user-generated feedback.",
+      "js": {
+        "pluginWiremoIntegration": ""
+      },
+      "pricing": [
+        "low",
+        "recurring"
+      ],
+      "saas": true,
+      "scriptSrc": "wapi\\.wiremo\\.co/"
+    },
+    "icon": "Wiremo.png",
+    "website": "https://wiremo.co"
+  },
+  {
+    "name": "Wise Agent",
+    "category": "CRM",
+    "categoryPriority": 5,
+    "definition": {
+      "description": "Wise Agent is a real estate CRM platform that helps manage contacts and automate workflows.",
+      "pricing": [
+        "poa"
+      ],
+      "saas": true,
+      "scripts": "\\.wiseagent\\.com"
+    },
+    "icon": "WiseAgent.png",
+    "website": "https://wiseagent.com"
+  },
+  {
+    "name": "Wisepops",
+    "category": "Widgets",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Wisepops is an intelligent popup and marketing automation system that offers marketers a single platform from which to create and manage website popups.",
+      "js": {
+        "WisePopsObject": "",
+        "wisepops._api": ""
+      },
+      "pricing": [
+        "low",
+        "recurring"
+      ],
+      "saas": true,
+      "scriptSrc": "loader\\.wisepops\\.com/get-loader\\.js"
+    },
+    "icon": "Wisepops.png",
+    "website": "https://wisepops.com"
+  },
+  {
+    "name": "WiserNotify",
+    "category": "Personalization",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "WiserNotify is a platform offering social proof and FOMO features for ecommerce sites.",
+      "dom": "link[href*='app.wisernotify.com/']",
+      "js": {
+        "wiser": ""
+      },
+      "pricing": [
+        "low",
+        "recurring",
+        "poa",
+        "freemium"
+      ],
+      "saas": true
+    },
+    "icon": "WiserNotify.png",
+    "website": "https://wisernotify.com"
+  },
+  {
+    "name": "Wisetracker",
+    "category": "Analytics",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Wisetracker is a behavioral analytics and marketing automation tool.",
+      "js": {
+        "DOP_SDK_CONF.adClkEndPoint": "\\.analytics\\.wisetracker\\.co\\.kr",
+        "DOT_ADCLK_ENDPOINT": "\\.analytics\\.wisetracker\\.co\\.kr"
+      },
+      "pricing": [
+        "freemium",
+        "mid",
+        "recurring",
+        "payg"
+      ],
+      "saas": true,
+      "scripts": "\\.wisetracker\\.co\\.kr"
+    },
+    "icon": "Wisetracker.png",
+    "website": "https://www.wisetracker.co.kr"
+  },
+  {
+    "name": "Wishi",
+    "category": "Personalization",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Wishi is a curation and personalization platform that enhances online sales by providing embedded personal styling at scale.",
+      "js": {
+        "Wishi.analytics": "",
+        "WishiAPI": "",
+        "WishiSDKVersion": "([\\d\\.]+)\\;version:\\1"
+      },
+      "pricing": [
+        "mid",
+        "recurring"
+      ],
+      "saas": true,
+      "scripts": "www\\.wishi\\.me"
+    },
+    "icon": "Wishi.png",
+    "website": "https://wishi.me"
+  },
+  {
+    "name": "Wishlist King",
+    "category": "Shopify apps",
+    "categoryPriority": 8,
+    "definition": {
+      "description": "Wishlist King is a Shopify app which helps you to add your favorite products or share the wishlist with your friends built by Appmate.",
+      "js": {
+        "Appmate.version": "([\\d\\.]+)\\;version:\\1\\;confidence:1",
+        "Appmate.wk": ""
+      },
+      "pricing": [
+        "freemium",
+        "low",
+        "recurring"
+      ],
+      "requires": "Shopify",
+      "saas": true
+    },
+    "icon": "Wishlist King.png",
+    "website": "https://appmate.io"
+  },
+  {
+    "name": "Wishloop",
+    "category": "Marketing automation",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Wishloop is a lead generation platform that enables the creation of marketing campaigns without coding, using structured workflows and tools designed to support conversion-focused data collection.",
+      "pricing": [],
+      "saas": true,
+      "scriptSrc": "app\\.wishloop\\.com/"
+    },
+    "icon": "Wishloop.png",
+    "website": "https://wishloop.com"
+  },
+  {
+    "name": "Wistia",
+    "category": "Video players",
+    "categoryPriority": 7,
+    "definition": {
+      "description": "Wistia is designed exclusively to serve companies using video on their websites for marketing, support, and sales.",
+      "js": {
+        "Wistia": "",
+        "wistiaEmbeds": "",
+        "wistiaUtils": ""
+      },
+      "pricing": [
+        "freemium",
+        "mid",
+        "recurring"
+      ],
+      "saas": true,
+      "scriptSrc": "\\.wistia\\.com"
+    },
+    "icon": "Wistia.png",
+    "website": "https://wistia.com"
+  },
+  {
+    "name": "wisyCMS",
+    "category": "CMS",
+    "categoryPriority": 1,
+    "definition": {
+      "meta": {
+        "generator": "^wisy CMS[ v]{0,3}([0-9.,]*)\\;version:\\1"
+      }
+    },
+    "icon": "wisyCMS.png",
+    "website": "https://wisy.3we.de"
+  },
+  {
+    "name": "Witbooking",
+    "category": "Reservations & delivery",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Witbooking is a hotel booking engine that enables the management of reservations, availability, and pricing through an online platform.",
+      "dom": "form[action*='engine.witbooking.com']",
+      "pricing": [
+        "mid",
+        "recurring",
+        "payg"
+      ],
+      "saas": true,
+      "scriptSrc": "www\\.witbooking\\.com"
+    },
+    "icon": "Witbooking.png",
+    "website": "https://www.witbooking.com"
+  },
+  {
+    "name": "With Reach",
+    "category": "Cross border ecommerce",
+    "categoryPriority": 6,
+    "definition": {
+      "description": "With Reach is a fintech/payments service provider that helps retailers connect with customers around the world.",
+      "pricing": [
+        "payg"
+      ],
+      "saas": true,
+      "scriptSrc": [
+        "\\.rch\\.io/",
+        "checkout\\.gointerpay\\.net"
+      ]
+    },
+    "icon": "With Reach.png",
+    "website": "https://www.withreach.com"
+  },
+  {
+    "name": "Wix",
+    "category": "CMS",
+    "categoryPriority": 1,
+    "definition": {
+      "cookies": {
+        "Domain": "\\.wix\\.com"
+      },
+      "description": "Wix provides cloud-based web development services, allowing users to create HTML5 websites and mobile sites.",
+      "headers": {
+        "X-Wix-Renderer-Server": "",
+        "X-Wix-Request-Id": "",
+        "X-Wix-Server-Artifact-Id": ""
+      },
+      "implies": "React",
+      "js": {
+        "wixBiSession": "",
+        "wixPerformanceMeasurements": ""
+      },
+      "meta": {
+        "generator": "Wix\\.com Website Builder"
+      },
+      "pricing": [
+        "low",
+        "recurring"
+      ],
+      "saas": true,
+      "scriptSrc": "static\\.parastorage\\.com"
+    },
+    "icon": "Wix.png",
+    "website": "https://www.wix.com"
+  },
+  {
+    "name": "Wix Answers",
+    "category": "Live chat",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Wix Answers is a cloud-based help desk software.",
+      "dom": "iframe[src*='.wixanswers.com/']",
+      "pricing": [
+        "recurring",
+        "payg"
+      ],
+      "saas": true,
+      "scriptSrc": "\\.wixanswers\\.com/"
+    },
+    "icon": "Wix Answers.png",
+    "website": "https://www.wixanswers.com"
+  },
+  {
+    "name": "Wix eCommerce",
+    "category": "Ecommerce",
+    "categoryPriority": 1,
+    "definition": {
+      "dom": {
+        "#wix-viewer-model": {
+          "text": "wixstores"
+        }
+      },
+      "implies": "Wix",
+      "pricing": [
+        "low",
+        "recurring"
+      ],
+      "saas": true,
+      "scripts": "static\\.wixstatic\\.com"
+    },
+    "icon": "Wix.png",
+    "website": "https://www.wix.com/freesitebuilder/tae-store"
+  },
+  {
+    "name": "Wized",
+    "category": "Page builders",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "Wized is a web application builder that enables the creation of apps without requiring any coding knowledge.",
+      "js": {
+        "Wized.data": "",
+        "wized_config": "",
+        "wized_config_dev": ""
+      },
+      "requires": "Webflow",
+      "saas": true
+    },
+    "icon": "Wized.png",
+    "website": "https://www.wized.io"
+  },
+  {
+    "name": "WiziShop",
+    "category": "Ecommerce",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "WiziShop is an ecommerce solution provider.",
+      "headers": {
+        "Server": "^WiziServer$"
+      },
+      "js": {
+        "WIZIBLOCK_ARRAY": "",
+        "wiziblocks_list": "",
+        "wsCfg.bNavAjust": ""
+      },
+      "pricing": [
+        "mid",
+        "recurring"
+      ],
+      "saas": true
+    },
+    "icon": "WiziShop.png",
+    "website": "https://wizishop.com"
+  },
+  {
+    "name": "WizSoft",
+    "category": "Search engines",
+    "categoryPriority": 4,
+    "definition": {
+      "description": "WizSoft is a search engine designed for embedding in ecommerce websites and other platforms where data are stored in records.",
+      "saas": true,
+      "scriptSrc": "\\.wizsoft\\.com/"
+    },
+    "icon": "",
+    "website": "https://www.wizsoft.com"
+  },
+  {
+    "name": "Wizzy",
+    "category": "Search engines",
+    "categoryPriority": 4,
+    "definition": {
+      "description": "Wizzy is a tool that simplifies ecommerce site search, enabling users to find relevant products, pages, and information.",
+      "js": {
+        "WizzyFrontend": "",
+        "foundWizzyConfig": "",
+        "wizzyConfig.analytics": "",
+        "wizzyScriptLoaded": ""
+      },
+      "pricing": [
+        "mid",
+        "recurring"
+      ],
+      "saas": true
+    },
+    "icon": "Wizzy.png",
+    "website": "https://wizzy.ai"
+  },
+  {
+    "name": "Wobily",
+    "category": "Ecommerce",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "Wobily is an Israel-based store builder system for creating and managing online shops.",
+      "pricing": [
+        "low",
+        "recurring"
+      ],
+      "saas": true,
+      "scriptSrc": "cdnw\\.wobily\\.com/"
+    },
+    "icon": "Wobily.png",
+    "website": "https://www.wobily.com"
+  },
+  {
+    "name": "Wodify",
+    "category": "CRM",
+    "categoryPriority": 5,
+    "definition": {
+      "description": "Wodify is a gym management software.",
+      "js": {
+        "validateWodifyLeadForm": ""
+      },
+      "pricing": [
+        "low",
+        "recurring"
+      ],
+      "saas": true,
+      "scripts": "wodify\\.com"
+    },
+    "icon": "Wodify.png",
+    "website": "https://www.wodify.com"
+  },
+  {
+    "name": "Wolfeo",
+    "category": "Marketing automation",
+    "categoryPriority": 9,
+    "definition": {
+      "cookies": {
+        "wolfeo_new_session_5": ""
+      },
+      "description": "Wolfeo is an online platform for selling digital products and services, catering to coaches, consultants, and entrepreneurs.",
+      "pricing": [
+        "mid",
+        "recurring"
+      ],
+      "saas": true
+    },
+    "icon": "Wolfeo.png",
+    "website": "https://wolfeo.fr"
+  },
+  {
+    "name": "WolframAlpha",
+    "category": "Widgets",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "WolframAlpha is a tool that integrates live computational knowledge into blogs or websites.",
+      "js": {
+        "WolframAlphaWidget": ""
+      },
+      "saas": true
+    },
+    "icon": "WolframAlpha.png",
+    "website": "https://www.wolframalpha.com/widgets"
+  },
+  {
+    "name": "Wolters Kluwer",
+    "category": "Page builders",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "Wolters Kluwer is a site builder designed for tax professionals to create and manage websites tailored to their practice needs.",
+      "meta": {
+        "GENERATOR": "^Designed by CCH Site Builder$"
+      },
+      "saas": true,
+      "scriptSrc": "www\\.cchwebsites\\.com/"
+    },
+    "icon": "WoltersKluwer.png",
+    "website": "https://www.cchwebsites.com"
+  },
+  {
+    "name": "Woltlab Community Framework",
+    "category": "CMS",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "WoltLab Community Framework is a modular and extensible software platform designed for building and managing online communities with features like forums, blogs, and galleries.",
+      "implies": "PHP",
+      "scriptSrc": "WCF\\..*\\.js"
+    },
+    "icon": "Woltlab Community Framework.png",
+    "website": "https://www.woltlab.com"
+  },
+  {
+    "name": "Wonder",
+    "category": "Analytics",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Wonder is an analytics and marketing tool that uses offline and online data to implement optimal marketing strategies aimed at achieving website goals, such as conversions.",
+      "js": {
+        "vmwondertracking": ""
+      },
+      "saas": true,
+      "scriptSrc": "\\.wonder-ma\\.com/"
+    },
+    "icon": "Wonder.png",
+    "website": "https://www.wonder-ma.com"
+  },
+  {
+    "name": "WooChat",
+    "category": "Marketing automation",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "WooChat is a marketing automation tool that helps store owners to grow their business.",
+      "dom": "link[href*='app.woochat.io/']",
+      "js": {
+        "woochat_wa_chat_init": ""
+      },
+      "pricing": [
+        "freemium",
+        "low",
+        "recurring"
+      ],
+      "saas": true
+    },
+    "icon": "WooChat.png",
+    "website": "https://woochat.io"
+  },
+  {
+    "name": "WooCommerce",
+    "category": "Ecommerce",
+    "categoryPriority": 1,
+    "definition": {
+      "cookies": {
+        "woocommerce_recently_viewed": ""
+      },
+      "description": "WooCommerce is an open-source WordPress plugin for managing products, carts, checkout, and online orders.",
+      "dom": ".woocommerce, .woocommerce-no-js, link[rel*='woocommerce']",
+      "js": {
+        "wc_add_to_cart_params": "",
+        "woocommerce_params": ""
+      },
+      "meta": {
+        "generator": "WooCommerce ([\\d.]+)\\;version:\\1"
+      },
+      "oss": true,
+      "requires": "WordPress",
+      "scriptSrc": [
+        "woocommerce",
+        "/woocommerce(?:\\.min)?\\.js(?:\\?ver=([0-9.]+))?\\;version:\\1"
+      ]
+    },
+    "icon": "WooCommerce.png",
+    "website": "https://woocommerce.com"
+  },
+  {
+    "name": "WooCommerce Blocks",
+    "category": "WordPress plugins",
+    "categoryPriority": 8,
+    "definition": {
+      "description": "WooCommerce Blocks offers a range of Gutenberg blocks you can use to build and customize a site.",
+      "dom": {
+        "link[href*='/wp-content/plugins/woo-gutenberg-products-block/']": {
+          "attributes": {
+            "href": "/wp-content/plugins/woo-gutenberg-products-block/.+\\.css(?:\\?ver=(\\d+(?:\\.\\d+)+))?\\;version:\\1"
+          }
+        }
+      },
+      "oss": true,
+      "requires": [
+        "WordPress",
+        "WooCommerce"
+      ]
+    },
+    "icon": "WooCommerce Blocks.png",
+    "website": "https://github.com/woocommerce/woocommerce-gutenberg-products-block"
+  },
+  {
+    "name": "WooCommerce Multilingual",
+    "category": "WordPress plugins",
+    "categoryPriority": 8,
+    "definition": {
+      "description": "WooCommerce Multilingual plugin makes it possible to run fully multilingual ecommerce sites using WooCommerce and WPML.",
+      "requires": [
+        "WordPress",
+        "WooCommerce"
+      ],
+      "scriptSrc": "/wp-content/plugins/woocommerce-multilingual/.+\\.js(?:\\?ver=(\\d+(?:\\.\\d+)+))?\\;version:\\1"
+    },
+    "icon": "WooCommerce Multilingual.png",
+    "website": "https://wordpress.org/plugins/woocommerce-multilingual"
+  },
+  {
+    "name": "WooCommerce PayPal Checkout Payment Gateway",
+    "category": "WordPress plugins",
+    "categoryPriority": 8,
+    "definition": {
+      "description": "WooCommerce PayPal Checkout Payment Gateway is a WordPress plugin which allows you to securely sell your products and subscriptions online using in-context checkout.",
+      "dom": "link[href*='/wp-content/plugins/woocommerce-gateway-paypal-express-checkout/']",
+      "implies": "PayPal",
+      "oss": true,
+      "pricing": [
+        "freemium"
+      ],
+      "requires": "WordPress",
+      "scriptSrc": "/wp-content/plugins/woocommerce-gateway-paypal-express-checkout/.+\\.js(?:\\?ver=(\\d+(?:\\.\\d+)+))?\\;version:\\1"
+    },
+    "icon": "WooCommerce PayPal.png",
+    "website": "https://github.com/woocommerce/woocommerce-gateway-paypal-express-checkout"
+  },
+  {
+    "name": "WooCommerce PayPal Payments",
+    "category": "WordPress plugins",
+    "categoryPriority": 8,
+    "definition": {
+      "description": "WooCommerce PayPal Payments is a latest WordPress plugin with most complete payment processing solution.",
+      "dom": "link[href*='/wp-content/plugins/woocommerce-paypal-payments/']",
+      "implies": "PayPal",
+      "oss": true,
+      "requires": "WordPress",
+      "scriptSrc": "/wp-content/plugins/woocommerce-paypal-payments/.+\\.js(?:\\?ver=(\\d+(?:\\.\\d+)+))?\\;version:\\1"
+    },
+    "icon": "WooCommerce PayPal.png",
+    "website": "https://github.com/woocommerce/woocommerce-paypal-payments"
+  },
+  {
+    "name": "WooCommerce Stripe Payment Gateway",
+    "category": "WordPress plugins",
+    "categoryPriority": 8,
+    "definition": {
+      "description": "WooCommerce Stripe Payment Gateway plugin extends WooCommerce allowing you to take payments directly on a store via Stripe’s API.",
+      "dom": "link[href*='/wp-content/plugins/woocommerce-gateway-stripe/']",
+      "implies": "Stripe",
+      "pricing": [
+        "freemium"
+      ],
+      "requires": "WordPress",
+      "scriptSrc": "/wp-content/plugins/woocommerce-gateway-stripe/"
+    },
+    "icon": "WooCommerce Stripe Payment Gateway.png",
+    "website": "https://woocommerce.com/products/stripe"
+  },
+  {
+    "name": "WooCommerce Subscriptions",
+    "category": "WordPress plugins",
+    "categoryPriority": 8,
+    "definition": {
+      "description": "WooCommerce Subscriptions primarily allows you to create and sell subscription products from your WooCommerce shop.",
+      "dom": "link[href*='/wp-content/plugins/woocommerce-subscriptions/']",
+      "implies": "WooCommerce",
+      "pricing": [
+        "low",
+        "recurring"
+      ],
+      "requires": "WordPress"
+    },
+    "icon": "WooCommerce.png",
+    "website": "https://woocommerce.com/products/woocommerce-subscriptions"
+  },
+  {
+    "name": "Woodmart",
+    "category": "WordPress themes",
+    "categoryPriority": 7,
+    "definition": {
+      "description": "Woodmart is a multipurpose WordPress theme offering for website creation and customization.",
+      "js": {
+        "woodmartThemeModule": "",
+        "woodmart_settings": ""
+      },
+      "pricing": [
+        "onetime"
+      ],
+      "requires": "WordPress",
+      "saas": true
+    },
+    "icon": "Woodmart.png",
+    "website": "https://woodmart.xtemos.com"
+  },
+  {
+    "name": "WookMark",
+    "category": "JavaScript libraries",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "WookMark is a plugin for laying out elements of varying heights in a column-based grid.",
+      "js": {
+        "Wookmark": ""
+      },
+      "oss": true,
+      "requires": "jQuery",
+      "scriptSrc": "wookmark\\.min\\.js(?:\\?ver=([\\d\\.]+))?\\;version:\\1"
+    },
+    "icon": "WookMark.png",
+    "website": "https://wookmark.com"
+  },
+  {
+    "name": "Woopra",
+    "category": "Analytics",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Woopra is a customer journey and product analytics software tool that helps businesses track user behavior and analyze customer interactions in real-time.",
+      "pricing": [
+        "freemium",
+        "high",
+        "recurring"
+      ],
+      "saas": true,
+      "scriptSrc": "static\\.woopra\\.com"
+    },
+    "icon": "Woopra.png",
+    "website": "https://www.woopra.com"
+  },
+  {
+    "name": "Woorise",
+    "category": "Marketing automation",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Woorise is a marketing platform that enables the creation of lead generation landing pages.",
+      "dom": "script#woorise-embed-js-after",
+      "pricing": [
+        "low",
+        "recurring"
+      ],
+      "saas": true
+    },
+    "icon": "Woorise.png",
+    "website": "https://woorise.com"
+  },
+  {
+    "name": "Woosmap",
+    "category": "Maps",
+    "categoryPriority": 6,
+    "definition": {
+      "description": "Woosmap is a store locator widget that displays nearby business locations on a map and provides search, filtering, and geolocation features for websites and applications.",
+      "pricing": [
+        "freemium",
+        "poa"
+      ],
+      "saas": true,
+      "scripts": "\\.woosmap\\.com"
+    },
+    "icon": "Woosmap.png",
+    "website": "https://www.woosmap.com"
+  },
+  {
+    "name": "Woostify",
+    "category": "WordPress themes",
+    "categoryPriority": 7,
+    "definition": {
+      "description": "Woostify is fast, lightweight, responsive and flexible WooCommerce theme built with SEO, speed, and usability in mind.",
+      "implies": "WooCommerce",
+      "js": {
+        "woostifyConditionScrolling": "",
+        "woostify_woocommerce_general": ""
+      },
+      "pricing": [
+        "freemium",
+        "low",
+        "recurring"
+      ],
+      "requires": "WordPress",
+      "scriptSrc": "/wp-content/themes/woostify/"
+    },
+    "icon": "Woostify.png",
+    "website": "https://woostify.com"
+  },
+  {
+    "name": "Wootric",
+    "category": "Customer data platform",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Wootric is a customer feedback platform designed to enhance customer experience management for digital applications and B2B SaaS.",
+      "pricing": [
+        "poa"
+      ],
+      "saas": true,
+      "scriptSrc": "\\.wootric\\.com",
+      "scripts": "\\.wootric\\.com"
+    },
+    "icon": "Wootric.png",
+    "website": "https://www.wootric.com"
+  },
+  {
+    "name": "WoowUp",
+    "category": "CRM",
+    "categoryPriority": 5,
+    "definition": {
+      "description": "WoowUp is a tool of CRM and predictive marketing.",
+      "js": {
+        "WU._trackProductVTEXField": ""
+      },
+      "pricing": [
+        "poa"
+      ],
+      "saas": true,
+      "scriptSrc": "assets-cdn\\.woowup\\.com/"
+    },
+    "icon": "WoowUp.png",
+    "website": "https://www.woowup.com"
+  },
+  {
+    "name": "Word of Mouth",
+    "category": "Reviews",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Word of Mouth is a feedback platform that allows users to compare reviews and ratings for various services and businesses.",
+      "saas": true,
+      "scriptSrc": "www\\.womo\\.com\\.au/"
+    },
+    "icon": "WOMO.png",
+    "website": "https://www.wordofmouth.com.au"
+  },
+  {
+    "name": "WordAds",
+    "category": "Advertising",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "WordAds is an advertising platform run by Automatic that allows bloggers and website owners to place advertisements on their blogs and websites.",
+      "dom": "link[href*='.pubmine.com']",
+      "pricing": [
+        "freemium",
+        "payg"
+      ],
+      "saas": true,
+      "scriptSrc": "\\.pubmine\\.com/"
+    },
+    "icon": "WordAds.png",
+    "website": "https://wordads.co"
+  },
+  {
+    "name": "Wordfence",
+    "category": "WordPress plugins",
+    "categoryPriority": 8,
+    "definition": {
+      "description": "Wordfence is a security plugin for sites that use WordPress.",
+      "js": {
+        "wordfenceAJAXWatcher": ""
+      },
+      "pricing": [
+        "freemium",
+        "low",
+        "recurring"
+      ],
+      "requires": "WordPress",
+      "scriptSrc": "/wp-content/plugins/wordfence/.+admin\\.ajaxWatcher\\.\\d+\\.js(?:\\?ver=(\\d+(?:\\.\\d+)+))?\\;version:\\1"
+    },
+    "icon": "Wordfence.png",
+    "website": "https://www.wordfence.com"
+  },
+  {
+    "name": "Wordfence Login Security",
+    "category": "WordPress plugins",
+    "categoryPriority": 8,
+    "definition": {
+      "description": "Wordfence Login Security contains a subset of the functionality found in the full Wordfence plugin: Two-factor Authentication, XML-RPC Protection and Login Page CAPTCHA.",
+      "pricing": [
+        "freemium",
+        "low",
+        "recurring"
+      ],
+      "requires": "WordPress",
+      "scriptSrc": "/wp-content/plugins/wordfence/.+login\\.\\d+\\.js(?:\\?ver=(\\d+(?:\\.\\d+)+))?\\;version:\\1"
+    },
+    "icon": "Wordfence.png",
+    "website": "https://www.wordfence.com"
+  },
+  {
+    "name": "WordLift",
+    "category": "SEO",
+    "categoryPriority": 8,
+    "definition": {
+      "description": "WordLift is an AI tool that analyzes content, identifies key business topics, and enables the insertion of semantic markup without needing technical skills.",
+      "pricing": [
+        "mid",
+        "recurring",
+        "poa"
+      ],
+      "saas": true,
+      "scriptSrc": "cloud\\.wordlift\\.io/"
+    },
+    "icon": "WordLift.png",
+    "website": "https://wordlift.io"
+  },
+  {
+    "name": "WordPress",
+    "category": "CMS",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "WordPress is an open-source CMS written in PHP for publishing websites, blogs, and online stores.",
+      "dom": "div[class*='wp-block-group'] > div[class*='wp-block-'], link[rel=stylesheet][href*='/wp-content/'], link[rel=stylesheet][href*='/wp-includes/'], link[href*='.wp.com']",
+      "headers": {
+        "X-Pingback": "/xmlrpc\\.php$",
+        "X-Redirect-By": "WordPress",
+        "link": "rel=\"https://api\\.w\\.org/\""
+      },
+      "implies": [
+        "PHP",
+        "MySQL"
+      ],
+      "js": {
+        "wp.ajax": "",
+        "wp.receiveEmbedMessage": "",
+        "wp_username": "",
+        "wpb_prepare_tab_content": ""
+      },
+      "meta": {
+        "generator": "^WordPress(?: ([\\d.]+))?\\;version:\\1",
+        "shareaholic:wp_version": ""
+      },
+      "oss": true,
+      "pricing": [
+        "low",
+        "recurring",
+        "freemium"
+      ],
+      "saas": true,
+      "scriptSrc": "/(?:wp-(?:content|includes)|wp-embed\\.min\\.js|wp-static\\.assets\\.sh)/"
+    },
+    "icon": "WordPress.png",
+    "website": "https://wordpress.org"
+  },
+  {
+    "name": "WordPress Default",
+    "category": "WordPress themes",
+    "categoryPriority": 7,
+    "definition": {
+      "description": "WordPress Default is a default WordPress theme.",
+      "dom": "link[href*='/wp-content/themes/default/']",
+      "pricing": [
+        "freemium"
+      ],
+      "requires": "WordPress",
+      "scriptSrc": "/wp-content/themes/default/"
+    },
+    "icon": "WordPress.png",
+    "website": "https://wordpress.org/themes/default"
+  },
+  {
+    "name": "WordPress Multisite",
+    "category": "Hosting",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "A multisite network is a collection of sites that all share the same WordPress installation core files.",
+      "dom": {
+        "figure[style*='wp-content/uploads']": {
+          "attributes": {
+            "style": "wp-content/uploads/sites/\\d+"
+          }
+        },
+        "img[src*='wp-content/uploads'], img[srcset*='wp-content/uploads'], source[srcset*='wp-content/uploads']": {
+          "attributes": {
+            "src": "wp-content/uploads/sites/\\d+",
+            "srcset": "wp-content/uploads/sites/\\d+"
+          }
+        },
+        "style": {
+          "text": "wp-content/uploads/sites/\\d+"
+        }
+      },
+      "oss": true,
+      "requires": "WordPress"
+    },
+    "icon": "WordPress.png",
+    "website": "https://wordpress.org/documentation/article/create-a-network/"
+  },
+  {
+    "name": "WordPress Popular Posts",
+    "category": "WordPress plugins",
+    "categoryPriority": 8,
+    "definition": {
+      "description": "WordPress Popular Posts is a plugin for the WordPress content management system that allows users to display a widget or shortcode featuring a list of the most popular posts on their website based on criteria such as pageviews or comments.",
+      "headers": {
+        "WordPressPopularPosts": ""
+      },
+      "requires": "WordPress",
+      "scriptSrc": "/wp-content/plugins/wordpress-popular-posts/.+wpp\\.min\\.js(?:\\?ver=(\\d+(?:\\.\\d+)+))?\\;version:\\1"
+    },
+    "icon": "WordPress Popular Posts.png",
+    "website": "https://wordpress.org/plugins/wordpress-popular-posts/"
+  },
+  {
+    "name": "WordPress Project Manager",
+    "category": "Development",
+    "categoryPriority": 2,
+    "definition": {
+      "description": "WordPress Project Manager is an open-source project management tool designed to organize tasks and ensure timely project delivery.",
+      "oss": true,
+      "pricing": [
+        "low",
+        "recurring",
+        "onetime"
+      ],
+      "requires": "WordPress",
+      "saas": true,
+      "scriptSrc": "/wp-content/plugins/wedevs-project-manager/"
+    },
+    "icon": "WPProjectManager.png",
+    "website": "https://wedevs.com/wp-project-manager-pro"
+  },
+  {
+    "name": "WordPress Super Cache",
+    "category": "Caching",
+    "categoryPriority": 7,
+    "definition": {
+      "description": "WordPress Super Cache is a static caching plugin for WordPress.",
+      "headers": {
+        "WP-Super-Cache": ""
+      },
+      "requires": "WordPress"
+    },
+    "icon": "wp_super_cache.png",
+    "website": "https://z9.io/wp-super-cache/"
+  },
+  {
+    "name": "WordPress VIP",
+    "category": "PaaS",
+    "categoryPriority": 8,
+    "definition": {
+      "description": "WordPress VIP is a managed hosting platform for WordPress.",
+      "headers": {
+        "x-powered-by": "^WordPress VIP|wpvip\\.com"
+      },
+      "implies": [
+        "WordPress"
+      ]
+    },
+    "icon": "wpvip.png",
+    "website": "https://wpvip.com"
+  },
+  {
+    "name": "WordPress.com",
+    "category": "PaaS",
+    "categoryPriority": 8,
+    "definition": {
+      "description": "WordPress.com is a platform for self-publishing that is popular for blogging and other works.",
+      "headers": {
+        "host-header": "WordPress\\.com"
+      },
+      "implies": [
+        "WordPress"
+      ],
+      "js": {
+        "WordPressPopularPosts": ""
+      }
+    },
+    "icon": "WordPress.png",
+    "website": "https://wordpress.com"
+  },
+  {
+    "name": "Workable",
+    "category": "Recruitment & staffing",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Workable is the hiring solution.",
+      "js": {
+        "webpackChunk_workable_candidate": ""
+      },
+      "pricing": [
+        "mid",
+        "recurring"
+      ],
+      "saas": true
+    },
+    "icon": "Workable.png",
+    "website": "https://www.workable.com"
+  },
+  {
+    "name": "Workadu",
+    "category": "CRM",
+    "categoryPriority": 5,
+    "definition": {
+      "description": "Workadu is a business management system designed to simplify operations and streamline processes for businesses.",
+      "pricing": [
+        "freemium",
+        "low",
+        "recurring"
+      ],
+      "saas": true,
+      "scriptSrc": "app\\.workadu\\.com"
+    },
+    "icon": "Workadu.png",
+    "website": "https://www.workadu.com"
+  },
+  {
+    "name": "Workarea",
+    "category": "Ecommerce",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "Workarea is a SaaS ecommerce platform for medium to large businesses.",
+      "implies": [
+        "Ruby on Rails",
+        "MongoDB",
+        "Elasticsearch"
+      ],
+      "js": {
+        "WEBLINC.cartCount": "",
+        "workarea": ""
+      },
+      "pricing": [
+        "high",
+        "recurring"
+      ],
+      "saas": true
+    },
+    "icon": "Workarea.png",
+    "website": "https://www.workarea.com"
+  },
+  {
+    "name": "Workbooks",
+    "category": "CRM",
+    "categoryPriority": 5,
+    "definition": {
+      "description": "Workbooks is a platform that helps manage sales leads, automate tasks, and track marketing efforts from advertisements to invoices.",
+      "pricing": [
+        "low",
+        "recurring"
+      ],
+      "saas": true,
+      "scriptSrc": "secure\\.workbooks\\.com"
+    },
+    "icon": "Workbooks.png",
+    "website": "https://www.workbooks.com"
+  },
+  {
+    "name": "Workday",
+    "category": "CRM",
+    "categoryPriority": 5,
+    "definition": {
+      "description": "Workday is an enterprise cloud platform that provides solutions for finance, human resources, and business planning.",
+      "js": {
+        "workday.appRoot": "",
+        "workdayMessages": ""
+      },
+      "saas": true,
+      "scriptSrc": "www\\.myworkday\\.com"
+    },
+    "icon": "Workday.png",
+    "website": "https://www.workday.com"
+  },
+  {
+    "name": "WORKetc",
+    "category": "CRM",
+    "categoryPriority": 5,
+    "definition": {
+      "description": "WORKetc is a cloud computing platform offering web-based CRM, project management, and collaboration tools.",
+      "dom": "iframe[src*='.worketc.com/']",
+      "pricing": [
+        "mid",
+        "recurring"
+      ],
+      "saas": true,
+      "scriptSrc": "\\.worketc\\.com"
+    },
+    "icon": "WORKetc.png",
+    "website": "https://www.worketc.com"
+  },
+  {
+    "name": "Workstand",
+    "category": "Ecommerce",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "Workstand is a marketing and ecommerce solution designed for bike shops.",
+      "meta": {
+        "author": "^SmartEtailing Inc$"
+      },
+      "saas": true,
+      "scriptSrc": "smartetailing\\.piwik\\.pro/"
+    },
+    "icon": "Workstand.png",
+    "website": "https://workstand.com"
+  },
+  {
+    "name": "World4You",
+    "category": "Hosting",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "World4You operates homepage and domain solutions.",
+      "dns": {
+        "SOA": "ns\\d+\\.world4you\\.at"
+      },
+      "pricing": [
+        "low",
+        "recurring"
+      ]
+    },
+    "icon": "World4You.png",
+    "website": "https://www.world4you.com"
+  },
+  {
+    "name": "WorldPay",
+    "category": "Payment processors",
+    "categoryPriority": 8,
+    "definition": {
+      "description": "WorldPay is a merchant services and payment processing provider offering a payment gateway for online transactions.",
+      "dom": "img[src*='secure.worldpay.com'], img[alt='Powered by WorldPay'], a[href*='worldpay.com'][target='_blank']",
+      "pricing": [
+        "payg"
+      ],
+      "saas": true
+    },
+    "icon": "WorldPay.png",
+    "website": "https://online.worldpay.com"
+  },
+  {
+    "name": "WorldShopping",
+    "category": "Cross border ecommerce",
+    "categoryPriority": 6,
+    "definition": {
+      "description": "WorldShopping makes online purchases in Japan easier for international visitors.",
+      "scriptSrc": "checkout-api\\.worldshopping\\.jp/(v\\d+)?\\;version:\\1"
+    },
+    "icon": "worldshopping.png",
+    "website": "https://www.worldshopping.global/"
+  },
+  {
+    "name": "Worldz",
+    "category": "Widgets",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Worldz calculates the economic value of a user’s social popularity (qualitatively and quantitatively).",
+      "pricing": [
+        "mid",
+        "recurring"
+      ],
+      "saas": true,
+      "scriptSrc": "\\.worldztool\\.com/"
+    },
+    "icon": "Worldz.png",
+    "website": "https://www.worldz-business.net"
+  },
+  {
+    "name": "WotNot",
+    "category": "Live chat",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "WotNot is a no-code chatbot platform enabling users to create and deploy chatbots without programming skills.",
+      "js": {
+        "WotNot.GetChatWindow": ""
+      },
+      "pricing": [
+        "freemium",
+        "mid",
+        "recurring"
+      ],
+      "saas": true,
+      "scriptSrc": "app\\.wotnot\\.io/"
+    },
+    "icon": "WotNot.png",
+    "website": "https://wotnot.io"
+  },
+  {
+    "name": "Wowee",
+    "category": "Widgets",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Wowee is a wishlist creation tool designed to help users organize and manage their desired items.",
+      "dom": "script#wowee-script",
+      "js": {
+        "woweeScriptUrl": ""
+      },
+      "pricing": [
+        "poa"
+      ],
+      "saas": true
+    },
+    "icon": "Wowee.png",
+    "website": "https://wowee.cz"
+  },
+  {
+    "name": "Wowza Video Player",
+    "category": "Video players",
+    "categoryPriority": 7,
+    "definition": {
+      "description": "Wowza Video Player is a player that provides HTML5, HLS, MPEG-DASH, and LL-DASH playback.",
+      "js": {
+        "WowzaPlayer": "",
+        "WowzaPlayer.jsplayer": ""
+      },
+      "pricing": [
+        "mid",
+        "recurring",
+        "payg"
+      ]
+    },
+    "icon": "wowza.png",
+    "website": "https://www.wowza.com/video/player"
+  },
+  {
+    "name": "WP Automatic",
+    "category": "WordPress plugins",
+    "categoryPriority": 8,
+    "definition": {
+      "description": "WP Automatic is a WordPress plugin that automates the process of creating posts on your WordPress site by automatically fetching content from various sources like RSS feeds, Amazon, eBay, ClickBank, and more.",
+      "pricing": [
+        "onetime"
+      ],
+      "requires": "WordPress",
+      "scriptSrc": "/wp-content/plugins/wp-automatic/"
+    },
+    "icon": "WP Automatic.png",
+    "website": "https://wpautomatic.com"
+  },
+  {
+    "name": "WP Courseware",
+    "category": "LMS",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "WP Courseware is a LMS plugin that allows novice and professional users to build online courses using its drag and drop course builder.",
+      "js": {
+        "wpcw_course_note_params.api_url": "/wp-json/wpcw/"
+      },
+      "pricing": [
+        "low",
+        "recurring"
+      ],
+      "requires": "WordPress",
+      "saas": true,
+      "scriptSrc": "/wp-content/plugins/wp-courseware/.+frontend\\.js(?:\\?ver=(\\d+(?:\\.\\d+)+))?\\;version:\\1"
+    },
+    "icon": "WP Courseware.png",
+    "website": "https://flyplugins.com/wp-courseware-wordpress-lms"
+  },
+  {
+    "name": "WP Engine",
+    "category": "PaaS",
+    "categoryPriority": 8,
+    "definition": {
+      "description": "WP Engine is a website hosting provider.",
+      "headers": {
+        "X-Pass-Why": "",
+        "X-Powered-By": "WP Engine",
+        "X-WPE-Loopback-Upstream-Addr": "",
+        "wpe-backend": ""
+      },
+      "implies": "WordPress"
+    },
+    "icon": "wpengine.png",
+    "website": "https://wpengine.com"
+  },
+  {
+    "name": "WP Fastest Cache",
+    "category": "WordPress plugins",
+    "categoryPriority": 8,
+    "definition": {
+      "description": "WP Fastest Cache is one of a number of plugins for WordPress designed to accelerate the performance of a website.",
+      "dom": "link[href*='/wp-content/cache/wpfc-minified/']",
+      "js": {
+        "Wpfcll": ""
+      },
+      "pricing": [
+        "freemium",
+        "onetime"
+      ],
+      "requires": "WordPress",
+      "scriptSrc": "/wp-content/cache/wpfc-minified/"
+    },
+    "icon": "WP Fastest Cache.png",
+    "website": "https://www.wpfastestcache.com"
+  },
+  {
+    "name": "WP Featherlight",
+    "category": "WordPress plugins",
+    "categoryPriority": 8,
+    "definition": {
+      "description": "WP Featherlight is a WordPress lightbox plugin for adding a minimal, high-performance, responsive jQuery lightbox to your WordPress website.",
+      "requires": "WordPress",
+      "scriptSrc": "/wpFeatherlight\\.pkgd\\.min\\.js"
+    },
+    "icon": "WP_Featherlight.png",
+    "website": "https://wordpress.org/plugins/wp-featherlight"
+  },
+  {
+    "name": "WP Google Map Embed",
+    "category": "WordPress plugins",
+    "categoryPriority": 8,
+    "definition": {
+      "description": "WP Google Map Embed is a lightweight WordPress plugin for embedding Google Maps with custom markers via shortcodes in posts, pages, and sidebars.",
+      "dom": "link#wp-gmap-embed-front-css-css",
+      "implies": "Google Maps",
+      "pricing": [
+        "freemium",
+        "onetime"
+      ],
+      "requires": "WordPress"
+    },
+    "icon": "WP Google Map Embed.png",
+    "website": "https://wpgooglemap.com"
+  },
+  {
+    "name": "WP Google Map Plugin",
+    "category": "WordPress plugins",
+    "categoryPriority": 8,
+    "definition": {
+      "description": "WP Google Map Plugin allows you to create google maps shortcodes to display responsive google maps on pages, widgets and custom templates.",
+      "implies": "Google Maps",
+      "js": {
+        "wpgmp_local": ""
+      },
+      "pricing": [
+        "freemium",
+        "onetime"
+      ],
+      "requires": "WordPress",
+      "scriptSrc": "/wp-content/plugins/wp-google-map-plugin/.+\\.js(?:\\?ver=(\\d+(?:\\.\\d+)+))?\\;version:\\1"
+    },
+    "icon": "WP Google Map Plugin.png",
+    "website": "https://www.wpmapspro.com"
+  },
+  {
+    "name": "WP Grid Builder",
+    "category": "WordPress plugins",
+    "categoryPriority": 8,
+    "definition": {
+      "description": "WP Grid Builder is a WordPress plugin that enables the creation of advanced grid layouts.",
+      "js": {
+        "WP_Grid_Builder": ""
+      },
+      "pricing": [
+        "low",
+        "recurring"
+      ],
+      "saas": true,
+      "scriptSrc": "/wp-content/plugins/wp-grid-builder/frontend/assets/js/layout\\.js\\?ver=([\\d.]+)\\;version:\\1"
+    },
+    "icon": "WpGridBuilder.png",
+    "website": "https://wpgridbuilder.com"
+  },
+  {
+    "name": "WP Job Openings",
+    "category": "WordPress plugins",
+    "categoryPriority": 8,
+    "definition": {
+      "description": "WP Job Openings is a job listing and recruitment plugin for WordPress websites.",
+      "js": {
+        "awsmJobs": ""
+      },
+      "pricing": [
+        "freemium",
+        "low",
+        "recurring",
+        "onetime"
+      ],
+      "requires": "WordPress",
+      "saas": true,
+      "scriptSrc": "/wp-content/plugins/wp-job-openings/.+\\.js(?:\\?ver=(\\d+(?:\\.\\d+)+))?\\;version:\\1"
+    },
+    "icon": "WP Job Openings.png",
+    "website": "https://wpjobopenings.com"
+  },
+  {
+    "name": "WP Live Visitor Counter",
+    "category": "WordPress plugins",
+    "categoryPriority": 8,
+    "definition": {
+      "description": "WP Live Visitor Counter is a WordPress plugin that displays the number of online visitors on a website in real-time.",
+      "dom": "link[href*='/wp-content/plugins/wp-visitors-widget/']",
+      "requires": "WordPress"
+    },
+    "icon": "default.png",
+    "website": "https://wordpress.org/plugins/wp-visitors-widget/"
+  },
+  {
+    "name": "WP Maintenance Mode",
+    "category": "WordPress plugins",
+    "categoryPriority": 8,
+    "definition": {
+      "description": "WP Maintenance Mode is a WordPress plugin which add a maintenance page to your blog.",
+      "js": {
+        "wpmm_vars": ""
+      },
+      "oss": true,
+      "requires": "WordPress",
+      "scriptSrc": "/wp-content/plugins/wp-maintenance-mode/.+wpmm\\.js(?:\\?ver=(\\d+(?:\\.\\d+)+))?\\;version:\\1"
+    },
+    "icon": "WP Maintenance Mode.png",
+    "website": "https://github.com/andrianvaleanu/WP-Maintenance-Mode"
+  },
+  {
+    "name": "WP Portfolio",
+    "category": "WordPress plugins",
+    "categoryPriority": 8,
+    "definition": {
+      "description": "WP Portfolio is a standalone WordPress plugin designed for creating and showcasing portfolios.",
+      "pricing": [
+        "mid",
+        "recurring",
+        "onetime"
+      ],
+      "requires": "WordPress",
+      "scriptSrc": "/wp-content/plugins/astra-portfolio/.+\\.js(?:\\?ver=(\\d+(?:\\.\\d+)+))?\\;version:\\1"
+    },
+    "icon": "WP Portfolio.png",
+    "website": "https://wpportfolio.net"
+  },
+  {
+    "name": "WP Puzzle Basic",
+    "category": "WordPress themes",
+    "categoryPriority": 7,
+    "definition": {
+      "description": "WP Puzzle Basic is fully responsive, clean and minimal WordPress theme.",
+      "pricing": [
+        "freemium",
+        "onetime"
+      ],
+      "requires": "WordPress",
+      "scriptSrc": "/wp-content/themes/basic/"
+    },
+    "icon": "WP Puzzle.png",
+    "website": "https://wp-puzzle.com/basic"
+  },
+  {
+    "name": "WP Rocket",
+    "category": "Caching",
+    "categoryPriority": 7,
+    "definition": {
+      "description": "WP Rocket is a caching and performance optimization plugin to improve the loading speed of WordPress websites.",
+      "dom": [
+        "link[data-rocket-prefetch]",
+        "style#wpr-usedcss"
+      ],
+      "headers": {
+        "X-Powered-By": "WP Rocket(?:/([\\d.]+))?\\;version:\\1",
+        "X-Rocket-Nginx-Bypass": ""
+      },
+      "js": {
+        "RocketBrowserCompatibilityChecker": "",
+        "RocketLazyLoadScripts": "",
+        "RocketPreloadLinksConfig": "",
+        "rocket_lazy": "",
+        "rocket_lazyload_css_data": ""
+      },
+      "meta": {
+        "generator": "^WP Rocket ([\\d.]+)\\;version:\\1"
+      },
+      "pricing": [
+        "low",
+        "recurring"
+      ],
+      "requires": "WordPress",
+      "saas": true,
+      "scriptSrc": "/wp-content/plugins/wp-rocket/",
+      "scripts": "RocketBrowserCompatibilityChecker|RocketPreloadLinksConfig|rocket_lazyload_css_data"
+    },
+    "icon": "WP Rocket.png",
+    "website": "https://wp-rocket.me"
+  },
+  {
+    "name": "WP SEO AI",
+    "category": "SEO",
+    "categoryPriority": 8,
+    "definition": {
+      "description": "WP SEO AI is a tool that optimizes brand visibility by positioning companies as expert answers across search engines and AI platforms like Google and GPT.",
+      "dom": "script[id*='seoaic_front_main_js-js']",
+      "pricing": [
+        "mid",
+        "recurring",
+        "poa"
+      ],
+      "requires": "WordPress",
+      "saas": true
+    },
+    "icon": "WPSEOAI.png",
+    "website": "https://wpseoai.com"
+  },
+  {
+    "name": "WP Stratos",
+    "category": "PaaS",
+    "categoryPriority": 8,
+    "definition": {
+      "description": "WP Stratos is a managed WordPress hosting platform.",
+      "headers": {
+        "platform": "^WP Stratos$",
+        "x-powered-by": "^WP Stratos Managed Cloud$"
+      },
+      "implies": "WordPress",
+      "saas": true
+    },
+    "icon": "WP Stratos.png",
+    "website": "https://wpstratos.com"
+  },
+  {
+    "name": "WP-Optimize",
+    "category": "WordPress plugins",
+    "categoryPriority": 8,
+    "definition": {
+      "description": "WP-Optimize is a WordPress plugin that cleans your database, compresses your large images and caches a site.",
+      "pricing": [
+        "freemium",
+        "low",
+        "recurring"
+      ],
+      "requires": "WordPress"
+    },
+    "icon": "WP-Optimize.png",
+    "website": "https://getwpo.com"
+  },
+  {
+    "name": "WP-PageNavi",
+    "category": "WordPress plugins",
+    "categoryPriority": 8,
+    "definition": {
+      "description": "WP-PageNavi is a WordPress plugin which adds a more advanced paging navigation interface to your WordPress blog.",
+      "dom": "link[href*='/wp-content/plugins/wp-pagenavi/']",
+      "oss": true,
+      "requires": "WordPress"
+    },
+    "icon": "WP-PageNavi.png",
+    "website": "https://github.com/lesterchan/wp-pagenavi"
+  },
+  {
+    "name": "WP-Royal Ashe",
+    "category": "WordPress themes",
+    "categoryPriority": 7,
+    "definition": {
+      "description": "WP-Royal Ashe is a personal and multi-author WordPress blog theme.",
+      "dom": "link#ashe-style-css",
+      "js": {
+        "ashePreloader": "",
+        "asheStickySidebar": ""
+      },
+      "pricing": [
+        "freemium",
+        "onetime"
+      ],
+      "requires": "WordPress",
+      "scriptSrc": "/wp-content/themes/ashe(?:-pro-premium)?/"
+    },
+    "icon": "WP-Royal.png",
+    "website": "https://wp-royal.com/themes/item-ashe-free"
+  },
+  {
+    "name": "WP-Royal Bard",
+    "category": "WordPress themes",
+    "categoryPriority": 7,
+    "definition": {
+      "description": "WP-Royal Bard is a personal and multi-author WordPress blog theme.",
+      "dom": "link#bard-style-css, style#bard_predefined_custom_css",
+      "pricing": [
+        "freemium",
+        "onetime"
+      ],
+      "requires": "WordPress",
+      "scriptSrc": "/wp-content/themes/bard(?:-pro-premium)?/"
+    },
+    "icon": "WP-Royal.png",
+    "website": "https://wp-royal.com/themes/item-bard-free"
+  },
+  {
+    "name": "WP-Statistics",
+    "category": "WordPress plugins",
+    "categoryPriority": 8,
+    "definition": {
+      "description": "WP-Statistics is a WordPress plugin which allows you to know a website statistics.",
+      "dom": "link[href*='/wp-content/plugins/wp-statistics/']",
+      "js": {
+        "WP_Statistics_http": "",
+        "wps_statistics_object": ""
+      },
+      "oss": true,
+      "pricing": [
+        "onetime"
+      ],
+      "requires": "WordPress"
+    },
+    "icon": "WP-Statistics.png",
+    "website": "https://wp-statistics.com"
+  },
+  {
+    "name": "wpBakery",
+    "category": "Page builders",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "WPBakery is a drag and drop visual page builder plugin for WordPress.",
+      "implies": "PHP",
+      "meta": {
+        "generator": "WPBakery"
+      },
+      "pricing": [
+        "low",
+        "onetime"
+      ],
+      "requires": "WordPress"
+    },
+    "icon": "wpBakery.png",
+    "website": "https://wpbakery.com"
+  },
+  {
+    "name": "wpCache",
+    "category": "Caching",
+    "categoryPriority": 7,
+    "definition": {
+      "description": "WPCache is a static caching plugin for WordPress.",
+      "headers": {
+        "X-Powered-By": "wpCache(?:/([\\d.]+))?\\;version:\\1"
+      },
+      "implies": "PHP",
+      "meta": {
+        "generator": "wpCache",
+        "keywords": "wpCache"
+      },
+      "requires": "WordPress",
+      "url": "^https?://[^/]+\\.wpcache\\.co"
+    },
+    "icon": "wpCache.png",
+    "website": "https://wpcache.co"
+  },
+  {
+    "name": "WPForms",
+    "category": "WordPress plugins",
+    "categoryPriority": 8,
+    "definition": {
+      "description": "WPForms is a drag and drop WordPress form builder.",
+      "js": {
+        "wpforms": "",
+        "wpforms_settings": ""
+      },
+      "pricing": [
+        "freemium",
+        "low",
+        "recurring"
+      ],
+      "requires": "WordPress",
+      "scriptSrc": "/wp-content/plugins/wpforms(?:-lite)?/.+(?:frontend\\.min|wpforms)\\.js(?:\\?ver=(\\d+(?:\\.\\d+)+))?\\;version:\\1"
+    },
+    "icon": "WPForms.png",
+    "website": "https://wpforms.com"
+  },
+  {
+    "name": "WPML",
+    "category": "WordPress plugins",
+    "categoryPriority": 8,
+    "definition": {
+      "cookies": {
+        "wp-wpml_current_language": ""
+      },
+      "description": "WPML plugin makes it possible to build and run fully multilingual WordPress sites.",
+      "meta": {
+        "generator": "^WPML\\sver\\:([\\d\\.]+)\\;version:\\1"
+      },
+      "oss": true,
+      "pricing": [
+        "low",
+        "recurring"
+      ],
+      "requires": "WordPress",
+      "scriptSrc": "/wp-content/plugins/sitepress-multilingual-cms/"
+    },
+    "icon": "WPML.png",
+    "website": "https://wpml.org/"
+  },
+  {
+    "name": "WPMU DEV Smush",
+    "category": "WordPress plugins",
+    "categoryPriority": 8,
+    "definition": {
+      "description": "WPMU DEV Smush is a WordPress plugin that allows you to optimize images without losing quality.",
+      "pricing": [
+        "freemium",
+        "low",
+        "recurring"
+      ],
+      "requires": "WordPress",
+      "scriptSrc": "/wp-content/plugins/wp-smushit(?:-pro)?/.+\\.js(?:\\?ver=(\\d+(?:\\.\\d+)+))?\\;version:\\1"
+    },
+    "icon": "WPMU DEV.png",
+    "website": "https://wpmudev.com/project/wp-smush-pro"
+  },
+  {
+    "name": "WPS Visitor Counter",
+    "category": "WordPress plugins",
+    "categoryPriority": 8,
+    "definition": {
+      "description": "WPS Visitor Counter is a plugin for WordPress that counts the number of visitors to a website.",
+      "js": {
+        "wpspagevisit": ""
+      },
+      "requires": "WordPress"
+    },
+    "icon": "WPS Visitor Counter.png",
+    "website": "https://wordpress.org/plugins/wps-visitor-counter/"
+  },
+  {
+    "name": "WSHOP",
+    "category": "Ecommerce",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "WSHOP is a cloud ecommerce platform for managing online stores, transactions, and customer interactions.",
+      "js": {
+        "wShop.$attrs": ""
+      }
+    },
+    "icon": "WSHOP.png",
+    "website": "https://www.wshop.com"
+  },
+  {
+    "name": "Wt",
+    "category": "Web frameworks",
+    "categoryPriority": 7,
+    "definition": {
+      "description": "Wt is a C++ library for developing web applications.",
+      "js": {
+        "Wt.WT.$": "",
+        "WtOnLoad": "",
+        "WtSignalEmit": ""
+      },
+      "oss": true
+    },
+    "icon": "Wt.png",
+    "website": "https://www.webtoolkit.eu/wt"
+  },
+  {
+    "name": "WuBook",
+    "category": "Reservations & delivery",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "WuBook is a software platform that allows efficient management of rooms and rates for hospitality operations.",
+      "js": {
+        "_WuBook": "",
+        "wbWuBookUrl": ""
+      },
+      "pricing": [
+        "freemium",
+        "low",
+        "recurring"
+      ],
+      "saas": true,
+      "scriptSrc": "//wubook\\.net/"
+    },
+    "icon": "WuBook.png",
+    "website": "https://wubook.net"
+  },
+  {
+    "name": "Wufoo",
+    "category": "Surveys",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Wufoo is an online form builder that creates forms including contact forms, online payments, online surveys and event registrations.",
+      "dom": "a[href*='.wufoo.com/forms/'][target='_blank']",
+      "pricing": [
+        "freemium",
+        "low",
+        "recurring"
+      ],
+      "saas": true
+    },
+    "icon": "Wufoo.png",
+    "website": "https://www.wufoo.com"
+  },
+  {
+    "name": "Wunderkind",
+    "category": "Marketing automation",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Wunderkind (Formerly BounceX) is a software for behavioral marketing technologies, created to de-anonymise site visitors, analyze their digital behavior and create relevant digital experiences regardless of channel or device.",
+      "dom": "link[href*='.smarterhq.io']",
+      "headers": {
+        "Content-Security-Policy": "\\.smarterhq\\.io"
+      },
+      "js": {
+        "bouncex": ""
+      },
+      "pricing": [
+        "poa"
+      ],
+      "saas": true,
+      "scriptSrc": [
+        "\\.bounceexchange\\.com",
+        "\\.smarterhq\\.io/"
+      ]
+    },
+    "icon": "Wunderkind.png",
+    "website": "https://www.wunderkind.co"
+  },
+  {
+    "name": "Wurfl",
+    "category": "JavaScript libraries",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "WURFL.js is JavaScript that detects device models of smartphones, tablets, smart TVs and game consoles accessing a website.",
+      "js": {
+        "WURFL": ""
+      },
+      "scriptSrc": "\\.wurfl\\.io"
+    },
+    "icon": "Wurfl.png",
+    "website": "https://web.wurfl.io/"
+  },
+  {
+    "name": "WWPass",
+    "category": "Authentication",
+    "categoryPriority": 6,
+    "definition": {
+      "description": "WWPass is a solution that enables authentication without the use of usernames, simplifying the login process while maintaining security through alternative methods.",
+      "js": {
+        "WWPass.init": "",
+        "wwpassQRCodeAuth": ""
+      },
+      "pricing": [
+        "freemium",
+        "poa"
+      ],
+      "saas": true,
+      "scriptSrc": "cdn\\.wwpass\\.com"
+    },
+    "icon": "WWPass.png",
+    "website": "https://www.wwpass.com"
+  },
+  {
+    "name": "Wyng",
+    "category": "Marketing automation",
+    "categoryPriority": 9,
+    "definition": {
+      "description": "Wyng is a platform that connects audiences and drives consumer actions across various marketing channels.",
+      "dom": "iframe[src*='//offerpop.com/']",
+      "saas": true,
+      "scriptSrc": "\\.offerpop\\.com/"
+    },
+    "icon": "Wyng.png",
+    "website": "https://www.wyng.com"
+  },
+  {
+    "name": "Wyre",
+    "category": "Payment processors",
+    "categoryPriority": 8,
+    "definition": {
+      "description": "Wyre is a financial technology platform that enables cryptocurrency companies to connect digital assets with traditional fiat payment systems.",
+      "saas": true,
+      "scriptSrc": "verify\\.sendwyre\\.com/"
+    },
+    "icon": "Wyre.png",
+    "website": "https://sendwyre.com"
+  },
+  {
+    "name": "WysiBB",
+    "category": "Rich text editors",
+    "categoryPriority": 5,
+    "definition": {
+      "description": "WysiBB very simple and functional open-source WYSIWYG BBCode editor based on jQuery.",
+      "implies": "jQuery",
+      "oss": true,
+      "scriptSrc": "/jquery\\.wysibb\\.min\\.js"
+    },
+    "icon": "WysiBB.png",
+    "website": "https://wysibb.com"
+  },
+  {
+    "name": "WzShop",
+    "category": "Ecommerce",
+    "categoryPriority": 1,
+    "definition": {
+      "description": "WzShop is a SaaS platform for creating online catalogs and storefronts that route orders through WhatsApp and social channels.",
+      "meta": {
+        "generator": "^WzShop$"
+      },
+      "pricing": [
+        "low",
+        "freemium",
+        "recurring"
+      ],
+      "saas": true
+    },
+    "icon": "WzShop.png",
+    "website": "https://wzshop.com.br"
+  }
+]
