@@ -15,5 +15,6 @@ and this project follows [Semantic Versioning](https://semver.org/).
 - Adopt Apache 2.0 with the official license text, a project attribution notice and a recorded licensing decision.
 - Generate versioned extension ZIPs after CI validation and publish them in GitHub Releases for matching version tags on `main`.
 - Add a repository social preview image, configuration instructions and Chrome Web Store image requirements.
+- Prepare Chrome Web Store promotional artwork and three real extension screenshots on a controlled demo page.
 
 The existing manifest version is `1.0.0`; this entry does not assert a published release.

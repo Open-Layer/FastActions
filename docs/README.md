@@ -79,8 +79,8 @@ The GitHub social preview is a branding banner. A Chrome Web Store listing also 
 | Asset | Dimensions | Requirement | Project status |
 | --- | --- | --- | --- |
 | Store icon | 128 by 128 pixels, PNG | Required | Available at [icons/icon-128.png](../icons/icon-128.png), included in extension packages. |
-| Screenshots | 1280 by 800 or 640 by 400 pixels | At least one, up to five | Pending capture from the running extension. |
-| Small promotional tile | 440 by 280 pixels, PNG or JPEG | Optional | Not prepared. |
-| Marquee promotional tile | 1400 by 560 pixels, PNG or JPEG | Optional | Not prepared. |
+| Screenshots | 1280 by 800 or 640 by 400 pixels | At least one, up to five | Three [real extension captures](assets/chrome-web-store/README.md#screenshots) at 1280 by 800 pixels. |
+| Small promotional tile | 440 by 280 pixels, PNG or JPEG | Optional | Available at [small-promo.png](assets/chrome-web-store/small-promo.png). |
+| Marquee promotional tile | 1400 by 560 pixels, PNG or JPEG | Optional | Available at [marquee.png](assets/chrome-web-store/marquee.png). |
 
-Screenshots must show the actual current experience, with square corners and no padding. Capture them on controlled pages without personal browsing data. The 1280 by 640 GitHub banner does not meet the screenshot dimensions or replace those captures. Chrome Web Store publication remains a separate maintainer decision.
+Screenshots must show the actual current experience, with square corners and no padding. The prepared captures use a controlled page with synthetic content. See the [asset inventory and capture notes](assets/chrome-web-store/README.md) for file sizes, provenance and observed behavior. The 1280 by 640 GitHub banner does not meet the screenshot dimensions or replace those captures. Chrome Web Store publication remains a separate maintainer decision.
