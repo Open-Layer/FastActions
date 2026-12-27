@@ -599,7 +599,7 @@
         "Fastly"
       ]
     },
-    "icon": "Pantheon.png",
+    "icon": "pantheon.png",
     "website": "https://pantheon.io/"
   },
   {
@@ -2269,7 +2269,7 @@
       "saas": true,
       "scriptSrc": "client\\.a\\.pxi\\.pub/"
     },
-    "icon": "PerimeterX.png",
+    "icon": "perimeterx.png",
     "website": "https://www.perimeterx.com"
   },
   {

@@ -3391,7 +3391,7 @@
       ],
       "saas": true
     },
-    "icon": "Akamai.png",
+    "icon": "akamai.png",
     "website": "https://akamai.com"
   },
   {
@@ -3411,7 +3411,7 @@
       ],
       "saas": true
     },
-    "icon": "Akamai.png",
+    "icon": "akamai.png",
     "website": "https://www.akamai.com/us/en/products/security/bot-manager.jsp"
   },
   {
@@ -3431,7 +3431,7 @@
       ],
       "saas": false
     },
-    "icon": "Akamai.png",
+    "icon": "akamai.png",
     "website": "https://www.akamai.com/solutions/cloud-computing"
   },
   {
@@ -3455,7 +3455,7 @@
       ],
       "saas": true
     },
-    "icon": "Akamai.png",
+    "icon": "akamai.png",
     "website": "https://developer.akamai.com/akamai-mpulse-real-user-monitoring-solution"
   },
   {
@@ -3477,7 +3477,7 @@
         "aksb\\.min\\.js\\;confidence:50"
       ]
     },
-    "icon": "Akamai.png",
+    "icon": "akamai.png",
     "website": "https://www.akamai.com/us/en/products/security/web-application-protector-enterprise-waf-firewall-ddos-protection.jsp"
   },
   {
@@ -6005,7 +6005,7 @@
       "saas": true,
       "scriptSrc": "/profiles/apigee"
     },
-    "icon": "Apigee.png",
+    "icon": "apigee.png",
     "website": "https://cloud.google.com/apigee/"
   },
   {
@@ -9386,7 +9386,7 @@
         "x-ms-gateway-requestid": ""
       }
     },
-    "icon": "Azure.png",
+    "icon": "azure.png",
     "website": "https://azure.microsoft.com"
   },
   {
@@ -9413,7 +9413,7 @@
       },
       "implies": "Azure"
     },
-    "icon": "Azure.png",
+    "icon": "azure.png",
     "website": "https://azure.microsoft.com/en-us/services/cdn/"
   },
   {
@@ -9428,7 +9428,7 @@
       },
       "scriptSrc": "\\.azureedge\\.net/"
     },
-    "icon": "Azure.png",
+    "icon": "azure.png",
     "website": "https://learn.microsoft.com/en-us/azure/cdn/cdn-overview"
   },
   {
@@ -9446,7 +9446,7 @@
       },
       "implies": "Azure"
     },
-    "icon": "Azure.png",
+    "icon": "azure.png",
     "website": "https://docs.microsoft.com/en-us/azure/frontdoor/"
   },
   {
@@ -9466,7 +9466,7 @@
       "saas": true,
       "scriptSrc": "js\\.monitor\\.azure\\.com/"
     },
-    "icon": "Azure.png",
+    "icon": "azure.png",
     "website": "https://azure.microsoft.com/en-us/services/monitor"
   },
   {

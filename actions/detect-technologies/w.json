@@ -1142,7 +1142,7 @@
       ],
       "saas": true
     },
-    "icon": "Webflow.png",
+    "icon": "webflow.png",
     "website": "https://webflow.com"
   },
   {
@@ -1525,7 +1525,7 @@
       },
       "oss": true
     },
-    "icon": "Webpack.png",
+    "icon": "webpack.png",
     "website": "https://webpack.js.org/"
   },
   {

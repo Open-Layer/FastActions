@@ -17,7 +17,7 @@ Fast Actions is an existing Chrome Manifest V3 extension written in plain JavaSc
 - `popup.*`: interface, action loading, result views, themes and browser translation.
 - `background.js`: context menu and temporary translation handoff.
 - `actions/*.js`: nine implemented action modules; Copy URL and Copy Title are currently hidden.
-- `actions/detect-technologies/*.json`, `icons/`: bundled detection data and images.
+- `actions/detect-technologies/*.json`, `icons/`: bundled detection data and images. Each `icon` value must match a file name in `icons/technologies/` exactly, including letter case.
 - `scripts/check.mjs`: dependency-free repository validation.
 - `scripts/package.mjs`: creates a ZIP from committed extension files and the license notices.
 
@@ -48,11 +48,11 @@ Never commit secrets, real customer data or personal browsing samples. Use contr
 
 ## Licensing
 
-The maintainer approved Apache 2.0 for Fast Actions. Preserve the official `LICENSE` text and the project attribution in `NOTICE`; include both in distributed packages. See `docs/adr/0001-apache-2.0-license.md`. Review licenses and preserve applicable notices when adding third-party resources. Do not introduce extra licensing conditions without maintainer approval.
+The maintainer approved Apache 2.0 for Fast Actions. Preserve the official `LICENSE` text and the Grupo EFE, S.A. copyright notice in `NOTICE`; include both in distributed packages. See `docs/adr/0003-apache-2.0-license-grupo-efe-notice.md`, which supersedes ADR 0001. Review licenses and preserve applicable notices when adding third-party resources. Do not introduce extra licensing conditions without maintainer approval.
 
 ## Pending decisions
 
 - Chrome Web Store ownership and update/recovery strategy.
 - Browser acceptance results and fixes for documented source limitations.
 
-The manifest version does not establish a published release. Follow `deploy/README.md`; obtain maintainer authorization before publication.
+Version `1.0.0` is published in GitHub Releases from tag `v1.0.0`; later changes on `main` stay unreleased until a new version is tagged. A manifest version alone does not establish a published release. Follow `deploy/README.md`; obtain maintainer authorization before publication.

@@ -6,7 +6,7 @@ Fast Actions is a Chrome Manifest V3 extension for quick web design and developm
 - [Installation, packaging and distribution](../deploy/README.md)
 - [Project overview](../README.md)
 - [Agent instructions](../AGENTS.md)
-- [Apache 2.0 license](../LICENSE) and [project attribution](../NOTICE)
+- [Apache 2.0 license](../LICENSE) and [copyright notice](../NOTICE)
 - [Organization contribution standards](https://github.com/Open-Layer/.github/blob/main/CONTRIBUTING.md)
 
 ## Current architecture
@@ -17,8 +17,8 @@ Fast Actions is a Chrome Manifest V3 extension for quick web design and developm
 | `popup.html`, `popup.css`, `popup.js` | Action list, result views, dynamic action imports, theme preferences and translation UI. |
 | `background.js` | Selection context menu, translator setting changes and handoff of selected text to the popup. |
 | `actions/*.js` | Individual actions, invoked with shared popup helpers. |
-| `actions/detect-technologies/*.json` | Bundled technology detection definitions and categories. |
-| `icons/` | Extension and technology images. |
+| `actions/detect-technologies/*.json` | Bundled technology detection definitions and categories. A definition's `icon` names a file in `icons/technologies/` and must match it exactly, including letter case. |
+| `icons/` | Extension and technology images. Several technologies can share one image. |
 | `scripts/check.mjs` | Local static checks; run with `node scripts/check.mjs` from the repository root. |
 | `scripts/package.mjs` | Archives the committed extension and license notices as `dist/FastActions-<version>.zip`. |
 
@@ -60,9 +60,11 @@ IP lookup discloses the current hostname to the external `ip.guide` service. SEO
 
 ## Status and decisions
 
+Version `1.0.0` is published as a [GitHub Release](https://github.com/Open-Layer/FastActions/releases/tag/v1.0.0). Later changes are listed as unreleased in the [changelog](../CHANGELOG.md).
+
 The documentation describes source behavior, not completed browser acceptance testing. See [manual verification](testing.md) for pending checks and known limitations.
 
-Fast Actions uses the [Apache License, Version 2.0](../LICENSE), with project attribution in [NOTICE](../NOTICE). The [licensing decision](adr/0001-apache-2.0-license.md) records the maintainer's approval. Include both files in distributed packages and preserve applicable notices under the license. The [release decision](adr/0002-tagged-extension-releases.md) defines automated ZIP publication through version tags. Chrome Web Store distribution remains pending.
+Fast Actions uses the [Apache License, Version 2.0](../LICENSE), with the Grupo EFE, S.A. copyright notice in [NOTICE](../NOTICE). The [licensing decision](adr/0003-apache-2.0-license-grupo-efe-notice.md) records the maintainer's approval and supersedes ADR 0001. Include both files in distributed packages and preserve applicable notices under the license. The [release decision](adr/0002-tagged-extension-releases.md) defines automated ZIP publication through version tags. Chrome Web Store distribution remains pending.
 
 Keep affected documentation and the changelog aligned with implementation changes. Record significant approved architecture decisions through the project's ADR process; do not replace the existing extension stack merely to match another project's infrastructure.
 

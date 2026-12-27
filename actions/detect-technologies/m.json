@@ -1443,7 +1443,7 @@
       },
       "scriptSrc": "/marked(?:\\.min)?\\.js"
     },
-    "icon": "Marked.png",
+    "icon": "marked.png",
     "website": "https://marked.js.org"
   },
   {
@@ -4990,7 +4990,7 @@
         "Container initialization failed as it has already been initialized with a different share scope"
       ]
     },
-    "icon": "Webpack.png",
+    "icon": "webpack.png",
     "website": "https://webpack.js.org/concepts/module-federation/"
   },
   {
