@@ -1,6 +1,6 @@
 # 0001 — Apache 2.0 license
 
-- Status: Accepted
+- Status: Superseded by [ADR 0003](0003-apache-2.0-license-grupo-efe-notice.md)
 - Date: 2026-12-13
 - Approval: The maintainer explicitly requested Apache 2.0 and a NOTICE file for Fast Actions.
 

@@ -825,7 +825,7 @@
         "poa"
       ]
     },
-    "icon": "Vercel.png",
+    "icon": "vercel.png",
     "website": "https://vercel.com"
   },
   {
@@ -844,7 +844,7 @@
         "/_vercel/insights/script\\.js"
       ]
     },
-    "icon": "Vercel Analytics.png",
+    "icon": "vercel.png",
     "website": "https://vercel.com/analytics"
   },
   {
@@ -2226,7 +2226,7 @@
       },
       "oss": true
     },
-    "icon": "Vite.png",
+    "icon": "vite.png",
     "website": "https://vitejs.dev"
   },
   {
@@ -2903,7 +2903,7 @@
         "(?:/([\\d.]+))?/vue(?:\\.min)?\\.js\\;version:\\1"
       ]
     },
-    "icon": "Vue.png",
+    "icon": "vue.png",
     "website": "https://vuejs.org"
   },
   {

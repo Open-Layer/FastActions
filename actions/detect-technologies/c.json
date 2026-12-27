@@ -3730,7 +3730,7 @@
       "oss": true,
       "scriptSrc": "clr-angular(?:\\.umd)?(?:\\.min)?\\.js"
     },
-    "icon": "Clarity.png",
+    "icon": "clarity.png",
     "website": "https://clarity.design"
   },
   {
@@ -5002,7 +5002,7 @@
         "image": "//cdn\\.cloudflare"
       }
     },
-    "icon": "Cloudflare.png",
+    "icon": "CloudFlare.png",
     "website": "https://www.cloudflare.com"
   },
   {

@@ -3337,7 +3337,7 @@
       "dom": "[class*='e-control'][class~='e-lib']",
       "oss": true
     },
-    "icon": "Syncfusion.png",
+    "icon": "syncfusion.png",
     "website": "https://www.syncfusion.com/javascript-ui-controls"
   },
   {

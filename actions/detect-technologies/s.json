@@ -9011,7 +9011,7 @@
       },
       "scriptSrc": "socket\\.io.*\\.js"
     },
-    "icon": "Socket.io.png",
+    "icon": "Socket.IO.png",
     "website": "https://socket.io"
   },
   {
@@ -9403,7 +9403,7 @@
       },
       "saas": true
     },
-    "icon": "Sonar.png",
+    "icon": "sonar.png",
     "website": "https://sendsonar.com"
   },
   {
@@ -9423,7 +9423,7 @@
       },
       "scriptSrc": "^/js/bundles/sonar\\.js?v=([\\d.]+)$\\;version:\\1"
     },
-    "icon": "Sonar.png",
+    "icon": "sonar.png",
     "website": "https://www.sonarqube.org/"
   },
   {
@@ -13801,7 +13801,7 @@
       },
       "oss": true
     },
-    "icon": "SvelteKit.png",
+    "icon": "Svelte.png",
     "website": "https://kit.svelte.dev"
   },
   {
@@ -14183,7 +14183,7 @@
       "oss": true,
       "scriptSrc": "swiper(?:\\.min)?\\.js"
     },
-    "icon": "Swiper.png",
+    "icon": "swiper.png",
     "website": "https://swiperjs.com"
   },
   {
@@ -14385,7 +14385,7 @@
       "saas": true,
       "scriptSrc": "\\.syncfusion\\.com/"
     },
-    "icon": "Syncfusion.png",
+    "icon": "syncfusion.png",
     "website": "https://www.syncfusion.com"
   },
   {

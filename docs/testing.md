@@ -8,6 +8,8 @@ From the repository root, run:
 node scripts/check.mjs
 ```
 
+The check warns about technology definitions whose `icon` does not resolve to a file in `icons/technologies/`. On a case-insensitive file system, the default on macOS and Windows, a reference that differs from its file only in letter case passes locally. CI runs on Linux and reports it, so read the CI output before treating icon references as verified.
+
 Use the command's actual result when reporting verification. Static checks do not exercise Chrome extension permissions, downloads, clipboard access, browser translation models, network behavior or popup rendering. There is no application build step to substitute for browser testing.
 
 ## Manual acceptance status

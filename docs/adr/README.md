@@ -42,7 +42,8 @@ Link related ADRs when applicable.
 
 ## Recorded decisions
 
-- [0001 — Apache 2.0 license](0001-apache-2.0-license.md) — Accepted.
+- [0001 — Apache 2.0 license](0001-apache-2.0-license.md) — Superseded by 0003.
 - [0002 — Tagged extension releases](0002-tagged-extension-releases.md) — Accepted.
+- [0003 — Apache 2.0 license and Grupo EFE copyright notice](0003-apache-2.0-license-grupo-efe-notice.md) — Accepted.
 
 The current extension architecture is documented in [project documentation](../README.md).
