@@ -37,6 +37,6 @@ The manifest requests `activeTab`, `scripting`, `storage`, `contextMenus` and `c
 
 ## Status and licensing
 
-Version `1.0.0` is published in [GitHub Releases](https://github.com/Open-Layer/FastActions/releases/tag/v1.0.0) as `FastActions-1.0.0.zip`, built from tag `v1.0.0`. `main` can contain later changes that are not released yet; see the [changelog](CHANGELOG.md). Known limitations and pending browser verification are documented in [testing](docs/testing.md).
+Version `1.0.1` is published in [GitHub Releases](https://github.com/Open-Layer/FastActions/releases/tag/v1.0.1) as `FastActions-1.0.1.zip`, built from tag `v1.0.1`. `main` can contain later changes that are not released yet; see the [changelog](CHANGELOG.md). Known limitations and pending browser verification are documented in [testing](docs/testing.md).
 
 Fast Actions is licensed under the [Apache License, Version 2.0](LICENSE). See [NOTICE](NOTICE) for the copyright notice. Redistributions must include the license and preserve applicable notices as required by its terms. The [licensing decision](docs/adr/0003-apache-2.0-license-grupo-efe-notice.md) records the maintainer's choice. GitHub Releases is the approved ZIP distribution channel; Chrome Web Store distribution remains a pending maintainer decision.
