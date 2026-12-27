@@ -60,7 +60,7 @@ IP lookup discloses the current hostname to the external `ip.guide` service. SEO
 
 ## Status and decisions
 
-Version `1.0.0` is published as a [GitHub Release](https://github.com/Open-Layer/FastActions/releases/tag/v1.0.0). Later changes are listed as unreleased in the [changelog](../CHANGELOG.md).
+Version `1.0.1` is published as a [GitHub Release](https://github.com/Open-Layer/FastActions/releases/tag/v1.0.1). Later changes are listed as unreleased in the [changelog](../CHANGELOG.md).
 
 The documentation describes source behavior, not completed browser acceptance testing. See [manual verification](testing.md) for pending checks and known limitations.
 

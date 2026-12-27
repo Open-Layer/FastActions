@@ -55,4 +55,4 @@ The maintainer approved Apache 2.0 for Fast Actions. Preserve the official `LICE
 - Chrome Web Store ownership and update/recovery strategy.
 - Browser acceptance results and fixes for documented source limitations.
 
-Version `1.0.0` is published in GitHub Releases from tag `v1.0.0`; later changes on `main` stay unreleased until a new version is tagged. A manifest version alone does not establish a published release. Follow `deploy/README.md`; obtain maintainer authorization before publication.
+Version `1.0.1` is the latest version published in GitHub Releases, from tag `v1.0.1`; later changes on `main` stay unreleased until a new version is tagged. A manifest version alone does not establish a published release. Follow `deploy/README.md`; obtain maintainer authorization before publication.

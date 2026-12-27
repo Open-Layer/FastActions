@@ -54,14 +54,14 @@ For an official release:
 
 1. Update `manifest.json`, changelog and affected documentation in a reviewed PR; complete the applicable browser checks.
 2. Merge the reviewed changes into `main` and synchronize the local checkout.
-3. When publication is approved, create and push a tag exactly matching the manifest version. `v1.0.0` is already published, so this example uses a later version, `1.0.1`:
+3. When publication is approved, create and push a tag exactly matching the manifest version. `v1.0.1` is already published, so this example uses a later version, `1.0.2`:
 
    ```sh
-   git tag v1.0.1
-   git push origin v1.0.1
+   git tag v1.0.2
+   git push origin v1.0.2
    ```
 
-4. The tag workflow runs CI, verifies that the tag matches the manifest version and that its commit belongs to `main`, then publishes the release with its ZIP in **Releases**; in this example, **Fast Actions 1.0.1** with `FastActions-1.0.1.zip`.
+4. The tag workflow runs CI, verifies that the tag matches the manifest version and that its commit belongs to `main`, then publishes the release with its ZIP in **Releases**; in this example, **Fast Actions 1.0.2** with `FastActions-1.0.2.zip`.
 
 Only the release job has `contents: write` permission. Release publication uses the GitHub Actions token; no personal access token or additional secret is required. Immediately before publication, the job verifies that the remote tag still resolves to the packaged commit, including annotated tags. A package upload failure prevents publication, and an existing release is not overwritten. Use a new version for a new published package; do not move version tags. See the [release decision](../docs/adr/0002-tagged-extension-releases.md).
 
@@ -69,7 +69,7 @@ GitHub CLI creates a draft, uploads the asset and then publishes it. A failed or
 
 ## Publication and updates
 
-Version `1.0.0` was published on December 13, 2026 as the [Fast Actions 1.0.0](https://github.com/Open-Layer/FastActions/releases/tag/v1.0.0) GitHub Release, with `FastActions-1.0.0.zip` built from tag `v1.0.0`. A manifest version alone remains source metadata: a version is published only when its matching tag and release exist, and `main` can contain later unreleased changes. The project is licensed under Apache 2.0; include `LICENSE` and `NOTICE` in every package. GitHub Releases is the approved ZIP publication channel. Chrome Web Store ownership, store publication and update strategy remain maintainer decisions.
+Version `1.0.1` is the latest published version: the [Fast Actions 1.0.1](https://github.com/Open-Layer/FastActions/releases/tag/v1.0.1) GitHub Release provides `FastActions-1.0.1.zip`, built from tag `v1.0.1`. Version `1.0.0` was published on December 13, 2026; release dates are listed in the [changelog](../CHANGELOG.md). A manifest version alone remains source metadata: a version is published only when its matching tag and release exist, and `main` can contain later unreleased changes. The project is licensed under Apache 2.0; include `LICENSE` and `NOTICE` in every package. GitHub Releases is the approved ZIP publication channel. Chrome Web Store ownership, store publication and update strategy remain maintainer decisions.
 
 Creating a version tag publishes a GitHub Release automatically after validation, so obtain maintainer authorization before pushing that tag. Store uploads are separate. Keep the manifest version, changelog and affected documentation synchronized under Semantic Versioning.
 

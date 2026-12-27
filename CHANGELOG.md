@@ -7,6 +7,8 @@ and this project follows [Semantic Versioning](https://semver.org/).
 
 ## [Unreleased]
 
+## [1.0.1] - 2026-12-27
+
 ### Added
 
 - Add a repository social preview image, configuration instructions and Chrome Web Store image requirements.
@@ -15,10 +17,13 @@ and this project follows [Semantic Versioning](https://semver.org/).
 ### Changed
 
 - Name Grupo EFE, S.A. as the copyright holder in `NOTICE`, in the same format as OpenSMS. The license remains Apache 2.0. ADR 0003 records the decision and supersedes ADR 0001.
+- Update the pinned `actions/setup-node` CI action from v4.4.0 to v7.2.0.
 
 ### Fixed
 
 - Correct 22 technology icon references, used by 33 technology definitions, so they match bundled image file names exactly. SvelteKit, Tawk.to and Vercel Analytics named images that did not exist and now use the bundled Svelte, Tawk.to and Vercel images. The other 19 references differed from their files only in letter case and did not resolve on case-sensitive file systems.
+
+Published from tag `v1.0.1` as `FastActions-1.0.1.zip` in GitHub Releases.
 
 ## [1.0.0] - 2026-12-13
 
@@ -32,5 +37,6 @@ and this project follows [Semantic Versioning](https://semver.org/).
 
 Published from tag `v1.0.0` as `FastActions-1.0.0.zip` in GitHub Releases.
 
-[Unreleased]: https://github.com/Open-Layer/FastActions/compare/v1.0.0...HEAD
+[Unreleased]: https://github.com/Open-Layer/FastActions/compare/v1.0.1...HEAD
+[1.0.1]: https://github.com/Open-Layer/FastActions/releases/tag/v1.0.1
 [1.0.0]: https://github.com/Open-Layer/FastActions/releases/tag/v1.0.0
